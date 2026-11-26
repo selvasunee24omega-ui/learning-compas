@@ -29,12 +29,22 @@ const sample: Journal = {
   explorations: [{id:'e1', date:daysAgo(4), questionId:'q4', notes:['We guessed the shadow would move.', 'We looked at the edge of the shadow.', 'We moved the torch closer to a toy.', 'A toy, a torch and a wall.', 'We watched the size of the shadow.', 'The shadow grew as the torch got closer to the toy.', 'Can two lights make two shadows?', 'We drew around the toy’s shadow.']}],
 }
 const key = 'learning-compass.journal.v1'
+function validJournal(v: unknown): v is Journal {
+ if(!v||typeof v!=='object')return false
+ const j=v as Journal
+ const base=(x:any)=>x&&typeof x.id==='string'&&typeof x.date==='string'
+ const photo=(x:any)=>x.photo===undefined||(typeof x.photo==='string'&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(x.photo)&&x.photo.length<=2000000)
+ return Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&typeof x.title==='string')&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x))
+}
 export const journalStore = {
   read(): Journal {
     const saved = localStorage.getItem(key)
-    return saved ? JSON.parse(saved) : sample
+    if(!saved)return sample
+    const parsed:unknown=JSON.parse(saved)
+    if(!validJournal(parsed))throw new Error('Invalid journal storage; original data retained')
+    return parsed
   },
-  write(journal: Journal) { localStorage.setItem(key, JSON.stringify(journal)) },
+  write(journal: Journal) { if(!validJournal(journal))throw new Error('Invalid journal'); localStorage.setItem(key, JSON.stringify(journal)) },
 }
 export async function prepareImage(file: File) {
   if (!['image/jpeg','image/png'].includes(file.type) || file.size > 8*1024*1024 || file.size === 0) throw new Error('Choose a JPEG or PNG under 8 MB')
