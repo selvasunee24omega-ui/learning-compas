@@ -34,6 +34,6 @@ export function enrich(ctx:InquiryContext,pack:Pack=pilotPack,language='en'){
  const intent=blocked?initial.invitation.intent:ctx.intent??classify(ctx.text)
  const decision=blocked?initial:decide({...ctx,intent})
  const matches=blocked?[]:retrieve(ctx,pack,language)
- const invitation=decision.invitation.id==='observe'&&ctx.ageBand!=='unknown'&&ctx.readiness==='abstract'?{...decision.invitation,prompt:variants[ctx.ageBand]}:decision.invitation
- return {...decision,invitation,classifiedIntent:intent,contentVersion:pack.version,matches,dimension:decision.invitation.id==='reflect'?'self':decision.invitation.id==='evidence'?'thinking':'world'}
+ const invitation=decision.invitation.id==='observe'&&ctx.ageBand!=='unknown'&&(ctx.readiness==='abstract'||ctx.ageBand==='3-6'||ctx.ageBand==='6-9')?{...decision.invitation,prompt:variants[ctx.ageBand]}:decision.invitation
+ return {...decision,invitation,classifiedIntent:intent,contentVersion:pack.version,matches,dimension:decision.invitation.id==='reflect'?'self':['evidence','listen'].includes(decision.invitation.id)?'thinking':'world'}
 }
