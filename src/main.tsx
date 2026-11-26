@@ -83,11 +83,12 @@ function Form({ children, action, save, attachments = false }: {children: ReactN
 function InquiryInvitation({ title, prior, save }: {title: string; prior: boolean; save: (notes: string[]) => void}) {
   const [ageBand,setAgeBand] = useState<AgeBand>('unknown')
   const [intent,setIntent] = useState<Intent|undefined>()
+  const [adultPresent,setAdultPresent] = useState(false)
   const [index,setIndex] = useState(0)
   const [note,setNote] = useState('')
   const [error,setError] = useState('')
   const [paused,setPaused] = useState(false)
-  const decision = decide({text:title,ageBand,readiness:'unknown',intent,priorEvidence:prior,hazard:'unknown'})
+  const decision = decide({text:title,ageBand,readiness:'unknown',adultPresent,intent,priorEvidence:false,hazard:'unknown'})
   const choices = [decision.invitation,...decision.alternatives]
   const invitation = choices[index] ?? choices[0]
   if (paused) return <section className="collection"><h2>We can come back anytime.</h2><p>Your question is still here.</p><a className="text-link" href="#wonder">Return to our questions</a></section>
@@ -102,8 +103,9 @@ function InquiryInvitation({ title, prior, save }: {title: string; prior: boolea
     {choices.length>1 && <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setIndex((index+1)%choices.length)}>Another possibility</button>}
     <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setPaused(true)}>Leave this wonder open</button>
     {note.trim() && <p>Save your note or clear it before changing direction.</p>}
-    {decision.invitation.id!=='safety' && <details><summary>For the parent</summary><p>{invitation.rationale} These are options, not steps to finish.</p>
+    {decision.invitation.id!=='safety' && <details><summary>For the parent</summary><p>{invitation.rationale} {prior && 'You have earlier journal notes you can revisit.'} These are options, not steps to finish.</p>
     <label className="field"><span>Age range (optional)</span><select disabled={!!note.trim()} value={ageBand} onChange={e=>{setAgeBand(e.target.value as AgeBand);setIndex(0)}}>{['unknown','0-3','3-6','6-9','9-12','12-15','15-18'].map(b=><option key={b} value={b}>{b==='unknown'?'Not specified':b}</option>)}</select></label>
+    {ageBand==='0-3' && <label><input type="checkbox" checked={adultPresent} disabled={!!note.trim()} onChange={e=>{setAdultPresent(e.target.checked);setIndex(0)}}/> I am observing alongside my child</label>}
     <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent('explain');setIndex(0)}}>Help me explain</button>
     <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent(undefined);setIndex(0)}}>Return to observing</button></details>}
   </section>
