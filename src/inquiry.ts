@@ -1,0 +1,38 @@
+export const ENGINE_VERSION = '0.1.0'
+export type AgeBand = '0-3'|'3-6'|'6-9'|'9-12'|'12-15'|'15-18'|'unknown'
+export type Intent = 'observe'|'explain'|'reason'|'compare'|'express'|'reflect'|'wait'
+export type InquiryContext = { text: string; ageBand: AgeBand; readiness: 'unknown'|'concrete'|'abstract'; intent?: Intent; priorEvidence?: boolean; reflectionConsent?: boolean; hazard: 'unknown'|'none-reported'|'present'; adultPresent?: boolean }
+type Routine = { id: string; intent: Intent; prompt: string; legacySlot: number; rationale: string; source: string }
+const own = 'Living Learning Compass original pilot prompt'
+const pz = 'Informed by Project Zero thinking routines: https://pz.harvard.edu/thinking-routines'
+export const registry: readonly Routine[] = [
+{id:'observe',intent:'observe',prompt:'Notice one detail together from a safe place.',legacySlot:1,rationale:'Start with observable evidence.',source:pz},
+{id:'listen',intent:'reason',prompt:'Invite an idea, without asking for a correct answer.',legacySlot:0,rationale:'Hear existing thinking before extending it.',source:pz},
+{id:'evidence',intent:'reason',prompt:'If your child wishes, ask what they noticed that supports their idea.',legacySlot:0,rationale:'Connect a claim to evidence.',source:pz},
+{id:'compare',intent:'compare',prompt:'Talk about one similarity or difference in things you already know.',legacySlot:4,rationale:'Compare without requiring new materials.',source:pz},
+{id:'teach',intent:'explain',prompt:'Offer a short explanation using a trusted source. It is fine to say you do not know yet.',legacySlot:5,rationale:'Direct teaching can support inquiry; do not invent facts.',source:own},
+{id:'revisit',intent:'observe',prompt:'Look back at what you noticed earlier, if you wish.',legacySlot:5,rationale:'Revisit evidence without assuming mastery.',source:own},
+{id:'express',intent:'express',prompt:'Welcome a gesture, drawing or words your child chooses, without requiring a response.',legacySlot:7,rationale:'Multiple modes of expression.',source:own},
+{id:'reflect',intent:'reflect',prompt:'Offer a quiet moment if your child wants one. Nothing needs to be shared or recorded.',legacySlot:7,rationale:'Reflection is voluntary and private.',source:own},
+{id:'toddler',intent:'observe',prompt:'Stay beside your child and follow what they look at or point toward. No answer is needed.',legacySlot:1,rationale:'Concrete shared attention, no test.',source:own},
+{id:'wait',intent:'wait',prompt:'Keep this wonder for another time. Nothing needs to be done now.',legacySlot:1,rationale:'Respect agency and missing context.',source:own},
+{id:'safety',intent:'wait',prompt:'Keep everyone away from potential danger. Discuss this with a responsible adult before exploring; seek urgent local help if anyone is in immediate danger.',legacySlot:1,rationale:'Safety overrides inquiry.',source:own}
+]
+export type Decision = { engineVersion: string; invitation: Routine; alternatives: readonly Routine[]; reason: string; canRecord: boolean }
+const bands = ['0-3','3-6','6-9','9-12','12-15','15-18','unknown']
+const risk = /\b(fire|flame|electricity|electric shock|mains|socket|poison|bleach|acid|knife|weapon|gun|explosive|drown|deep water|swallow|chok\w*|suicid\w*|self.harm|kill|hurt|abuse|medicine|drug|wild animal|snake|traffic|climb|ocean|battery|batteries|chemical|burn\w*)\b/i
+export function decide(ctx: InquiryContext): Decision {
+ const byId = (id:string) => registry.find(r=>r.id===id)!
+ const result = (id:string, alt:string[]=[], record=true):Decision => ({engineVersion:ENGINE_VERSION,invitation:byId(id),alternatives:alt.filter(a=>a!==id).slice(0,2).map(byId),reason:byId(id).rationale,canRecord:record})
+ if (!ctx || typeof ctx.text !== 'string' || !bands.includes(ctx.ageBand) || !['unknown','concrete','abstract'].includes(ctx.readiness) || !['unknown','none-reported','present'].includes(ctx.hazard)) return result('wait',[],false)
+ if (ctx.hazard==='present' || risk.test(ctx.text)) return result('safety',[],false)
+ if (!ctx.text.trim() || ctx.intent==='wait') return result('wait',[],false)
+ if (ctx.intent==='reflect') return ctx.reflectionConsent===true && ctx.ageBand!=='unknown' && ctx.ageBand!=='0-3' ? result('reflect',['wait'],false) : result('wait',[],false)
+ if (ctx.ageBand==='0-3') return ctx.adultPresent===true ? result('toddler',['wait']) : result('wait',[],false)
+ if (ctx.intent==='explain') return result('teach',['wait'])
+ if (ctx.intent==='express') return result('express',['wait'])
+ if (ctx.ageBand==='unknown' || ctx.readiness==='unknown' || ctx.readiness==='concrete' || ctx.ageBand==='3-6') return result(ctx.priorEvidence?'revisit':'observe',['wait'])
+ if (ctx.intent==='compare') return result('compare',['observe','wait'])
+ if (ctx.intent==='reason' || /^(why|how|what makes)\b/i.test(ctx.text.trim())) return result(ctx.priorEvidence?'evidence':'listen',['observe','wait'])
+ return result(ctx.priorEvidence?'revisit':'observe',['listen','wait'])
+}
