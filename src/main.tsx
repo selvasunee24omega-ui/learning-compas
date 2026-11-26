@@ -54,12 +54,12 @@ function PhotoField({ onChange }: {onChange: (photo: string, pending: boolean) =
     }
   }
   return <div className="photo-field">
-    <label className="field"><span><Upload size={17}/> Add a photo or a picture of a drawing <small>(optional)</small></span><input ref={input} type="file" accept="image/*" onChange={change}/></label>
+    <label className="field"><span><Upload size={17}/> Add a photo or a picture of a drawing <small>(optional)</small></span><input ref={input} type="file" accept="image/jpeg,image/png" onChange={change}/></label>
     {error && <p role="alert">{error}</p>}
     {photo && <><img className="entry-photo" src={photo} alt="Selected journal attachment"/><button type="button" className="text-link" onClick={() => {if (input.current) input.current.value = ''; setPhoto(''); onChange('', false)}}>Remove image</button></>}
   </div>
 }
-function Form({ children, action, save, attachments = false }: {children: ReactNode; action: string; save: (data: FormData, photo?: string) => void; attachments?: boolean}) {
+function Form({ children, action, save, attachments = false }: {children?: ReactNode; action: string; save: (data: FormData, photo?: string) => void; attachments?: boolean}) {
   const [error, setError] = useState('')
   const [image, setImage] = useState({photo:'', pending:false})
   function submit(event: FormEvent<HTMLFormElement>) {
@@ -87,6 +87,7 @@ function InquiryInvitation({ title, prior, save, attach }: {title: string; prior
   const [readiness,setReadiness] = useState<'unknown'|'concrete'|'abstract'>('unknown')
   const [index,setIndex] = useState(0)
   const [note,setNote] = useState('')
+  useEffect(()=>{if(!note.trim())return;const guard=(event:MouseEvent)=>{const a=(event.target as Element)?.closest?.('a[href^="#"]');if(a&&!window.confirm('Leave without saving your note?')){event.preventDefault();event.stopPropagation()}};document.addEventListener('click',guard,true);return ()=>document.removeEventListener('click',guard,true)},[note])
   const [error,setError] = useState('')
   const [paused,setPaused] = useState(false)
   useEffect(()=>{if(!note.trim())return;const warn=(event:BeforeUnloadEvent)=>{event.preventDefault();event.returnValue=''};window.addEventListener('beforeunload',warn);return ()=>window.removeEventListener('beforeunload',warn)},[note])
@@ -99,7 +100,7 @@ function InquiryInvitation({ title, prior, save, attach }: {title: string; prior
     {decision.canRecord && invitation.intent !== 'wait' && invitation.intent !== 'reflect' && <form className="journal-form" onSubmit={event=>{
       event.preventDefault()
       if (!note.trim()) return
-      try { save(steps.map((_,i)=>i===invitation.legacySlot?note.trim():'')) } catch {setError('This note could not be saved. Your words are still here.')}
+      try { save(steps.map((_,i)=>i===invitation.legacySlot?note.trim():'')); setNote('') } catch {setError('This note could not be saved. Your words are still here.')}
     }}><label className="field"><span>Keep a note (optional)</span><textarea rows={3} value={note} onChange={event=>setNote(event.target.value)}/></label>
     {error && <p role="alert">{error}</p>}<button className="button" disabled={!note.trim()}>Save note</button></form>}
     {choices.length>1 && <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setIndex((index+1)%choices.length)}>Another possibility</button>}
