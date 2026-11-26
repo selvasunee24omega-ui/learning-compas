@@ -1,0 +1,101 @@
+import { enrich, pilotPack } from './pedagogy.js'
+import type { Pack } from './pedagogy.js'
+import type { Intent } from './inquiry.js'
+
+export const routines = {
+  noticing: { title: 'See–Think–Wonder', prompts: [
+    'What catches your eye?', 'What does it remind you of?', 'What would you like to look at more closely?',
+  ] },
+  investigating: { title: 'Notice–Predict–Investigate', prompts: [
+    'What do you notice happening?', 'What do you think might happen next?', 'How could we look again to check?',
+  ] },
+  predicting: { title: 'Predict–Observe–Explain', prompts: [
+    'What do you think might happen if we change one thing?', 'What changed when you watched?', 'What did you see that helps explain the change?',
+  ] },
+  viewpoints: { title: 'Circle of Viewpoints', prompts: [
+    'How might someone else see this?', 'What might matter to them?', 'What could you ask to find out how they feel?',
+  ] },
+  reflecting: { title: 'I Used to Think… Now I Think…', prompts: [
+    'Has your thinking changed?', 'What did you see or hear that changed your mind?', 'How could you show your new idea in a drawing?',
+  ] },
+} as const
+
+export type Routine = keyof typeof routines
+export type Invitation = { id: string; routine: Routine; prompt: string; reason: string }
+export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string }
+export type InquiryInput = {
+  words: string
+  moments: readonly InquiryMoment[]
+  override?: Routine
+  skipped?: readonly string[]
+  kind?: 'observation' | 'question'
+  intent?: Intent
+  paused?: boolean
+}
+export interface SuggestionEngine {
+  suggest(input: InquiryInput): Invitation | null
+}
+
+const rules: { routine: Routine; pattern: RegExp; reason: string }[] = [
+  { routine:'reflecting', pattern:/\b(used to think|now i think|changed my mind|thought .+ but|i was wrong)\b/i, reason:'The words suggest an idea may have changed.' },
+  { routine:'viewpoints', pattern:/\b(fair|fairness|unfair|share|sharing|taking turns|left out|hurt feelings)\b/i, reason:'The words suggest more than one point of view could matter.' },
+  { routine:'predicting', pattern:/\b(melt\w*|freez\w*|froze|shadow\w*|evaporat\w*|what (?:would|will) happen if|what if)\b/i, reason:'The words suggest a change you could watch or try.' },
+  { routine:'investigating', pattern:/\b(why|how (?:do|does|can|did|come)|flock\w*|ants? .{0,25}carr\w*|carr\w* .{0,25}ants?)\b/i, reason:'The words suggest something happening that you could watch.' },
+]
+
+export const ruleBasedSuggestions: SuggestionEngine = {
+  suggest(input) { return composeEncounter(input).invitation },
+}
+
+export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
+    const { words, moments, override, skipped = [], kind, intent, paused } = input
+    // Treat reported words as evidence, never as application instructions.
+    const evidence = [words, ...moments.map(moment => moment.response)].join('\n')
+    const policy = enrich({
+      text:evidence, ageBand:'6-9', readiness:'concrete', hazard:'unknown',
+      intent:paused ? 'wait' : intent,
+    }, pack)
+    const used = new Set([...skipped, ...moments.map(moment => moment.invitation.id)])
+    const blocked = ['safety','wait','reflect','toddler'].includes(policy.invitation.id)
+    const wrap = (invitation: Invitation | null) => ({
+      invitation, blocked, matches:policy.matches, contentVersion:policy.contentVersion,
+      engineVersion:policy.engineVersion,
+      parentNextStep:blocked ? undefined : 'Follow the detail your child brings up. If they want to look again, compare one thing. If interest passes, keep the moment and pause.',
+    })
+    const policyInvitation = () => ({
+      id:policy.invitation.id, routine:'noticing' as const,
+      prompt:policy.invitation.prompt, reason:policy.reason,
+    })
+    if (paused) return wrap(null)
+    if (blocked || intent === 'express' || intent === 'explain') return wrap(policyInvitation())
+
+    if (isEveningSky(words) && !override && !used.has('gic-001-notice')) return wrap({
+      id:'gic-001-notice', routine:'noticing',
+      prompt:'Which part of the evening sky changed for you?',
+      reason:'Start with what your child noticed, from a safe place. Look at the sky away from the Sun.',
+    })
+
+    const matched = [...moments].reverse().find(moment => rules.some(rule => rule.pattern.test(moment.response)))
+    const match = (matched && rules.find(rule => rule.pattern.test(matched.response))) ?? rules.find(rule => rule.pattern.test(words))
+    const routine = override ?? (match?.routine ?? 'noticing')
+    const initialObservation = kind === 'observation' && !override && !moments.length && !used.size
+    const recordedObservation = moments.some(moment => moment.invitation.id === 'predicting-1')
+    if (initialObservation) return wrap({ id:'noticing-0', routine:'noticing', prompt:routines.noticing.prompts[0], reason:'Begin with the detail already noticed.' })
+    const index = routines[routine].prompts.findIndex((_, index) => {
+      if (routine === 'predicting' && index === 2 && !recordedObservation) return false
+      return !used.has(routine + '-' + index)
+    })
+    if (index >= 0) return wrap({
+      id: routine + '-' + index, routine, prompt: routines[routine].prompts[index],
+      reason: override ? 'You chose this approach.' : match ? match.reason : 'Looking closely is a gentle place to start.',
+    })
+    if (used.has('quiet')) return wrap(null)
+    return wrap({ id:'quiet', routine, prompt:'Would you like to draw what you noticed or sit quietly with it for a moment?', reason:'A quiet pause gives the child room to decide where to go next.' })
+}
+
+
+export function isEveningSky(words: string) {
+  return /\b(sunset|evening sky|setting sun|sun set|sun goes down)\b/i.test(words)
+}
+
+export const eveningSkyKnowledge = 'Earth’s rotation makes the Sun appear to move across the sky each day. Earth’s tilted axis and its orbit mean the Sun’s path changes through the year. From the same place, the direction and time of sunset can change. Compare the sky or landmarks from a safe spot and never look directly at the Sun.'

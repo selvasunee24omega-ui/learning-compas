@@ -1,7 +1,21 @@
+import { routines } from './encounter'
+import type { InquiryMoment, Invitation, Routine } from './encounter'
+
 export type Observation = { id: string; date: string; title: string; place: string; senses: string; surprise: string; question?: string; photo?: string }
-export type Question = { id: string; date: string; title: string; observationId?: string }
-export type Exploration = { id: string; date: string; questionId: string; notes: string[]; photo?: string }
-export type Journal = { observations: Observation[]; questions: Question[]; explorations: Exploration[] }
+export type Question = { id: string; date: string; title: string; observationId?: string; photo?: string }
+export type Exploration = { id: string; date: string; questionId: string; notes: string[]; photo?: string; resumeStep?: number; followUpQuestionId?: string }
+export type InquirySource = { kind: 'observation' | 'question'; id: string }
+export type Inquiry = {
+  id: string
+  date: string
+  source: InquirySource
+  words: string
+  moments: InquiryMoment[]
+  invitation: Invitation | null
+  skipped: string[]
+  override?: Routine
+}
+export type Journal = { observations: Observation[]; questions: Question[]; explorations: Exploration[]; inquiries?: Inquiry[] }
 export const steps = ['What do we already think?', 'What can we observe?', 'What could we try?', 'What materials do we need?', 'What should we look for?', 'What did we discover?', 'What new question emerged?', 'What could we draw or make? How did exploring feel?']
 export const hints = ['Take turns sharing a guess. What made you think of it?', 'Choose something nearby you can look at or listen to together.', 'Try changing one thing and see what happens.', 'Start with things you already have at home.', 'What might stay the same? What could change?', 'Describe what happened in your own words.', 'Did something you saw make you wonder again?', 'A sketch, a few words, or a quiet moment are all welcome.']
 export function dateKey(date = new Date()) {
@@ -34,18 +48,46 @@ function validJournal(v: unknown): v is Journal {
  const j=v as Journal
  const base=(x:any)=>x&&typeof x.id==='string'&&typeof x.date==='string'
  const photo=(x:any)=>x.photo===undefined||(typeof x.photo==='string'&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(x.photo)&&x.photo.length<=2000000)
- return Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&typeof x.title==='string')&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x))
+ const invitation = (i: Invitation) => i && typeof i.id === 'string'
+   && Object.hasOwn(routines, i.routine) && typeof i.prompt === 'string' && typeof i.reason === 'string'
+ const inquiries = j.inquiries === undefined || (Array.isArray(j.inquiries) && j.inquiries.every(i =>
+   base(i) && i.source && ['observation','question'].includes(i.source.kind) && typeof i.source.id === 'string'
+   && typeof i.words === 'string' && (i.invitation === null || invitation(i.invitation))
+   && (i.override === undefined || Object.hasOwn(routines, i.override))
+   && Array.isArray(i.skipped) && i.skipped.every(id => typeof id === 'string')
+   && Array.isArray(i.moments) && i.moments.every(m => m && invitation(m.invitation)
+     && typeof m.response === 'string' && typeof m.recordedAt === 'string' && photo(m))))
+ return inquiries && Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&typeof x.title==='string'&&photo(x))&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x)
+   && (x.resumeStep === undefined || (Number.isInteger(x.resumeStep) && x.resumeStep >= 0 && x.resumeStep < steps.length)))
+}
+function readJournal(): Journal {
+  const saved = localStorage.getItem(key)
+  if (saved === null) return sample
+  const parsed: unknown = JSON.parse(saved)
+  if (!validJournal(parsed)) throw new Error('Invalid journal storage; original data retained')
+  return parsed
 }
 export const journalStore = {
-  read(): Journal {
-    const saved = localStorage.getItem(key)
-    if(!saved)return sample
-    const parsed:unknown=JSON.parse(saved)
-    if(!validJournal(parsed))throw new Error('Invalid journal storage; original data retained')
-    return parsed
+  read: readJournal,
+  exportRaw: () => localStorage.getItem(key),
+  async update(update: (latest: Journal) => Journal): Promise<Journal> {
+    function write() {
+      const journal = update(readJournal())
+      if (!validJournal(journal)) throw new Error('Invalid journal')
+      localStorage.setItem(key, JSON.stringify(journal))
+      return journal
+    }
+    return navigator.locks ? navigator.locks.request(key, write) : write()
   },
-  exportRaw(): string | null { return localStorage.getItem(key) },
-  write(journal: Journal) { if(!validJournal(journal))throw new Error('Invalid journal'); localStorage.setItem(key, JSON.stringify(journal)) },
+}
+export function downloadJournal(journal: Journal) {
+  const backup = new Blob([JSON.stringify({ version: 1, ...journal }, null, 2)], { type: 'application/json' })
+  const url = URL.createObjectURL(backup)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = 'learning-compass-' + dateKey() + '.json'
+  link.click()
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 export async function prepareImage(file: File) {
   if (!['image/jpeg','image/png'].includes(file.type) || file.size > 8*1024*1024 || file.size === 0) throw new Error('Choose a JPEG or PNG under 8 MB')

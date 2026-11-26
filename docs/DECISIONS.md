@@ -30,3 +30,30 @@ Pure enrich wrapper retains Phase 1 safety and consent gates. Six age-band obser
 
 ## Phase 3 — staging infrastructure (draft)
 Notion mathematics source rows exported to content/staging/math-source.json: 394 concepts, 1784 targets, 673 candidate supports edges; raw rows and fetched-document line locators preserved. importRows normalizes into namespaced draft records, validates references and cycles, and release filters approved records only. No authenticated approval, manifest hashing, transactional publication, rollback or full supplemental migration yet. Source snapshot not connected to live retrieval. Inquiry attachments now gated by recording permission and privacy notice; unload warning exists but hash navigation and async attachment race require browser verification. Combined test suite authored; execution and full build not verified in this session. PR #5 remains draft.
+## 2026-11-20 · Resume guided exploration from the saved prompt
+
+Show one authored prompt at a time so families can pause between observations. Save for later records the current prompt and all notes on the exploration itself. Finishing updates the same record and can add a follow-up question. Existing explorations retain their original eight note positions and are treated as complete unless they have a saved prompt. The [adaptive inquiry decision](#2026-11-20--choose-one-invitation-from-the-childs-words) supersedes this flow for new inquiries.
+
+## 2026-11-20 · Make details optional and preserve links during edits
+
+Quick capture needs one sentence and can include an image. Families can expand details when they want to capture more. Edits keep original record IDs and existing links. A linked question is a journal entry in its own right, so clearing a note keeps the question entry. New exploration follow-ups have an explicit link. Adding a follow-up to a previously empty prompt creates a linked question. Older unlinked follow-up text has no reliable identity to match automatically, so editing it keeps it in the exploration.
+
+## 2026-11-20 · Offer a browser-local journal export
+
+Keep the existing storage key and add draft metadata as optional fields. Export a versioned JSON snapshot with all records, relationships, and stored images. The file is a portable copy. The library explains that this version cannot restore the file. Import and cross-device sync remain future decisions.
+
+## 2026-11-20 · Protect exploration drafts across tabs
+
+Use a browser storage lock where Web Locks is available to serialize journal writes. An exploration form keeps the version it opened with so a save can detect a change made in another tab. If a save conflicts or storage fills up, keep the edits on screen and show a message. Completed explorations can jump directly to a prompt and save all notes from any step.
+
+## 2026-11-20 · Choose one invitation from the child's words
+
+New Explore sessions use a transparent browser-local suggestion engine. It accepts the child's words, prior moments, skipped invitations, and an optional parent choice. It returns one invitation with a short reason, or a pause when that approach has run out of invitations. It never writes an observation or answer for the child. The engine boundary gives a future consent-based service a place to integrate while the family keeps control of the invitation and their data.
+
+Store adaptive inquiries as an optional collection under the existing journal key. The absence of the collection means the original journal has no adaptive entries. No rewrite is needed when reading older data. Each inquiry retains its source ID, starting words, and timestamped responses and attachments. Its current suggestion is saved for resuming. Existing eight-note explorations, including drafts, keep their original fields, links, and editor.
+
+## 2026-11-26 · Reconcile the encounter and stabilization branches
+
+Keep PR #2’s linked journal editor and Web Locks updates, PR #4’s source-linked inquiry timeline, and PR #5’s content registry, fail-closed validation and editorial pipeline. The encounter composer uses the existing pedagogical policy before selecting an authored prompt. It receives the original words and optional recorded responses. The selection is a suggestion and does not infer mastery. Keep eight-position notes and their editor available for existing explorations.
+
+Parent depth uses one disclosure panel at a time. Expression replaces the current invitation only on request. “Just observe” with evidence saves and pauses the inquiry. The authored evening-sky explanation has explicit source attribution. Resource retrieval requires an approved, age-matched, safe and appropriately licensed item with provenance. The default pack remains draft, so shared enrichment shows an empty state until a reviewed pack is authorized.

@@ -2,8 +2,9 @@ import {decide} from './inquiry.js'
 import type {AgeBand,InquiryContext,Intent} from './inquiry.js'
 type Band = Exclude<AgeBand,'unknown'>
 type Depth = 'meaning'|'representation'|'relationships'|'procedure'|'reasoning'|'transfer'|'discernment'
-export type Offering = {id:string; conceptId:string; band:Band; provision:'foundation'|'discovery'; depth:Depth; target:string; terms:readonly string[]; status:'draft'|'approved'; source:string; resourceId?:string}
-export type Resource = {id:string; title:string; language:string; bands:readonly Band[]; status:'draft'|'approved'; rights:'original'|'unknown'; safe:boolean; instruction:string}
+export type Offering = {id:string; conceptId:string; band:Band; provision:'foundation'|'discovery'; depth:Depth; target:string; terms:readonly string[]; status:'draft'|'approved'; source:string; resourceId?:string; resourceIds?:readonly string[]}
+export type ResourceKind = 'listen' | 'read' | 'look' | 'online'
+export type Resource = {kind?:ResourceKind; source?:string; href?:string; id:string; title:string; language:string; bands:readonly Band[]; status:'draft'|'approved'; rights:'original'|'link-only'|'unknown'; safe:boolean; instruction:string}
 export type Pack = {version:string; offerings:readonly Offering[]; resources:readonly Resource[]}
 export const pilotPack:Pack = {version:'draft-0.2',offerings:[
 {id:'pilot:equal-groups:6-9',conceptId:'math:N41',band:'6-9',provision:'foundation',depth:'representation',target:'Represent equal groups with a drawing.',terms:['equal groups','multiplication'],status:'draft',source:'Compass mathematics inventory N41',resourceId:'pilot:draw-groups'},
@@ -37,4 +38,22 @@ export function enrich(ctx:InquiryContext,pack:Pack=pilotPack,language='en'){
  const matches=blocked?[]:retrieve(ctx,pack,language)
  const invitation=decision.invitation.id==='observe'&&ctx.ageBand!=='unknown'&&(ctx.readiness==='abstract'||ctx.ageBand==='3-6'||ctx.ageBand==='6-9')?{...decision.invitation,prompt:variants[ctx.ageBand]}:decision.invitation
  return {...decision,invitation,classifiedIntent:intent,contentVersion:pack.version,matches,dimension:decision.invitation.id==='reflect'?'self':['evidence','listen'].includes(decision.invitation.id)?'thinking':'world'}
+}
+
+export function sharedResources(matches: ReturnType<typeof retrieve>, pack: Pack, kind: ResourceKind, language = 'en') {
+ const allowed = new Map<string, Band>()
+ for (const {offering} of matches) {
+   for (const id of offering.resourceIds ?? (offering.resourceId ? [offering.resourceId] : [])) allowed.set(id, offering.band)
+ }
+ return pack.resources.filter(resource => {
+   const band = allowed.get(resource.id)
+   if (!band || resource.kind !== kind || resource.status !== 'approved' || resource.safe !== true
+       || !resource.source?.trim() || resource.language !== language || !resource.bands.includes(band)) return false
+   if (!resource.href) return resource.rights === 'original' && kind !== 'online'
+   if (!['original','link-only'].includes(resource.rights)) return false
+   try {
+     const url = new URL(resource.href)
+     return url.protocol === 'https:' && !url.username && !url.password
+   } catch { return false }
+ })
 }

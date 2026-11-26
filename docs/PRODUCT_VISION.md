@@ -11,7 +11,7 @@ We are designing for families with children aged 3–9, starting with a parent a
 - **Today** invites the family to notice something nearby, shows open questions and recent discoveries, and offers a simple activity.
 - **Observe** captures a dated experience in the family’s own words, with room for sensory details, a surprise, a question, or an image.
 - **Wonder** preserves children’s questions and lets the family choose one when the time feels right.
-- **Explore** guides the family from a guess through observation or a small trial to a discovery, reflection, or another question.
+- **Explore** takes a noticing or a question and suggests one invitation. The family can try it, choose another approach, save, or stop whenever they like. The child’s words and what they actually did stay in the journal.
 - **Discovery Library** makes earlier observations, questions, explorations, discoveries, photos, and pictures of drawings easy to revisit.
 
 ## What success looks like
@@ -19,3 +19,5 @@ We are designing for families with children aged 3–9, starting with a parent a
 A child points out something they might have passed by, asks a question in their own words, or changes their mind after looking again. A parent can support that moment without turning it into a lesson or a quiz. Over time, the journal becomes a record of what the family actually did and noticed together.
 
 Use a warm ivory canvas, terracotta accents, sage greens, muted earth tones, and generous whitespace. Keep visual hierarchy calm and controls easy to find on a phone. Choose imagery that draws attention to the real world.
+
+A spontaneous observation can open Explore directly. Keep one focal invitation visible and offer private parent guidance or shared enrichment through an optional disclosure. Let a family make, pause, or save and revisit without requiring a question or a completed activity.

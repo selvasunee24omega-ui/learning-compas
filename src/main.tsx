@@ -2,11 +2,12 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
-import { dateKey, hints, journalStore, prepareImage, readable, steps } from './journal'
-import type { Journal } from './journal'
+import { dateKey, downloadJournal, hints, journalStore, prepareImage, readable, steps } from './journal'
+import type { Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
+import { composeEncounter, eveningSkyKnowledge, isEveningSky, routines, ruleBasedSuggestions } from './encounter'
+import type { InquiryMoment, Routine } from './encounter'
+import { pilotPack, sharedResources } from './pedagogy'
 import './style.css'
-import { enrich } from './pedagogy'
-import type { AgeBand, Intent } from './inquiry'
 
 const routes = [
   ['today', 'Today', House], ['observe', 'Observe', Eye], ['wonder', 'Wonder', MessageCircle],
@@ -19,19 +20,31 @@ const prompts = [
   ['Watch a drop of water', 'Put a drop of water on a plate and another on a leaf. What do you notice when you tilt each one?'],
 ]
 const getRoute = () => location.hash.slice(1) || 'today'
-const readText = (data: FormData, key: string) => String(data.get(key) ?? '').trim()
+const originalText = (data: FormData, key: string) => String(data.get(key) ?? '')
+const readText = (data: FormData, key: string) => originalText(data, key).trim()
+const inquiryRoute = (source: InquirySource) => 'explore/' + source.kind + '/' + source.id
+const routineIds = Object.keys(routines) as Routine[]
 const makeQuestion = (title: string, date = dateKey()) => ({ id: crypto.randomUUID(), title, date })
 const kinds = ['All', 'Observations', 'Questions', 'Explorations', 'Discoveries', 'Photos & drawings'] as const
 type Kind = typeof kinds[number]
+
+function readNavigation(route: string, journal: Journal) {
+  const [section, questionId, explorationId] = route.split('/')
+  const legacy = section === 'explore' && questionId && journal.questions.some(item => item.id === questionId)
+    ? journal.explorations.find(item => item.questionId === questionId &&
+      (explorationId ? item.id === explorationId : item.resumeStep !== undefined))
+    : undefined
+  return { route, legacy }
+}
 
 function PageHeading({ label, title, children }: {label: string; title: string; children: ReactNode}) {
   return <header className="page-heading"><p className="eyebrow">{label}</p><h1>{title}</h1><p>{children}</p></header>
 }
 function Field({ name, label, placeholder, multiline, required, type = 'text', value }: {name: string; label: string; placeholder?: string; multiline?: boolean; required?: boolean; type?: string; value?: string}) {
-  return <label className="field"><span>{label}</span>{multiline ? <textarea name={name} placeholder={placeholder} required={required} rows={3}/> : <input name={name} type={type} defaultValue={value} placeholder={placeholder} required={required}/>}</label>
+  return <label className="field"><span>{label}</span>{multiline ? <textarea name={name} placeholder={placeholder} required={required} defaultValue={value} rows={3}/> : <input name={name} type={type} defaultValue={value} placeholder={placeholder} required={required}/>}</label>
 }
-function PhotoField({ onChange }: {onChange: (photo: string, pending: boolean) => void}) {
-  const [photo, setPhoto] = useState('')
+function PhotoField({ initialPhoto = '', onChange }: {initialPhoto?: string; onChange: (photo: string, pending: boolean) => void}) {
+  const [photo, setPhoto] = useState(initialPhoto)
   const [error, setError] = useState('')
   const sequence = useRef(0)
   const input = useRef<HTMLInputElement>(null)
@@ -39,9 +52,8 @@ function PhotoField({ onChange }: {onChange: (photo: string, pending: boolean) =
     const version = ++sequence.current
     const file = event.target.files?.[0]
     setError('')
-    setPhoto('')
-    onChange('', Boolean(file))
     if (!file) return
+    onChange(photo, true)
     try {
       const result = await prepareImage(file)
       if (version !== sequence.current) return
@@ -50,95 +62,313 @@ function PhotoField({ onChange }: {onChange: (photo: string, pending: boolean) =
     } catch {
       if (version !== sequence.current) return
       setError('This image could not be opened. Try a JPEG or PNG.')
-      onChange('', false)
+      event.target.value = ''
+      onChange(photo, false)
     }
   }
   return <div className="photo-field">
-    <label className="field"><span><Upload size={17}/> Add a photo or a picture of a drawing <small>(optional)</small></span><input ref={input} type="file" accept="image/jpeg,image/png" onChange={change}/></label>
+    <label className="field"><span><Upload size={17}/> Add a photo or a picture of a drawing <small>(optional)</small></span><input ref={input} type="file" accept="image/*" onChange={change}/></label>
     {error && <p role="alert">{error}</p>}
-    {photo && <><img className="entry-photo" src={photo} alt="Selected journal attachment"/><button type="button" className="text-link" onClick={() => {if (input.current) input.current.value = ''; setPhoto(''); onChange('', false)}}>Remove image</button></>}
+    {photo && <><img className="entry-photo" src={photo} alt="Selected journal attachment"/><button type="button" className="text-link" onClick={() => {sequence.current++; if (input.current) input.current.value = ''; setPhoto(''); onChange('', false)}}>Remove image</button></>}
   </div>
 }
-function Form({ children, action, save, attachments = false }: {children?: ReactNode; action: string; save: (data: FormData, photo?: string) => void; attachments?: boolean}) {
+function Form({ children, action, save, attachments = false, initialPhoto, extraActions, reset = false }: {
+  children: ReactNode
+  action: string
+  save: (data: FormData, photo?: string, intent?: string) => Promise<void>
+  attachments?: boolean
+  initialPhoto?: string
+  extraActions?: (pending: boolean) => ReactNode
+  reset?: boolean
+}) {
   const [error, setError] = useState('')
-  const [image, setImage] = useState({photo:'', pending:false})
-  function submit(event: FormEvent<HTMLFormElement>) {
+  const [image, setImage] = useState({photo:initialPhoto ?? '', pending:false})
+  const [saving, setSaving] = useState(false)
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (image.pending) return
+    if (image.pending || saving) return
+    const form = event.currentTarget
+    setSaving(true)
     setError('')
     try {
-      save(new FormData(event.currentTarget), image.photo || undefined)
-      event.currentTarget.reset()
+      const submitter = (event.nativeEvent as SubmitEvent).submitter as HTMLButtonElement | null
+      await save(new FormData(form), image.photo || undefined, submitter?.value)
+      if (reset) form.reset()
     }
     catch (error) {
       setError(error instanceof DOMException ? 'The browser could not save this entry. Try removing the image or freeing some browser storage.' : error instanceof Error ? error.message : 'This entry could not be saved.')
+    } finally {
+      setSaving(false)
     }
   }
   return <form className="journal-form" onSubmit={submit}>{children}
-    {attachments && <PhotoField onChange={(photo, pending) => setImage({photo, pending})}/>}
+    {attachments && <PhotoField initialPhoto={initialPhoto} onChange={(photo, pending) => setImage({photo, pending})}/>}
+    {image.pending && <p role="status">Preparing image…</p>}
     {error && <p className="error" role="alert">{error}</p>}
-    <button className="button" disabled={image.pending}>{action}</button>
+    <div className="form-actions">
+      <button className="button" disabled={image.pending || saving}>{action}</button>
+      {extraActions?.(image.pending || saving)}
+    </div>
   </form>
 }
-function InquiryInvitation({ draftId, title, prior, save, attach }: {draftId:string; title: string; prior: boolean; save: (notes: string[]) => void; attach: (photo: string) => void}) {
-  const contextKey='learning-compass.draft.context.v1.'+draftId
-  const restored=useRef((()=>{try{return JSON.parse(sessionStorage.getItem(contextKey)??'{}')}catch{return {}}})()).current
-  const [ageBand,setAgeBand] = useState<AgeBand>(['unknown','0-3','3-6','6-9','9-12','12-15','15-18'].includes(restored.ageBand)?restored.ageBand:'unknown')
-  const [intent,setIntent] = useState<Intent|undefined>(restored.intent==='explain'?'explain':undefined)
-  const [adultPresent,setAdultPresent] = useState(restored.adultPresent===true)
-  const [readiness,setReadiness] = useState<'unknown'|'concrete'|'abstract'>(['concrete','abstract'].includes(restored.readiness)?restored.readiness:'unknown')
-  const [index,setIndex] = useState(Number.isInteger(restored.index)&&restored.index>=0?Number(restored.index):0)
-  const draftKey='learning-compass.draft.v1.'+draftId
-  const [note,setNote] = useState(()=>{try{return sessionStorage.getItem(draftKey)??''}catch{return ''}})
-  function updateNote(value:string){setNote(value);try{if(value){sessionStorage.setItem(contextKey,JSON.stringify({ageBand,intent,adultPresent,readiness,index}));sessionStorage.setItem(draftKey,value)}else{sessionStorage.removeItem(draftKey);sessionStorage.removeItem(contextKey)}}catch{setError('Draft storage unavailable; save before leaving.')}}
-  useEffect(()=>{if(!note.trim())return;const guard=(event:MouseEvent)=>{const a=(event.target as Element)?.closest?.('a[href^="#"]');if(a&&!window.confirm('Leave without saving your note?')){event.preventDefault();event.stopPropagation()}};document.addEventListener('click',guard,true);return ()=>document.removeEventListener('click',guard,true)},[note])
-  const [error,setError] = useState('')
-  const [paused,setPaused] = useState(false)
-  useEffect(()=>{if(!note.trim())return;const warn=(event:BeforeUnloadEvent)=>{event.preventDefault();event.returnValue=''};window.addEventListener('beforeunload',warn);return ()=>window.removeEventListener('beforeunload',warn)},[note])
-  const decision = enrich({text:title,ageBand,readiness,adultPresent,intent,priorEvidence:false,hazard:'unknown'})
-  const choices = [decision.invitation,...decision.alternatives]
-  const invitation = choices[index] ?? choices[0]
-  if (paused) return <section className="collection"><h2>We can come back anytime.</h2><p>Your question is still here.</p><a className="text-link" href="#wonder">Return to our questions</a></section>
-  return <section className="collection" aria-label="One inquiry invitation">
-    <p className="eyebrow">One little invitation</p><h2>{invitation.prompt}</h2>
-    {decision.canRecord && invitation.intent !== 'wait' && invitation.intent !== 'reflect' && <form className="journal-form" onSubmit={event=>{
-      event.preventDefault()
-      if (!note.trim()) return
-      try { save(steps.map((_,i)=>i===invitation.legacySlot?note.trim():'')); updateNote('') } catch {setError('This note could not be saved. Your words are still here.')}
-    }}><label className="field"><span>Keep a note (optional)</span><textarea rows={3} value={note} onChange={event=>updateNote(event.target.value)}/></label>
-    {error && <p role="alert">{error}</p>}<button className="button" disabled={!note.trim()}>Save note</button></form>}
-    {choices.length>1 && <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setIndex((index+1)%choices.length)}>Another possibility</button>}
-    <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setPaused(true)}>Leave this wonder open</button>
-    {note.trim() && <p>Save your note or clear it before changing direction.</p>}
-    {decision.invitation.id!=='safety' && <details><summary>For the parent</summary><p>{invitation.rationale} {prior && 'You have earlier journal notes you can revisit.'} These are options, not steps to finish.</p>
-    <label className="field"><span>Age range (optional)</span><select disabled={!!note.trim()} value={ageBand} onChange={e=>{setAgeBand(e.target.value as AgeBand);setIndex(0)}}>{['unknown','0-3','3-6','6-9','9-12','12-15','15-18'].map(b=><option key={b} value={b}>{b==='unknown'?'Not specified':b}</option>)}</select></label>
-    {ageBand!=='unknown' && ageBand!=='0-3' && <label className="field"><span>What would help right now? (optional)</span><select disabled={!!note.trim()} value={readiness} onChange={e=>{setReadiness(e.target.value as typeof readiness);setIndex(0)}}><option value="unknown">Not sure</option><option value="concrete">Something concrete</option><option value="abstract">Discuss ideas and reasons</option></select></label>}
-    {ageBand==='0-3' && <label><input type="checkbox" checked={adultPresent} disabled={!!note.trim()} onChange={e=>{setAdultPresent(e.target.checked);setIndex(0)}}/> I am observing alongside my child</label>}
-    <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent('explain');setIndex(0)}}>Help me explain</button>
-    <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent(undefined);setIndex(0)}}>Return to observing</button></details>}
-    {decision.canRecord && invitation.intent!=='wait' && invitation.intent!=='reflect' && !note.trim() && <details><summary>Add a picture (optional)</summary><p>Only attach a picture you have permission to keep. Avoid identifying or private images.</p><Form action="Save attachment" attachments save={(_,photo)=>{if(!photo)throw Error('Choose a picture first.');attach(photo)}}/></details>}
-  </section>
+function ObservationForm({ entry, save }: {
+  entry?: Observation
+  save: (entry: Observation) => Promise<void>
+}) {
+  return <Form action={entry ? 'Save changes' : 'Save observation'} attachments initialPhoto={entry?.photo} save={(data, photo) => {
+    const title = originalText(data, 'title')
+    if (!title.trim()) throw new Error('Tell us what you noticed.')
+    return save({
+      id:entry?.id ?? crypto.randomUUID(), title, photo, date:readText(data, 'date') || dateKey(),
+      question:originalText(data, 'question').trim() ? originalText(data, 'question') : '', place:readText(data, 'place'),
+      senses:readText(data, 'senses'), surprise:readText(data, 'surprise'),
+    })
+  }}>
+    <Field name="title" label="What did we notice?" placeholder="A tiny trail of ants crossed the wall." value={entry?.title} required/>
+    <details className="observation-details" open={Boolean(entry)}>
+      <summary>Add details <span>(optional)</span><ChevronRight size={17}/></summary>
+      <div>
+        <div className="field-row"><Field name="place" label="Where did we notice it?" placeholder="On the garden wall" value={entry?.place}/><Field name="date" label="Date" type="date" value={entry?.date ?? dateKey()}/></div>
+        <Field name="senses" label="What did it look, sound, feel or behave like?" multiline value={entry?.senses}/>
+        <Field name="surprise" label="What surprised us?" multiline value={entry?.surprise}/>
+        <Field name="question" label="Did a question come up?" placeholder="Where were the ants going?" value={entry?.question}/>
+      </div>
+    </details>
+  </Form>
 }
+
+function ExplorationForm({ entry, editing, save }: {
+  entry?: Exploration
+  editing?: boolean
+  save: (original: Exploration | undefined, notes: string[], photo: string | undefined, resumeStep?: number) => Promise<void>
+}) {
+  const [original] = useState(entry)
+  const [step, setStep] = useState(original?.resumeStep ?? 0)
+  const [notes, setNotes] = useState(() => steps.map((_, index) => entry?.notes[index] ?? ''))
+  const prompt = useRef<HTMLTextAreaElement>(null)
+  const final = step === steps.length - 1
+
+  useEffect(() => { prompt.current?.focus() }, [step])
+
+  return <Form action={editing ? 'Save changes' : final ? 'Finish' : 'Save for later'} attachments initialPhoto={original?.photo}
+    save={(_, photo, intent) => save(
+      original, notes.map(note => note.trim()), photo, final && intent !== 'pause' ? undefined : step,
+    )}
+    extraActions={pending => !editing && final && <button className="secondary-button" value="pause" disabled={pending}>Save for later</button>}>
+    {editing && <div className="field"><label htmlFor="exploration-step"><span>Jump to a prompt</span></label>
+      <select id="exploration-step" value={step} onChange={event => setStep(Number(event.target.value))}>
+        {steps.map((label, index) => <option key={label} value={index}>{label}</option>)}
+      </select>
+    </div>}
+    <p className="eyebrow">Step {step + 1} of {steps.length}</p>
+    <label className="field">
+      <span>{steps[step]}</span>
+      <textarea ref={prompt} rows={4} aria-describedby="exploration-hint" value={notes[step]} onChange={event => {
+        const value = event.target.value
+        setNotes(current => current.map((note, index) => index === step ? value : note))
+      }}/>
+    </label>
+    <p className="step-hint" id="exploration-hint">{hints[step]}</p>
+    <div className="form-actions">
+      <button className="secondary-button" type="button" disabled={step === 0} onClick={() => setStep(step - 1)}>Back</button>
+      {!final && <>
+        <button className="secondary-button" type="button" onClick={() => setStep(step + 1)}>Next</button>
+        <button className="text-link" type="button" onClick={() => setStep(step + 1)}>Skip</button>
+      </>}
+    </div>
+  </Form>
+}
+
+function InquiryGuide({ source, words, entry, save }: {
+  source: InquirySource
+  words: string
+  entry?: Inquiry
+  save: (inquiry: Inquiry, original?: Inquiry) => Promise<void>
+}) {
+  const [original] = useState(entry)
+  const [id] = useState(() => entry?.id ?? crypto.randomUUID())
+  const draftKey = 'learning-compass.encounter.v1.' + source.kind + '.' + source.id
+  const previousDraftKey = source.kind === 'question' ? 'learning-compass.draft.v1.' + source.id : undefined
+  const [draft] = useState(() => {
+    try {
+      const value = JSON.parse(sessionStorage.getItem(draftKey) ?? 'null')
+      return value && value.baseline === JSON.stringify(entry ?? null) && typeof value.response === 'string'
+        && Array.isArray(value.moments) && Array.isArray(value.skipped) ? value : null
+    } catch { return null }
+  })
+  const [previousDraft] = useState(() => {
+    try { return previousDraftKey ? sessionStorage.getItem(previousDraftKey) ?? '' : '' }
+    catch { return '' }
+  })
+  const [moments, setMoments] = useState<InquiryMoment[]>(draft?.moments ?? entry?.moments ?? [])
+  const [skipped, setSkipped] = useState<string[]>(draft?.skipped ?? entry?.skipped ?? [])
+  const [override, setOverride] = useState<Routine | undefined>(draft?.override ?? entry?.override)
+  const composed = composeEncounter({ words, moments, override, skipped, kind:source.kind })
+  const [invitation, setInvitation] = useState<Inquiry['invitation']>(() => composed.blocked
+    ? composed.invitation : draft ? draft.invitation : entry ? entry.invitation : composed.invitation)
+  const [trying, setTrying] = useState(Boolean(draft?.trying ?? previousDraft) && !composed.blocked)
+  const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
+  const [draftError, setDraftError] = useState(false)
+  const [details, setDetails] = useState(false)
+  const [section, setSection] = useState('')
+  const [resourceIndex, setResourceIndex] = useState<number | null>(null)
+  const choosing = details && section === 'approach'
+  const canTry = Boolean(invitation) && !composed.blocked
+  const resourceKind = (['listen','read','look','online'] as const).find(kind => kind === section)
+  const resources = resourceKind && resourceIndex !== null ? sharedResources(composed.matches, pilotPack, resourceKind) : []
+  const resource = resourceIndex === null ? undefined : resources[resourceIndex]
+  function chooseSection(next: string) {
+    setSection(section === next && details ? '' : next)
+    setDetails(true)
+    setResourceIndex(null)
+  }
+  useEffect(() => {
+    if (!trying && !draft && !moments.length && !skipped.length && !responseText && !override
+        && !['express','teach'].includes(invitation?.id ?? '')) return
+    try { sessionStorage.setItem(draftKey, JSON.stringify({baseline:JSON.stringify(entry ?? null), moments,
+      skipped, override, invitation, response:responseText, trying})) }
+    catch { setDraftError(true) }
+  }, [draftKey, entry, draft, moments, skipped, override, invitation, responseText, trying])
+  const [formVersion, setFormVersion] = useState(0)
+  const responseRef = useRef<HTMLTextAreaElement>(null)
+  const promptRef = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    if (trying) responseRef.current?.focus()
+    else if (formVersion) promptRef.current?.focus()
+  }, [trying, formVersion])
+
+  async function handle(data: FormData, photo?: string, intent?: string) {
+    const response = originalText(data, 'response')
+    const moment: InquiryMoment | undefined = canTry && invitation && (response.trim() || photo)
+      ? { invitation, response, photo, recordedAt:new Date().toISOString() } : undefined
+    const nextMoments = moment ? [...moments, moment] : moments
+    if (intent === 'stop' && !original && !nextMoments.length) {
+      try { sessionStorage.removeItem(draftKey) } catch { /* journal remains available */ }
+      location.hash = 'library/' + source.id
+      return
+    }
+    const approach = routineIds.find(routine => intent === 'approach-' + routine)
+    const nextOverride = intent === 'suggest' || moment ? approach : approach ?? override
+    const nextSkipped = intent === 'skip' && invitation && !moment ? [...skipped, invitation.id] : skipped
+    const nextInvitation = intent === 'stop' ? null
+      : intent === 'express' || intent === 'explain' ? ruleBasedSuggestions.suggest({
+        words, moments:nextMoments, kind:source.kind, intent,
+      }) : moment || approach || intent === 'skip' || intent === 'suggest' || intent === 'resume'
+        ? ruleBasedSuggestions.suggest({ words, moments:nextMoments, override:nextOverride, skipped:nextSkipped, kind:source.kind })
+        : invitation
+    if (!intent || intent === 'stop') {
+      await save({ id, source, words, date:original?.date ?? dateKey(), moments:nextMoments,
+        skipped:nextSkipped, override:nextOverride, invitation:nextInvitation }, original)
+      try {
+        sessionStorage.removeItem(draftKey)
+        if (previousDraftKey && nextMoments.some(item => item.response === previousDraft)) {
+          sessionStorage.removeItem(previousDraftKey)
+          sessionStorage.removeItem('learning-compass.draft.context.v1.' + source.id)
+        }
+      } catch { /* saved journal takes precedence */ }
+      return
+    }
+    if (intent === 'continue' && !moment) throw new Error('You can skip this invitation, or add words or a photo to guide the next suggestion.')
+    setMoments(nextMoments)
+    setSkipped(nextSkipped)
+    setOverride(nextOverride)
+    setInvitation(nextInvitation)
+    setTrying(false)
+    setResponseText('')
+    setSection('')
+    setDetails(false)
+    setResourceIndex(null)
+    setFormVersion(version => version + 1)
+  }
+
+  return <Form key={formVersion} action="Save this moment" attachments={trying} save={handle} extraActions={pending => <>
+    {canTry && !trying && <button className="secondary-button" type="button" onClick={() => setTrying(true)}>Try this</button>}
+    {invitation && trying && <button className="secondary-button" value="continue" disabled={pending}>Suggest what’s next</button>}
+    {!composed.blocked && invitation && <button className="secondary-button" type="button" aria-expanded={choosing}
+      onClick={() => chooseSection('approach')}>Another approach</button>}
+    {!invitation && !composed.blocked && <button className="secondary-button" value="resume" disabled={pending}>Pick up this inquiry</button>}
+    {canTry && <button className="text-link" value="skip" disabled={pending}>Skip invitation</button>}
+    <button className="text-link" value="stop" disabled={pending}>Just observe</button>
+  </>}>
+    <p className="eyebrow">Suggested next step</p>
+    <h2 ref={promptRef} tabIndex={-1}>{invitation?.prompt ?? 'A good place to pause.'}</h2>
+    {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
+    {invitation && <p className="step-hint">{routines[invitation.routine].title} · {invitation.reason}</p>}
+    {trying && <label className="field"><span>Your child’s words or what happened (optional)</span><textarea ref={responseRef} name="response" rows={3} value={responseText} onChange={event => setResponseText(event.target.value)}/></label>}
+    {trying && <p className="step-hint">You can add a photo or drawing, save and return later, or stay with what you noticed.</p>}
+    {draftError && <p role="status">Draft storage is unavailable. Save this moment before leaving.</p>}
+    {!composed.blocked && invitation && <div className="collection">
+      <button type="button" className="text-link" aria-expanded={details} aria-controls="inquiry-depth"
+        onClick={() => {setDetails(!details);setResourceIndex(null)}}>Explore further</button>
+      <div id="inquiry-depth" hidden={!details}>
+        <div className="form-actions">
+          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],
+            ['listen','Listen'],['read','Read'],['look','Look'],['online','Online']] as const).map(([id,label]) =>
+            <button key={id} className="text-link" type="button" aria-expanded={details && section === id}
+              onClick={() => chooseSection(id)}>{label}</button>)}
+        </div>
+    {section === 'approach' && <fieldset className="approach-picker">
+      <legend>Choose an approach</legend>
+      <div className="form-actions">
+        {routineIds.filter(routine => routine !== invitation?.routine).map(routine => <button key={routine} className="secondary-button" value={'approach-' + routine} >{routines[routine].title}</button>)}
+        {override && <button className="text-link" value="suggest">Use the suggestion</button>}
+      </div>
+    </fieldset>}
+
+        {section === 'parent' && <p>{composed.parentNextStep}</p>}
+        {section === 'knowledge' && <p>{isEveningSky(words) ? <>{eveningSkyKnowledge}{' '}
+          <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
+          : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>}
+        {section === 'expression' && <button className="secondary-button" value="express">Try an expression invitation</button>}
+        {resourceKind && <div aria-live="polite">
+          {resourceIndex === null ? <button className="secondary-button" type="button" onClick={() => setResourceIndex(0)}>Show a reviewed resource</button>
+            : resource ? <>
+              <p><strong>{resource.title}</strong> · {resource.source}</p><p>{resource.instruction}</p>
+              {resource.href && <a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}
+              {resourceIndex + 1 < resources.length && <button className="text-link" type="button"
+                onClick={() => setResourceIndex(resourceIndex + 1)}>Another resource</button>}
+            </> : <p>No reviewed resource is available for this moment yet.</p>}
+        </div>}
+      </div>
+    </div>}
+  </Form>
+}
+
 function App() {
-  const [route, setRoute] = useState(getRoute)
   const [journal, setJournal] = useState(() => journalStore.read())
+  const [{ route, legacy }, setNavigation] = useState(() => readNavigation(getRoute(), journal))
   const [filter, setFilter] = useState<Kind>('All')
   const [message, setMessage] = useState('')
   const main = useRef<HTMLElement>(null)
-  const [section, selected] = route.split('/')
+  const [section, selected, explorationId] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
+  const inquiries = journal.inquiries ?? []
+  const savedInquiry = selected === 'moment' ? inquiries.find(item => item.id === explorationId) : undefined
+  const sourceObservation = selected === 'observation' ? journal.observations.find(item => item.id === explorationId) : undefined
+  const sourceQuestion = selected === 'question' ? journal.questions.find(item => item.id === explorationId) : undefined
+  const observation = journal.observations.find(item => item.id === selected)
+  const editingExploration = legacy?.resumeStep === undefined ? legacy : undefined
+  const source = savedInquiry?.source ?? (sourceObservation ? { kind:'observation' as const, id:sourceObservation.id }
+    : sourceQuestion || (!explorationId && question) ? { kind:'question' as const, id:(sourceQuestion ?? question)!.id } : undefined)
+  const inquiry = savedInquiry ?? inquiries.find(item => item.source.id === source?.id && item.source.kind === source.kind)
+  const inquiryWords = inquiry?.words ?? sourceObservation?.title ?? sourceQuestion?.title ?? question?.title
   const date = new Date()
   const [promptTitle, prompt] = prompts[(date.getDate() - 1) % prompts.length]
   const carrying = journal.questions
   useEffect(() => {
     function change() {
       const next = getRoute()
-      setRoute(next)
+      try { setNavigation(readNavigation(next, journalStore.read())) }
+      catch { setMessage('Journal storage needs recovery. Your data has been retained.') }
       if (next.startsWith('library/')) setFilter('All')
       main.current?.focus()
       window.scrollTo(0, 0)
     }
-    function sync(event: StorageEvent) { if (event.key==='learning-compass.journal.v1'||event.key===null) {try {setJournal(journalStore.read())} catch {setMessage('Journal storage changed and needs recovery. Your existing data has not been overwritten.')}} }
+    function sync(event: StorageEvent) {
+      if (event.key !== null && event.key !== 'learning-compass.journal.v1') return
+      try { setJournal(journalStore.read()) }
+      catch { setMessage('Journal storage needs recovery. Your data has been retained.') }
+    }
     window.addEventListener('hashchange', change)
     window.addEventListener('storage', sync)
     return () => { window.removeEventListener('hashchange', change); window.removeEventListener('storage', sync) }
@@ -146,22 +376,117 @@ function App() {
   useEffect(() => {
     if (section === 'library' && selected) document.getElementById('entry-' + selected)?.scrollIntoView({ block: 'nearest' })
   }, [section, selected])
-  function commit(update: (latest: Journal) => Journal, next: string, notice: string) {
-    const updated = update(journalStore.read())
-    journalStore.write(updated)
+  async function commit(update: (latest: Journal) => Journal, next: string, notice: string) {
+    const updated = await journalStore.update(update)
     setJournal(updated)
     setFilter('All')
     setMessage(notice)
     location.hash = next
   }
-  const questionRows = (items: Journal['questions']) => <div className="question-rows">{items.map(item => <a className="question-row" key={item.id} href={'#explore/' + item.id}><MessageCircle size={17}/><span>{item.title}</span><ChevronRight size={17}/></a>)}</div>
+  function saveObservation(observation: Observation, editing: boolean) {
+    const { question, date, id } = observation
+    return commit(latest => {
+      const linked = latest.questions.find(item => item.observationId === id)
+      const questions = !question ? latest.questions : linked
+        ? latest.questions.map(item => item.id === linked.id ? { ...item, title:question } : item)
+        : [{...makeQuestion(question, date), observationId:id}, ...latest.questions]
+      return {
+        ...latest,
+        observations: editing ? latest.observations.map(item => item.id === id ? {...item, ...observation} : item) : [observation, ...latest.observations],
+        questions,
+      }
+    }, 'library/' + id, editing ? 'Observation updated.' : 'Observation saved.')
+  }
+
+  function saveExploration(question: Question, entry: Exploration | undefined, notes: string[], photo: string | undefined, resumeStep?: number) {
+    if (resumeStep === undefined && !notes.some(Boolean) && !photo) throw new Error('Add a note or picture before saving.')
+    const id = entry?.id ?? crypto.randomUUID()
+    return commit(latest => {
+      const previous = latest.explorations.find(item => item.id === id)
+      const anotherDraft = latest.explorations.some(item => item.questionId === question.id && item.id !== id && item.resumeStep !== undefined)
+      if (!previous && anotherDraft) throw new Error('A draft was saved in another tab. Reopen this question to continue it.')
+      if (entry && JSON.stringify(previous) !== JSON.stringify(entry)) {
+        throw new Error('This exploration changed in another tab. Your edits are still here. Copy any notes you want to keep, then reopen the entry.')
+      }
+      const finishing = resumeStep === undefined && (!previous || previous.resumeStep !== undefined)
+      const addingFollowUp = resumeStep === undefined && !previous?.followUpQuestionId && !previous?.notes[6]
+      const followUp = (finishing || addingFollowUp) && notes[6] ? makeQuestion(notes[6]) : undefined
+      const followUpQuestionId = followUp?.id ?? previous?.followUpQuestionId
+      const questions = followUp ? [followUp, ...latest.questions] : followUpQuestionId && notes[6]
+        ? latest.questions.map(item => item.id === followUpQuestionId ? { ...item, title:notes[6] } : item)
+        : latest.questions
+      const exploration = { ...previous, id, questionId:question.id, date:previous?.date ?? dateKey(), notes, photo, resumeStep, followUpQuestionId }
+      return {
+        ...latest,
+        explorations: previous ? latest.explorations.map(item => item.id === id ? exploration : item) : [exploration, ...latest.explorations],
+        questions,
+      }
+    }, 'library/' + id, resumeStep === undefined ? (entry?.resumeStep === undefined && entry ? 'Exploration updated.' : 'Exploration saved.') : 'Exploration saved for later.')
+  }
+  function saveInquiry(item: Inquiry, original?: Inquiry) {
+    return commit(latest => {
+      const records = latest.inquiries ?? []
+      const previous = records.find(record => record.source.id === item.source.id && record.source.kind === item.source.kind)
+      if (JSON.stringify(previous) !== JSON.stringify(original)) {
+        throw new Error('This inquiry changed in another tab. Your words are still here. Copy what you want to keep, then reopen the entry.')
+      }
+      return { ...latest, inquiries:previous ? records.map(record => record.id === item.id ? item : record) : [item, ...records] }
+    }, 'library/' + item.id, 'Moment saved.')
+  }
+
+  function inquiryLink(source: InquirySource, words: string) {
+    const saved = inquiries.find(item => item.source.id === source.id && item.source.kind === source.kind)
+    const suggestion = saved ? saved.invitation : ruleBasedSuggestions.suggest({ words, moments:[], kind:source.kind })
+    return <div className="inquiry-preview">
+      {suggestion && <><p className="eyebrow">Suggested next step</p><p>{suggestion.prompt}</p></>}
+      <a className="text-link" href={'#' + inquiryRoute(source)}>{saved ? 'Continue this inquiry' : source.kind === 'question' ? 'Explore this question' : 'Explore this noticing'}</a>
+    </div>
+  }
+
+  const questionRows = (items: Journal['questions']) => <div className="question-rows">{items.map(item => <a className="question-row" key={item.id} href={'#' + inquiryRoute({ kind:'question', id:item.id })}><MessageCircle size={17}/><span>{item.title}</span><ChevronRight size={17}/></a>)}</div>
   const entries = [
-    ...journal.observations.map(item => ({...item, kind:'Observations', label:'Observation', summary:item.senses || item.place, detail:<><p>{item.place}</p><p>{item.senses}</p>{item.surprise && <p><strong>What surprised us</strong> {item.surprise}</p>}{item.question && <p><strong>What we wondered</strong> {item.question}</p>}</>})),
-    ...journal.questions.map(item => ({...item, photo:undefined, kind:'Questions', label:'Question', summary:'', detail:<a className="text-link" href={'#explore/' + item.id}>Explore this question</a>})),
+    ...journal.observations.map(item => {
+      const linked = journal.questions.find(question => question.observationId === item.id)
+      return {...item, kind:'Observations', label:'Observation', detail:<>
+        {item.place && <p>{item.place}</p>}{item.senses && <p>{item.senses}</p>}
+        {item.surprise && <p><strong>What surprised us</strong> {item.surprise}</p>}
+        {inquiryLink({ kind:'observation', id:item.id }, item.title)}
+        {linked ? <a className="text-link" href={'#library/' + linked.id}>{linked.title}</a> : item.question && <p><strong>What we wondered</strong> {item.question}</p>}
+      </>, editHref:'#observe/' + item.id}
+    }),
+    ...journal.questions.map(item => ({...item, kind:'Questions', label:'Question', detail:<div>
+      {inquiryLink({ kind:'question', id:item.id }, item.title)}
+      {item.observationId && <a className="text-link" href={'#library/' + item.observationId}>View source observation</a>}
+    </div>, editHref:'#wonder/' + item.id})),
+    ...inquiries.map(item => ({
+      id:item.id, date:item.date, title:item.words, kind:'Explorations', label:'Inquiry',
+      photo:undefined, hasPhotos:item.moments.some(moment => moment.photo), editHref:undefined,
+      detail:<>
+        {item.moments.length > 0 && <ol className="inquiry-moments">{item.moments.map((moment, index) => <li key={index}>
+          <time dateTime={moment.recordedAt}>{new Date(moment.recordedAt).toLocaleString()}</time>
+          <h3>{moment.invitation.prompt}</h3>
+          {moment.response && <p>{moment.response}</p>}
+          {moment.photo && <img className="entry-photo" src={moment.photo} alt="Photo or drawing from this moment"/>}
+        </li>)}</ol>}
+        <div className="entry-actions">
+          <a className="text-link" href={'#explore/moment/' + item.id}>Continue this inquiry</a>
+          <a className="text-link" href={'#library/' + item.source.id}>View source {item.source.kind}</a>
+        </div>
+      </>,
+    })),
     ...journal.explorations.flatMap(item => {
       const title = journal.questions.find(question => question.id === item.questionId)?.title ?? 'Our exploration'
-      const entry = {...item, title, kind:'Explorations', label:'Exploration', summary:item.notes[5] || item.notes.find(Boolean) || '', detail:<dl>{steps.map((step, i) => item.notes[i] && <div key={step}><dt>{step}</dt><dd>{item.notes[i]}</dd></div>)}</dl>}
-      return item.notes[5] ? [entry, {...entry, photo:undefined, id:item.id + '-discovery', kind:'Discoveries', label:'Discovery', title:item.notes[5], summary:title}] : [entry]
+      const route = '#explore/' + item.questionId
+      const entry = {...item, title, kind:'Explorations', label:item.resumeStep === undefined ? 'Exploration' : 'Exploration in progress',
+        editHref:item.resumeStep === undefined ? route + '/' + item.id : undefined,
+        detail:<>
+          <dl>{steps.map((step, i) => item.notes[i] && <div key={step}><dt>{step}</dt><dd>{item.notes[i]}</dd></div>)}</dl>
+          <div className="entry-actions">
+            {item.resumeStep !== undefined && <a className="text-link" href={route + '/' + item.id}>Resume exploration</a>}
+            {item.followUpQuestionId && <a className="text-link" href={'#library/' + item.followUpQuestionId}>View follow-up question</a>}
+          </div>
+        </>}
+      return item.resumeStep === undefined && item.notes[5] ? [entry, {...entry, photo:undefined, id:item.id + '-discovery', kind:'Discoveries', label:'Discovery', title:item.notes[5]}] : [entry]
     }),
   ].sort((a, b) => b.date.localeCompare(a.date))
   const recent = entries.filter(item => ['Discoveries','Observations'].includes(item.kind)).slice(0, 3)
@@ -187,44 +512,65 @@ function App() {
         <section className="recent"><div className="section-bar"><h2>Recent discoveries</h2><a className="text-link" href="#library">Open the library <ChevronRight size={16}/></a></div><div className="recent-grid">{recent.map(item => <a key={item.id} href={'#library/' + item.id}><Sprout size={20}/><span className="eyebrow">{item.label} · {readable(item.date)}</span><h3>{item.title}</h3></a>)}</div></section>
       </>}
       {section === 'observe' && <>
-        <PageHeading label="Observe" title="Make a field note">Slow down and put what you noticed into your own words.</PageHeading>
-        <Form action="Save observation" attachments save={(data, photo) => {
-          const title = readText(data,'title')
-          if (!title) throw new Error('Tell us what you noticed.')
-          const date = readText(data, 'date')
-          const question = readText(data, 'question')
-          const observation = { id:crypto.randomUUID(), title, date, photo, question, place:readText(data,'place'), senses:readText(data,'senses'), surprise:readText(data,'surprise') }
-          commit(latest => ({ ...latest, observations:[observation, ...latest.observations], questions:question ? [{...makeQuestion(question, date), observationId:observation.id}, ...latest.questions] : latest.questions }), 'library/' + observation.id, 'Observation saved.')
-        }}>
-          <Field name="title" label="What did we notice?" placeholder="A tiny trail of ants" required/>
-          <div className="field-row"><Field name="place" label="Where did we notice it?" placeholder="On the garden wall"/><Field name="date" label="Date" type="date" required value={dateKey()}/></div>
-          <Field name="senses" label="What did it look, sound, feel or behave like?" multiline/>
-          <Field name="surprise" label="What surprised us?" multiline/>
-          <Field name="question" label="Did a question come up? (optional)" placeholder="Where were the ants going?"/>
-        </Form>
+        <PageHeading label="Observe" title={observation ? 'Edit observation' : 'Make a field note'}>Put what you noticed into your own words.</PageHeading>
+        {selected && !observation ? <p>That observation could not be found. <a className="text-link" href="#library">Open the journal</a></p>
+          : <ObservationForm key={observation?.id ?? 'new'} entry={observation} save={entry => saveObservation(entry, Boolean(observation))}/>}
       </>}
       {section === 'wonder' && <>
-        <PageHeading label="Wonder" title="Keep a question">Write down a question in your child’s own words. You can come back to it anytime.</PageHeading>
-        <Form action="Save question" save={(data) => {
-          const title = readText(data,'title')
-          if (!title) throw new Error('Write the question you want to keep.')
-          commit(latest => ({...latest, questions:[makeQuestion(title), ...latest.questions]}), 'wonder', 'Question saved.')
-        }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" required/></Form>
-        <section className="collection"><h2>Our questions</h2>{questionRows(journal.questions)}</section>
+        <PageHeading label="Wonder" title={question ? 'Edit question' : 'Keep a question'}>Write down a question in your child’s own words. You can come back to it anytime.</PageHeading>
+        {selected && !question ? <p>That question could not be found. <a className="text-link" href="#library">Open the journal</a></p> :
+          <Form key={question?.id ?? 'new'} action={question ? 'Save changes' : 'Save question'} attachments initialPhoto={question?.photo} save={(data, photo) => {
+            const title = originalText(data,'title')
+            if (!title.trim()) throw new Error('Write the question you want to keep.')
+            if (question) {
+              return commit(latest => ({
+                ...latest,
+                questions:latest.questions.map(item => item.id === question.id ? {...item, title, photo} : item),
+                observations:latest.observations.map(item => item.id === question.observationId && item.question ? {...item, question:title} : item),
+                explorations:latest.explorations.map(item => item.followUpQuestionId === question.id && item.notes[6]
+                  ? {...item, notes:item.notes.map((note, index) => index === 6 ? title : note)} : item),
+              }), 'library/' + question.id, 'Question updated.')
+            } else {
+              const newQuestion = { ...makeQuestion(title), photo }
+              return commit(latest => ({...latest, questions:[newQuestion, ...latest.questions]}), 'library/' + newQuestion.id, 'Question saved.')
+            }
+          }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" value={question?.title} required/></Form>}
+        {!selected && <section className="collection"><h2>Our questions</h2>{questionRows(journal.questions)}</section>}
       </>}
       {section === 'explore' && <>
-        <PageHeading label="Explore" title={question?.title ?? 'Follow a question'}>{question ? 'Try one small thing together. You can save your notes and return to the question later.' : 'Pick a question to explore together.'}</PageHeading>
-        {question ? <><InquiryInvitation draftId={question.id} key={question.id} title={question.title} prior={journal.explorations.some(item => item.questionId === question.id)} save={notes => {
-          const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes}
-          commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [makeQuestion(notes[6]), ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
-        }} attach={photo=>{const exploration={id:crypto.randomUUID(),date:dateKey(),questionId:question.id,notes:steps.map(()=>''),photo};commit(latest=>({...latest,explorations:[exploration,...latest.explorations]}),'library/'+exploration.id,'Attachment saved.')}}/></> : questionRows(journal.questions)}
+        <PageHeading label={editingExploration ? 'Edit exploration' : legacy ? 'Saved exploration' : 'Explore'}
+          title={legacy ? question!.title : inquiryWords ?? 'Follow a noticing or a question'}>
+          {legacy ? 'Return to the notes you saved.' : source ? 'Try an invitation together, or stay with what you noticed.' : 'Choose something from your journal, or capture a new moment.'}
+        </PageHeading>
+        {legacy && question ? <ExplorationForm key={route} entry={legacy} editing={Boolean(editingExploration)}
+          save={(original, notes, photo, resumeStep) => saveExploration(question, original, notes, photo, editingExploration ? undefined : resumeStep)}/>
+        : source && inquiryWords ? <InquiryGuide key={route} source={source} words={inquiryWords} entry={inquiry} save={saveInquiry}/>
+        : selected ? <p>That entry could not be found. <a className="text-link" href="#library">Open the journal</a></p>
+        : <>
+          <div className="form-actions"><a className="button" href="#observe">Capture a noticing</a><a className="secondary-button" href="#wonder">Capture a wondering</a></div>
+          <section className="collection"><h2>Our questions</h2>{questionRows(journal.questions)}</section>
+          {journal.explorations.some(item => item.resumeStep !== undefined) && <section className="collection"><h2>Saved exploration drafts</h2>
+            {journal.explorations.filter(item => item.resumeStep !== undefined).map(item => <a className="question-row" key={item.id} href={'#explore/' + item.questionId + '/' + item.id}>
+              <Telescope size={17}/><span>{journal.questions.find(question => question.id === item.questionId)?.title ?? 'Saved exploration'}</span><ChevronRight size={17}/>
+            </a>)}
+          </section>}
+          <section className="collection"><h2>Our observations</h2><div className="question-rows">{journal.observations.map(item =>
+            <a key={item.id} className="question-row" href={'#' + inquiryRoute({kind:'observation',id:item.id})}><Eye size={17}/><span>{item.title}</span><ChevronRight size={17}/></a>
+          )}</div></section>
+        </>}
       </>}
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
+        <div className="journal-backup">
+          <p>This journal is stored in this browser on this device. Download a copy of your notes and images. This version cannot restore a journal from that file.</p>
+          <button className="secondary-button" onClick={() => downloadJournal(journalStore.read())}>Download JSON backup</button>
+        </div>
         <div className="filters" aria-label="Filter journal">{kinds.map(kind => <button key={kind} aria-pressed={filter === kind} onClick={() => {setFilter(kind); if (selected) location.hash = 'library'}}>{kind}</button>)}</div>
         <section className="timeline" aria-label="Journal entries">
-          {entries.filter(entry => filter === 'All' || (filter === 'Photos & drawings' ? entry.photo : entry.kind === filter)).map(entry => <details id={'entry-' + entry.id} key={entry.id + (entry.id === selected ? '-selected' : '')} open={entry.id === selected || undefined}><summary><span className="eyebrow">{entry.label} · {readable(entry.date)}</span><strong>{entry.title}</strong><ChevronRight size={19}/></summary><div className="entry-detail">{entry.detail}{entry.photo && <img className="entry-photo" src={entry.photo} alt={'Journal attachment for ' + entry.title}/>}</div></details>)}
-          {filter === 'Photos & drawings' && !entries.some(entry => entry.photo) && <p>Photos and pictures of drawings you attach to entries will appear here.</p>}
+          {entries.filter(entry => filter === 'All' || (filter === 'Photos & drawings' ? entry.photo || ('hasPhotos' in entry && entry.hasPhotos) : entry.kind === filter)).map(entry => <details id={'entry-' + entry.id} key={entry.id + (entry.id === selected ? '-selected' : '')} open={entry.id === selected || undefined}><summary><span className="eyebrow">{entry.label} · {readable(entry.date)}</span><strong>{entry.title}</strong><ChevronRight size={19}/></summary><div className="entry-detail">{entry.detail}{entry.photo && <img className="entry-photo" src={entry.photo} alt={'Journal attachment for ' + entry.title}/>}
+            {entry.editHref && <div className="entry-actions"><a className="text-link" href={entry.editHref}>Edit {entry.kind === 'Discoveries' ? 'exploration' : entry.label.toLowerCase()}</a></div>}
+          </div></details>)}
+          {filter === 'Photos & drawings' && !entries.some(entry => entry.photo || ('hasPhotos' in entry && entry.hasPhotos)) && <p>Photos and pictures of drawings you attach to entries will appear here.</p>}
         </section>
       </>}
       {!routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}

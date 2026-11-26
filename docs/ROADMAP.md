@@ -10,6 +10,21 @@ This roadmap records current scope and proposed work. Order the next changes usi
 - Production build passed. Automated checks covered creating and revisiting entries, discovery filtering, and persistence on a fresh load.
 - The private preview is deployed. Live mobile layout and photo upload still need hands-on verification.
 
+## v0.1 journal improvements in review
+
+- Guided Explore presents one prompt at a time, supports skipping and revisiting steps, and resumes a saved draft at the same prompt.
+- Observe can save one sentence and an optional image immediately. Location, date, sensory details, surprises, and related questions are available under optional details.
+- The library supports editing existing entries and downloading an image-inclusive JSON copy of the journal.
+- The production build and Chromium checks at 390 px and 1280 px passed for keyboard navigation, quick capture, attachments, editing, legacy links, save and resume after reload, and export. Family use remains the next validation.
+
+- Review follow-up adds direct prompt navigation when editing, guards against stale exploration saves, and explains the export’s restore limit. The browser regression script covers two-tab finishing, image processing and removal, storage quota recovery, and legacy records.
+
+## v0.2 adaptive inquiry in review
+
+- Offer a single optional invitation after a noticing or question. Families can change approaches, skip, save, or stop. Reported words can change the next suggestion.
+- Save and revisit inquiry moments, including photos and drawings. Older eight-note explorations and their saved drafts remain available in the journal.
+- Use deterministic recommendations in the browser. Test the rules with families before considering a service.
+
 ## Next validation
 
 - Try a short observation and exploration with a parent and six-year-old. Note which prompts lead to looking, talking, making, or a follow-up question.
@@ -18,7 +33,7 @@ This roadmap records current scope and proposed work. Order the next changes usi
 
 ## Later candidates
 
-- Evaluate whether families need editing, export, or backup as their journals grow.
+- Evaluate whether families need to restore a downloaded journal or move it to another device.
 - Revisit accounts, database storage, and cross-device access if families need them. Plan how existing browser-local journals would move before changing storage.
 - Explore optional AI-assisted inquiry after identifying where families need more help choosing what to observe or try.
 
@@ -33,3 +48,7 @@ Pure enrich wrapper retains Phase 1 safety and consent gates. Six age-band obser
 
 ## Phase 3 — staging infrastructure (draft)
 Notion mathematics source rows exported to content/staging/math-source.json: 394 concepts, 1784 targets, 673 candidate supports edges; raw rows and fetched-document line locators preserved. importRows normalizes into namespaced draft records, validates references and cycles, and release filters approved records only. No authenticated approval, manifest hashing, transactional publication, rollback or full supplemental migration yet. Source snapshot not connected to live retrieval. Inquiry attachments now gated by recording permission and privacy notice; unload warning exists but hash navigation and async attachment race require browser verification. Combined test suite authored; execution and full build not verified in this session. PR #5 remains draft.
+
+## Encounter integration candidate
+
+GIC-001 joins the regression suite for the existing ages 6–9 pilot. The review branch unifies the journal and inquiry screen and adds parent depth, expression and one-at-a-time resource rendering. Reviewed catalogue approval, browser matrix evidence and production release gates are tracked in [release readiness](RELEASE_READINESS_BLOCKERS.md).
