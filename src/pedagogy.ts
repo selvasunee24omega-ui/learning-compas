@@ -1,3 +1,4 @@
+import type { ExperienceGuidance } from './thinking-practices.js'
 import {decide} from './inquiry.js'
 import type {AgeBand,InquiryContext,Intent} from './inquiry.js'
 type Band = Exclude<AgeBand,'unknown'>
@@ -7,7 +8,7 @@ export const resourceKinds = ['read','look','listen','online','experiment','crea
 export type ResourceKind = typeof resourceKinds[number]
 export type ResourceDetail = {
   minutes:number; materials:readonly string[]; facilitation:string; safety:string;
-  followUp?:string; entry:'any-suitable-stage'|'later-only'
+  guidance?:ExperienceGuidance; followUp?:string; entry:'any-suitable-stage'|'later-only'
 }
 export type Resource = {kind?:ResourceKind; detail?:ResourceDetail; source?:string; href?:string; id:string; title:string; language:string; bands:readonly Band[]; status:'draft'|'approved'; rights:'original'|'link-only'|'unknown'; safe:boolean; instruction:string}
 export type Pack = {version:string; offerings:readonly Offering[]; resources:readonly Resource[]}

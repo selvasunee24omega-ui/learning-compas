@@ -1,29 +1,31 @@
+import { practices } from './thinking-practices.js'
+import type { ResourceFeedback } from './thinking-practices.js'
 import { enrich, pilotPack, resourceKinds, sharedResources } from './pedagogy.js'
 import type { Pack, ResourceKind } from './pedagogy.js'
 import type { Intent } from './inquiry.js'
 import { facilitationQuestions, selectFacilitation } from './facilitation.js'
 
 export const routines = {
-  noticing: { title: 'See–Think–Wonder', prompts: [
+  noticing: { title: practices['LTP-01'], prompts: [
     'What catches your eye?', 'What does it remind you of?', 'What would you like to look at more closely?',
   ] },
-  investigating: { title: 'Notice–Predict–Investigate', prompts: [
+  investigating: { title: practices['LTP-02'], prompts: [
     'What do you notice happening?', 'What do you think might happen next?', 'How could we look again to check?',
   ] },
-  predicting: { title: 'Predict–Observe–Explain', prompts: [
+  predicting: { title: practices['LTP-07'], prompts: [
     'What do you think might happen if we change one thing?', 'What changed when you watched?', 'What did you see that helps explain the change?',
   ] },
-  viewpoints: { title: 'Circle of Viewpoints', prompts: [
+  viewpoints: { title: practices['LTP-08'], prompts: [
     'How might someone else see this?', 'What might matter to them?', 'What could you ask to find out how they feel?',
   ] },
-  reflecting: { title: 'I Used to Think… Now I Think…', prompts: [
+  reflecting: { title: practices['LTP-09'], prompts: [
     'Has your thinking changed?', 'What did you see or hear that changed your mind?', 'How could you show your new idea in a drawing?',
   ] },
 } as const
 
 export type Routine = keyof typeof routines
 export type Invitation = { id: string; routine: Routine; prompt: string; reason: string }
-export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string; refinedQuestion?: string }
+export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string; refinedQuestion?: string; resourceFeedback?:ResourceFeedback }
 export type InquiryInput = {
   words: string
   moments: readonly InquiryMoment[]
@@ -36,6 +38,7 @@ export type InquiryInput = {
   requestedResourceId?: string
   readyToTry?: boolean
   projectRequested?: boolean
+  feedback?:{status?:ResourceFeedback['status']; response:string; current:Invitation | null}
   thinkTogether?: { response: string; refine?: boolean }
 }
 export interface SuggestionEngine {
@@ -85,8 +88,11 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     if (paused) return wrap(null)
     if (blocked || intent === 'express') return wrap(policyInvitation())
 
-    if (input.thinkTogether) {
-      const {response,refine} = input.thinkTogether
+    if (input.feedback?.status === 'declined') return wrap(null)
+    const continuation = input.thinkTogether ?? (input.feedback?.response.trim() ? {response:input.feedback.response} : undefined)
+    if (input.feedback && !continuation) return wrap(input.feedback.current)
+    if (continuation) {
+      const {response,refine} = continuation
       const facilitator = selectFacilitation({response,refine:refine === true,
         narrative:[words,input.sourceContext].filter(Boolean).join(' '),eveningSky,used,
         childQuestion:[...moments].reverse().find(moment => moment.refinedQuestion)?.refinedQuestion})

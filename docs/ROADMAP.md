@@ -56,3 +56,5 @@ GIC-001 joins the regression suite for the existing ages 6–9 pilot. The review
 The contextual toolkit review candidate adds three-level disclosure and signed pack ingestion. All 12 real GIC-001 candidates remain staged. Synthetic signed resources exercise the published code path and remain isolated from the default build.
 
 GIC-001 v2 is the first Think together acceptance case. It covers a spontaneous daylight comparison, unexpected response, insufficient knowledge, optional question refinement, requested Earth rotation and tilt explanation, and stopping. Keep the signed-resource gate in place. Contextual human review, family validation, and GIC-002–004 retrofit are later review items.
+
+The next review of GIC-001 includes switching between painting, book, music, and an experiment, resource-linked feedback, and returning to a saved pause. The released build still requires a trusted signed catalogue. Review across other Golden Inquiry Cases, mathematics and science, home-language scaffolding, and family usability validation remains open.

@@ -157,9 +157,9 @@ for (const width of [390,1280]) {
   await expect(focal).toBeFocused()
   await depth.click()
   await page.getByRole('button',{name:'Next steps'}).click()
-  await expect(page.getByText(/Adapted from What Makes You Say That/)).toBeVisible()
+  await expect(page.getByText(/Thinking practice · Trace Your Thought/)).toBeVisible()
   await think.click()
-  await expect(page.getByText(/Adapted from What Makes You Say That/)).toHaveCount(0)
+  await expect(page.getByText(/Thinking practice · Trace Your Thought/)).toHaveCount(0)
   const unexpected = '  My socks have a blue stripe.  '
   await response.fill(unexpected)
   await page.getByRole('button',{name:'Find one way to respond'}).click()
@@ -199,6 +199,83 @@ for (const width of [390,1280]) {
   expect(saved.invitation).toBeNull()
   await resume.click()
   await expect(focal).toHaveText('A good place to pause.')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+ })
+}
+
+for (const width of [390,1280]) {
+ test('signed toolkit GIC-001 living exploration feedback and switch at ' + width, async ({page}) => {
+  test.skip(!process.env.COMPASS_TEST_TOOLKIT_DIST, 'Requires the isolated signed fixture build')
+  await page.setViewportSize({width,height:900})
+  await page.goto('/#observe')
+  const narrative = 'Last month we could see the football players at six. Now it is dark by then. Maybe the Sun feels cold in winter.'
+  await page.getByLabel('What did we notice?').fill(narrative)
+  await page.getByRole('button',{name:'Save observation'}).click()
+  await page.getByRole('link',{name:'Explore this noticing'}).click()
+  const heading = page.locator('form h2')
+  const toolkit = page.getByRole('button',{name:'Explore further'})
+  const choose = async label => {
+   if (await toolkit.getAttribute('aria-expanded') === 'false') await toolkit.click()
+   await page.getByRole('button',{name:label,exact:true}).click()
+   await page.getByRole('button',{name:'Show a reviewed resource'}).click()
+  }
+  await choose('Look')
+  await page.getByText('Prompts to try',{exact:true}).click()
+  await expect(page.getByText('Notice Anew',{exact:true}).last()).toBeVisible()
+  await expect(page.getByText('Notice one patch of colour where water meets sky.')).toBeVisible()
+  await page.getByText('Words to try',{exact:true}).click()
+  await expect(page.getByText('muted',{exact:true})).toBeVisible()
+  await expect(page.getByText('Notice one patch of colour where water meets sky.')).toBeHidden()
+  if (process.env.COMPASS_REVIEW_SCREENSHOTS_DIR && width === 390) {
+   await page.screenshot({path:process.env.COMPASS_REVIEW_SCREENSHOTS_DIR + '/gic-001-mobile-painting.png',fullPage:true})
+  }
+  await page.getByText('Share what happened',{exact:true}).click()
+  const note = page.getByLabel('Short note (optional)')
+  const words = '  My socks have a blue stripe.  '
+  await note.fill(words)
+  await choose('Read')
+  await page.getByText('Prompts to try',{exact:true}).click()
+  await expect(page.getByText('Pause at a page that reminds you of a real evening.')).toBeVisible()
+  await page.getByText('Share what happened',{exact:true}).click()
+  await page.getByRole('button',{name:'Still exploring'}).click()
+  await expect(heading).toHaveText('Which part of the evening sky changed for you?')
+  await choose('Listen')
+  await page.getByText('Words to try',{exact:true}).click()
+  await expect(page.getByText('hushed',{exact:true})).toBeVisible()
+  await choose('Look')
+  await page.getByText('Share what happened',{exact:true}).click()
+  await expect(note).toHaveValue(words)
+  await page.getByRole('button',{name:'Noticed something'}).click()
+  await expect(heading).toHaveText('What did you mean by that?')
+  await choose('Small experiments')
+  await page.getByText('Go a little deeper',{exact:true}).click()
+  await expect(page.getByText(/what the model leaves out/)).toBeVisible()
+  if (process.env.COMPASS_REVIEW_SCREENSHOTS_DIR && width === 1280) {
+   await page.screenshot({path:process.env.COMPASS_REVIEW_SCREENSHOTS_DIR + '/gic-001-desktop-experiment.png',fullPage:true})
+  }
+  await page.getByText('Share what happened',{exact:true}).click()
+  await note.fill('Can you just tell me why?')
+  await page.getByRole('button',{name:'Keep this note'}).click()
+  await expect(page.getByText(/Earth’s rotation/)).toBeVisible()
+  await choose('Listen')
+  await page.getByText('Share what happened',{exact:true}).click()
+  await page.getByRole('button',{name:'Not interested'}).click()
+  await expect(heading).toHaveText('A good place to pause.')
+  await expect(toolkit).toBeVisible()
+  await expect(page.getByText(/See–Think–Wonder|What Makes You Say That|Project Zero/)).toHaveCount(0)
+  await page.getByRole('button',{name:'Save this moment'}).click()
+  const resume = page.getByRole('link',{name:'Continue this inquiry'})
+  await expect(resume).toBeVisible()
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('learning-compass.journal.v1')).inquiries[0])
+  expect(saved.words).toBe(narrative)
+  expect(saved.moments.map(m=>[m.resourceFeedback.resourceId,m.resourceFeedback.status,m.response])).toEqual([
+   ['synthetic:read','still',''],['synthetic:look','noticed',words],
+   ['synthetic:experiment',undefined,'Can you just tell me why?'],['synthetic:listen','declined',''],
+  ])
+  await page.reload()
+  await resume.click()
+  await expect(heading).toHaveText('A good place to pause.')
+  await expect(toolkit).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
  })
 }

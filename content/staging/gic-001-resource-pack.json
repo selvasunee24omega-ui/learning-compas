@@ -1,6 +1,6 @@
 {
   "pack": {
-    "version": "gic-001-draft-1.0",
+    "version": "gic-001-draft-1.1",
     "offerings": [
       {
         "id": "gic-001:daylight:6-9",
@@ -227,7 +227,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Read together and leave room for your child to connect the story to a remembered evening.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-05",
+          "before": "Recall an evening when it stayed light.",
+          "during": "Pause at a page that reminds you of a real evening.",
+          "after": "Let your child say what in the book felt familiar.",
+          "deeper": "Compare the book’s view with a memory of your street.",
+          "vocabulary": [
+            {
+              "word": "horizon",
+              "meaning": "Where the sky and land or water seem to meet.",
+              "example": "The buildings cut across our horizon."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R02",
@@ -241,7 +255,21 @@
         "entry": "any-suitable-stage",
         "approval": "blocked",
         "facilitation": "Keep this candidate on editorial hold.",
-        "safety": "Do not reproduce any concentrated sunlight activity. An adult opens the page and chooses what to share."
+        "safety": "Do not reproduce any concentrated sunlight activity. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Let your child choose a picture to look at.",
+          "during": "Notice which corner of the picture catches their attention.",
+          "after": "Leave room for a detail they want to remember.",
+          "deeper": "This draft remains on full-text safety hold.",
+          "vocabulary": [
+            {
+              "word": "glow",
+              "meaning": "A soft, steady light.",
+              "example": "There is a glow beside the window."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R03",
@@ -253,7 +281,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Let your child choose one detail to linger with.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Give the painting a quiet moment.",
+          "during": "Notice one patch of colour where water meets sky.",
+          "after": "Let your child describe a detail they nearly missed.",
+          "deeper": "Look at a different part of the painting and compare the light.",
+          "vocabulary": [
+            {
+              "word": "muted",
+              "meaning": "Soft or less bright than expected.",
+              "example": "That patch is a muted orange."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R04",
@@ -265,7 +307,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Invite your child to describe what feels still or moving.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Let your child choose where to look first.",
+          "during": "Notice how the brush marks pull your gaze.",
+          "after": "Invite them to describe how the painted sky feels to them.",
+          "deeper": "Compare a still detail with one that seems to move.",
+          "vocabulary": [
+            {
+              "word": "swirl",
+              "meaning": "A shape or motion that curls around.",
+              "example": "I see a blue swirl beside the star."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R05",
@@ -277,7 +333,21 @@
         "entry": "any-suitable-stage",
         "approval": "blocked",
         "facilitation": "Let your child choose whether to listen or respond.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose. Keep playback at a comfortable volume."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. Keep playback at a comfortable volume.",
+        "guidance": {
+          "practice": "LTP-04",
+          "before": "Let your child choose whether to listen.",
+          "during": "Give one soft passage a little space.",
+          "after": "If they wish, let them describe an image the music brought to mind.",
+          "deeper": "Try a few marks to capture the movement they heard.",
+          "vocabulary": [
+            {
+              "word": "lingering",
+              "meaning": "Staying for a little while.",
+              "example": "The note has a lingering sound."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R06",
@@ -289,7 +359,21 @@
         "entry": "any-suitable-stage",
         "approval": "blocked",
         "facilitation": "Listen together for a short passage and pause when wanted.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share. Keep playback at a comfortable volume."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share. Keep playback at a comfortable volume.",
+        "guidance": {
+          "practice": "LTP-04",
+          "before": "Listen comfortably together.",
+          "during": "Notice a moment where the sound changes pace.",
+          "after": "Welcome their own words for a feeling or image.",
+          "deeper": "Play the same passage again only if your child asks.",
+          "vocabulary": [
+            {
+              "word": "hushed",
+              "meaning": "Very quiet or softened.",
+              "example": "This part feels hushed to me."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R07",
@@ -305,7 +389,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Hold the light steady and invite your child to turn the globe slowly.",
-        "safety": "Use a cool LED torch indoors. Keep it pointed at the globe and away from eyes. Never use a laser or look directly at the Sun."
+        "safety": "Use a cool LED torch indoors. Keep it pointed at the globe and away from eyes. Never use a laser or look directly at the Sun.",
+        "guidance": {
+          "practice": "LTP-07",
+          "before": "Invite a guess about when the sticker will move out of the light.",
+          "during": "Turn the globe slowly and watch where the light stops reaching the sticker.",
+          "after": "Ask which part of the model supports their idea.",
+          "deeper": "Try the sticker in another spot. Name what the model leaves out and keep any new wonder.",
+          "vocabulary": [
+            {
+              "word": "rotate",
+              "meaning": "To turn around a centre or line.",
+              "example": "The globe rotates while the torch stays still."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R08",
@@ -320,7 +418,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Move the globe yourself and ask what changes at one marked place.",
-        "safety": "Use a stable indoor surface and a cool LED torch pointed away from eyes. Never use a laser or look directly at the Sun."
+        "safety": "Use a stable indoor surface and a cool LED torch pointed away from eyes. Never use a laser or look directly at the Sun.",
+        "guidance": {
+          "practice": "LTP-07",
+          "before": "Invite a guess about what one marked place might show.",
+          "during": "Compare the light at that place in two globe positions.",
+          "after": "Name what you saw and leave the cause open if the model is unclear.",
+          "deeper": "Ask what the tiny model can and cannot tell you about real daylight.",
+          "vocabulary": [
+            {
+              "word": "tilt",
+              "meaning": "A lean away from upright.",
+              "example": "The globe keeps the same tilt as we move it."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R09",
@@ -335,7 +447,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Let your child choose the colours and whether to tell you about their picture.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose.",
+        "guidance": {
+          "practice": "LTP-11",
+          "before": "Choose any materials your child wants to draw with.",
+          "during": "Let one mark capture a detail from each evening.",
+          "after": "Invite them to talk about a difference only if they wish.",
+          "deeper": "Try a different colour or mark for the same sky.",
+          "vocabulary": [
+            {
+              "word": "contrast",
+              "meaning": "A difference that stands out.",
+              "example": "The pale streak contrasts with the dark roof."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R10",
@@ -347,7 +473,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Listen to the story and distinguish imagination from physical explanations if asked.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose.",
+        "guidance": {
+          "practice": "LTP-04",
+          "before": "Invite a made-up voice for the Sun.",
+          "during": "Let their story take its own direction.",
+          "after": "Keep interesting ideas from the story without needing to explain them.",
+          "deeper": "If the child asks, talk about one idea we could check outside the story.",
+          "vocabulary": [
+            {
+              "word": "imagine",
+              "meaning": "To picture something in your mind.",
+              "example": "I imagine the sky as a curtain."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R11",
@@ -359,7 +499,21 @@
         "entry": "any-suitable-stage",
         "approval": "pending",
         "facilitation": "Read the short answer aloud if your child wants help with it.",
-        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-05",
+          "before": "Recall one thing your child still wonders about daylight.",
+          "during": "Read a short passage together if wanted.",
+          "after": "Let the child point to an idea that helped or puzzled them.",
+          "deeper": "Compare the explanation with a detail from your own evening.",
+          "vocabulary": [
+            {
+              "word": "axis",
+              "meaning": "An imaginary line something turns around.",
+              "example": "Earth turns around its axis."
+            }
+          ]
+        }
       },
       {
         "resourceId": "gic-001:R12",
@@ -373,7 +527,21 @@
         "entry": "later-only",
         "approval": "pending",
         "facilitation": "Let your child choose which evenings to compare and whether to keep a record.",
-        "safety": "Observe from a safe place with an adult, away from edges and traffic. Never look directly at the Sun. Keep precise locations private."
+        "safety": "Observe from a safe place with an adult, away from edges and traffic. Never look directly at the Sun. Keep precise locations private.",
+        "guidance": {
+          "practice": "LTP-09",
+          "before": "Pick an evening your child is curious about.",
+          "during": "Keep one detail from a safe place, if wanted.",
+          "after": "Notice whether an earlier idea still fits.",
+          "deeper": "Make a timeline only if several entries spark more curiosity.",
+          "vocabulary": [
+            {
+              "word": "pattern",
+              "meaning": "Something you notice happening more than once.",
+              "example": "I wonder if the light follows a pattern."
+            }
+          ]
+        }
       }
     ]
   }

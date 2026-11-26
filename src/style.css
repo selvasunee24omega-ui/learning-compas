@@ -111,3 +111,40 @@ details[open] summary svg{rotate:90deg}
 .inquiry-moments time{font-size:.8rem}
 .inquiry-moments h3{font-size:1.05rem;margin:3px 0}
 .inquiry-moments p{white-space:pre-wrap}
+
+.inquiry-toolkit {
+  margin-block: 1.25rem;
+}
+
+.inquiry-toolkit > button,
+.toolkit-options > button {
+  min-height: 44px;
+}
+
+.toolkit-options {
+  margin: .375rem 0 .75rem;
+  gap: .375rem .5rem;
+}
+
+.toolkit-options > button {
+  padding: .375rem .5rem;
+  border-radius: .5rem;
+}
+
+.toolkit-options > button[aria-expanded="true"] {
+  background: #e9eddf;
+  color: #293c2c;
+}
+
+#inquiry-toolkit-selection h3 {
+  margin-block: .375rem;
+}
+
+#inquiry-toolkit-selection dl {
+  margin-block: .875rem;
+}
+
+#inquiry-toolkit-selection dd {
+  margin-inline-start: 0;
+  margin-block-end: .625rem;
+}

@@ -71,3 +71,13 @@ The existing signed-review workflow authorizes the toolkit using exact staging b
 The optional Think together panel uses the current parent-mediated inquiry form and composer. A local selector chooses one authored move from a reported response, supported by contextual evidence, or returns an observation, explanation, or pause. Safety is checked before selection. A previously used or skipped move is suppressed. The pilot uses conservative English language cues and has no model, recording, or remote processing.
 
 Exact child-owned questions are optional additions to v1 inquiry moments. They can guide a subsequent invitation and are kept separately from observations and reported replies. The original narrative, earlier questions, and links are retained. A parent can save or stop without transcribing anything. The prompt rubric applies to the app’s authored questions and is never a score for family text.
+
+## 2026-11-26 · Bring Living Thinking Practices and resource feedback into the encounter
+
+The eleven Living Thinking Practices have stable LTP IDs and original parent-facing labels. Legacy routine keys remain journal identifiers. Authored Socratic moves still run through the existing composer and retain direct explanation, safety, and pause precedence. The research attribution remains in the pedagogy record. Working labels and materials still need a human provenance and commercial-use review.
+
+Guidance and vocabulary live in the signed editorial resource detail. The same verifier controls publication, including withdrawals. An older verified record with no guidance remains usable. The app keeps one optional toolkit panel available after each turn, including an ordinary pause. A safety hold closes it. Opening another resource does not require feedback.
+
+Resource reports are optional v1 journal moments. The note is stored verbatim as a reported response. Its resource ID and optional status are separate metadata. Taps that name an activity state supply no evidence of understanding. A reported observation may inform the next invitation through the existing selector. Notes are staged per resource and survive a switch. A parent-selected activity has a private journal reference and never enters shared retrieval.
+
+Voice stays outside this implementation. See [Voice capture feasibility](VOICE_CAPTURE_FEASIBILITY.md).

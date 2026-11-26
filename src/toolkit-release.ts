@@ -1,3 +1,4 @@
+import { practices } from './thinking-practices.js'
 import { resourceKinds } from './pedagogy.js'
 import type { Offering, Pack, Resource, ResourceDetail } from './pedagogy.js'
 
@@ -11,6 +12,16 @@ const depths = ['meaning','representation','relationships','procedure','reasonin
 
 function text(value:unknown): value is string {
   return typeof value === 'string' && Boolean(value.trim())
+}
+
+function validGuidance(guidance:ResourceDetail['guidance']) {
+  if (guidance === undefined) return true
+  if (!guidance || ![guidance.before,guidance.during,guidance.after].every(text)
+      || (guidance.practice !== undefined && !Object.hasOwn(practices,guidance.practice))
+      || (guidance.deeper !== undefined && !text(guidance.deeper))) return false
+  const words = guidance.vocabulary
+  return words === undefined || (Array.isArray(words) && words.length <= 6
+    && words.every(item => item && [item.word,item.meaning,item.example].every(text)))
 }
 
 function https(value:string) {
@@ -51,7 +62,7 @@ export function stageToolkit(raw:unknown): Staging {
         || !['pending','blocked'].includes(record.approval) || !text(record.review)
         || !Number.isInteger(record.minutes) || record.minutes < 1 || record.minutes > 120
         || !Array.isArray(record.materials) || !record.materials.every(text) || !text(record.facilitation)
-        || !text(record.safety) || (record.followUp !== undefined && !text(record.followUp))
+        || !validGuidance(record.guidance) || !text(record.safety) || (record.followUp !== undefined && !text(record.followUp))
         || !['any-suitable-stage','later-only'].includes(record.entry)
         || (resource.kind === 'project' && record.entry !== 'later-only')) throw Error('Invalid toolkit editorial detail')
     seen.add(resource.id)
@@ -72,10 +83,12 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
-      status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry}})
+      status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,...(guidance && {guidance:{practice:guidance.practice,before:guidance.before,
+        during:guidance.during,after:guidance.after,deeper:guidance.deeper,
+        vocabulary:guidance.vocabulary?.map(({word,meaning,example}) => ({word,meaning,example}))}})}})
   }
   const released = new Set(resources.map(r => r.id))
   const offerings:Offering[] = []

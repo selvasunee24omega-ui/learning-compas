@@ -51,3 +51,9 @@ Open Think together when the child is receptive. Choose one move suited to what 
 Use the [Project Zero thinking routines](https://pz.harvard.edu/thinking-routines) as references. The evidence move adapts What Makes You Say That? The question and exploration moves draw on Think–Puzzle–Explore. A reported change of mind can prompt reflection informed by I Used to Think… Now I Think…. A routine supplies an optional conversational move.
 
 Review authored prompts for context, neutral framing, a single cognitive demand, familiar language, accessible evidence, emotional fit, and openness to surprising responses. The automated check flags compound or leading wording and excessive length. The remaining dimensions need human review for the specific age and encounter, including whether a plausible answer requires new facts.
+
+## Living Thinking Practices v1.0
+
+Flexible invitation families are Notice Anew, Trace Your Thought, Find Your Wonder, Imagine Possibilities, Make Connections, Look Beneath, Try and Discover, Through Other Eyes, Revisit Your Understanding, Listen Within, and Imagine, Make, Refine. Match a practice to the encounter and the child's readiness. Enjoying a piece of music, quietly observing, hearing an explanation, and stopping are valid without a named practice.
+
+Resource guidance offers separate before, during, and after ideas. Parents can use any one or none. Words to try provide a meaning and a natural example, with no expectation that the child repeats them. Preserve the child's interpretation and uncertainty. A parent tapping Explored or Created something reports an activity only.

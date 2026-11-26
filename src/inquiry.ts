@@ -1,4 +1,4 @@
-export const ENGINE_VERSION = '0.2.0'
+export const ENGINE_VERSION = '0.3.0'
 export type AgeBand = '0-3'|'3-6'|'6-9'|'9-12'|'12-15'|'15-18'|'unknown'
 export type Intent = 'observe'|'explain'|'reason'|'compare'|'express'|'reflect'|'wait'
 export type InquiryContext = { text: string; ageBand: AgeBand; readiness: 'unknown'|'concrete'|'abstract'; intent?: Intent; priorEvidence?: boolean; reflectionConsent?: boolean; hazard: 'unknown'|'none-reported'|'present'; adultPresent?: boolean; safetyContext?: string }

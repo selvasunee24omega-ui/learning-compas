@@ -1,3 +1,4 @@
+import { feedbackLabels } from './thinking-practices.js'
 import { routines } from './encounter'
 import type { InquiryMoment, Invitation, Routine } from './encounter'
 
@@ -50,13 +51,17 @@ function validJournal(v: unknown): v is Journal {
  const photo=(x:any)=>x.photo===undefined||(typeof x.photo==='string'&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(x.photo)&&x.photo.length<=2000000)
  const invitation = (i: Invitation) => i && typeof i.id === 'string'
    && Object.hasOwn(routines, i.routine) && typeof i.prompt === 'string' && typeof i.reason === 'string'
+ const validFeedback = (feedback: InquiryMoment['resourceFeedback']) => feedback === undefined ||
+   (feedback && typeof feedback.resourceId === 'string' && Boolean(feedback.resourceId.trim())
+    && (feedback.status === undefined || Object.hasOwn(feedbackLabels,feedback.status))
+    && (feedback.familyTitle === undefined || typeof feedback.familyTitle === 'string'))
  const inquiries = j.inquiries === undefined || (Array.isArray(j.inquiries) && j.inquiries.every(i =>
    base(i) && i.source && ['observation','question'].includes(i.source.kind) && typeof i.source.id === 'string'
    && typeof i.words === 'string' && (i.invitation === null || invitation(i.invitation))
    && (i.override === undefined || Object.hasOwn(routines, i.override))
    && Array.isArray(i.skipped) && i.skipped.every(id => typeof id === 'string')
    && Array.isArray(i.moments) && i.moments.every(m => m && invitation(m.invitation)
-     && typeof m.response === 'string' && (m.refinedQuestion === undefined || typeof m.refinedQuestion === 'string')
+     && validFeedback(m.resourceFeedback) && typeof m.response === 'string' && (m.refinedQuestion === undefined || typeof m.refinedQuestion === 'string')
      && typeof m.recordedAt === 'string' && photo(m))))
  return inquiries && Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&typeof x.title==='string'&&photo(x))&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x)
    && (x.resumeStep === undefined || (Number.isInteger(x.resumeStep) && x.resumeStep >= 0 && x.resumeStep < steps.length)))

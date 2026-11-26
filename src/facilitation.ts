@@ -1,11 +1,11 @@
+import type { PracticeId } from './thinking-practices.js'
 // Authored moves for the existing encounter composer. The rubric evaluates prompts, never children.
 type Anchor = 'comparison' | 'idea' | 'observation' | 'prediction' | 'changed idea' | 'puzzle' | 'unexpected reply' | 'remembered experience'
-type Routine = 'What Makes You Say That?' | 'Think–Puzzle–Explore' | 'I Used to Think… Now I Think…'
 type Question = {
   prompt:string
   anchor:Anchor
   reason:string
-  routine?:Routine
+  practice?:PracticeId
 }
 export const questionRubric = {
   contextual:'Uses a detail or kind of thinking the child actually brought to the encounter.',
@@ -18,16 +18,16 @@ export const questionRubric = {
 } as const
 
 export const facilitationQuestions = {
-  compare:{prompt:'What changed between the two evenings?',anchor:'comparison',reason:'Start with the comparison your child already made.'},
-  clarify:{prompt:'What did you mean by that?',anchor:'unexpected reply',reason:'Listen to the new idea before deciding whether to follow it.'},
-  activate:{prompt:'What do you remember noticing the other time?',anchor:'remembered experience',reason:'Draw on a specific experience the child named.'},
-  evidence:{prompt:'What makes you think that might be happening?',anchor:'idea',reason:'Separate the idea from what was observed.',routine:'What Makes You Say That?'},
-  connect:{prompt:'What does what you noticed remind you of?',anchor:'observation',reason:'Invite a connection to a familiar experience.'},
-  alternatives:{prompt:'What else might explain what you saw?',anchor:'observation',reason:'Consider another possibility when the child has already offered one.'},
-  consequence:{prompt:'What would you expect to notice next time?',anchor:'prediction',reason:'Use the child’s own prediction to anticipate something observable.'},
-  refine:{prompt:'Which part are you still wondering about?',anchor:'puzzle',reason:'Make space for a question in the child’s own words.',routine:'Think–Puzzle–Explore'},
-  explore:{prompt:'What could help you find out?',anchor:'puzzle',reason:'Follow the question the child chose.',routine:'Think–Puzzle–Explore'},
-  reflect:{prompt:'What changed your mind?',anchor:'changed idea',reason:'Invite reflection on a change the child reported.',routine:'I Used to Think… Now I Think…'},
+  compare:{prompt:'What changed between the two evenings?',anchor:'comparison',reason:'Start with the comparison your child already made.',practice:'LTP-01'},
+  clarify:{prompt:'What did you mean by that?',anchor:'unexpected reply',reason:'Listen to the new idea before deciding whether to follow it.',practice:'LTP-02'},
+  activate:{prompt:'What do you remember noticing the other time?',anchor:'remembered experience',reason:'Draw on a specific experience the child named.',practice:'LTP-05'},
+  evidence:{prompt:'What makes you think that might be happening?',anchor:'idea',reason:'Separate the idea from what was observed.',practice:'LTP-02'},
+  connect:{prompt:'What does what you noticed remind you of?',anchor:'observation',reason:'Invite a connection to a familiar experience.',practice:'LTP-05'},
+  alternatives:{prompt:'What else might explain what you saw?',anchor:'observation',reason:'Consider another possibility when the child has already offered one.',practice:'LTP-04'},
+  consequence:{prompt:'What would you expect to notice next time?',anchor:'prediction',reason:'Use the child’s own prediction to anticipate something observable.',practice:'LTP-07'},
+  refine:{prompt:'Which part are you still wondering about?',anchor:'puzzle',reason:'Make space for a question in the child’s own words.',practice:'LTP-03'},
+  explore:{prompt:'What could help you find out?',anchor:'puzzle',reason:'Follow the question the child chose.',practice:'LTP-03'},
+  reflect:{prompt:'What changed your mind?',anchor:'changed idea',reason:'Invite reflection on a change the child reported.',practice:'LTP-09'},
 } as const satisfies Record<string,Question>
 
 export function validateFacilitationQuestion(question:Question) {

@@ -1,4 +1,5 @@
 import {createHash,generateKeyPairSync,sign} from 'node:crypto'
+import {readFileSync} from 'node:fs'
 
 export const hash = bytes => createHash('sha256').update(bytes).digest('hex')
 export function signToolkit(snapshot, approvedIds, resourceEvidence) {
@@ -24,6 +25,9 @@ export function toolkitFixture() {
   const offering = {id:'synthetic:offering',conceptId:'gic-001:seasonal-daylight',band:'6-9',
     provision:'discovery',depth:'meaning',target:'Compare daylight',terms:['evening sky'],status:'draft',
     source:'Synthetic educational fixture',resourceIds:resources.map(r => r.id)}
+  // Isolated test titles and evidence, with the GIC-001 guidance under test.
+  const gicRecords = JSON.parse(readFileSync(new URL('../content/staging/gic-001-resource-pack.json', import.meta.url))).editorial.records
+  const guidanceFor = {read:0,look:2,listen:5,experiment:6,creative:8,online:10,project:11}
   const snapshot = {pack:{version:'synthetic-only',offerings:[offering],resources},editorial:{release:'blocked',
     records:resources.map(r => ({
       resourceId:r.id, tool:r.kind, minutes:5, materials:r.kind === 'experiment' ? ['paper card'] : [],
@@ -31,6 +35,7 @@ export function toolkitFixture() {
       entry:r.kind === 'project' ? 'later-only' : 'any-suitable-stage',
       facilitation:'Let the child choose a detail.', safety:'Stay indoors with an adult.',
       followUp:'Compare another detail if wanted.',
+      guidance:gicRecords[guidanceFor[r.kind]].guidance,
     }))}}
   const evidence = Object.fromEntries(resources.map(r => [r.id,
     {source:'Fixture',rights:'Fixture',safety:'Fixture',access:'Fixture'}]))
