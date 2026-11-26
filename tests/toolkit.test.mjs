@@ -79,3 +79,25 @@ test('projects are available only on request or after revisits and never become 
   const moments = ['2026-11-24','2026-11-25'].map(recordedAt=>({invitation:initial.invitation,response:'We looked again.',recordedAt}))
   assert.equal(composeEncounter({...stance,moments},pack).toolkit('project').length,1)
 })
+
+test('GIC-003 paper-only topic remains available and a proposed ocean activity stays blocked', () => {
+  const {snapshot,evidence,ids} = toolkitFixture({allCases:true})
+  const pack = verifiedCandidate(...signToolkit(snapshot,ids,evidence)).candidate
+  const input = {...stance,words:'We noticed plastic in the ocean and wondered how it got there.'}
+  assert.deepEqual(composeEncounter(input,pack).toolkit('creative').map(r => r.id),['gic-003:path'])
+  assert.equal(composeEncounter({...input,sourceContext:'I will swim into the ocean to collect it.'},pack).invitation.id,'safety')
+})
+
+test('GIC-007 signed paths exclude missing or withdrawn resources and retain optional connections', () => {
+  const {snapshot,evidence,ids} = toolkitFixture({allCases:true})
+  const invalid = structuredClone(snapshot)
+  invalid.editorial.records.find(r => r.resourceId === 'gic-007:oil').nextIds = ['unknown-target']
+  assert.throws(() => stageToolkit(invalid), /detail/)
+  const selected = ids.filter(id => id !== 'gic-007:rock-book')
+  const inputs = signToolkit(snapshot,selected,evidence)
+  const result = verifiedCandidate(...inputs)
+  const oil = result.candidate.resources.find(item => item.id === 'gic-007:oil')
+  assert.deepEqual(oil.detail.nextIds,[])
+  assert.ok(oil.detail.connections[0].includes('indirect evidence'))
+  assert.throws(() => verifyRollback(result.digest,result.body,inputs,new Set(['gic-007:math'])), /withdrawn/)
+})

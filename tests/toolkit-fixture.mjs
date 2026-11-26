@@ -12,7 +12,7 @@ export function signToolkit(snapshot, approvedIds, resourceEvidence) {
   return [bytes,review,key,sign(null,review,privateKey),hash(key)]
 }
 
-export function toolkitFixture() {
+export function toolkitFixture({allCases=false} = {}) {
   const kinds = ['read','look','listen','online','experiment','creative','project']
   const resources = kinds.map(kind => ({
     id:'synthetic:' + kind, title:'Synthetic ' + kind, kind, source:'Synthetic educational fixture',
@@ -35,9 +35,16 @@ export function toolkitFixture() {
       entry:r.kind === 'project' ? 'later-only' : 'any-suitable-stage',
       facilitation:'Let the child choose a detail.', safety:'Stay indoors with an adult.',
       followUp:'Compare another detail if wanted.',
+      livingBook:r.kind === 'read' ? true : undefined,
       guidance:gicRecords[guidanceFor[r.kind]].guidance,
     }))}}
+  if (allCases) {
+    const otherCases = JSON.parse(readFileSync(new URL('../content/staging/gic-002-to-007-resource-pack.json',import.meta.url)))
+    snapshot.pack.offerings.push(...otherCases.pack.offerings)
+    resources.push(...otherCases.pack.resources)
+    snapshot.editorial.records.push(...otherCases.editorial.records)
+  }
   const evidence = Object.fromEntries(resources.map(r => [r.id,
     {source:'Fixture',rights:'Fixture',safety:'Fixture',access:'Fixture'}]))
-  return {snapshot,evidence,offering,ids:[offering.id,...resources.map(r => r.id)]}
+  return {snapshot,evidence,offering,ids:[...snapshot.pack.offerings.map(item=>item.id),...resources.map(r => r.id)]}
 }

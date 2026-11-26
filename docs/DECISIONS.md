@@ -81,3 +81,9 @@ Guidance and vocabulary live in the signed editorial resource detail. The same v
 Resource reports are optional v1 journal moments. The note is stored verbatim as a reported response. Its resource ID and optional status are separate metadata. Taps that name an activity state supply no evidence of understanding. A reported observation may inform the next invitation through the existing selector. Notes are staged per resource and survive a switch. A parent-selected activity has a private journal reference and never enters shared retrieval.
 
 Voice stays outside this implementation. See [Voice capture feasibility](VOICE_CAPTURE_FEASIBILITY.md).
+
+## 2026-11-26 · Reuse one toolkit across nested experiences
+
+An experience discloses one parent panel at a time and keeps point-of-use safety visible. The existing composer still handles requested explanation, pause, reported observations and safety. The shell follows stable IDs from the signed catalogue. The release projection removes links to unapproved resources, and runtime retrieval also checks age, language, rights, safety and relevance. The Living Library is contextual to the current encounter. Its living-book shelf supplies an explicit editorial gap when there is no eligible book. Optional learning connections describe concepts or practices that can arise in an activity.
+
+The current experience path, unsubmitted reports and unsubmitted wonders are session-local. A report belongs to one resource and must be deliberately submitted before it is included in the journal. Starting a linked inquiry atomically saves the parent encounter and the new question with the parent inquiry and resource IDs. Other drafts remain available when the parent returns. These links are optional additions to the existing v1 records. The app uses its existing optimistic journal revision check for saving and branching. Voice capture remains disabled.

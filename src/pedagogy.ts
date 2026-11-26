@@ -4,11 +4,13 @@ import type {AgeBand,InquiryContext,Intent} from './inquiry.js'
 type Band = Exclude<AgeBand,'unknown'>
 type Depth = 'meaning'|'representation'|'relationships'|'procedure'|'reasoning'|'transfer'|'discernment'
 export type Offering = {id:string; conceptId:string; band:Band; provision:'foundation'|'discovery'; depth:Depth; target:string; terms:readonly string[]; status:'draft'|'approved'; source:string; resourceId?:string; resourceIds?:readonly string[]}
-export const resourceKinds = ['read','look','listen','online','experiment','creative','project'] as const
+export const resourceKinds = ['read','look','listen','online','experiment','creative','project','field','math'] as const
 export type ResourceKind = typeof resourceKinds[number]
 export type ResourceDetail = {
   minutes:number; materials:readonly string[]; facilitation:string; safety:string;
-  guidance?:ExperienceGuidance; followUp?:string; entry:'any-suitable-stage'|'later-only'
+  guidance?:ExperienceGuidance; nextIds?:readonly string[]; livingBook?:boolean; knowledge?:string;
+  connections?:readonly string[];
+  curriculum?:readonly {pathway:string; connection:string; source:string}[]; followUp?:string; entry:'any-suitable-stage'|'later-only'
 }
 export type Resource = {kind?:ResourceKind; detail?:ResourceDetail; source?:string; href?:string; id:string; title:string; language:string; bands:readonly Band[]; status:'draft'|'approved'; rights:'original'|'link-only'|'unknown'; safe:boolean; instruction:string}
 export type Pack = {version:string; offerings:readonly Offering[]; resources:readonly Resource[]}
@@ -55,7 +57,7 @@ export function sharedResources(matches: ReturnType<typeof retrieve>, pack: Pack
    const band = allowed.get(resource.id)
    if (!band || resource.kind !== kind || resource.status !== 'approved' || resource.safe !== true
        || !resource.source?.trim() || resource.language !== language || !resource.bands.includes(band)) return false
-   if (!resource.href) return resource.rights === 'original' && ['experiment','creative','project','read','look','listen'].includes(kind)
+   if (!resource.href) return resource.rights === 'original' && ['experiment','creative','project','read','look','listen','field','math'].includes(kind)
    if (!['original','link-only'].includes(resource.rights)) return false
    try {
      const url = new URL(resource.href)

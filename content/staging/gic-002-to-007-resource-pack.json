@@ -1,0 +1,714 @@
+{
+  "pack": {
+    "version": "gic-002-to-007-draft-1.0",
+    "offerings": [
+      {
+        "id": "gic-002:offering",
+        "conceptId": "gic-002:egg-structure",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "meaning",
+        "target": "Shape and structure",
+        "terms": [
+          "hen",
+          "eggshell",
+          "egg"
+        ],
+        "status": "draft",
+        "source": "Living Learning Compass Golden Inquiry Framework",
+        "resourceIds": [
+          "gic-002:arch"
+        ]
+      },
+      {
+        "id": "gic-003:offering",
+        "conceptId": "gic-003:ocean-plastic",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "meaning",
+        "target": "From home to water",
+        "terms": [
+          "ocean plastic",
+          "plastic in the ocean",
+          "plastic pollution"
+        ],
+        "status": "draft",
+        "source": "Living Learning Compass Golden Inquiry Framework",
+        "resourceIds": [
+          "gic-003:path"
+        ]
+      },
+      {
+        "id": "gic-004:offering",
+        "conceptId": "gic-004:ant-load",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "meaning",
+        "target": "Compare carrying and lifting",
+        "terms": [
+          "ant",
+          "ants"
+        ],
+        "status": "draft",
+        "source": "Living Learning Compass Golden Inquiry Framework",
+        "resourceIds": [
+          "gic-004:loads"
+        ]
+      },
+      {
+        "id": "gic-005:offering",
+        "conceptId": "gic-005:flocks",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "meaning",
+        "target": "Collective movement",
+        "terms": [
+          "birds fly together",
+          "bird flock",
+          "birds flying together"
+        ],
+        "status": "draft",
+        "source": "Living Learning Compass Golden Inquiry Framework",
+        "resourceIds": [
+          "gic-005:flock"
+        ]
+      },
+      {
+        "id": "gic-006:offering",
+        "conceptId": "gic-006:thunder",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "meaning",
+        "target": "Light and sound",
+        "terms": [
+          "lightning",
+          "thunder"
+        ],
+        "status": "draft",
+        "source": "Living Learning Compass Golden Inquiry Framework",
+        "resourceIds": [
+          "gic-006:sequence"
+        ]
+      },
+      {
+        "id": "gic-007:offering",
+        "conceptId": "gic-007:indirect-evidence",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "meaning",
+        "target": "Follow how evidence, rocks, rivers and irrigation connect.",
+        "terms": [
+          "crude oil",
+          "rock is lively",
+          "pebble",
+          "cauvery",
+          "kallanai",
+          "irrigation"
+        ],
+        "status": "draft",
+        "source": "Living Learning Compass Golden Inquiry Framework",
+        "resourceIds": [
+          "gic-007:oil",
+          "gic-007:rock-book",
+          "gic-007:pebble",
+          "gic-007:story",
+          "gic-007:cauvery",
+          "gic-007:kallanai",
+          "gic-007:irrigation",
+          "gic-007:math"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "gic-002:arch",
+        "title": "Flat paper and a paper arch",
+        "kind": "experiment",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Bend one sheet of paper into an arch and compare it with a flat sheet."
+      },
+      {
+        "id": "gic-003:path",
+        "title": "Trace a piece of litter",
+        "kind": "creative",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Use a drawing to imagine how a wrapper might travel after a heavy rain."
+      },
+      {
+        "id": "gic-004:loads",
+        "title": "Follow an ant carrying something",
+        "kind": "field",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Watch an ant from a comfortable distance if one is already nearby."
+      },
+      {
+        "id": "gic-005:flock",
+        "title": "Watch the shape of a flock",
+        "kind": "field",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "From a safe spot, watch how a group of birds changes shape."
+      },
+      {
+        "id": "gic-006:sequence",
+        "title": "Draw two moments of a storm",
+        "kind": "creative",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Draw a remembered flash and what you heard after it."
+      },
+      {
+        "id": "gic-007:oil",
+        "title": "Finding crude oil",
+        "kind": "experiment",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Listen to one object roll inside a closed box and suggest what its sound tells you."
+      },
+      {
+        "id": "gic-007:rock-book",
+        "title": "A Rock Is Lively",
+        "kind": "read",
+        "source": "Chronicle Books · Dianna Hutts Aston and Sylvia Long · ISBN 9781452145556",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "link-only",
+        "instruction": "Choose one illustration in the book and linger over it together.",
+        "href": "https://publishing.hardiegrant.com/en-us/books/a-rock-is-lively-by-dianna-hutts-aston/9781452145556"
+      },
+      {
+        "id": "gic-007:pebble",
+        "title": "Take a closer look at a pebble",
+        "kind": "field",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Turn over a palm-sized stone from a safe dry place and look for one detail that changes from side to side."
+      },
+      {
+        "id": "gic-007:story",
+        "title": "Imagine the life of a pebble",
+        "kind": "creative",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Tell or draw a possible journey for a pebble on its way down a river."
+      },
+      {
+        "id": "gic-007:cauvery",
+        "title": "Follow the Cauvery",
+        "kind": "look",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "On an adult-selected map, trace the Cauvery from higher land toward the sea."
+      },
+      {
+        "id": "gic-007:kallanai",
+        "title": "Look at how Kallanai directs water",
+        "kind": "look",
+        "source": "Tamil Nadu Pollution Control Board · Cauvery action plan, Thanjavur district",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "link-only",
+        "instruction": "Find Kallanai on a map and notice where the water has more than one path to take.",
+        "href": "https://tnpcb.gov.in/PDF/About_Us/projects/PR-Stretches/Water-QA-MN-report/actionplan/PrsCauvery24919.pdf"
+      },
+      {
+        "id": "gic-007:irrigation",
+        "title": "Build a miniature irrigation system",
+        "kind": "experiment",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Make two paths in a shallow tray and try guiding a spoonful of water to two cups."
+      },
+      {
+        "id": "gic-007:math",
+        "title": "Measure water for two model fields",
+        "kind": "math",
+        "source": "Original Living Learning Compass activity",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "instruction": "Use the same spoon to count how much water reaches each cup, then compare the counts."
+      }
+    ]
+  },
+  "editorial": {
+    "release": "blocked",
+    "records": [
+      {
+        "resourceId": "gic-002:arch",
+        "tool": "experiment",
+        "minutes": 5,
+        "materials": [
+          "two sheets of paper",
+          "two paper shapes"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "What happens when you set one light paper shape on each?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Use only paper. Keep eggs, live animals and siblings out of the demonstration.",
+        "connections": [
+          "Science · Comparing how shape affects a model."
+        ],
+        "guidance": {
+          "before": "Bend one sheet of paper into an arch and compare it with a flat sheet.",
+          "during": "What happens when you set one light paper shape on each?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "arch",
+              "meaning": "A shape that curves over an opening.",
+              "example": "Our paper arch stands over a gap."
+            }
+          ]
+        },
+        "knowledge": "A shell’s shape, material and thickness all influence how it responds to a load. Paper can help you explore shape while leaving the other factors open."
+      },
+      {
+        "resourceId": "gic-003:path",
+        "tool": "creative",
+        "minutes": 5,
+        "materials": [
+          "paper",
+          "pencil"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "Where could someone interrupt its journey?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Keep this activity on paper. Leave outdoor litter and waterways to adults.",
+        "connections": [
+          "Geography · Connecting a street, a drain and a waterway."
+        ],
+        "guidance": {
+          "before": "Use a drawing to imagine how a wrapper might travel after a heavy rain.",
+          "during": "Where could someone interrupt its journey?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "drain",
+              "meaning": "An opening that carries water away.",
+              "example": "Rain ran into the drain."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-004:loads",
+        "tool": "field",
+        "minutes": 5,
+        "materials": [],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "What changes when it reaches an uneven patch?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Leave ants and their trails undisturbed.",
+        "connections": [
+          "Science · Observing how movement changes with a load."
+        ],
+        "guidance": {
+          "before": "Watch an ant from a comfortable distance if one is already nearby.",
+          "during": "What changes when it reaches an uneven patch?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "load",
+              "meaning": "Something carried or supported.",
+              "example": "The seed was the ant’s load."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-005:flock",
+        "tool": "field",
+        "minutes": 5,
+        "materials": [],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "Which part of the group seems to turn first?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Stay away from roads, ledges and the birds themselves.",
+        "connections": [
+          "Science · Describing patterns in group movement."
+        ],
+        "guidance": {
+          "before": "From a safe spot, watch how a group of birds changes shape.",
+          "during": "Which part of the group seems to turn first?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "flock",
+              "meaning": "A group of birds together.",
+              "example": "A flock turned above the trees."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-006:sequence",
+        "tool": "creative",
+        "minutes": 5,
+        "materials": [
+          "paper",
+          "pencil"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "Which part would you draw first?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Use a memory or drawing indoors, after the storm has passed.",
+        "connections": [
+          "Science · Comparing the arrival of light and sound."
+        ],
+        "guidance": {
+          "before": "Draw a remembered flash and what you heard after it.",
+          "during": "Which part would you draw first?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "delay",
+              "meaning": "The time you wait between two things.",
+              "example": "There was a delay between the flash and the rumble."
+            }
+          ]
+        },
+        "knowledge": "Light travels much faster than sound through air. You can see a lightning flash before you hear the thunder from it."
+      },
+      {
+        "resourceId": "gic-007:oil",
+        "tool": "experiment",
+        "minutes": 5,
+        "materials": [
+          "closed box",
+          "large paper ball"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "What does the sound help you guess about what is hidden?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Use one large, lightweight object in a closed box. Use no oil, chemicals or flames.",
+        "connections": [
+          "Science · Using indirect evidence to investigate what is hidden."
+        ],
+        "guidance": {
+          "before": "Listen to one object roll inside a closed box and suggest what its sound tells you.",
+          "during": "What does the sound help you guess about what is hidden?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "clue",
+              "meaning": "Something that helps you work out what might be there.",
+              "example": "The soft roll was a clue."
+            }
+          ]
+        },
+        "nextIds": [
+          "gic-007:rock-book"
+        ]
+      },
+      {
+        "resourceId": "gic-007:rock-book",
+        "tool": "read",
+        "minutes": 5,
+        "materials": [],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "What part of this rock would you like to look at more closely?",
+        "safety": "Stay beside your child and let them stop whenever they choose. An adult chooses what to share from the book or publisher page.",
+        "connections": [
+          "Science and language · Describing visible properties."
+        ],
+        "guidance": {
+          "before": "Choose one illustration in the book and linger over it together.",
+          "during": "What part of this rock would you like to look at more closely?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "texture",
+              "meaning": "How a surface looks or feels.",
+              "example": "The drawing makes the surface look rough."
+            }
+          ]
+        },
+        "nextIds": [
+          "gic-007:pebble"
+        ],
+        "livingBook": true
+      },
+      {
+        "resourceId": "gic-007:pebble",
+        "tool": "field",
+        "minutes": 5,
+        "materials": [
+          "one smooth stone"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "Where does the surface look different?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Choose a clean stone with smooth edges. Stay away from roads and waterways.",
+        "connections": [
+          "Science · Making and describing observations."
+        ],
+        "guidance": {
+          "before": "Turn over a palm-sized stone from a safe dry place and look for one detail that changes from side to side.",
+          "during": "Where does the surface look different?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "grain",
+              "meaning": "A tiny piece you can sometimes see in a rock.",
+              "example": "This grain caught the light."
+            }
+          ]
+        },
+        "nextIds": [
+          "gic-007:story"
+        ]
+      },
+      {
+        "resourceId": "gic-007:story",
+        "tool": "creative",
+        "minutes": 5,
+        "materials": [
+          "paper",
+          "pencil"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "Where would you like its journey to begin?",
+        "safety": "Stay beside your child and let them stop whenever they choose.",
+        "connections": [
+          "Language · Sequencing an imagined journey."
+        ],
+        "guidance": {
+          "before": "Tell or draw a possible journey for a pebble on its way down a river.",
+          "during": "Where would you like its journey to begin?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "journey",
+              "meaning": "A trip from one place to another.",
+              "example": "The pebble began its journey uphill."
+            }
+          ]
+        },
+        "nextIds": [
+          "gic-007:cauvery"
+        ]
+      },
+      {
+        "resourceId": "gic-007:cauvery",
+        "tool": "look",
+        "minutes": 5,
+        "materials": [
+          "map of southern India"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "Where does its path change direction or split on your map?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Use a map at home.",
+        "connections": [
+          "Geography · Tracing rivers across changing landscapes."
+        ],
+        "guidance": {
+          "before": "On an adult-selected map, trace the Cauvery from higher land toward the sea.",
+          "during": "Where does its path change direction or split on your map?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "branch",
+              "meaning": "A path that splits away from another path.",
+              "example": "I can see a branch of the river here."
+            }
+          ]
+        },
+        "nextIds": [
+          "gic-007:kallanai"
+        ]
+      },
+      {
+        "resourceId": "gic-007:kallanai",
+        "tool": "look",
+        "minutes": 5,
+        "materials": [
+          "map or drawing"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "Who might need water from one of these paths?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Use a map, a photo or a drawing indoors.",
+        "connections": [
+          "Geography and design · Looking at who a water system serves."
+        ],
+        "guidance": {
+          "before": "Find Kallanai on a map and notice where the water has more than one path to take.",
+          "during": "Who might need water from one of these paths?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "canal",
+              "meaning": "A channel people make to guide water.",
+              "example": "The canal helps take water toward fields."
+            }
+          ]
+        },
+        "nextIds": [
+          "gic-007:irrigation"
+        ],
+        "knowledge": "The Tamil Nadu Pollution Control Board map and report identify several river and canal branches at Kallanai. A tabletop channel can illustrate branching without reproducing the original structure."
+      },
+      {
+        "resourceId": "gic-007:irrigation",
+        "tool": "experiment",
+        "minutes": 5,
+        "materials": [
+          "tray",
+          "two cups",
+          "spoon",
+          "water"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "What small change might help the water reach both cups?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Have an adult handle the tray on a stable surface and wipe spills. Use a few spoonfuls of water.",
+        "connections": [
+          "Design · Changing one feature and observing where water goes."
+        ],
+        "guidance": {
+          "before": "Make two paths in a shallow tray and try guiding a spoonful of water to two cups.",
+          "during": "What small change might help the water reach both cups?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "channel",
+              "meaning": "A path that liquid can flow through.",
+              "example": "Water ran along the lower channel."
+            }
+          ]
+        },
+        "nextIds": [
+          "gic-007:math"
+        ]
+      },
+      {
+        "resourceId": "gic-007:math",
+        "tool": "math",
+        "minutes": 5,
+        "materials": [
+          "two cups",
+          "spoon",
+          "tray"
+        ],
+        "review": "Founder walkthrough candidate. Independent review required.",
+        "approval": "pending",
+        "entry": "any-suitable-stage",
+        "facilitation": "How many more spoonfuls reached one cup than the other?",
+        "safety": "Stay beside your child and let them stop whenever they choose. Work over the tray, with a small amount of water.",
+        "connections": [
+          "Mathematics · Comparing quantities with a common unit and finding the difference."
+        ],
+        "guidance": {
+          "before": "Use the same spoon to count how much water reaches each cup, then compare the counts.",
+          "during": "How many more spoonfuls reached one cup than the other?",
+          "after": "If your child wants to, let them tell you what surprised them.",
+          "vocabulary": [
+            {
+              "word": "difference",
+              "meaning": "How far apart two amounts are.",
+              "example": "Five and three spoonfuls have a difference of two."
+            }
+          ]
+        },
+        "curriculum": [
+          {
+            "pathway": "Compass Mathematics",
+            "connection": "Compare amounts with the same unit. Count equal spoonfuls as a first step toward measuring in millilitres.",
+            "source": "Living Learning Compass mathematics inventory M22 · Capacity"
+          }
+        ]
+      }
+    ]
+  }
+}

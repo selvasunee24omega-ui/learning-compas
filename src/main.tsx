@@ -1,7 +1,8 @@
+import { ExperienceShell } from './experience-shell'
 import { feedbackLabels, practices } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
 import { createRoot } from "react-dom/client"
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
 import { dateKey, downloadJournal, hints, journalStore, prepareImage, readable, steps } from './journal'
@@ -187,53 +188,11 @@ function ExplorationForm({ entry, editing, save }: {
 const encounterPack = verifiedToolkit ?? pilotPack
 const toolkitLabels:Record<ResourceKind,string> = {
   read:'Read', look:'Look', listen:'Listen', online:'Online',
-  experiment:'Small experiments', creative:'Creative activities', project:'Optional projects',
-}
-
-function ToolkitDetail({resource}: {resource:Resource}) {
-  const detail = resource.detail!
-  return <>
-    <p>{resource.instruction}</p>
-    <dl>
-      <dt>Time</dt><dd>About {detail.minutes} minutes{resource.kind === 'project' && ' per session'}</dd>
-      <dt>Materials</dt><dd>{detail.materials.join(', ') || 'No extra materials'}</dd>
-      <dt>How to help</dt><dd>{detail.facilitation}</dd>
-      <dt>Safety</dt><dd>{detail.safety}</dd>
-    </dl>
-    {detail.followUp && <details><summary>Optional follow-up</summary><p>{detail.followUp}</p></details>}
-    {resource.href && <p><a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a></p>}
-    <p className="step-hint">Source: {resource.source}</p>
-  </>
-}
-
-function ResourceGuide({resource}: {resource:Resource}) {
-  const guidance = resource.detail?.guidance
-  if (!guidance) return null
-  return <>
-    <details name="resource-guidance">
-      <summary>Prompts to try</summary>
-      {guidance.practice && <p className="step-hint">{practices[guidance.practice]}</p>}
-      <dl>
-        <dt>Before</dt><dd>{guidance.before}</dd>
-        <dt>As you explore</dt><dd>{guidance.during}</dd>
-        <dt>After</dt><dd>{guidance.after}</dd>
-      </dl>
-    </details>
-    {guidance.vocabulary?.length ? <details name="resource-guidance">
-      <summary>Words to try</summary>
-      <dl>{guidance.vocabulary.map(({word,meaning,example}) => <div key={word}>
-        <dt>{word}</dt><dd>{meaning} <em>{example}</em></dd>
-      </div>)}</dl>
-    </details> : null}
-    {guidance.deeper && <details name="resource-guidance">
-      <summary>Go a little deeper</summary><p>{guidance.deeper}</p>
-    </details>}
-  </>
+  experiment:'Small experiments', creative:'Creative activities', project:'Optional projects', field:'Field observations', math:'Mathematics',
 }
 
 function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=>void}) {
-  return <details name="resource-guidance">
-    <summary>Share what happened</summary>
+  return <>
     <label className="field"><span>Short note (optional)</span>
       <textarea rows={2} maxLength={280} value={note} onChange={event => onNote(event.target.value)}/>
     </label>
@@ -242,7 +201,7 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
         <button key={status} className="secondary-button" value={'feedback:' + status}>{label}</button>)}
       {note.trim() && <button className="text-link" value="feedback:note">Keep this note</button>}
     </div>
-  </details>
+  </>
 }
 
 function SubjectKnowledge({ eveningSky }: {eveningSky:boolean}) {
@@ -251,15 +210,15 @@ function SubjectKnowledge({ eveningSky }: {eveningSky:boolean}) {
     : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>
 }
 
-function InquiryGuide({ source, words, sourceContext, entry, save }: {
+function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   source: InquirySource
   words: string
   sourceContext?: string
   entry?: Inquiry
-  save: (inquiry: Inquiry, original?: Inquiry) => Promise<void>
+  parent?: Inquiry['parent']
+  save: (inquiry: Inquiry, original?: Inquiry, branch?: {words:string; resourceId?:string}) => Promise<void>
 }) {
   const [original] = useState(entry)
-  const [id] = useState(() => entry?.id ?? crypto.randomUUID())
   const draftKey = 'learning-compass.encounter.v1.' + source.kind + '.' + source.id
   const previousDraftKey = source.kind === 'question' ? 'learning-compass.draft.v1.' + source.id : undefined
   const [draft] = useState(() => {
@@ -269,6 +228,13 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
         && Array.isArray(value.moments) && Array.isArray(value.skipped) ? value : null
     } catch { return null }
   })
+  const [id] = useState(() => entry?.id ?? draft?.id ?? crypto.randomUUID())
+  const [wonderNotes, setWonderNotes] = useState<Record<string,string>>(draft?.wonderNotes ?? {})
+  type Trail = {id:string; scroll:number}[]
+  const [trail,setTrail] = useState<Trail>(Array.isArray(draft?.trail) ? draft.trail : [])
+  const branchReturnScroll = useRef<number | undefined>(draft?.branchReturnScroll)
+  const [returnTo,setReturnTo] = useState<{id:string;scroll:number}>()
+  const experienceHeading = useRef<HTMLHeadingElement>(null)
   const [previousDraft] = useState(() => {
     try { return previousDraftKey ? sessionStorage.getItem(previousDraftKey) ?? '' : '' }
     catch { return '' }
@@ -277,7 +243,7 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
   const [skipped, setSkipped] = useState<string[]>(draft?.skipped ?? entry?.skipped ?? [])
   const [override, setOverride] = useState<Routine | undefined>(draft?.override ?? entry?.override)
   const context = { words, sourceContext, kind:source.kind }
-  const [projectRequested,setProjectRequested] = useState(false)
+  const [projectRequested,setProjectRequested] = useState(Boolean(draft?.projectRequested))
   const composed = composeEncounter({...context,moments,override,skipped,projectRequested},encounterPack)
   const availableTools = resourceKinds.filter(kind => kind !== 'project').flatMap(composed.toolkit)
   const [savedInvitation, setInvitation] = useState<Inquiry['invitation']>(() => draft ? draft.invitation
@@ -294,9 +260,14 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
   const [familyTitle, setFamilyTitle] = useState<string>(draft?.familyTitle ?? '')
   const [familyId,setFamilyId] = useState<string>(() => draft?.familyId ?? 'family:' + crypto.randomUUID())
   const [draftError, setDraftError] = useState(false)
-  const [details, setDetails] = useState(false)
-  const [section, setSection] = useState('')
-  const [resourceIndex, setResourceIndex] = useState<number | null>(null)
+  const [details, setDetails] = useState(Boolean(draft?.preview))
+  const [section, setSection] = useState<string>(draft?.preview?.kind ?? '')
+  const [resourceIndex, setResourceIndex] = useState<number | null>(() => {
+    const kind = resourceKinds.find(item => item === draft?.preview?.kind)
+    if (!kind) return null
+    const index = composed.toolkit(kind).findIndex(item => item.id === draft.preview.id)
+    return index >= 0 ? index : null
+  })
   const choosing = details && section === 'approach'
   const thinking = details && section === 'think'
   const thinkRef = useRef<HTMLButtonElement>(null)
@@ -310,13 +281,77 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
   const resourceKind = resourceKinds.find(kind => kind === section)
   const resources = resourceKind ? composed.toolkit(resourceKind) : []
   const resource = resourceIndex === null ? undefined : resources[resourceIndex]
-  const selectedResource = section === 'active-resource' ? focalResource : resource
-  const reportId = section === 'family-resource' ? familyId : selectedResource?.id
+  const allResources = resourceKinds.flatMap(composed.toolkit)
+  const reportedResource = [...moments].reverse().find(moment => moment.resourceFeedback)?.resourceFeedback?.resourceId
+  const explainedResource = allResources.find(item => item.id === reportedResource)
+  const [requestedExplanation,setRequestedExplanation] = useState<string | undefined>(draft?.requestedExplanation)
+  const explanation = allResources.find(item => item.id === requestedExplanation) ?? explainedResource
+  const active = trail.length ? allResources.find(item => item.id === trail.at(-1)?.id) : undefined
+  const selectedResource = active ?? resource ?? (section === 'new-wonder' || section === 'family-resource' ? undefined : focalResource)
+  const wonderKey = selectedResource?.id ?? 'encounter'
+  const currentWonder = wonderNotes[wonderKey] ?? ''
+  const restoreTrail = useRef(Boolean(draft?.trail?.length))
+  useLayoutEffect(() => {
+    if (!active) return
+    if (returnTo) {
+      const button = [...document.querySelectorAll<HTMLButtonElement>('button[data-experience]')]
+        .find(item => item.dataset.experience === returnTo.id)
+      const target = button ?? experienceHeading.current
+      target?.focus({preventScroll:true})
+      window.scrollTo(0,returnTo.scroll)
+    } else if (restoreTrail.current) {
+      restoreTrail.current = false
+      const scroll = branchReturnScroll.current
+      const target = scroll === undefined ? experienceHeading.current : document.getElementById('experience-wonder-action')
+      target?.focus({preventScroll:true})
+      if (scroll !== undefined) window.scrollTo(0,scroll)
+    } else experienceHeading.current?.focus()
+  },[active?.id,returnTo])
+  function restoreExperience(previous: Trail) {
+    if (previous.length) {
+      setReturnTo(previous.length < trail.length ? trail.at(-1) : undefined)
+    } else {
+      const scroll = trail[0]?.scroll ?? 0
+      setReturnTo(undefined)
+      requestAnimationFrame(() => {
+        (detailRef.current ?? document.getElementById('experience-browser'))?.focus({preventScroll:true})
+        window.scrollTo(0,scroll)
+      })
+    }
+    setTrail(previous)
+  }
+  useEffect(() => {
+    const hash = location.hash
+    function followHistory(event:PopStateEvent) {
+      const experience = event.state?.compassExperience
+      if (location.hash === hash && experience?.inquiryId === id) restoreExperience(experience.trail)
+    }
+    window.addEventListener('popstate',followHistory)
+    return () => window.removeEventListener('popstate',followHistory)
+  },[id,trail])
+  function openExperience(resource:Resource) {
+    setReturnTo(undefined)
+    const scroll = window.scrollY
+    const from = trail.length || !selectedResource ? trail : [{id:selectedResource.id,scroll}]
+    const next = [...from,{id:resource.id,scroll}]
+    const historyEntry = history.state?.compassExperience
+    history.replaceState({...history.state,compassExperience:{inquiryId:id,trail:from,
+      nested:historyEntry?.inquiryId === id && historyEntry.nested}},'')
+    history.pushState({compassExperience:{inquiryId:id,trail:next,nested:true}},'')
+    setTrail(next)
+  }
+  function backExperience() {
+    const experience = history.state?.compassExperience
+    if (experience?.inquiryId === id && experience.nested && JSON.stringify(experience.trail) === JSON.stringify(trail)) {
+      history.back()
+    } else restoreExperience(trail.slice(0,-1))
+  }
+  const reportId = active?.id ?? (section === 'family-resource' ? familyId : selectedResource?.id)
   function updateResourceNote(value:string) {
     if (reportId) setResourceNotes(current => ({...current,[reportId]:value}))
   }
   useEffect(() => {
-    if (details && resourceIndex !== null) detailRef.current?.focus()
+    if (!active && details && resourceIndex !== null) detailRef.current?.focus()
   }, [details,resourceIndex,section])
   function chooseSection(next: string) {
     setSection(section === next && details ? '' : next)
@@ -326,27 +361,28 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
     setProjectRequested(false)
   }
   useEffect(() => {
-    if (!Object.values(resourceNotes).some(Boolean) && !familyTitle && !trying && !draft && !moments.length && !skipped.length && !responseText && !refinedQuestion && !override
+    if (!resource && !trail.length && !Object.values(wonderNotes).some(Boolean) && !Object.values(resourceNotes).some(Boolean) && !familyTitle && !trying && !draft && !moments.length && !skipped.length && !responseText && !refinedQuestion && !override
         && !['express','teach'].includes(invitation?.id ?? '') && !/^(?:toolkit:|think-)/.test(invitation?.id ?? '')) return
     try { sessionStorage.setItem(draftKey, JSON.stringify({baseline:JSON.stringify(entry ?? null), moments,
-      skipped, override, invitation, response:responseText, refinedQuestion, trying, resourceNotes, familyTitle, familyId})) }
+      preview:resource && {id:resource.id,kind:resource.kind}, id, skipped, override, invitation, response:responseText, refinedQuestion, trying, resourceNotes, wonderNotes, trail, familyTitle, familyId, requestedExplanation, projectRequested})) }
     catch { setDraftError(true) }
-  }, [draftKey, entry, draft, moments, skipped, override, invitation, responseText, refinedQuestion, trying, resourceNotes, familyTitle, familyId])
+  }, [draftKey, entry, draft, resource?.id, moments, skipped, override, invitation, responseText, refinedQuestion, trying, resourceNotes, wonderNotes, trail, familyTitle, familyId, requestedExplanation, projectRequested, id])
   const [formVersion, setFormVersion] = useState(0)
   const responseRef = useRef<HTMLTextAreaElement>(null)
   const promptRef = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
-    if (trying || thinking) responseRef.current?.focus()
+    if (!active && (trying || thinking)) responseRef.current?.focus()
     else if (formVersion) promptRef.current?.focus()
-  }, [trying, thinking, formVersion])
+  }, [trying, thinking, formVersion, active])
 
   async function handle(_data: FormData, photo?: string, intent?: string) {
     const response = responseText
     const childQuestion = refinedQuestion.trim() ? refinedQuestion : undefined
     const noteInvitation:Invitation = {id:'resource-note',routine:'noticing',prompt:'What happened together',reason:'Optional parent report.'}
-    const moment: InquiryMoment | undefined = !composed.blocked && (response.trim() || childQuestion || photo)
-      ? { invitation:invitation ?? noteInvitation, response, photo, refinedQuestion:childQuestion, recordedAt:new Date().toISOString() } : undefined
     const feedbackAction = reportId && intent?.startsWith('feedback:')
+    const following = intent === 'follow-wonder'
+    const moment: InquiryMoment | undefined = !following && !feedbackAction && !composed.blocked && (response.trim() || childQuestion || photo)
+      ? { invitation:invitation ?? noteInvitation, response, photo, refinedQuestion:childQuestion, recordedAt:new Date().toISOString() } : undefined
     const status = feedbackAction ? intent?.slice('feedback:'.length) : undefined
     const feedbackStatus = status && Object.hasOwn(feedbackLabels,status) ? status as FeedbackStatus : undefined
     const writeFeedback = (resourceId:string, status?:FeedbackStatus):InquiryMoment => ({
@@ -355,10 +391,9 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
       resourceFeedback:{resourceId,status,familyTitle:resourceId === familyId ? familyTitle || undefined : undefined},
     })
     const pendingFeedback = feedbackAction && reportId ? [writeFeedback(reportId,feedbackStatus)]
-      : !intent || intent === 'stop' ? Object.entries(resourceNotes).filter(([,note]) => note.trim()).map(([id]) => writeFeedback(id))
       : []
     const nextMoments = [...moments,...(moment ? [moment] : []),...pendingFeedback]
-    if (intent === 'stop' && !original && !nextMoments.length) {
+    if (intent === 'stop' && !original && !nextMoments.length && !Object.values(resourceNotes).some(Boolean) && !Object.values(wonderNotes).some(Boolean)) {
       try { sessionStorage.removeItem(draftKey) } catch { /* journal remains available */ }
       location.hash = 'library/' + source.id
       return
@@ -379,11 +414,21 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
       : requestedResourceId ? suggestion({requestedResourceId,readyToTry:readyResource === requestedResourceId})
       : moment || approach || intent === 'skip' || intent === 'suggest' || intent === 'resume' ? suggestion()
         : invitation
-    if (!intent || intent === 'stop') {
-      await save({ id, source, words, date:original?.date ?? dateKey(), moments:nextMoments,
-        skipped:nextSkipped, override:nextOverride, invitation:nextInvitation }, original)
+    if (!intent || intent === 'stop' || following) {
+      if (following && (composed.blocked || !currentWonder.trim())) throw new Error('Add the new wonder in your child’s words.')
+      const item: Inquiry = { id, source, words, parent, date:original?.date ?? dateKey(), moments:nextMoments,
+        skipped:nextSkipped, override:nextOverride, invitation:nextInvitation }
+      const branchScroll = following ? window.scrollY : undefined
+      await save(item, original, following ? {words:currentWonder,resourceId:selectedResource?.id} : undefined)
       try {
-        sessionStorage.removeItem(draftKey)
+        const remainingWonders = {...wonderNotes}
+        if (following) delete remainingWonders[wonderKey]
+        if ((following && selectedResource) || (intent !== 'stop' && (trail.length || resource)) || Object.values(resourceNotes).some(Boolean) || Object.values(remainingWonders).some(Boolean)
+          || (following && (responseText || refinedQuestion))) {
+          sessionStorage.setItem(draftKey,JSON.stringify({baseline:JSON.stringify(item),id,moments:nextMoments,
+            skipped:nextSkipped,override:nextOverride,invitation:nextInvitation,response:following ? responseText : '',
+            refinedQuestion:following ? refinedQuestion : '',resourceNotes,wonderNotes:remainingWonders,branchReturnScroll:branchScroll,preview:intent !== 'stop' && resource && {id:resource.id,kind:resource.kind},trail:intent === 'stop' ? [] : following && !trail.length && selectedResource ? [{id:selectedResource.id,scroll:window.scrollY}] : trail,familyTitle,familyId,projectRequested,requestedExplanation}))
+        } else sessionStorage.removeItem(draftKey)
         if (previousDraftKey && nextMoments.some(item => item.response === previousDraft)) {
           sessionStorage.removeItem(previousDraftKey)
           sessionStorage.removeItem('learning-compass.draft.context.v1.' + source.id)
@@ -401,14 +446,18 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
       setFamilyId('family:' + crypto.randomUUID())
       setFamilyTitle('')
     }
+    if (intent === 'explain') setRequestedExplanation(selectedResource?.id)
+    if (requestedResourceId || intent === 'explain' || (feedbackAction && (!active || !nextInvitation || nextInvitation.id === 'teach' || nextInvitation.id === 'safety'))) setTrail([])
     setMoments(nextMoments)
     setSkipped(nextSkipped)
     setOverride(nextOverride)
     setInvitation(nextInvitation)
     setTrying(false)
-    setResponseText('')
-    setRefinedQuestion('')
-    setQuestionOpen(false)
+    if (!feedbackAction) {
+      setResponseText('')
+      setRefinedQuestion('')
+      setQuestionOpen(false)
+    }
     setSection('')
     setDetails(false)
     setResourceIndex(null)
@@ -417,35 +466,70 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
     setFormVersion(version => version + 1)
   }
 
+  const wonderForm = <><label className="field"><span>Their new wonder, in their own words</span>
+    <textarea rows={3} maxLength={500} value={currentWonder}
+      onChange={event => setWonderNotes(current => ({...current,[wonderKey]:event.target.value}))}/>
+  </label><button className="secondary-button" value="follow-wonder" disabled={!currentWonder.trim()}>Start linked inquiry</button></>
+
+  const renderExperience = (item:Resource) => <ExperienceShell key={item.id} resource={item}
+    alternatives={allResources.filter(candidate => candidate.id !== item.id && !trail.some(step => step.id === candidate.id))}
+    restoring={returnTo?.id} onOpen={nextId => {
+      const next = allResources.find(candidate => candidate.id === nextId)
+      if (next) openExperience(next)
+    }}
+    collections={<details name="experience-exploration" open={returnTo && !item.detail?.nextIds?.includes(returnTo.id) && !allResources.find(candidate => candidate.id === returnTo.id)?.detail?.livingBook ? true : undefined}><summary>Living Library</summary>
+      {resourceKinds.map(kind => {
+        const alternatives = composed.toolkit(kind).filter(candidate => candidate.id !== item.id && !trail.some(step => step.id === candidate.id))
+        return alternatives.length ? <div key={kind}><h5>{toolkitLabels[kind]}</h5><ul>{alternatives.map(candidate =>
+          <li key={candidate.id}><button type="button" className="text-link" data-experience={candidate.id}
+            onClick={() => openExperience(candidate)}>{candidate.title}</button></li>)}</ul></div> : null
+      })}
+    </details>}
+    feedback={<ExperienceFeedback note={resourceNotes[item.id] ?? ''} onNote={updateResourceNote}/>}
+    wonder={wonderForm} knowledge={item.detail?.knowledge ? <p>{item.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky}/>}
+    contextPrompt={active && reportedResource === item.id && invitation?.id.startsWith('think-') ? invitation.prompt : undefined}
+    guide={<><button type="button" className="text-link" onClick={() => {
+      setTrail([]); chooseSection('think')
+    }}>Think together about what happened</button>
+    <button className="text-link" value="explain">Share an explanation</button></>}>
+    {item.kind !== 'project' && <><label><input type="checkbox" checked={readyResource === item.id}
+      onChange={event => setReadyResource(event.target.checked ? item.id : '')}/>
+      {' '}We have what we need and want to try this together</label>
+    <div className="form-actions"><button className="secondary-button" value={'tool-' + item.id}
+      disabled={readyResource !== item.id}>Use as our invitation</button></div></>}
+  </ExperienceShell>
+
   return <Form key={formVersion} action="Save this moment" attachments={trying} save={handle} extraActions={pending => <>
-    {canTry && !trying && <button className="secondary-button" type="button" onClick={() => setTrying(true)}>Try this</button>}
-    {invitation && trying && !thinking && <button className="secondary-button" value="continue" disabled={pending}>Suggest what’s next</button>}
-    {!composed.blocked && invitation && <button className="secondary-button" type="button" aria-expanded={choosing}
+    {!active && canTry && !trying && <button className="secondary-button" type="button" onClick={() => setTrying(true)}>Try this</button>}
+    {!active && invitation && trying && !thinking && <button className="secondary-button" value="continue" disabled={pending}>Suggest what’s next</button>}
+    {!active && !composed.blocked && invitation && <button className="secondary-button" type="button" aria-expanded={choosing}
       onClick={() => chooseSection('approach')}>Another approach</button>}
-    {!invitation && !composed.blocked && <button className="secondary-button" value="resume" disabled={pending}>Pick up this inquiry</button>}
-    {canTry && <button className="text-link" value="skip" disabled={pending}>Skip invitation</button>}
+    {!active && !invitation && !composed.blocked && <button className="secondary-button" value="resume" disabled={pending}>Pick up this inquiry</button>}
+    {!active && canTry && <button className="text-link" value="skip" disabled={pending}>Skip invitation</button>}
     <button className="text-link" value="stop" disabled={pending}>Just observe</button>
   </>}>
+    {draftError && <p role="status">Draft storage is unavailable. Copy any draft you want to keep before leaving.</p>}
+    {parent && <a className="text-link" href={'#explore/moment/' + parent.inquiryId}>Return to previous inquiry</a>}
+    {active && !composed.blocked ? <>
+      <button type="button" className="text-link" onClick={backExperience}>Back to previous experience</button>
+      <h2 ref={experienceHeading} tabIndex={-1}>{active.title}</h2>
+      {renderExperience(active)}
+    </> : <>
     <p className="eyebrow">Suggested next step</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
-    {invitation?.id === 'teach' && <SubjectKnowledge eveningSky={composed.eveningSky}/>}
+    {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
-    {focalResource && !composed.blocked && (details
-      ? <p>{focalResource.detail?.safety}</p>
-      : <ToolkitDetail resource={focalResource}/>)}
-    {focalResource && !composed.blocked && <button type="button" className="text-link"
-      aria-expanded={details && section === 'active-resource'} aria-controls="inquiry-toolkit-selection"
-      onClick={() => chooseSection('active-resource')}>Explore this resource</button>}
+    {focalResource && !composed.blocked && !resource && (!details || !section) && renderExperience(focalResource)}
     {invitation && !focalResource && <p className="step-hint">{!invitation.id.startsWith('think-') && !['teach','safety','wait','reflect','express'].includes(invitation.id) && <>{routines[invitation.routine].title} · </>}{invitation.reason}</p>}
     {trying && !thinking && <label className="field"><span>Your child’s words or what happened (optional)</span><textarea ref={responseRef} name="response" rows={3} value={responseText} onChange={event => setResponseText(event.target.value)}/></label>}
     {trying && <p className="step-hint">You can add a photo or drawing, save and return later, or stay with what you noticed.</p>}
-    {draftError && <p role="status">Draft storage is unavailable. Save this moment before leaving.</p>}
+
     {!composed.blocked && <div className="collection inquiry-toolkit">
-      <button type="button" className="text-link" aria-expanded={details} aria-controls="inquiry-depth"
+      <button id="experience-browser" type="button" className="text-link" aria-expanded={details} aria-controls="inquiry-depth"
         onClick={() => {setDetails(!details);setResourceIndex(null)}}>Explore further</button>
       <div id="inquiry-depth" hidden={!details}>
         <div className="form-actions toolkit-options">
-          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],['think','Think together'],['family-resource','Our own activity'],
+          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],['think','Think together'],['family-resource','Our own activity'],['new-wonder','Follow a new wonder'],
             ...resourceKinds.map(kind => [kind,toolkitLabels[kind]] as const)] as const).map(([id,label]) =>
             <button key={id} ref={id === 'think' ? thinkRef : section === id ? categoryRef : undefined} className="text-link" type="button" aria-expanded={details && section === id}
               aria-controls="inquiry-toolkit-selection"
@@ -497,11 +581,7 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
           </label>
           <ExperienceFeedback note={resourceNotes[familyId] ?? ''} onNote={updateResourceNote}/>
         </section>}
-        {section === 'active-resource' && focalResource && <section aria-label="Explore this resource">
-          <ToolkitDetail resource={focalResource}/>
-          <ResourceGuide resource={focalResource}/>
-          <ExperienceFeedback note={resourceNotes[focalResource.id] ?? ''} onNote={updateResourceNote}/>
-        </section>}
+        {section === 'new-wonder' && wonderForm}
         {resourceKind && <section aria-label={toolkitLabels[resourceKind]}>
           {resourceIndex === null ? <button className="secondary-button" type="button"
             onClick={() => {setProjectRequested(resourceKind === 'project');setResourceIndex(0)}}>
@@ -509,17 +589,7 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
           </button> : <>
             <h3 ref={detailRef} tabIndex={-1}>{resource?.title ?? 'No reviewed resource is available for this moment yet.'}</h3>
             {resource && <>
-              <ToolkitDetail resource={resource}/>
-              <ResourceGuide key={resource.id} resource={resource}/>
-              <ExperienceFeedback key={'feedback-' + resource.id} note={resourceNotes[resource.id] ?? ''} onNote={updateResourceNote}/>
-              {resource.kind !== 'project' && <>
-                <label><input type="checkbox" checked={readyResource === resource.id}
-                  onChange={event => setReadyResource(event.target.checked ? resource.id : '')}/>
-                  {' '}We have what we need and want to try this together
-                </label>
-                <div className="form-actions"><button className="secondary-button" value={'tool-' + resource.id}
-                  disabled={readyResource !== resource.id}>Use as our invitation</button></div>
-              </>}
+              {renderExperience(resource)}
             </>}
             <div className="form-actions">
               {resourceIndex + 1 < resources.length && <button className="text-link" type="button"
@@ -533,6 +603,7 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
         </div>
       </div>
     </div>}
+    </>}
   </Form>
 }
 
@@ -627,15 +698,16 @@ function App() {
       }
     }, 'library/' + id, resumeStep === undefined ? (entry?.resumeStep === undefined && entry ? 'Exploration updated.' : 'Exploration saved.') : 'Exploration saved for later.')
   }
-  function saveInquiry(item: Inquiry, original?: Inquiry) {
+  function saveInquiry(item: Inquiry, original?: Inquiry, branch?: {words:string; resourceId?:string}) {
+    const question = branch && { ...makeQuestion(branch.words), parentInquiry:{inquiryId:item.id,resourceId:branch.resourceId} }
     return commit(latest => {
       const records = latest.inquiries ?? []
       const previous = records.find(record => record.source.id === item.source.id && record.source.kind === item.source.kind)
       if (JSON.stringify(previous) !== JSON.stringify(original)) {
         throw new Error('This inquiry changed in another tab. Your words are still here. Copy what you want to keep, then reopen the entry.')
       }
-      return { ...latest, inquiries:previous ? records.map(record => record.id === item.id ? item : record) : [item, ...records] }
-    }, 'library/' + item.id, 'Moment saved.')
+      return { ...latest, questions:question ? [question,...latest.questions] : latest.questions, inquiries:previous ? records.map(record => record.id === item.id ? item : record) : [item, ...records] }
+    }, question ? inquiryRoute({kind:'question',id:question.id}) : 'library/' + item.id, question ? 'New wonder linked.' : 'Moment saved.')
   }
 
   function inquiryLink(source: InquirySource, words: string) {
@@ -660,6 +732,7 @@ function App() {
     }),
     ...journal.questions.map(item => ({...item, kind:'Questions', label:'Question', detail:<div>
       {inquiryLink({ kind:'question', id:item.id }, item.title)}
+      {item.parentInquiry && <a className="text-link" href={'#library/' + item.parentInquiry.inquiryId}>View previous inquiry</a>}
       {item.observationId && <a className="text-link" href={'#library/' + item.observationId}>View source observation</a>}
     </div>, editHref:'#wonder/' + item.id})),
     ...inquiries.map(item => ({
@@ -679,6 +752,8 @@ function App() {
         <div className="entry-actions">
           <a className="text-link" href={'#explore/moment/' + item.id}>Continue this inquiry</a>
           <a className="text-link" href={'#library/' + item.source.id}>View source {item.source.kind}</a>
+          {journal.questions.filter(question => question.parentInquiry?.inquiryId === item.id).map(question =>
+            <a className="text-link" key={question.id} href={'#' + inquiryRoute({kind:'question',id:question.id})}>{question.title}</a>)}
         </div>
       </>,
     })),
@@ -752,7 +827,7 @@ function App() {
         </PageHeading>
         {legacy && question ? <ExplorationForm key={route} entry={legacy} editing={Boolean(editingExploration)}
           save={(original, notes, photo, resumeStep) => saveExploration(question, original, notes, photo, editingExploration ? undefined : resumeStep)}/>
-        : source && inquiryWords ? <InquiryGuide key={route} source={source} words={inquiryWords} sourceContext={inquiryContext} entry={inquiry} save={saveInquiry}/>
+        : source && inquiryWords ? <InquiryGuide key={route} source={source} words={inquiryWords} sourceContext={inquiryContext} entry={inquiry} parent={inquiry?.parent ?? sourceQuestion?.parentInquiry} save={saveInquiry}/>
         : selected ? <p>That entry could not be found. <a className="text-link" href="#library">Open the journal</a></p>
         : <>
           <div className="form-actions"><a className="button" href="#observe">Capture a noticing</a><a className="secondary-button" href="#wonder">Capture a wondering</a></div>

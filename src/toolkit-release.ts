@@ -62,6 +62,15 @@ export function stageToolkit(raw:unknown): Staging {
         || !['pending','blocked'].includes(record.approval) || !text(record.review)
         || !Number.isInteger(record.minutes) || record.minutes < 1 || record.minutes > 120
         || !Array.isArray(record.materials) || !record.materials.every(text) || !text(record.facilitation)
+        || (record.nextIds !== undefined && (!Array.isArray(record.nextIds)
+          || new Set(record.nextIds).size !== record.nextIds.length
+          || record.nextIds.some(id => !resources.has(id) || id === resource.id)))
+        || (record.livingBook !== undefined && (typeof record.livingBook !== 'boolean' || resource.kind !== 'read'))
+        || (record.knowledge !== undefined && !text(record.knowledge))
+        || (record.connections !== undefined && (!Array.isArray(record.connections) || !record.connections.every(text)))
+        || (record.curriculum !== undefined && (!Array.isArray(record.curriculum)
+          || record.curriculum.some(entry => !entry || ![entry.pathway,entry.connection,entry.source].every(text))
+          || new Set(record.curriculum.map(entry => entry.pathway)).size !== record.curriculum.length))
         || !validGuidance(record.guidance) || !text(record.safety) || (record.followUp !== undefined && !text(record.followUp))
         || !['any-suitable-stage','later-only'].includes(record.entry)
         || (resource.kind === 'project' && record.entry !== 'later-only')) throw Error('Invalid toolkit editorial detail')
@@ -83,10 +92,11 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
-      status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,...(guidance && {guidance:{practice:guidance.practice,before:guidance.before,
+      status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      curriculum:curriculum?.map(({pathway,connection,source}) => ({pathway,connection,source})),...(guidance && {guidance:{practice:guidance.practice,before:guidance.before,
         during:guidance.during,after:guidance.after,deeper:guidance.deeper,
         vocabulary:guidance.vocabulary?.map(({word,meaning,example}) => ({word,meaning,example}))}})}})
   }
@@ -102,5 +112,7 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
   }
   const linked = new Set(offerings.flatMap(o => o.resourceIds ?? []))
   if (pending.size || !offerings.length || linked.size !== resources.length) throw Error('Unknown or unlinked toolkit approval')
-  return {version:snapshot.pack.version,offerings,resources}
+  return {version:snapshot.pack.version,offerings,resources:resources.map(resource => ({
+    ...resource,detail:{...resource.detail!,nextIds:resource.detail?.nextIds?.filter(id => released.has(id))},
+  }))}
 }

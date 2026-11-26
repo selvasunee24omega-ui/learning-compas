@@ -8,14 +8,14 @@ import {verifiedCandidate} from '../scripts/editorial-release.mjs'
 
 const directory = mkdtempSync(join(tmpdir(),'compass-toolkit-fixture-'))
 const outDir = join(directory,'dist')
-const {snapshot,evidence,ids} = toolkitFixture()
+const {snapshot,evidence,ids} = toolkitFixture({allCases:true})
 const inputs = signToolkit(snapshot,ids,evidence)
 const result = verifiedCandidate(...inputs)
 try {
   const bundle = directory => readdirSync(join(directory,'assets')).filter(name=>name.endsWith('.js'))
     .map(name=>readFileSync(join(directory,'assets',name),'utf8')).join('')
   const defaultScript = bundle('dist')
-  assert.ok(!defaultScript.includes('Sun Up, Sun Down') && !defaultScript.includes('Synthetic experiment'))
+  assert.ok(!defaultScript.includes('Sun Up, Sun Down') && !defaultScript.includes('Synthetic experiment') && !defaultScript.includes('Finding crude oil'))
   for (const [index,name] of ['snapshot.json','review.json','reviewer.pem','signature.bin'].entries()) {
     writeFileSync(join(directory,name),inputs[index])
   }

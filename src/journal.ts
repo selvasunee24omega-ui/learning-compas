@@ -3,7 +3,8 @@ import { routines } from './encounter'
 import type { InquiryMoment, Invitation, Routine } from './encounter'
 
 export type Observation = { id: string; date: string; title: string; place: string; senses: string; surprise: string; question?: string; photo?: string }
-export type Question = { id: string; date: string; title: string; observationId?: string; photo?: string }
+export type InquiryParent = { inquiryId:string; resourceId?:string }
+export type Question = { id: string; date: string; title: string; observationId?: string; photo?: string; parentInquiry?:InquiryParent }
 export type Exploration = { id: string; date: string; questionId: string; notes: string[]; photo?: string; resumeStep?: number; followUpQuestionId?: string }
 export type InquirySource = { kind: 'observation' | 'question'; id: string }
 export type Inquiry = {
@@ -15,6 +16,7 @@ export type Inquiry = {
   invitation: Invitation | null
   skipped: string[]
   override?: Routine
+  parent?: InquiryParent
 }
 export type Journal = { observations: Observation[]; questions: Question[]; explorations: Exploration[]; inquiries?: Inquiry[] }
 export const steps = ['What do we already think?', 'What can we observe?', 'What could we try?', 'What materials do we need?', 'What should we look for?', 'What did we discover?', 'What new question emerged?', 'What could we draw or make? How did exploring feel?']
@@ -55,15 +57,17 @@ function validJournal(v: unknown): v is Journal {
    (feedback && typeof feedback.resourceId === 'string' && Boolean(feedback.resourceId.trim())
     && (feedback.status === undefined || Object.hasOwn(feedbackLabels,feedback.status))
     && (feedback.familyTitle === undefined || typeof feedback.familyTitle === 'string'))
+ const parent = (link: InquiryParent | undefined) => link === undefined || (link && typeof link.inquiryId === 'string'
+   && (link.resourceId === undefined || typeof link.resourceId === 'string'))
  const inquiries = j.inquiries === undefined || (Array.isArray(j.inquiries) && j.inquiries.every(i =>
-   base(i) && i.source && ['observation','question'].includes(i.source.kind) && typeof i.source.id === 'string'
+   base(i) && parent(i.parent) && i.source && ['observation','question'].includes(i.source.kind) && typeof i.source.id === 'string'
    && typeof i.words === 'string' && (i.invitation === null || invitation(i.invitation))
    && (i.override === undefined || Object.hasOwn(routines, i.override))
    && Array.isArray(i.skipped) && i.skipped.every(id => typeof id === 'string')
    && Array.isArray(i.moments) && i.moments.every(m => m && invitation(m.invitation)
      && validFeedback(m.resourceFeedback) && typeof m.response === 'string' && (m.refinedQuestion === undefined || typeof m.refinedQuestion === 'string')
      && typeof m.recordedAt === 'string' && photo(m))))
- return inquiries && Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&typeof x.title==='string'&&photo(x))&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x)
+ return inquiries && Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&parent(x.parentInquiry)&&typeof x.title==='string'&&photo(x))&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x)
    && (x.resumeStep === undefined || (Number.isInteger(x.resumeStep) && x.resumeStep >= 0 && x.resumeStep < steps.length)))
 }
 function readJournal(): Journal {

@@ -148,3 +148,26 @@ details[open] summary svg{rotate:90deg}
   margin-inline-start: 0;
   margin-block-end: .625rem;
 }
+
+.experience-shell {
+  display: grid;
+  gap: .75rem;
+}
+.experience-panel {
+  margin-block: .25rem;
+  padding: 1rem;
+  border: 1px solid #ddd4c6;
+  border-radius: .75rem;
+  background: #faf7f1;
+}
+.experience-panel h4 {
+  font-size: 1.1rem;
+  margin: 0 0 .75rem;
+}
+.experience-shell .toolkit-options > button {
+  min-height: 44px;
+}
+.experience-panel select {
+  max-width: 100%;
+  padding: .5rem;
+}

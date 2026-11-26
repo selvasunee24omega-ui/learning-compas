@@ -58,3 +58,10 @@ The contextual toolkit review candidate adds three-level disclosure and signed p
 GIC-001 v2 is the first Think together acceptance case. It covers a spontaneous daylight comparison, unexpected response, insufficient knowledge, optional question refinement, requested Earth rotation and tilt explanation, and stopping. Keep the signed-resource gate in place. Contextual human review, family validation, and GIC-002–004 retrofit are later review items.
 
 The next review of GIC-001 includes switching between painting, book, music, and an experiment, resource-linked feedback, and returning to a saved pause. The released build still requires a trusted signed catalogue. Review across other Golden Inquiry Cases, mathematics and science, home-language scaffolding, and family usability validation remains open.
+
+## Living Experience Shell v1 in review
+
+- Use the same focused toolkit throughout nested experiences, with optional contextual guidance, vocabulary, deeper pathways, parent knowledge, learning connections, Remember and Follow a new wonder.
+- Restore the previous experience and its drafts on return. Keep linked questions and their source resource references in the browser-local journal.
+- Stage 13 GIC-002–007 candidates, including a GIC-007 path from the crude-oil inference model through geology, storytelling, the Cauvery, Kallanai and irrigation mathematics. The new catalogue requires trusted editorial approval. Test it with an isolated signed fixture.
+- Pending release gates include independent editorial approval, suitability and access review for living books, curriculum mapping beyond the staged concept connections, family usability and assistive-technology validation.
