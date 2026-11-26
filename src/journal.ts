@@ -44,6 +44,7 @@ export const journalStore = {
     if(!validJournal(parsed))throw new Error('Invalid journal storage; original data retained')
     return parsed
   },
+  exportRaw(): string | null { return localStorage.getItem(key) },
   write(journal: Journal) { if(!validJournal(journal))throw new Error('Invalid journal'); localStorage.setItem(key, JSON.stringify(journal)) },
 }
 export async function prepareImage(file: File) {
