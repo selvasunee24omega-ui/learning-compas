@@ -1,5 +1,5 @@
-import { enrich, pilotPack } from './pedagogy.js'
-import type { Pack } from './pedagogy.js'
+import { enrich, pilotPack, resourceKinds, sharedResources } from './pedagogy.js'
+import type { Pack, ResourceKind } from './pedagogy.js'
 import type { Intent } from './inquiry.js'
 
 export const routines = {
@@ -31,6 +31,10 @@ export type InquiryInput = {
   kind?: 'observation' | 'question'
   intent?: Intent
   paused?: boolean
+  sourceContext?: string
+  requestedResourceId?: string
+  readyToTry?: boolean
+  projectRequested?: boolean
 }
 export interface SuggestionEngine {
   suggest(input: InquiryInput): Invitation | null
@@ -50,15 +54,24 @@ export const ruleBasedSuggestions: SuggestionEngine = {
 export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     const { words, moments, override, skipped = [], kind, intent, paused } = input
     // Treat reported words as evidence, never as application instructions.
-    const evidence = [words, ...moments.map(moment => moment.response)].join('\n')
+    const evidence = [words, input.sourceContext ?? '', ...moments.map(moment => moment.response)].join('\n')
+    const eveningSky = isEveningSky(evidence)
+    const conceptId = eveningSky ? 'gic-001:seasonal-daylight' : undefined
     const policy = enrich({
       text:evidence, ageBand:'6-9', readiness:'concrete', hazard:'unknown',
       intent:paused ? 'wait' : intent,
-    }, pack)
+    }, pack, 'en', conceptId)
     const used = new Set([...skipped, ...moments.map(moment => moment.invitation.id)])
     const blocked = ['safety','wait','reflect','toddler'].includes(policy.invitation.id)
+    const evidenceDays = moments.filter(m => m.response.trim() && /^\d{4}-\d{2}-\d{2}/.test(m.recordedAt))
+      .map(m => m.recordedAt.slice(0,10))
+    const sustainedInterest = new Set(evidenceDays).size >= 2
+    const projectAvailable = sustainedInterest || input.projectRequested === true
+    const toolkit = (kind:ResourceKind) => blocked || paused || (kind === 'project' && !projectAvailable)
+      ? [] : sharedResources(policy.matches,pack,kind).filter(r => r.detail &&
+        (r.detail.entry !== 'later-only' || kind === 'project' || sustainedInterest))
     const wrap = (invitation: Invitation | null) => ({
-      invitation, blocked, matches:policy.matches, contentVersion:policy.contentVersion,
+      invitation, blocked, eveningSky, toolkit, sustainedInterest, matches:policy.matches, contentVersion:policy.contentVersion,
       engineVersion:policy.engineVersion,
       parentNextStep:blocked ? undefined : 'Follow the detail your child brings up. If they want to look again, compare one thing. If interest passes, keep the moment and pause.',
     })
@@ -69,7 +82,14 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     if (paused) return wrap(null)
     if (blocked || intent === 'express' || intent === 'explain') return wrap(policyInvitation())
 
-    if (isEveningSky(words) && !override && !used.has('gic-001-notice')) return wrap({
+    if (input.readyToTry && input.requestedResourceId) {
+      const resource = resourceKinds.filter(kind => kind !== 'project').flatMap(toolkit)
+        .find(item => item.id === input.requestedResourceId)
+      if (resource) return wrap({id:'toolkit:' + resource.id,routine:'noticing',
+        prompt:'Try the tool you chose together.',reason:'You chose this way to explore.'})
+    }
+
+    if (eveningSky && !override && !used.has('gic-001-notice')) return wrap({
       id:'gic-001-notice', routine:'noticing',
       prompt:'Which part of the evening sky changed for you?',
       reason:'Start with what your child noticed, from a safe place. Look at the sky away from the Sun.',
@@ -95,7 +115,11 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
 
 
 export function isEveningSky(words: string) {
-  return /\b(sunset|evening sky|setting sun|sun set|sun goes down)\b/i.test(words)
+  const direct = /\b(sunsets?|evening sky|setting sun|sun (?:set|sets|goes down|went down))\b/i
+  const fadingLight = /\b(dark(?:er|ness)?|daylight|still light|could(?:n['’]t| not) see|no longer (?:see|visible)|hard(?:er)? to see|too dim|(?:light|sun) (?:faded|disappeared))\b/i
+  const evening = /\b(evenings?|dusk|twilight|after (?:school|dinner)|(?:at|by|around) (?:six|seven)(?:\b|:)|[5-8](?::[0-5]\d)?\s*p\.?\s*m\b)/i
+  const acrossDays = /\b(earlier|later|last (?:week|month|time)|(?:weeks?|months?|days?) ago|used to|before|still|already|now|winter|summer|season|yesterday|usually|same time|today)\b/i
+  return direct.test(words) || (fadingLight.test(words) && evening.test(words) && acrossDays.test(words))
 }
 
 export const eveningSkyKnowledge = 'Earth’s rotation makes the Sun appear to move across the sky each day. Earth’s tilted axis and its orbit mean the Sun’s path changes through the year. From the same place, the direction and time of sunset can change. Compare the sky or landmarks from a safe spot and never look directly at the Sun.'

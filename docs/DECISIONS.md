@@ -57,3 +57,11 @@ Store adaptive inquiries as an optional collection under the existing journal ke
 Keep PR #2’s linked journal editor and Web Locks updates, PR #4’s source-linked inquiry timeline, and PR #5’s content registry, fail-closed validation and editorial pipeline. The encounter composer uses the existing pedagogical policy before selecting an authored prompt. It receives the original words and optional recorded responses. The selection is a suggestion and does not infer mastery. Keep eight-position notes and their editor available for existing explorations.
 
 Parent depth uses one disclosure panel at a time. Expression replaces the current invitation only on request. “Just observe” with evidence saves and pauses the inquiry. The authored evening-sky explanation has explicit source attribution. Resource retrieval requires an approved, age-matched, safe and appropriately licensed item with provenance. The default pack remains draft, so shared enrichment shows an empty state until a reviewed pack is authorized.
+
+## 2026-11-26 · Offer a contextual toolkit through the existing composer
+
+The composer recognizes GIC-001 using direct references or a combination of fading light, evening context, and a time comparison. It uses the family's original words and observation details locally. English cue matching is a transparent heuristic for this pilot. Pathways reflect relevance and an adult's choice and readiness for this encounter. No learning-style labels or persistent preferences are stored.
+
+A parent can choose a reviewed experiment or another suitable tool as the first action before recording any response. Projects stay optional and never replace the focal invitation. They appear on explicit request or after recorded responses on two dates. Journal records keep their existing shape and store a stable toolkit invitation ID and generic wording. A withdrawn or unavailable resource falls back to the current authored suggestion when reopened.
+
+The existing signed-review workflow authorizes the toolkit using exact staging bytes and per-resource review evidence. A static build projects only verified candidate data using an independently configured reviewer fingerprint, candidate digest and current withdrawal list. The production default ships without an active toolkit.

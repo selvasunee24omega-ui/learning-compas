@@ -16,8 +16,10 @@ jobs:
       - run: npm test
 
       - run: node scripts/import-math.mjs
+      - run: npm run validate:toolkit
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
+      - run: node tests/run-toolkit-browser.mjs
       - name: Run inherited journal and adaptive regressions
         run: |
           npm run preview -- --host 127.0.0.1 --port 4190 --strictPort &

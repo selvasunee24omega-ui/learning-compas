@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "tsc --noEmit && vite build",
+    "build": "npm run compile:content && tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "tsc src/encounter.ts src/inquiry.ts src/pedagogy.ts src/content.ts src/release-adapter.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict && node --test tests/*.test.mjs"
+    "test": "npm run compile:content && node --test tests/*.test.mjs",
+    "compile:content": "tsc src/encounter.ts src/inquiry.ts src/pedagogy.ts src/content.ts src/release-adapter.ts src/toolkit-release.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict",
+    "validate:toolkit": "npm run compile:content && node scripts/validate-toolkit.mjs"
   },
   "dependencies": {
     "@types/react": "^19.1.0",

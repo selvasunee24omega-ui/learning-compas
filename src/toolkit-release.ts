@@ -1,0 +1,93 @@
+import { resourceKinds } from './pedagogy.js'
+import type { Offering, Pack, Resource, ResourceDetail } from './pedagogy.js'
+
+type EditorialRecord = ResourceDetail & {
+  resourceId:string; tool:Resource['kind']; review:string; approval:'pending'|'blocked'
+}
+type Staging = {pack:Pack; editorial:{release:'blocked'; records:EditorialRecord[]}}
+type Evidence = {source:string; rights:string; safety:string; access:string}
+const bands = ['0-3','3-6','6-9','9-12','12-15','15-18']
+const depths = ['meaning','representation','relationships','procedure','reasoning','transfer','discernment']
+
+function text(value:unknown): value is string {
+  return typeof value === 'string' && Boolean(value.trim())
+}
+
+function https(value:string) {
+  try {
+    const url = new URL(value)
+    return url.protocol === 'https:' && !url.username && !url.password
+  } catch { return false }
+}
+
+export function stageToolkit(raw:unknown): Staging {
+  const snapshot = raw as Staging
+  const {pack, editorial} = snapshot ?? {}
+  if (!text(pack?.version) || !Array.isArray(pack.offerings) || !Array.isArray(pack.resources)
+      || editorial?.release !== 'blocked' || !Array.isArray(editorial.records)) throw Error('Invalid toolkit snapshot')
+  const ids = new Set<string>()
+  const resources = new Map<string, Resource>()
+  for (const r of pack.resources) {
+    if (!r || !text(r.id) || ids.has(r.id) || !text(r.title) || !text(r.source) || !text(r.instruction)
+        || !text(r.language) || !Array.isArray(r.bands) || !r.bands.length || r.bands.some((b:string) => !bands.includes(b))
+        || !r.kind || !resourceKinds.includes(r.kind) || r.status !== 'draft' || r.safe !== false
+        || !['original','link-only','unknown'].includes(r.rights)
+        || (r.href !== undefined && (!text(r.href) || !https(r.href)))) throw Error('Invalid toolkit resource')
+    ids.add(r.id)
+    resources.set(r.id,r)
+  }
+  for (const o of pack.offerings) {
+    if (!o || !text(o.id) || ids.has(o.id) || !text(o.conceptId) || !text(o.target) || !text(o.source)
+        || !bands.includes(o.band) || !depths.includes(o.depth) || !['foundation','discovery'].includes(o.provision)
+        || o.status !== 'draft' || !Array.isArray(o.terms) || !o.terms.length || !o.terms.every(text)
+        || !Array.isArray(o.resourceIds) || !o.resourceIds.length || new Set(o.resourceIds).size !== o.resourceIds.length
+        || o.resourceIds.some((id:string) => !resources.get(id)?.bands.includes(o.band))) throw Error('Invalid toolkit offering')
+    ids.add(o.id)
+  }
+  const seen = new Set<string>()
+  for (const record of editorial.records) {
+    const resource = resources.get(record?.resourceId)
+    if (!resource || seen.has(resource.id) || record.tool !== resource.kind
+        || !['pending','blocked'].includes(record.approval) || !text(record.review)
+        || !Number.isInteger(record.minutes) || record.minutes < 1 || record.minutes > 120
+        || !Array.isArray(record.materials) || !record.materials.every(text) || !text(record.facilitation)
+        || !text(record.safety) || (record.followUp !== undefined && !text(record.followUp))
+        || !['any-suitable-stage','later-only'].includes(record.entry)
+        || (resource.kind === 'project' && record.entry !== 'later-only')) throw Error('Invalid toolkit editorial detail')
+    seen.add(resource.id)
+  }
+  const linked = new Set(pack.offerings.flatMap(o => o.resourceIds ?? []))
+  if (seen.size !== resources.size || linked.size !== resources.size) throw Error('Missing toolkit resource metadata or offering link')
+  return snapshot
+}
+
+// Called by the offline signed-review verifier after checking exact source bytes and reviewer trust.
+export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly string[], evidence:Record<string,Evidence>): Pack {
+  const pending = new Set(approvedIds)
+  const resources:Resource[] = []
+  for (const resource of snapshot.pack.resources) {
+    if (!pending.delete(resource.id)) continue
+    const record = snapshot.editorial.records.find(r => r.resourceId === resource.id)!
+    const proof = Object.hasOwn(evidence ?? {},resource.id) ? evidence[resource.id] : undefined
+    if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
+        || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
+        || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
+    const {minutes,materials,facilitation,safety,followUp,entry} = record
+    const {id,title,kind,source,href,language,bands,rights,instruction} = resource
+    resources.push({id,title,kind,source,href,language,bands,rights,instruction,
+      status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry}})
+  }
+  const released = new Set(resources.map(r => r.id))
+  const offerings:Offering[] = []
+  for (const offering of snapshot.pack.offerings) {
+    if (!pending.delete(offering.id)) continue
+    const resourceIds = offering.resourceIds?.filter(id => released.has(id)) ?? []
+    if (resourceIds.length) {
+      const {id,conceptId,band,provision,depth,target,terms,source} = offering
+      offerings.push({id,conceptId,band,provision,depth,target,terms,source,status:'approved',resourceIds})
+    }
+  }
+  const linked = new Set(offerings.flatMap(o => o.resourceIds ?? []))
+  if (pending.size || !offerings.length || linked.size !== resources.length) throw Error('Unknown or unlinked toolkit approval')
+  return {version:snapshot.pack.version,offerings,resources}
+}

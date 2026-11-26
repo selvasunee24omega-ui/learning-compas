@@ -52,3 +52,5 @@ Notion mathematics source rows exported to content/staging/math-source.json: 394
 ## Encounter integration candidate
 
 GIC-001 joins the regression suite for the existing ages 6–9 pilot. The review branch unifies the journal and inquiry screen and adds parent depth, expression and one-at-a-time resource rendering. Reviewed catalogue approval, browser matrix evidence and production release gates are tracked in [release readiness](RELEASE_READINESS_BLOCKERS.md).
+
+The contextual toolkit review candidate adds three-level disclosure and signed pack ingestion. All 12 real GIC-001 candidates remain staged. Synthetic signed resources exercise the published code path and remain isolated from the default build.

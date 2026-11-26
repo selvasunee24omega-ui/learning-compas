@@ -134,7 +134,8 @@
         "status": "draft",
         "rights": "original",
         "safe": false,
-        "instruction": "Adult holds a cool LED torch steady while child rotates a globe with a home sticker. Notice when home moves into darkness. Never use a laser or look directly at the Sun."
+        "instruction": "Adult holds a cool LED torch steady while child rotates a globe with a home sticker. Notice when home moves into darkness. Never use a laser or look directly at the Sun.",
+        "kind": "experiment"
       },
       {
         "id": "gic-001:R08",
@@ -147,7 +148,8 @@
         "status": "draft",
         "rights": "original",
         "safe": false,
-        "instruction": "Adult keeps globe axis parallel at opposite orbital positions around a fixed LED light; compare the illuminated fraction of a rotation at a northern location. Never look directly at the Sun."
+        "instruction": "Adult keeps globe axis parallel at opposite orbital positions around a fixed LED light; compare the illuminated fraction of a rotation at a northern location. Never look directly at the Sun.",
+        "kind": "experiment"
       },
       {
         "id": "gic-001:R09",
@@ -160,7 +162,8 @@
         "status": "draft",
         "rights": "original",
         "safe": false,
-        "instruction": "Invite two pictures of remembered and current evenings. Let child choose colours."
+        "instruction": "Invite two pictures of remembered and current evenings. Let child choose colours.",
+        "kind": "creative"
       },
       {
         "id": "gic-001:R10",
@@ -173,7 +176,8 @@
         "status": "draft",
         "rights": "original",
         "safe": false,
-        "instruction": "Invite an imaginative story. Distinguish fictional ideas from physical causes when relevant."
+        "instruction": "Invite an imaginative story. Distinguish fictional ideas from physical causes when relevant.",
+        "kind": "creative"
       },
       {
         "id": "gic-001:R11",
@@ -201,14 +205,15 @@
         "status": "draft",
         "rights": "original",
         "safe": false,
-        "instruction": "Only after sustained interest or explicit request: compare selected evenings at a fixed time; note clouds and published sunset times, optionally create timeline. No compulsory schedule or precise location collection."
+        "instruction": "Only after sustained interest or explicit request: compare selected evenings at a fixed time; note clouds and published sunset times, optionally create timeline. No compulsory schedule or precise location collection.",
+        "kind": "project"
       }
     ]
   },
   "editorial": {
     "release": "blocked",
     "reviewDate": "2026-11-26",
-    "notes": "Staging only; pack matches existing Pack shape. Missing kind for activities deliberately avoids unsupported runtime enums. safe=false means not authorized, not necessarily intrinsically unsafe. No runtime import. Future toolkit schema must support activities, experiment, expression and project explicitly.",
+    "notes": "Staging only. Each candidate requires trusted signed review before runtime use. Blocked records require revising and re-reviewing the source snapshot.",
     "records": [
       {
         "resourceId": "gic-001:R01",
@@ -220,7 +225,9 @@
         "review": "Bibliographic review only; full text and India availability pending.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Read together and leave room for your child to connect the story to a remembered evening.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
       },
       {
         "resourceId": "gic-001:R02",
@@ -232,7 +239,9 @@
         "review": "Review identifies a leaf smouldering under magnified sunlight; blocked.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "blocked",
+        "facilitation": "Keep this candidate on editorial hold.",
+        "safety": "Do not reproduce any concentrated sunlight activity. An adult opens the page and chooses what to share."
       },
       {
         "resourceId": "gic-001:R03",
@@ -242,7 +251,9 @@
         "review": "Artwork identified; no image reproduction.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Let your child choose one detail to linger with.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
       },
       {
         "resourceId": "gic-001:R04",
@@ -252,7 +263,9 @@
         "review": "Official museum record; link only.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Invite your child to describe what feels still or moving.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
       },
       {
         "resourceId": "gic-001:R05",
@@ -262,7 +275,9 @@
         "review": "Exact recording unresolved.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "blocked",
+        "facilitation": "Let your child choose whether to listen or respond.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. Keep playback at a comfortable volume."
       },
       {
         "resourceId": "gic-001:R06",
@@ -272,7 +287,9 @@
         "review": "Recording identified; audio and license verification pending.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "blocked",
+        "facilitation": "Listen together for a short passage and pause when wanted.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share. Keep playback at a comfortable volume."
       },
       {
         "resourceId": "gic-001:R07",
@@ -286,7 +303,9 @@
         "review": "Original model; adult supervision; explains rotation only.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Hold the light steady and invite your child to turn the globe slowly.",
+        "safety": "Use a cool LED torch indoors. Keep it pointed at the globe and away from eyes. Never use a laser or look directly at the Sun."
       },
       {
         "resourceId": "gic-001:R08",
@@ -299,11 +318,13 @@
         "review": "Original model; supervision; approximate scale and geometry; source NASA Space Place.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Move the globe yourself and ask what changes at one marked place.",
+        "safety": "Use a stable indoor surface and a cool LED torch pointed away from eyes. Never use a laser or look directly at the Sun."
       },
       {
         "resourceId": "gic-001:R09",
-        "tool": "expression",
+        "tool": "creative",
         "minutes": 10,
         "materials": [
           "paper",
@@ -312,17 +333,21 @@
         "review": "Original creative activity.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Let your child choose the colours and whether to tell you about their picture.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose."
       },
       {
         "resourceId": "gic-001:R10",
-        "tool": "expression",
+        "tool": "creative",
         "minutes": 5,
         "materials": [],
         "review": "Original storytelling activity.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Listen to the story and distinguish imagination from physical explanations if asked.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose."
       },
       {
         "resourceId": "gic-001:R11",
@@ -332,7 +357,9 @@
         "review": "Official NASA source checked.",
         "followUp": "Pause or revisit only if curiosity continues",
         "entry": "any-suitable-stage",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Read the short answer aloud if your child wants help with it.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share."
       },
       {
         "resourceId": "gic-001:R12",
@@ -344,7 +371,9 @@
         "review": "Original optional later project; duration per session.",
         "followUp": "Optional presentation or pause",
         "entry": "later-only",
-        "approval": "pending"
+        "approval": "pending",
+        "facilitation": "Let your child choose which evenings to compare and whether to keep a record.",
+        "safety": "Observe from a safe place with an adult, away from edges and traffic. Never look directly at the Sun. Keep precise locations private."
       }
     ]
   }
