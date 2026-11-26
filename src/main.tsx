@@ -78,6 +78,43 @@ function Form({ children, action, save, attachments = false }: {children: ReactN
     <button className="button" disabled={image.pending}>{action}</button>
   </form>
 }
+// Authored, local pilot guidance; no AI or inferred developmental assessment.
+function InquiryInvitation({ title, prior, save }: {title: string; prior: boolean; save: (notes: string[]) => void}) {
+  const initial = prior ? 5 : /^(why|how|what makes)/i.test(title.trim()) ? 0 : 1
+  const [step, setStep] = useState(initial)
+  const [note, setNote] = useState('')
+  const [error, setError] = useState('')
+  const [paused, setPaused] = useState(false)
+  const invitations = [
+    'Invite your child to share an idea. Listen before offering an explanation.',
+    'Look or listen together. Notice one detail without needing to explain it.',
+    'If it is safe, choose one small thing to try together.',
+    'Choose familiar, age-safe materials with adult supervision.',
+    'Notice what stays the same and what changes.',
+    'Invite your child to describe what they found, if they wish.',
+    'Keep a new wonder only if one arises.',
+    'A drawing, a few words, or quiet reflection are optional.'
+  ]
+  if (paused) return <section className="collection"><h2>We can come back anytime.</h2><p>Your question is still here.</p><a className="text-link" href="#wonder">Return to our questions</a></section>
+  return <section className="journal-form" aria-label="One inquiry invitation">
+    <p className="eyebrow">One little invitation</p>
+    <h2>{invitations[step]}</h2>
+    <form onSubmit={event => {
+      event.preventDefault()
+      if (!note.trim()) return
+      const notes = steps.map((_, i) => i === step ? note.trim() : '')
+      try { save(notes) } catch { setError('This note could not be saved. Your words are still here.') }
+    }}>
+      <label className="field"><span>Keep a note (optional)</span><textarea rows={3} value={note} onChange={event => setNote(event.target.value)}/></label>
+      {error && <p role="alert">{error}</p>}
+      <button className="button" disabled={!note.trim()}>Save note</button>
+    </form>
+    <button type="button" className="text-link" disabled={!!note.trim()} onClick={() => {setStep((step + 1) % steps.length); setError('')}}>Another possibility</button>
+    <button type="button" className="text-link" disabled={!!note.trim()} onClick={() => setPaused(true)}>Leave this wonder open</button>
+    {note.trim() && <p>Save your note or clear it before choosing another invitation.</p>}
+    <details><summary>For the parent</summary><p>These are optional starting points, not a sequence to finish. Follow your child's interest and readiness. You can also simply listen or explain when needed.</p></details>
+  </section>
+}
 function App() {
   const [route, setRoute] = useState(getRoute)
   const [journal, setJournal] = useState(() => journalStore.read())
@@ -88,7 +125,7 @@ function App() {
   const question = journal.questions.find(item => item.id === selected)
   const date = new Date()
   const [promptTitle, prompt] = prompts[(date.getDate() - 1) % prompts.length]
-  const carrying = journal.questions.filter(item => !journal.explorations.some(exploration => exploration.questionId === item.id))
+  const carrying = journal.questions
   useEffect(() => {
     function change() {
       const next = getRoute()
@@ -173,12 +210,14 @@ function App() {
       </>}
       {section === 'explore' && <>
         <PageHeading label="Explore" title={question?.title ?? 'Follow a question'}>{question ? 'Try one small thing together. You can save your notes and return to the question later.' : 'Pick a question to explore together.'}</PageHeading>
-        {question ? <Form key={question.id} action="Save exploration" attachments save={(data, photo) => {
-          const notes = steps.map((_, i) => readText(data, String(i)))
-          if (!notes.some(Boolean) && !photo) throw new Error('Add a note or picture before saving.')
-          const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes, photo}
+        {question ? <><InquiryInvitation key={question.id} title={question.title} prior={journal.explorations.some(item => item.questionId === question.id)} save={notes => {
+          const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes}
           commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [makeQuestion(notes[6]), ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
-        }}>{steps.map((step, i) => <Field key={step} name={String(i)} label={step} placeholder={hints[i]} multiline/>)}</Form> : questionRows(journal.questions)}
+        }}/><details><summary>Add a photo or a picture of a drawing</summary><Form action="Save attachment" attachments save={(_, photo) => {
+          if (!photo) throw new Error('Choose a picture first.')
+          const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes:steps.map(() => ''), photo}
+          commit(latest => ({...latest, explorations:[exploration, ...latest.explorations]}), 'library/' + exploration.id, 'Attachment saved.')
+        }}/></details></> : questionRows(journal.questions)}
       </>}
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
