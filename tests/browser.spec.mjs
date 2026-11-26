@@ -118,6 +118,7 @@ for (const width of [390, 1280]) {
   await expect(page.getByLabel(/Your child’s words/)).toHaveValue('  We noticed a change.  ')
   await expect(page.locator('form h2')).toHaveText('Synthetic experiment')
   await page.getByRole('button',{name:'Save this moment'}).click()
+  await expect(page.getByRole('link',{name:'Continue this inquiry'})).toBeVisible()
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('learning-compass.journal.v1')))
   expect(saved.inquiries[0].words).toBe(words)
   expect(saved.inquiries[0].moments[0].response).toBe('  We noticed a change.  ')
