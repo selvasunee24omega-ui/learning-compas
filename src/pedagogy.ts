@@ -1,5 +1,5 @@
-import {decide} from './inquiry'
-import type {AgeBand,InquiryContext,Intent} from './inquiry'
+import {decide} from './inquiry.js'
+import type {AgeBand,InquiryContext,Intent} from './inquiry.js'
 type Band = Exclude<AgeBand,'unknown'>
 type Depth = 'meaning'|'representation'|'relationships'|'procedure'|'reasoning'|'transfer'|'discernment'
 export type Offering = {id:string; conceptId:string; band:Band; provision:'foundation'|'discovery'; depth:Depth; target:string; terms:readonly string[]; status:'draft'|'approved'; source:string; resourceId?:string}
@@ -24,6 +24,7 @@ export function classify(text:string):Intent {
  return 'observe'
 }
 export function retrieve(ctx:InquiryContext,pack:Pack,language='en') {
+ if(['safety','wait','reflect','toddler'].includes(decide(ctx).invitation.id))return []
  if(ctx.ageBand==='unknown'||ctx.readiness==='unknown'||ctx.ageBand==='0-3')return []
  const words=ctx.text.toLowerCase().match(/[a-z]+/g)?.join(' ')??''
  return pack.offerings.filter(o=>o.status==='approved'&&o.band===ctx.ageBand&&o.terms.some(t=>(' '+words+' ').includes(' '+t.toLowerCase()+' '))&&(ctx.readiness==='abstract'||['meaning','representation','relationships','procedure'].includes(o.depth))).sort((a,b)=>a.id.localeCompare(b.id)).slice(0,2).map(o=>({offering:o,resource:pack.resources.find(r=>r.id===o.resourceId&&r.status==='approved'&&r.safe===true&&r.rights==='original'&&r.language===language&&r.bands.includes(o.band))}))
