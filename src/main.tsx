@@ -89,6 +89,7 @@ function InquiryInvitation({ title, prior, save }: {title: string; prior: boolea
   const [note,setNote] = useState('')
   const [error,setError] = useState('')
   const [paused,setPaused] = useState(false)
+  useEffect(()=>{if(!note.trim())return;const warn=(event:BeforeUnloadEvent)=>{event.preventDefault();event.returnValue=''};window.addEventListener('beforeunload',warn);return ()=>window.removeEventListener('beforeunload',warn)},[note])
   const decision = enrich({text:title,ageBand,readiness,adultPresent,intent,priorEvidence:false,hazard:'unknown'})
   const choices = [decision.invitation,...decision.alternatives]
   const invitation = choices[index] ?? choices[0]
@@ -210,11 +211,7 @@ function App() {
         {question ? <><InquiryInvitation key={question.id} title={question.title} prior={journal.explorations.some(item => item.questionId === question.id)} save={notes => {
           const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes}
           commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [makeQuestion(notes[6]), ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
-        }}/><details><summary>Add a photo or a picture of a drawing</summary><Form action="Save attachment" attachments save={(_, photo) => {
-          if (!photo) throw new Error('Choose a picture first.')
-          const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes:steps.map(() => ''), photo}
-          commit(latest => ({...latest, explorations:[exploration, ...latest.explorations]}), 'library/' + exploration.id, 'Attachment saved.')
-        }}/></details></> : questionRows(journal.questions)}
+        }}/></> : questionRows(journal.questions)}
       </>}
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
