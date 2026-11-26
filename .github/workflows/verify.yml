@@ -16,3 +16,6 @@ jobs:
       - run: npm test
 
       - run: node scripts/import-math.mjs
+      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
