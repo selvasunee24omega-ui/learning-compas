@@ -23,3 +23,7 @@ This roadmap records current scope and proposed work. Order the next changes usi
 - Explore optional AI-assisted inquiry after identifying where families need more help choosing what to observe or try.
 
 After significant work, record the actual status and verification here and add the corresponding decision to [DECISIONS.md](DECISIONS.md).
+
+## Proposed UX correction — pending review
+
+Replace the eight simultaneous exploration fields with one authored invitation, optional note, alternative and pause. Keep questions available after exploration. Preserve v1 storage and offer attachments separately. This is a local pilot heuristic, not the developmental knowledge engine or AI. Build, browser regression, accessibility and family review pending. Jira LLC-5, LLC-23.
