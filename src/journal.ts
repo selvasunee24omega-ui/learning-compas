@@ -37,8 +37,10 @@ export const journalStore = {
   write(journal: Journal) { localStorage.setItem(key, JSON.stringify(journal)) },
 }
 export async function prepareImage(file: File) {
+  if (!['image/jpeg','image/png'].includes(file.type) || file.size > 8*1024*1024 || file.size === 0) throw new Error('Choose a JPEG or PNG under 8 MB')
   const image = await createImageBitmap(file)
   try {
+    if(image.width*image.height>24000000) throw new Error('Image dimensions too large')
     const scale = Math.min(1, 1000 / Math.max(image.width, image.height))
     const canvas = document.createElement('canvas')
     canvas.width = Math.max(1, Math.round(image.width * scale))
