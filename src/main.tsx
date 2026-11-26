@@ -229,4 +229,5 @@ function App() {
   </>
 }
 
-createRoot(document.getElementById('root')!).render(<App/>)
+const root=createRoot(document.getElementById('root')!)
+try {journalStore.read();root.render(<App/>)} catch {root.render(<main role="alert"><h1>Journal needs recovery</h1><p>Your stored data has not been overwritten. Please keep this browser's storage intact and seek technical help before continuing.</p></main>)}
