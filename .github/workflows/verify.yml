@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,3 +18,15 @@ jobs:
       - run: node scripts/import-math.mjs
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
+      - name: Run inherited journal and adaptive regressions
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4190 --strictPort &
+          preview_pid=$!
+          trap 'kill "$preview_pid" 2>/dev/null || true' EXIT
+          for attempt in {1..30}; do
+            if curl --silent --fail http://127.0.0.1:4190/ > /dev/null; then break; fi
+            sleep 1
+          done
+          export JOURNAL_TEST_URL=http://127.0.0.1:4190/
+          node tests/journal-review.cjs
+          node tests/adaptive-inquiry.cjs
