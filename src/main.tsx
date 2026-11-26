@@ -5,6 +5,8 @@ import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus,
 import { dateKey, hints, journalStore, prepareImage, readable, steps } from './journal'
 import type { Journal } from './journal'
 import './style.css'
+import { decide } from './inquiry'
+import type { AgeBand, Intent } from './inquiry'
 
 const routes = [
   ['today', 'Today', House], ['observe', 'Observe', Eye], ['wonder', 'Wonder', MessageCircle],
@@ -78,41 +80,32 @@ function Form({ children, action, save, attachments = false }: {children: ReactN
     <button className="button" disabled={image.pending}>{action}</button>
   </form>
 }
-// Authored, local pilot guidance; no AI or inferred developmental assessment.
 function InquiryInvitation({ title, prior, save }: {title: string; prior: boolean; save: (notes: string[]) => void}) {
-  const initial = prior ? 5 : /^(why|how|what makes)/i.test(title.trim()) ? 0 : 1
-  const [step, setStep] = useState(initial)
-  const [note, setNote] = useState('')
-  const [error, setError] = useState('')
-  const [paused, setPaused] = useState(false)
-  const invitations = [
-    'Invite your child to share an idea. Listen before offering an explanation.',
-    'Look or listen together. Notice one detail without needing to explain it.',
-    'If it is safe, choose one small thing to try together.',
-    'Choose familiar, age-safe materials with adult supervision.',
-    'Notice what stays the same and what changes.',
-    'Invite your child to describe what they found, if they wish.',
-    'Keep a new wonder only if one arises.',
-    'A drawing, a few words, or quiet reflection are optional.'
-  ]
+  const [ageBand,setAgeBand] = useState<AgeBand>('unknown')
+  const [intent,setIntent] = useState<Intent|undefined>()
+  const [index,setIndex] = useState(0)
+  const [note,setNote] = useState('')
+  const [error,setError] = useState('')
+  const [paused,setPaused] = useState(false)
+  const decision = decide({text:title,ageBand,readiness:'unknown',intent,priorEvidence:prior,hazard:'unknown'})
+  const choices = [decision.invitation,...decision.alternatives]
+  const invitation = choices[index] ?? choices[0]
   if (paused) return <section className="collection"><h2>We can come back anytime.</h2><p>Your question is still here.</p><a className="text-link" href="#wonder">Return to our questions</a></section>
-  return <section className="journal-form" aria-label="One inquiry invitation">
-    <p className="eyebrow">One little invitation</p>
-    <h2>{invitations[step]}</h2>
-    <form onSubmit={event => {
+  return <section className="collection" aria-label="One inquiry invitation">
+    <p className="eyebrow">One little invitation</p><h2>{invitation.prompt}</h2>
+    {decision.canRecord && invitation.intent !== 'wait' && invitation.intent !== 'reflect' && <form className="journal-form" onSubmit={event=>{
       event.preventDefault()
       if (!note.trim()) return
-      const notes = steps.map((_, i) => i === step ? note.trim() : '')
-      try { save(notes) } catch { setError('This note could not be saved. Your words are still here.') }
-    }}>
-      <label className="field"><span>Keep a note (optional)</span><textarea rows={3} value={note} onChange={event => setNote(event.target.value)}/></label>
-      {error && <p role="alert">{error}</p>}
-      <button className="button" disabled={!note.trim()}>Save note</button>
-    </form>
-    <button type="button" className="text-link" disabled={!!note.trim()} onClick={() => {setStep((step + 1) % steps.length); setError('')}}>Another possibility</button>
-    <button type="button" className="text-link" disabled={!!note.trim()} onClick={() => setPaused(true)}>Leave this wonder open</button>
-    {note.trim() && <p>Save your note or clear it before choosing another invitation.</p>}
-    <details><summary>For the parent</summary><p>These are optional starting points, not a sequence to finish. Follow your child's interest and readiness. You can also simply listen or explain when needed.</p></details>
+      try { save(steps.map((_,i)=>i===invitation.legacySlot?note.trim():'')) } catch {setError('This note could not be saved. Your words are still here.')}
+    }}><label className="field"><span>Keep a note (optional)</span><textarea rows={3} value={note} onChange={event=>setNote(event.target.value)}/></label>
+    {error && <p role="alert">{error}</p>}<button className="button" disabled={!note.trim()}>Save note</button></form>}
+    {choices.length>1 && <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setIndex((index+1)%choices.length)}>Another possibility</button>}
+    <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setPaused(true)}>Leave this wonder open</button>
+    {note.trim() && <p>Save your note or clear it before changing direction.</p>}
+    {decision.invitation.id!=='safety' && <details><summary>For the parent</summary><p>{invitation.rationale} These are options, not steps to finish.</p>
+    <label className="field"><span>Age range (optional)</span><select disabled={!!note.trim()} value={ageBand} onChange={e=>{setAgeBand(e.target.value as AgeBand);setIndex(0)}}>{['unknown','0-3','3-6','6-9','9-12','12-15','15-18'].map(b=><option key={b} value={b}>{b==='unknown'?'Not specified':b}</option>)}</select></label>
+    <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent('explain');setIndex(0)}}>Help me explain</button>
+    <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent(undefined);setIndex(0)}}>Return to observing</button></details>}
   </section>
 }
 function App() {
