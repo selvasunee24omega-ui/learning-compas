@@ -80,13 +80,15 @@ function Form({ children, action, save, attachments = false }: {children?: React
     <button className="button" disabled={image.pending}>{action}</button>
   </form>
 }
-function InquiryInvitation({ title, prior, save, attach }: {title: string; prior: boolean; save: (notes: string[]) => void; attach: (photo: string) => void}) {
+function InquiryInvitation({ draftId, title, prior, save, attach }: {draftId:string; title: string; prior: boolean; save: (notes: string[]) => void; attach: (photo: string) => void}) {
   const [ageBand,setAgeBand] = useState<AgeBand>('unknown')
   const [intent,setIntent] = useState<Intent|undefined>()
   const [adultPresent,setAdultPresent] = useState(false)
   const [readiness,setReadiness] = useState<'unknown'|'concrete'|'abstract'>('unknown')
   const [index,setIndex] = useState(0)
-  const [note,setNote] = useState('')
+  const draftKey='learning-compass.draft.v1.'+draftId
+  const [note,setNote] = useState(()=>{try{return sessionStorage.getItem(draftKey)??''}catch{return ''}})
+  function updateNote(value:string){setNote(value);try{if(value)sessionStorage.setItem(draftKey,value);else sessionStorage.removeItem(draftKey)}catch{setError('Draft storage unavailable; save before leaving.')}}
   useEffect(()=>{if(!note.trim())return;const guard=(event:MouseEvent)=>{const a=(event.target as Element)?.closest?.('a[href^="#"]');if(a&&!window.confirm('Leave without saving your note?')){event.preventDefault();event.stopPropagation()}};document.addEventListener('click',guard,true);return ()=>document.removeEventListener('click',guard,true)},[note])
   const [error,setError] = useState('')
   const [paused,setPaused] = useState(false)
@@ -100,8 +102,8 @@ function InquiryInvitation({ title, prior, save, attach }: {title: string; prior
     {decision.canRecord && invitation.intent !== 'wait' && invitation.intent !== 'reflect' && <form className="journal-form" onSubmit={event=>{
       event.preventDefault()
       if (!note.trim()) return
-      try { save(steps.map((_,i)=>i===invitation.legacySlot?note.trim():'')); setNote('') } catch {setError('This note could not be saved. Your words are still here.')}
-    }}><label className="field"><span>Keep a note (optional)</span><textarea rows={3} value={note} onChange={event=>setNote(event.target.value)}/></label>
+      try { save(steps.map((_,i)=>i===invitation.legacySlot?note.trim():'')); updateNote('') } catch {setError('This note could not be saved. Your words are still here.')}
+    }}><label className="field"><span>Keep a note (optional)</span><textarea rows={3} value={note} onChange={event=>updateNote(event.target.value)}/></label>
     {error && <p role="alert">{error}</p>}<button className="button" disabled={!note.trim()}>Save note</button></form>}
     {choices.length>1 && <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setIndex((index+1)%choices.length)}>Another possibility</button>}
     <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>setPaused(true)}>Leave this wonder open</button>
@@ -210,7 +212,7 @@ function App() {
       </>}
       {section === 'explore' && <>
         <PageHeading label="Explore" title={question?.title ?? 'Follow a question'}>{question ? 'Try one small thing together. You can save your notes and return to the question later.' : 'Pick a question to explore together.'}</PageHeading>
-        {question ? <><InquiryInvitation key={question.id} title={question.title} prior={journal.explorations.some(item => item.questionId === question.id)} save={notes => {
+        {question ? <><InquiryInvitation draftId={question.id} key={question.id} title={question.title} prior={journal.explorations.some(item => item.questionId === question.id)} save={notes => {
           const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes}
           commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [makeQuestion(notes[6]), ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
         }} attach={photo=>{const exploration={id:crypto.randomUUID(),date:dateKey(),questionId:question.id,notes:steps.map(()=>''),photo};commit(latest=>({...latest,explorations:[exploration,...latest.explorations]}),'library/'+exploration.id,'Attachment saved.')}}/></> : questionRows(journal.questions)}
