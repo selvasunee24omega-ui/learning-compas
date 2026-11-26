@@ -21,3 +21,6 @@ The versioned browser storage adapter saves observations, questions, exploration
 ## 2026-11-20 · Keep project guidance in the repository
 
 Start feature work by reading the root guidance and the four project documents. Update the roadmap and decisions log after significant changes so future work starts from the project’s actual state and the reasoning behind it.
+
+## 2026-11-26 · Draft deterministic inquiry selector
+Use a pure typed local selector and original authored registry before AI. Unknown readiness is conservative; prior journal entries do not establish evidence or mastery. Preserve v1 journal slots. Safety keyword filtering is incomplete; no activity generation or external calls. Pending build and human review. PR #5.
