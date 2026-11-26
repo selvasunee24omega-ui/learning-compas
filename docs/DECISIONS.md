@@ -65,3 +65,9 @@ The composer recognizes GIC-001 using direct references or a combination of fadi
 A parent can choose a reviewed experiment or another suitable tool as the first action before recording any response. Projects stay optional and never replace the focal invitation. They appear on explicit request or after recorded responses on two dates. Journal records keep their existing shape and store a stable toolkit invitation ID and generic wording. A withdrawn or unavailable resource falls back to the current authored suggestion when reopened.
 
 The existing signed-review workflow authorizes the toolkit using exact staging bytes and per-resource review evidence. A static build projects only verified candidate data using an independently configured reviewer fingerprint, candidate digest and current withdrawal list. The production default ships without an active toolkit.
+
+## 2026-11-26 · Add Socratic facilitation inside the encounter
+
+The optional Think together panel uses the current parent-mediated inquiry form and composer. A local selector chooses one authored move from a reported response, supported by contextual evidence, or returns an observation, explanation, or pause. Safety is checked before selection. A previously used or skipped move is suppressed. The pilot uses conservative English language cues and has no model, recording, or remote processing.
+
+Exact child-owned questions are optional additions to v1 inquiry moments. They can guide a subsequent invitation and are kept separately from observations and reported replies. The original narrative, earlier questions, and links are retained. A parent can save or stop without transcribing anything. The prompt rubric applies to the app’s authored questions and is never a score for family text.

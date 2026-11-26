@@ -1,6 +1,7 @@
 import { enrich, pilotPack, resourceKinds, sharedResources } from './pedagogy.js'
 import type { Pack, ResourceKind } from './pedagogy.js'
 import type { Intent } from './inquiry.js'
+import { facilitationQuestions, selectFacilitation } from './facilitation.js'
 
 export const routines = {
   noticing: { title: 'See–Think–Wonder', prompts: [
@@ -22,7 +23,7 @@ export const routines = {
 
 export type Routine = keyof typeof routines
 export type Invitation = { id: string; routine: Routine; prompt: string; reason: string }
-export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string }
+export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string; refinedQuestion?: string }
 export type InquiryInput = {
   words: string
   moments: readonly InquiryMoment[]
@@ -35,6 +36,7 @@ export type InquiryInput = {
   requestedResourceId?: string
   readyToTry?: boolean
   projectRequested?: boolean
+  thinkTogether?: { response: string; refine?: boolean }
 }
 export interface SuggestionEngine {
   suggest(input: InquiryInput): Invitation | null
@@ -58,7 +60,8 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     const eveningSky = isEveningSky(evidence)
     const conceptId = eveningSky ? 'gic-001:seasonal-daylight' : undefined
     const policy = enrich({
-      text:evidence, ageBand:'6-9', readiness:'concrete', hazard:'unknown',
+      text:evidence, safetyContext:[input.thinkTogether?.response ?? '', ...moments.map(moment => moment.refinedQuestion ?? '')].join('\n'),
+      ageBand:'6-9', readiness:'concrete', hazard:'unknown',
       intent:paused ? 'wait' : intent,
     }, pack, 'en', conceptId)
     const used = new Set([...skipped, ...moments.map(moment => moment.invitation.id)])
@@ -80,7 +83,27 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
       prompt:policy.invitation.prompt, reason:policy.reason,
     })
     if (paused) return wrap(null)
-    if (blocked || intent === 'express' || intent === 'explain') return wrap(policyInvitation())
+    if (blocked || intent === 'express') return wrap(policyInvitation())
+
+    if (input.thinkTogether) {
+      const {response,refine} = input.thinkTogether
+      const facilitator = selectFacilitation({response,refine:refine === true,
+        narrative:[words,input.sourceContext].filter(Boolean).join(' '),eveningSky,used,
+        childQuestion:[...moments].reverse().find(moment => moment.refinedQuestion)?.refinedQuestion})
+      if (facilitator.kind === 'pause') return wrap(null)
+      if (intent === 'explain') return wrap(policyInvitation())
+      if (facilitator.kind === 'explain') return composeEncounter({...input,intent:'explain'},pack)
+      if (facilitator.kind === 'observe') return wrap({
+        id:'think-observe',routine:'noticing',prompt:'You can stay with what you noticed.',
+        reason:'Give it time, or share what you know if your child wants help.',
+      })
+      if (facilitator.kind === 'question') {
+        const {prompt,reason} = facilitationQuestions[facilitator.move]
+        return wrap({id:'think-' + facilitator.move,routine:'noticing',prompt,reason})
+      }
+    }
+
+    if (intent === 'explain') return wrap(policyInvitation())
 
     if (input.readyToTry && input.requestedResourceId) {
       const resource = resourceKinds.filter(kind => kind !== 'project').flatMap(toolkit)
@@ -122,4 +145,4 @@ export function isEveningSky(words: string) {
   return direct.test(words) || (fadingLight.test(words) && evening.test(words) && acrossDays.test(words))
 }
 
-export const eveningSkyKnowledge = 'Earth’s rotation makes the Sun appear to move across the sky each day. Earth’s tilted axis and its orbit mean the Sun’s path changes through the year. From the same place, the direction and time of sunset can change. Compare the sky or landmarks from a safe spot and never look directly at the Sun.'
+export const eveningSkyKnowledge = 'Earth’s rotation makes the Sun appear to move across the sky each day. Earth’s tilted axis and its orbit mean the Sun’s path and the length of daylight change through the year. The Sun does not get cold in our winter. From the same place, the direction and time of sunset can change. Compare the sky or landmarks from a safe spot and never look directly at the Sun.'

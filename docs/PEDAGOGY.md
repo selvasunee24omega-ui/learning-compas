@@ -43,3 +43,11 @@ Use a noticing or question in the family’s own words. The intervention can be 
 GIC-001 uses a synthetic evening-sky observation. Invite one detail. Treat an idea about why the sunset moved as a hypothesis and give the parent access to source-backed subject knowledge when requested. Compare landmarks from a safe spot and avoid looking directly at the Sun. Listen, Read, Look and Online are optional requests. A missing reviewed recommendation should leave the family free to continue offline.
 
 For GIC-001, “We could see the football players at six last month, and now it is dark by then” is sufficient to recognize a daylight comparison. A child may explore through a book, a painting, music, a short experiment, making, or a conversation. Ask what the family wants and can do here. Keep direct explanation and permission to stop available. Offer a longer project only after repeat interest or a specific request.
+
+## Optional Think together
+
+Open Think together when the child is receptive. Choose one move suited to what they actually said or noticed. An unexpected idea can invite clarification. A stated lack of knowledge, silence after an invitation, or an exhausted set of suitable moves can lead back to observation or a pause. Give a direct explanation when asked. A child can keep their first question, ask another, or leave the question open.
+
+Use the [Project Zero thinking routines](https://pz.harvard.edu/thinking-routines) as references. The evidence move adapts What Makes You Say That? The question and exploration moves draw on Think–Puzzle–Explore. A reported change of mind can prompt reflection informed by I Used to Think… Now I Think…. A routine supplies an optional conversational move.
+
+Review authored prompts for context, neutral framing, a single cognitive demand, familiar language, accessible evidence, emotional fit, and openness to surprising responses. The automated check flags compound or leading wording and excessive length. The remaining dimensions need human review for the specific age and encounter, including whether a plausible answer requires new facts.

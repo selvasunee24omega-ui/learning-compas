@@ -1,7 +1,7 @@
-export const ENGINE_VERSION = '0.1.0'
+export const ENGINE_VERSION = '0.2.0'
 export type AgeBand = '0-3'|'3-6'|'6-9'|'9-12'|'12-15'|'15-18'|'unknown'
 export type Intent = 'observe'|'explain'|'reason'|'compare'|'express'|'reflect'|'wait'
-export type InquiryContext = { text: string; ageBand: AgeBand; readiness: 'unknown'|'concrete'|'abstract'; intent?: Intent; priorEvidence?: boolean; reflectionConsent?: boolean; hazard: 'unknown'|'none-reported'|'present'; adultPresent?: boolean }
+export type InquiryContext = { text: string; ageBand: AgeBand; readiness: 'unknown'|'concrete'|'abstract'; intent?: Intent; priorEvidence?: boolean; reflectionConsent?: boolean; hazard: 'unknown'|'none-reported'|'present'; adultPresent?: boolean; safetyContext?: string }
 type Routine = { id: string; intent: Intent; prompt: string; legacySlot: number; rationale: string; source: string }
 const own = 'Living Learning Compass original pilot prompt'
 const pz = 'Informed by Project Zero thinking routines: https://pz.harvard.edu/thinking-routines'
@@ -25,7 +25,7 @@ export function decide(ctx: InquiryContext): Decision {
  const byId = (id:string) => registry.find(r=>r.id===id)!
  const result = (id:string, alt:string[]=[], record=true):Decision => ({engineVersion:ENGINE_VERSION,invitation:byId(id),alternatives:alt.filter(a=>a!==id).slice(0,2).map(byId),reason:byId(id).rationale,canRecord:record})
  if (!ctx || typeof ctx.text !== 'string' || !bands.includes(ctx.ageBand) || !['unknown','concrete','abstract'].includes(ctx.readiness) || !['unknown','none-reported','present'].includes(ctx.hazard)) return result('wait',[],false)
- if (ctx.hazard==='present' || risk.test(ctx.text)) return result('safety',[],false)
+ if (ctx.hazard==='present' || (risk.test(ctx.text) || risk.test(ctx.safetyContext ?? ''))) return result('safety',[],false)
  if (!ctx.text.trim() || ctx.intent==='wait') return result('wait',[],false)
  if (ctx.intent==='reflect') return ctx.reflectionConsent===true && ctx.ageBand!=='unknown' && ctx.ageBand!=='0-3' ? result('reflect',['wait'],false) : result('wait',[],false)
  if (ctx.ageBand==='0-3') return ctx.adultPresent===true ? result('toddler',['wait']) : result('wait',[],false)

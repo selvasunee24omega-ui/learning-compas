@@ -56,7 +56,8 @@ function validJournal(v: unknown): v is Journal {
    && (i.override === undefined || Object.hasOwn(routines, i.override))
    && Array.isArray(i.skipped) && i.skipped.every(id => typeof id === 'string')
    && Array.isArray(i.moments) && i.moments.every(m => m && invitation(m.invitation)
-     && typeof m.response === 'string' && typeof m.recordedAt === 'string' && photo(m))))
+     && typeof m.response === 'string' && (m.refinedQuestion === undefined || typeof m.refinedQuestion === 'string')
+     && typeof m.recordedAt === 'string' && photo(m))))
  return inquiries && Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&typeof x.title==='string'&&photo(x))&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x)
    && (x.resumeStep === undefined || (Number.isInteger(x.resumeStep) && x.resumeStep >= 0 && x.resumeStep < steps.length)))
 }

@@ -4,6 +4,7 @@ import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
 import { dateKey, downloadJournal, hints, journalStore, prepareImage, readable, steps } from './journal'
 import type { Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
+import { facilitationQuestions } from './facilitation'
 import { composeEncounter, eveningSkyKnowledge, routines } from './encounter'
 import type { InquiryMoment, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
@@ -203,6 +204,12 @@ function ToolkitDetail({resource}: {resource:Resource}) {
   </>
 }
 
+function SubjectKnowledge({ eveningSky }: {eveningSky:boolean}) {
+  return <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
+    <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
+    : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>
+}
+
 function InquiryGuide({ source, words, sourceContext, entry, save }: {
   source: InquirySource
   words: string
@@ -239,11 +246,19 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
     ? composed.invitation : savedInvitation
   const [trying, setTrying] = useState(Boolean(draft?.trying ?? previousDraft) && !composed.blocked)
   const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
+  const [refinedQuestion,setRefinedQuestion] = useState<string>(
+    typeof draft?.refinedQuestion === 'string' ? draft.refinedQuestion : '')
+  const [questionOpen,setQuestionOpen] = useState(Boolean(refinedQuestion))
   const [draftError, setDraftError] = useState(false)
   const [details, setDetails] = useState(false)
   const [section, setSection] = useState('')
   const [resourceIndex, setResourceIndex] = useState<number | null>(null)
   const choosing = details && section === 'approach'
+  const thinking = details && section === 'think'
+  const thinkRef = useRef<HTMLButtonElement>(null)
+  const move = Object.entries(facilitationQuestions).find(([id]) => invitation?.id === 'think-' + id)?.[1]
+  const savedChildQuestion = [...moments].reverse().find(moment => moment.refinedQuestion)?.refinedQuestion
+  const attribution = move && 'routine' in move ? move.routine : undefined
   const canTry = Boolean(invitation) && !composed.blocked
   const [readyResource,setReadyResource] = useState('')
   const categoryRef = useRef<HTMLButtonElement>(null)
@@ -262,24 +277,25 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
     setProjectRequested(false)
   }
   useEffect(() => {
-    if (!trying && !draft && !moments.length && !skipped.length && !responseText && !override
-        && !['express','teach'].includes(invitation?.id ?? '') && !invitation?.id.startsWith('toolkit:')) return
+    if (!trying && !draft && !moments.length && !skipped.length && !responseText && !refinedQuestion && !override
+        && !['express','teach'].includes(invitation?.id ?? '') && !/^(?:toolkit:|think-)/.test(invitation?.id ?? '')) return
     try { sessionStorage.setItem(draftKey, JSON.stringify({baseline:JSON.stringify(entry ?? null), moments,
-      skipped, override, invitation, response:responseText, trying})) }
+      skipped, override, invitation, response:responseText, refinedQuestion, trying})) }
     catch { setDraftError(true) }
-  }, [draftKey, entry, draft, moments, skipped, override, invitation, responseText, trying])
+  }, [draftKey, entry, draft, moments, skipped, override, invitation, responseText, refinedQuestion, trying])
   const [formVersion, setFormVersion] = useState(0)
   const responseRef = useRef<HTMLTextAreaElement>(null)
   const promptRef = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
-    if (trying) responseRef.current?.focus()
+    if (trying || thinking) responseRef.current?.focus()
     else if (formVersion) promptRef.current?.focus()
-  }, [trying, formVersion])
+  }, [trying, thinking, formVersion])
 
-  async function handle(data: FormData, photo?: string, intent?: string) {
-    const response = originalText(data, 'response')
-    const moment: InquiryMoment | undefined = canTry && invitation && (response.trim() || photo)
-      ? { invitation, response, photo, recordedAt:new Date().toISOString() } : undefined
+  async function handle(_data: FormData, photo?: string, intent?: string) {
+    const response = responseText
+    const childQuestion = refinedQuestion.trim() ? refinedQuestion : undefined
+    const moment: InquiryMoment | undefined = canTry && invitation && (response.trim() || childQuestion || photo)
+      ? { invitation, response, photo, refinedQuestion:childQuestion, recordedAt:new Date().toISOString() } : undefined
     const nextMoments = moment ? [...moments, moment] : moments
     if (intent === 'stop' && !original && !nextMoments.length) {
       try { sessionStorage.removeItem(draftKey) } catch { /* journal remains available */ }
@@ -288,13 +304,16 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
     }
     const approach = routineIds.find(routine => intent === 'approach-' + routine)
     const nextOverride = intent === 'suggest' || moment ? approach : approach ?? override
-    const nextSkipped = intent === 'skip' && invitation && !moment ? [...skipped, invitation.id] : skipped
+    const thinkAction = intent === 'think' || intent === 'think-refine'
+    const shouldSkip = intent === 'skip' || (thinkAction && invitation?.id.startsWith('think-'))
+    const nextSkipped = shouldSkip && invitation && !moment ? [...skipped,invitation.id] : skipped
     const requestedResourceId = intent?.startsWith('tool-') ? intent.slice(5) : undefined
     const suggestion = (options:Partial<Parameters<typeof composeEncounter>[0]> = {}) => composeEncounter({
       ...context,moments:nextMoments,override:nextOverride,skipped:nextSkipped,...options,
     },encounterPack).invitation
     const nextInvitation = intent === 'stop' ? null
-      : intent === 'express' || intent === 'explain' ? suggestion({intent})
+      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined})
+      : thinkAction ? suggestion({thinkTogether:{response,refine:intent === 'think-refine'}})
       : requestedResourceId ? suggestion({requestedResourceId,readyToTry:readyResource === requestedResourceId})
       : moment || approach || intent === 'skip' || intent === 'suggest' || intent === 'resume' ? suggestion()
         : invitation
@@ -317,6 +336,8 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
     setInvitation(nextInvitation)
     setTrying(false)
     setResponseText('')
+    setRefinedQuestion('')
+    setQuestionOpen(false)
     setSection('')
     setDetails(false)
     setResourceIndex(null)
@@ -327,7 +348,7 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
 
   return <Form key={formVersion} action="Save this moment" attachments={trying} save={handle} extraActions={pending => <>
     {canTry && !trying && <button className="secondary-button" type="button" onClick={() => setTrying(true)}>Try this</button>}
-    {invitation && trying && <button className="secondary-button" value="continue" disabled={pending}>Suggest what’s next</button>}
+    {invitation && trying && !thinking && <button className="secondary-button" value="continue" disabled={pending}>Suggest what’s next</button>}
     {!composed.blocked && invitation && <button className="secondary-button" type="button" aria-expanded={choosing}
       onClick={() => chooseSection('approach')}>Another approach</button>}
     {!invitation && !composed.blocked && <button className="secondary-button" value="resume" disabled={pending}>Pick up this inquiry</button>}
@@ -336,12 +357,13 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
   </>}>
     <p className="eyebrow">Suggested next step</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
+    {invitation?.id === 'teach' && <SubjectKnowledge eveningSky={composed.eveningSky}/>}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
     {focalResource && !composed.blocked && (details
       ? <p>{focalResource.detail?.safety}</p>
       : <ToolkitDetail resource={focalResource}/>)}
-    {invitation && !focalResource && <p className="step-hint">{routines[invitation.routine].title} · {invitation.reason}</p>}
-    {trying && <label className="field"><span>Your child’s words or what happened (optional)</span><textarea ref={responseRef} name="response" rows={3} value={responseText} onChange={event => setResponseText(event.target.value)}/></label>}
+    {invitation && !focalResource && <p className="step-hint">{!invitation.id.startsWith('think-') && <>{routines[invitation.routine].title} · </>}{invitation.reason}</p>}
+    {trying && !thinking && <label className="field"><span>Your child’s words or what happened (optional)</span><textarea ref={responseRef} name="response" rows={3} value={responseText} onChange={event => setResponseText(event.target.value)}/></label>}
     {trying && <p className="step-hint">You can add a photo or drawing, save and return later, or stay with what you noticed.</p>}
     {draftError && <p role="status">Draft storage is unavailable. Save this moment before leaving.</p>}
     {!composed.blocked && invitation && <div className="collection">
@@ -349,9 +371,9 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
         onClick={() => {setDetails(!details);setResourceIndex(null)}}>Explore further</button>
       <div id="inquiry-depth" hidden={!details}>
         <div className="form-actions">
-          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],
+          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],['think','Think together'],
             ...resourceKinds.map(kind => [kind,toolkitLabels[kind]] as const)] as const).map(([id,label]) =>
-            <button key={id} ref={section === id ? categoryRef : undefined} className="text-link" type="button" aria-expanded={details && section === id}
+            <button key={id} ref={id === 'think' ? thinkRef : section === id ? categoryRef : undefined} className="text-link" type="button" aria-expanded={details && section === id}
               aria-controls="inquiry-toolkit-selection"
               onClick={() => chooseSection(id)}>{label}</button>)}
         </div>
@@ -364,10 +386,36 @@ function InquiryGuide({ source, words, sourceContext, entry, save }: {
       </div>
     </fieldset>}
 
-        {section === 'parent' && <p>{composed.parentNextStep}</p>}
-        {section === 'knowledge' && <p>{composed.eveningSky ? <>{eveningSkyKnowledge}{' '}
-          <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
-          : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>}
+        {section === 'parent' && <>
+          <p>{composed.parentNextStep}</p>
+          {attribution && <p>Adapted from {attribution}, a <a href="https://pz.harvard.edu/thinking-routines"
+            rel="noreferrer" target="_blank">Project Zero thinking routine (opens in a new tab)</a>.</p>}
+        </>}
+        {section === 'knowledge' && invitation.id !== 'teach' && <SubjectKnowledge eveningSky={composed.eveningSky}/>}
+        {thinking && <section aria-label="Think together">
+          {savedChildQuestion && <p><strong>Their last question</strong>{' '}{savedChildQuestion}</p>}
+          <p>Use this if your child wants to keep thinking together. Give them time to answer or pass. If they ask for an explanation, you can share it straight away.</p>
+          <label className="field"><span>Your child’s words or what happened (optional)</span>
+            <textarea ref={responseRef} name="response" rows={3} value={responseText}
+              onChange={event => setResponseText(event.target.value)}/>
+          </label>
+          <button type="button" className="text-link" aria-expanded={questionOpen} aria-controls="child-question"
+            onClick={() => setQuestionOpen(!questionOpen)}>Record their new question</button>
+          <div id="child-question" hidden={!questionOpen}>
+            <label className="field"><span>Their new question, in their own words (optional)</span>
+              <textarea value={refinedQuestion} rows={2} onChange={event => setRefinedQuestion(event.target.value)}/>
+            </label>
+          </div>
+          <div className="form-actions">
+            <button className="secondary-button" value="think">Find one way to respond</button>
+            <button className="text-link" value="think-refine">Invite their own question</button>
+            <button className="text-link" value="explain">Share an explanation</button>
+            <button className="text-link" type="button" onClick={() => {
+              setSection('')
+              thinkRef.current?.focus()
+            }}>Close Think together</button>
+          </div>
+        </section>}
         {section === 'expression' && <button className="secondary-button" value="express">Try an expression invitation</button>}
         {resourceKind && <section aria-label={toolkitLabels[resourceKind]}>
           {resourceIndex === null ? <button className="secondary-button" type="button"
@@ -533,6 +581,7 @@ function App() {
           <time dateTime={moment.recordedAt}>{new Date(moment.recordedAt).toLocaleString()}</time>
           <h3>{moment.invitation.prompt}</h3>
           {moment.response && <p>{moment.response}</p>}
+          {moment.refinedQuestion && <p><strong>Question in their own words</strong>{' '}{moment.refinedQuestion}</p>}
           {moment.photo && <img className="entry-photo" src={moment.photo} alt="Photo or drawing from this moment"/>}
         </li>)}</ol>}
         <div className="entry-actions">
