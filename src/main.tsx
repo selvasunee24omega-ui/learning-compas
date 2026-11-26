@@ -138,7 +138,7 @@ function App() {
       main.current?.focus()
       window.scrollTo(0, 0)
     }
-    function sync(event: StorageEvent) { if (event.key?.startsWith('learning-compass.')) setJournal(journalStore.read()) }
+    function sync(event: StorageEvent) { if (event.key==='learning-compass.journal.v1'||event.key===null) {try {setJournal(journalStore.read())} catch {setMessage('Journal storage changed and needs recovery. Your existing data has not been overwritten.')}} }
     window.addEventListener('hashchange', change)
     window.addEventListener('storage', sync)
     return () => { window.removeEventListener('hashchange', change); window.removeEventListener('storage', sync) }
@@ -234,4 +234,4 @@ function App() {
 }
 
 const root=createRoot(document.getElementById('root')!)
-try {journalStore.read();root.render(<App/>)} catch {root.render(<main role="alert"><h1>Journal needs recovery</h1><p>Your stored data has not been overwritten. Please keep this browser's storage intact and seek technical help before continuing.</p></main>)}
+try {journalStore.read();root.render(<App/>)} catch {root.render(<main role="alert"><h1>Journal needs recovery</h1><p>Your stored data has not been overwritten. Please keep this browser's storage intact and seek technical help before continuing.</p><button onClick={()=>{const raw=journalStore.exportRaw();if(raw===null)return;const url=URL.createObjectURL(new Blob([raw],{type:'application/octet-stream'}));const a=document.createElement('a');a.href=url;a.download='journal-recovery.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}}>Export private recovery copy</button><p>Keep this file private; it may contain family observations and images.</p></main>)}
