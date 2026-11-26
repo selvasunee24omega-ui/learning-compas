@@ -81,14 +81,16 @@ function Form({ children, action, save, attachments = false }: {children?: React
   </form>
 }
 function InquiryInvitation({ draftId, title, prior, save, attach }: {draftId:string; title: string; prior: boolean; save: (notes: string[]) => void; attach: (photo: string) => void}) {
-  const [ageBand,setAgeBand] = useState<AgeBand>('unknown')
-  const [intent,setIntent] = useState<Intent|undefined>()
-  const [adultPresent,setAdultPresent] = useState(false)
-  const [readiness,setReadiness] = useState<'unknown'|'concrete'|'abstract'>('unknown')
-  const [index,setIndex] = useState(0)
+  const contextKey='learning-compass.draft.context.v1.'+draftId
+  const restored=useRef((()=>{try{return JSON.parse(sessionStorage.getItem(contextKey)??'{}')}catch{return {}}})()).current
+  const [ageBand,setAgeBand] = useState<AgeBand>(['unknown','0-3','3-6','6-9','9-12','12-15','15-18'].includes(restored.ageBand)?restored.ageBand:'unknown')
+  const [intent,setIntent] = useState<Intent|undefined>(restored.intent==='explain'?'explain':undefined)
+  const [adultPresent,setAdultPresent] = useState(restored.adultPresent===true)
+  const [readiness,setReadiness] = useState<'unknown'|'concrete'|'abstract'>(['concrete','abstract'].includes(restored.readiness)?restored.readiness:'unknown')
+  const [index,setIndex] = useState(Number.isInteger(restored.index)&&restored.index>=0?Number(restored.index):0)
   const draftKey='learning-compass.draft.v1.'+draftId
   const [note,setNote] = useState(()=>{try{return sessionStorage.getItem(draftKey)??''}catch{return ''}})
-  function updateNote(value:string){setNote(value);try{if(value)sessionStorage.setItem(draftKey,value);else sessionStorage.removeItem(draftKey)}catch{setError('Draft storage unavailable; save before leaving.')}}
+  function updateNote(value:string){setNote(value);try{if(value){sessionStorage.setItem(contextKey,JSON.stringify({ageBand,intent,adultPresent,readiness,index}));sessionStorage.setItem(draftKey,value)}else{sessionStorage.removeItem(draftKey);sessionStorage.removeItem(contextKey)}}catch{setError('Draft storage unavailable; save before leaving.')}}
   useEffect(()=>{if(!note.trim())return;const guard=(event:MouseEvent)=>{const a=(event.target as Element)?.closest?.('a[href^="#"]');if(a&&!window.confirm('Leave without saving your note?')){event.preventDefault();event.stopPropagation()}};document.addEventListener('click',guard,true);return ()=>document.removeEventListener('click',guard,true)},[note])
   const [error,setError] = useState('')
   const [paused,setPaused] = useState(false)
