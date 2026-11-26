@@ -1,0 +1,351 @@
+{
+  "pack": {
+    "version": "gic-001-draft-1.0",
+    "offerings": [
+      {
+        "id": "gic-001:daylight:6-9",
+        "conceptId": "gic-001:seasonal-daylight",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "relationships",
+        "target": "Compare evening light across dates and explore possible causes.",
+        "terms": [
+          "evening sky",
+          "sunset",
+          "football players",
+          "dark at six"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/p/423ff1fabf1881a19395c475a6a70e5a",
+        "resourceIds": [
+          "gic-001:R01",
+          "gic-001:R02",
+          "gic-001:R03",
+          "gic-001:R04",
+          "gic-001:R05",
+          "gic-001:R06",
+          "gic-001:R07",
+          "gic-001:R08",
+          "gic-001:R09",
+          "gic-001:R10",
+          "gic-001:R11",
+          "gic-001:R12"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "gic-001:R01",
+        "title": "Sun Up, Sun Down",
+        "kind": "read",
+        "href": "https://openlibrary.org/books/OL3503073M/Sun_up_sun_down",
+        "source": "https://openlibrary.org/books/OL3503073M/Sun_up_sun_down",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Read an owned or borrowed copy; invite a connection to the evening walk."
+      },
+      {
+        "id": "gic-001:R02",
+        "title": "The Sun Is My Favorite Star",
+        "kind": "read",
+        "href": "https://www.publishersweekly.com/9780152021276",
+        "source": "https://www.publishersweekly.com/9780152021276",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Hold recommendation until full-text safety review; do not imitate concentrated sunlight activity."
+      },
+      {
+        "id": "gic-001:R03",
+        "title": "Impression, Sunrise",
+        "kind": "look",
+        "href": "https://smarthistory.org/claude-monets-impression-sunrise/",
+        "source": "https://smarthistory.org/claude-monets-impression-sunrise/",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Look quietly; ask where your eyes go first."
+      },
+      {
+        "id": "gic-001:R04",
+        "title": "The Starry Night",
+        "kind": "look",
+        "href": "https://www.moma.org/collection/works/79802",
+        "source": "https://www.moma.org/collection/works/79802",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Ask whether the sky feels still or moving; accept varied responses."
+      },
+      {
+        "id": "gic-001:R05",
+        "title": "Raga Yaman — bansuri",
+        "kind": "listen",
+        "source": "Unresolved source",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "unknown",
+        "safe": false,
+        "instruction": "Listen together if a reviewed recording becomes available; invite a colour response."
+      },
+      {
+        "id": "gic-001:R06",
+        "title": "Clair de lune — Laurens Goedhart",
+        "kind": "listen",
+        "href": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+        "source": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Listen quietly; optional drawing or movement."
+      },
+      {
+        "id": "gic-001:R07",
+        "title": "Make day and night",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Adult holds a cool LED torch steady while child rotates a globe with a home sticker. Notice when home moves into darkness. Never use a laser or look directly at the Sun."
+      },
+      {
+        "id": "gic-001:R08",
+        "title": "Why can days become shorter?",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Adult keeps globe axis parallel at opposite orbital positions around a fixed LED light; compare the illuminated fraction of a rotation at a northern location. Never look directly at the Sun."
+      },
+      {
+        "id": "gic-001:R09",
+        "title": "Two evenings, two skies",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Invite two pictures of remembered and current evenings. Let child choose colours."
+      },
+      {
+        "id": "gic-001:R10",
+        "title": "If the Sun could speak",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Invite an imaginative story. Distinguish fictional ideas from physical causes when relevant."
+      },
+      {
+        "id": "gic-001:R11",
+        "title": "What Causes the Seasons?",
+        "kind": "online",
+        "href": "https://spaceplace.nasa.gov/seasons/en/",
+        "source": "https://spaceplace.nasa.gov/seasons/en/",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Read the short answer together when wanted; connect tilt and orbit to daylight duration."
+      },
+      {
+        "id": "gic-001:R12",
+        "title": "Our Evening Sky Diary",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Only after sustained interest or explicit request: compare selected evenings at a fixed time; note clouds and published sunset times, optionally create timeline. No compulsory schedule or precise location collection."
+      }
+    ]
+  },
+  "editorial": {
+    "release": "blocked",
+    "reviewDate": "2026-11-26",
+    "notes": "Staging only; pack matches existing Pack shape. Missing kind for activities deliberately avoids unsupported runtime enums. safe=false means not authorized, not necessarily intrinsically unsafe. No runtime import. Future toolkit schema must support activities, experiment, expression and project explicitly.",
+    "records": [
+      {
+        "resourceId": "gic-001:R01",
+        "tool": "read",
+        "minutes": 5,
+        "materials": [
+          "book"
+        ],
+        "review": "Bibliographic review only; full text and India availability pending.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R02",
+        "tool": "read",
+        "minutes": 5,
+        "materials": [
+          "book"
+        ],
+        "review": "Review identifies a leaf smouldering under magnified sunlight; blocked.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R03",
+        "tool": "look",
+        "minutes": 3,
+        "materials": [],
+        "review": "Artwork identified; no image reproduction.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R04",
+        "tool": "look",
+        "minutes": 3,
+        "materials": [],
+        "review": "Official museum record; link only.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R05",
+        "tool": "listen",
+        "minutes": 5,
+        "materials": [],
+        "review": "Exact recording unresolved.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R06",
+        "tool": "listen",
+        "minutes": 5,
+        "materials": [],
+        "review": "Recording identified; audio and license verification pending.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R07",
+        "tool": "experiment",
+        "minutes": 5,
+        "materials": [
+          "globe",
+          "sticker",
+          "LED torch"
+        ],
+        "review": "Original model; adult supervision; explains rotation only.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R08",
+        "tool": "experiment",
+        "minutes": 10,
+        "materials": [
+          "tilted globe",
+          "LED torch"
+        ],
+        "review": "Original model; supervision; approximate scale and geometry; source NASA Space Place.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R09",
+        "tool": "expression",
+        "minutes": 10,
+        "materials": [
+          "paper",
+          "colours"
+        ],
+        "review": "Original creative activity.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R10",
+        "tool": "expression",
+        "minutes": 5,
+        "materials": [],
+        "review": "Original storytelling activity.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R11",
+        "tool": "online",
+        "minutes": 5,
+        "materials": [],
+        "review": "Official NASA source checked.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending"
+      },
+      {
+        "resourceId": "gic-001:R12",
+        "tool": "project",
+        "minutes": 10,
+        "materials": [
+          "notebook"
+        ],
+        "review": "Original optional later project; duration per session.",
+        "followUp": "Optional presentation or pause",
+        "entry": "later-only",
+        "approval": "pending"
+      }
+    ]
+  }
+}
