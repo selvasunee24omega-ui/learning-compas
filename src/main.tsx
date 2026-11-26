@@ -80,7 +80,7 @@ function Form({ children, action, save, attachments = false }: {children: ReactN
     <button className="button" disabled={image.pending}>{action}</button>
   </form>
 }
-function InquiryInvitation({ title, prior, save }: {title: string; prior: boolean; save: (notes: string[]) => void}) {
+function InquiryInvitation({ title, prior, save, attach }: {title: string; prior: boolean; save: (notes: string[]) => void; attach: (photo: string) => void}) {
   const [ageBand,setAgeBand] = useState<AgeBand>('unknown')
   const [intent,setIntent] = useState<Intent|undefined>()
   const [adultPresent,setAdultPresent] = useState(false)
@@ -111,6 +111,7 @@ function InquiryInvitation({ title, prior, save }: {title: string; prior: boolea
     {ageBand==='0-3' && <label><input type="checkbox" checked={adultPresent} disabled={!!note.trim()} onChange={e=>{setAdultPresent(e.target.checked);setIndex(0)}}/> I am observing alongside my child</label>}
     <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent('explain');setIndex(0)}}>Help me explain</button>
     <button type="button" className="text-link" disabled={!!note.trim()} onClick={()=>{setIntent(undefined);setIndex(0)}}>Return to observing</button></details>}
+    {decision.canRecord && invitation.intent!=='wait' && invitation.intent!=='reflect' && !note.trim() && <details><summary>Add a picture (optional)</summary><p>Only attach a picture you have permission to keep. Avoid identifying or private images.</p><Form action="Save attachment" attachments save={(_,photo)=>{if(!photo)throw Error('Choose a picture first.');attach(photo)}}/></details>}
   </section>
 }
 function App() {
@@ -211,7 +212,7 @@ function App() {
         {question ? <><InquiryInvitation key={question.id} title={question.title} prior={journal.explorations.some(item => item.questionId === question.id)} save={notes => {
           const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes}
           commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [makeQuestion(notes[6]), ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
-        }}/></> : questionRows(journal.questions)}
+        }} attach={photo=>{const exploration={id:crypto.randomUUID(),date:dateKey(),questionId:question.id,notes:steps.map(()=>''),photo};commit(latest=>({...latest,explorations:[exploration,...latest.explorations]}),'library/'+exploration.id,'Attachment saved.')}}/></> : questionRows(journal.questions)}
       </>}
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
