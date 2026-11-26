@@ -1,15 +1,17 @@
-import {createHash} from 'node:crypto'
+import {createHash,verify} from 'node:crypto'
 import {readFileSync,mkdirSync,writeFileSync} from 'node:fs'
 import {stage,release} from '../.inquiry-test/content.js'
 const hash=x=>createHash('sha256').update(x).digest('hex')
-const [snapshotPath,reviewPath,out]=process.argv.slice(2)
-if(!snapshotPath||!reviewPath||!out)throw Error('Usage: snapshot review output-directory')
-const bytes=readFileSync(snapshotPath),s=stage(JSON.parse(bytes)),review=JSON.parse(readFileSync(reviewPath,'utf8'))
+const [snapshotPath,reviewPath,out,publicKeyPath,signaturePath]=process.argv.slice(2)
+if(!snapshotPath||!reviewPath||!out||!publicKeyPath||!signaturePath)throw Error('Usage: snapshot review output-directory')
+const reviewBytes=readFileSync(reviewPath)
+if(!verify(null,reviewBytes,readFileSync(publicKeyPath),readFileSync(signaturePath)))throw Error('Invalid reviewer signature')
+const bytes=readFileSync(snapshotPath),s=stage(JSON.parse(bytes)),review=JSON.parse(reviewBytes)
 if(review.snapshotSha256!==hash(bytes)||!review.reviewer?.trim()||!review.rationale?.trim()||!Array.isArray(review.approvedIds))throw Error('Review not bound to snapshot')
 const ids=new Set(review.approvedIds)
-for(const row of [...s.concepts,...s.offerings])row.status=ids.delete(row.id)&&row.status!=='withdrawn'?'approved':'draft'
+for(const row of [...s.concepts,...s.offerings])row.status=row.status==='withdrawn'?'withdrawn':ids.delete(row.id)?'approved':'draft'
 if(ids.size)throw Error('Unknown approval IDs')
-for(const e of s.edges)e.status='draft'
+for(const e of s.edges)if(e.status!=='withdrawn')e.status='draft'
 const candidate=release(s)
 if(!candidate.offerings.length)throw Error('No approved offerings')
 const body=JSON.stringify({candidate,review},null,2)
