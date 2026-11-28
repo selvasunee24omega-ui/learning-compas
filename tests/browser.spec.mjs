@@ -435,7 +435,7 @@ for (const width of [390,1280]) {
   const snapshot=()=>page.evaluate(()=>localStorage.getItem('learning-compass.journal.v1'))
   const before=await snapshot()
   await page.getByRole('button',{name:'Offer a private inner moment'}).click()
-  await expect(page.getByText(/Silence is not assent/)).toBeVisible()
+  await expect(page.getByText(/silence is not assent/i)).toBeVisible()
   await expect(page.getByRole('link',{name:'Record something we noticed (optional)'})).toHaveCount(0)
   await expect(page.getByRole('link',{name:'Follow a new wonder (optional)'})).toHaveCount(0)
   expect(await snapshot()).toBe(before)
