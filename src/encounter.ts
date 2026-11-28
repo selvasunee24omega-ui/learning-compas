@@ -1,3 +1,5 @@
+import { selectNoticing } from './noticing.js'
+import type { NoticeLens } from './noticing.js'
 import { practices } from './thinking-practices.js'
 import type { ResourceFeedback } from './thinking-practices.js'
 import { enrich, pilotPack, resourceKinds, sharedResources } from './pedagogy.js'
@@ -28,6 +30,7 @@ export type Invitation = { id: string; routine: Routine; prompt: string; reason:
 export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string; refinedQuestion?: string; resourceFeedback?:ResourceFeedback }
 export type InquiryInput = {
   words: string
+  parentNoticing?: { lens?: NoticeLens; innerConsent?: boolean }
   moments: readonly InquiryMoment[]
   override?: Routine
   skipped?: readonly string[]
@@ -63,7 +66,7 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     const eveningSky = isEveningSky(evidence)
     const conceptId = eveningSky ? 'gic-001:seasonal-daylight' : undefined
     const policy = enrich({
-      text:evidence, safetyContext:[input.thinkTogether?.response ?? '', ...moments.map(moment => moment.refinedQuestion ?? '')].join('\n'),
+      text:evidence, parentNoticing: input.parentNoticing !== undefined, safetyContext:[input.thinkTogether?.response ?? '', ...moments.map(moment => moment.refinedQuestion ?? '')].join('\n'),
       ageBand:'6-9', readiness:'concrete', hazard:'unknown',
       intent:paused ? 'wait' : intent,
     }, pack, 'en', conceptId)
@@ -89,6 +92,10 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     if (blocked || intent === 'express') return wrap(policyInvitation())
 
     if (input.feedback?.status === 'declined') return wrap(null)
+    if (input.parentNoticing && !words.trim() && !moments.length && (!intent || intent === 'observe')) {
+      const item = selectNoticing(input.parentNoticing.lens, [...used], input.parentNoticing.innerConsent === true)
+      return wrap(item ? {id:item.id,routine:'noticing',prompt:item.prompt,reason:item.reason} : null)
+    }
     const continuation = input.thinkTogether ?? (input.feedback?.response.trim() ? {response:input.feedback.response} : undefined)
     if (input.feedback && !continuation) return wrap(input.feedback.current)
     if (continuation) {
