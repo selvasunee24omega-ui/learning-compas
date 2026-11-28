@@ -7,9 +7,10 @@ export const noticingInvitations = [
  {id:'notice-pattern',lens:'pattern',prompt:'Look for a repeating shape in a kolam, fabric or floor pattern.',reason:'Everyday designs invite mathematical noticing.'},
  {id:'notice-art',lens:'art',prompt:'Spend a little time looking at a picture together, without explaining it.',reason:'Art invites attention and appreciation.'},
  {id:'notice-social',lens:'social',prompt:'Notice a small act of helpfulness in your everyday life together.',reason:'Shared attention can make kindness visible without judging anyone.'},
- {id:'notice-inner',lens:'inner',prompt:'If your child wishes, offer a moment to notice how they feel. Nothing needs to be shared.',reason:'Inner awareness is voluntary and private.'},
+ {id:'notice-inner',lens:'inner',prompt:'Ask if your child would like a quiet moment to notice how they feel. If they decline or keep playing, let them. Nothing needs to be shared or saved.',reason:'Inner awareness is voluntary and private.'},
 ] as const
-export function selectNoticing(lens:NoticeLens='nearby', skipped:readonly string[]=[], innerConsent=false) {
- const eligible=noticingInvitations.filter(item=>!skipped.includes(item.id) && (item.lens!=='inner'||innerConsent))
+// Parent permission to offer only; never evidence of child assent.
+export function selectNoticing(lens:NoticeLens='nearby', skipped:readonly string[]=[], allowInnerOffer=false) {
+ const eligible=noticingInvitations.filter(item=>!skipped.includes(item.id) && (item.lens!=='inner'||allowInnerOffer))
  return eligible.find(item=>item.lens===lens) ?? eligible.find(item=>item.lens==='nearby') ?? eligible.find(item=>item.lens!=='inner') ?? null
 }
