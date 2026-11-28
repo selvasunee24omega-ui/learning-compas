@@ -19,12 +19,6 @@ const routes = [
   ['today', 'Today', House], ['observe', 'Observe', Eye], ['wonder', 'Wonder', MessageCircle],
   ['explore', 'Explore', Telescope], ['library', 'Library', BookOpen],
 ] as const
-const prompts = [
-  ['Follow a shadow', 'Look at the shadows around your home today. Can you find one that changes shape? What do you think is making it change?'],
-  ['Listen to the wind', 'Stand quietly near a window or outdoors. Which sounds come and go? What moves just before you hear them?'],
-  ['Look closely at a leaf', 'Pick two fallen leaves. How are their edges, colours and lines alike? Where do they differ?'],
-  ['Watch a drop of water', 'Put a drop of water on a plate and another on a leaf. What do you notice when you tilt each one?'],
-]
 const getRoute = () => location.hash.slice(1) || 'today'
 const originalText = (data: FormData, key: string) => String(data.get(key) ?? '')
 const readText = (data: FormData, key: string) => originalText(data, key).trim()
@@ -41,6 +35,26 @@ function readNavigation(route: string, journal: Journal) {
       (explorationId ? item.id === explorationId : item.resumeStep !== undefined))
     : undefined
   return { route, legacy }
+}
+
+function MomentToNotice() {
+  const [skipped,setSkipped] = useState<string[]>([])
+  const [dismissed,setDismissed] = useState(false)
+  const [guidance,setGuidance] = useState(false)
+  const invitation = composeEncounter({words:'',moments:[],parentNoticing:{},skipped}).invitation
+  return <div className="hero-copy">
+    <p className="eyebrow"><Sun size={16}/> Living Observation Practices</p>
+    <h2 id="daily-title">A moment to notice</h2>
+    {dismissed || !invitation ? <><p role="status">Nothing needs to be completed.</p><button type="button" onClick={()=>{setSkipped([]);setDismissed(false);setGuidance(false)}}>Show an invitation</button></> : <>
+      <p aria-live="polite">{invitation.prompt}</p>
+      <p>Enjoy it together. No question or record is needed.</p>
+      <button type="button" className="button" aria-expanded={guidance} onClick={()=>setGuidance(v=>!v)}>{guidance?'Hide guidance':'Explore together'}</button>
+      {guidance && <p>Follow what catches your child's attention. If they are absorbed, give them space. Stop whenever they wish.</p>}
+      <button type="button" onClick={()=>{setSkipped(v=>[...v,invitation.id]);setGuidance(false)}}>Another invitation</button>
+      <button type="button" onClick={()=>{setDismissed(true);setGuidance(false)}}>Not now</button>
+      <a className="text-link" href="#observe">Record something we noticed (optional)</a>
+    </>}
+  </div>
 }
 
 function PageHeading({ label, title, children }: {label: string; title: string; children: ReactNode}) {
@@ -628,7 +642,6 @@ function App() {
   const inquiryContext = inquiryObservation ? [inquiryObservation.senses,inquiryObservation.surprise,inquiryObservation.question].filter(Boolean).join('\n') : undefined
   const inquiryWords = inquiry?.words ?? sourceObservation?.title ?? sourceQuestion?.title ?? question?.title
   const date = new Date()
-  const [promptTitle, prompt] = prompts[(date.getDate() - 1) % prompts.length]
   const carrying = journal.questions
   useEffect(() => {
     function change() {
@@ -783,7 +796,7 @@ function App() {
       {section === 'today' && <>
         <header className="welcome"><p className="eyebrow"><Sun size={15}/>{date.toLocaleDateString('en', {weekday:'long',month:'long',day:'numeric'})}</p><h1>Hello, curious family.</h1><p>What might we notice together today?</p></header>
         <section className="hero" aria-labelledby="daily-title">
-          <div className="hero-copy"><p className="eyebrow"><Sun size={16}/> Today’s wonder</p><h2 id="daily-title">{promptTitle}</h2><p>{prompt}</p><a className="button" href="#observe"><Eye size={18}/> Begin noticing</a></div>
+          <MomentToNotice/>
           <img src="/meadow.jpg" alt="Soft morning light across a grassy meadow"/>
         </section>
         <div className="home-grid">
