@@ -22,7 +22,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R002",
@@ -44,7 +46,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R003",
@@ -66,7 +70,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R004",
@@ -88,7 +94,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R005",
@@ -109,8 +117,12 @@
       "rights": "original",
       "status": "draft",
       "safe": false,
-      "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "conceptIds": [
+        "math:N48"
+      ],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "verified-existing-draft-id-review-pending",
+      "mappingSource": "content/staging/math-v1.json at verified observation base 184892dc230fe91b1496a915a518c6539d7a8acf"
     },
     {
       "id": "JOY-R006",
@@ -132,7 +144,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R007",
@@ -153,8 +167,12 @@
       "rights": "original",
       "status": "draft",
       "safe": false,
-      "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "conceptIds": [
+        "math:A04"
+      ],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "verified-existing-draft-id-review-pending",
+      "mappingSource": "content/staging/math-v1.json at verified observation base 184892dc230fe91b1496a915a518c6539d7a8acf"
     },
     {
       "id": "JOY-R008",
@@ -176,7 +194,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R009",
@@ -198,7 +218,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R010",
@@ -220,7 +242,9 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R011",
@@ -244,7 +268,9 @@
       "conceptIds": [],
       "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
       "privateInner": true,
-      "releaseBlocked": true
+      "releaseBlocked": true,
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     },
     {
       "id": "JOY-R012",
@@ -266,7 +292,20 @@
       "status": "draft",
       "safe": false,
       "conceptIds": [],
-      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required."
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
     }
-  ]
+  ],
+  "editorialGate": {
+    "release": "blocked",
+    "requirements": [
+      "Resolve existing canonical concept and age-band offering",
+      "Independent factual and developmental review",
+      "Cultural and accessibility review",
+      "Original rights verification",
+      "Existing signed toolkit release approval"
+    ],
+    "note": "Draft mappings are not approved runtime links. No new concept IDs created."
+  }
 }
