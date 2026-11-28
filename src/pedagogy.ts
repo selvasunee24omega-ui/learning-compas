@@ -41,7 +41,7 @@ export function retrieve(ctx:InquiryContext,pack:Pack,language='en',conceptId?:s
 export function enrich(ctx:InquiryContext,pack:Pack=pilotPack,language='en',conceptId?:string){
  const initial=decide(ctx)
  const blocked=['safety','wait','reflect','toddler'].includes(initial.invitation.id)
- const intent=blocked?initial.invitation.intent:ctx.intent??classify(ctx.text)
+ const intent=blocked?initial.invitation.intent:ctx.intent??(ctx.parentNoticing && !ctx.text.trim() ? 'observe' : classify(ctx.text))
  const decision=blocked?initial:decide({...ctx,intent})
  const matches=blocked?[]:retrieve(ctx,pack,language,conceptId)
  const invitation=decision.invitation.id==='observe'&&ctx.ageBand!=='unknown'&&(ctx.readiness==='abstract'||ctx.ageBand==='3-6'||ctx.ageBand==='6-9')?{...decision.invitation,prompt:variants[ctx.ageBand]}:decision.invitation
