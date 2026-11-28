@@ -89,9 +89,9 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
       prompt:policy.invitation.prompt, reason:policy.reason,
     })
     if (paused) return wrap(null)
-    if (blocked || intent === 'express') return wrap(policyInvitation())
-
+    if (policy.invitation.id === 'safety') return wrap(policyInvitation())
     if (input.feedback?.status === 'declined') return wrap(null)
+    if (blocked || intent === 'express') return wrap(policyInvitation())
     if (input.parentNoticing && !words.trim() && !moments.length && (!intent || intent === 'observe')) {
       const item = selectNoticing(input.parentNoticing.lens, [...used], input.parentNoticing.innerConsent === true)
       return wrap(item ? {id:item.id,routine:'noticing',prompt:item.prompt,reason:item.reason} : null)
