@@ -42,7 +42,7 @@ function MomentToNotice() {
   const [dismissed,setDismissed] = useState(false)
   const [guidance,setGuidance] = useState(false)
   const [inner,setInner] = useState(false)
-  const invitation = composeEncounter({words:'',moments:[],parentNoticing:inner?{lens:'inner',innerConsent:true}:{},skipped:inner?[]:skipped}).invitation
+  const invitation = composeEncounter({words:'',moments:[],parentNoticing:inner?{lens:'inner',allowInnerOffer:true}:{},skipped:inner?[]:skipped}).invitation
   return <div className="hero-copy">
     <p className="eyebrow"><Sun size={16}/> Living Observation Practices</p>
     <h2 id="daily-title">A moment to notice</h2>
@@ -52,8 +52,8 @@ function MomentToNotice() {
       <button type="button" className="button" aria-expanded={guidance} onClick={()=>setGuidance(v=>!v)}>{guidance?'Hide guidance':'Explore together'}</button>
       {guidance && <p>Follow what catches your child's attention. If they are absorbed, give them space. Stop whenever they wish.</p>}
       <button type="button" onClick={()=>{if(inner){setInner(false)}else{setSkipped(v=>[...v,invitation.id])}setGuidance(false)}}>Another invitation</button>
-      <button type="button" onClick={()=>{setDismissed(true);setGuidance(false)}}>Not now</button>
-      {inner ? <p>Keep this moment private. Nothing needs to be shared or saved.</p> : <><button type="button" onClick={()=>{setInner(true);setGuidance(false)}}>Offer a private inner moment</button><a className="text-link" href="#observe">Record something we noticed (optional)</a><a className="text-link" href="#wonder">Follow a new wonder (optional)</a></>}
+      <button type="button" onClick={()=>{setDismissed(true);setGuidance(false);setInner(false)}}>Not now</button>
+      {inner ? <p>This is only an offer. Follow your child’s willingness; silence is not assent. Nothing needs to be shared or saved.</p> : <><button type="button" onClick={()=>{setInner(true);setGuidance(false)}}>Offer a private inner moment</button><a className="text-link" href="#observe">Record something we noticed (optional)</a><a className="text-link" href="#wonder">Follow a new wonder (optional)</a></>}
     </>}
   </div>
 }
