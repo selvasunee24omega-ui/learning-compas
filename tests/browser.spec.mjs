@@ -427,3 +427,23 @@ for (const width of [390,1280]) {
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
  })
 }
+
+for (const width of [390,1280]) {
+ test('private inner offer leaves journal unchanged at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/')
+  const snapshot=()=>page.evaluate(()=>localStorage.getItem('learning-compass.journal.v1'))
+  const before=await snapshot()
+  await page.getByRole('button',{name:'Offer a private inner moment'}).click()
+  await expect(page.getByText(/Silence is not assent/)).toBeVisible()
+  await expect(page.getByRole('link',{name:'Record something we noticed (optional)'})).toHaveCount(0)
+  await expect(page.getByRole('link',{name:'Follow a new wonder (optional)'})).toHaveCount(0)
+  expect(await snapshot()).toBe(before)
+  await page.getByRole('button',{name:'Not now',exact:true}).click()
+  await expect(page.getByText('Nothing needs to be completed.')).toBeVisible()
+  expect(await snapshot()).toBe(before)
+  await page.reload()
+  await expect(page.getByRole('button',{name:'Offer a private inner moment'})).toBeVisible()
+  expect(await snapshot()).toBe(before)
+ })
+}
