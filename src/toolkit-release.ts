@@ -1,3 +1,4 @@
+import { validJoy } from './joy.js'
 import { practices } from './thinking-practices.js'
 import { resourceKinds } from './pedagogy.js'
 import type { Offering, Pack, Resource, ResourceDetail } from './pedagogy.js'
@@ -71,6 +72,7 @@ export function stageToolkit(raw:unknown): Staging {
         || (record.curriculum !== undefined && (!Array.isArray(record.curriculum)
           || record.curriculum.some(entry => !entry || ![entry.pathway,entry.connection,entry.source].every(text))
           || new Set(record.curriculum.map(entry => entry.pathway)).size !== record.curriculum.length))
+        || (record.joy !== undefined && (!validJoy(record.joy) || resource.rights !== 'original'))
         || !validGuidance(record.guidance) || !text(record.safety) || (record.followUp !== undefined && !text(record.followUp))
         || !['any-suitable-stage','later-only'].includes(record.entry)
         || (resource.kind === 'project' && record.entry !== 'later-only')) throw Error('Invalid toolkit editorial detail')
@@ -92,10 +94,11 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
       status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      ...(joy && {joy:{mode:joy.mode,purpose:joy.purpose,fictional:joy.fictional,factualNote:joy.factualNote,culturalContext:joy.culturalContext,accessibleAlternative:joy.accessibleAlternative}}),
       curriculum:curriculum?.map(({pathway,connection,source}) => ({pathway,connection,source})),...(guidance && {guidance:{practice:guidance.practice,before:guidance.before,
         during:guidance.during,after:guidance.after,deeper:guidance.deeper,
         vocabulary:guidance.vocabulary?.map(({word,meaning,example}) => ({word,meaning,example}))}})}})
