@@ -30,7 +30,7 @@ export type Invitation = { id: string; routine: Routine; prompt: string; reason:
 export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string; refinedQuestion?: string; resourceFeedback?:ResourceFeedback }
 export type InquiryInput = {
   words: string
-  parentNoticing?: { lens?: NoticeLens; innerConsent?: boolean }
+  parentNoticing?: { lens?: NoticeLens; allowInnerOffer?: boolean }
   moments: readonly InquiryMoment[]
   override?: Routine
   skipped?: readonly string[]
@@ -93,7 +93,7 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     if (input.feedback?.status === 'declined') return wrap(null)
     if (blocked || intent === 'express') return wrap(policyInvitation())
     if (input.parentNoticing && !words.trim() && !moments.length && (!intent || intent === 'observe')) {
-      const item = selectNoticing(input.parentNoticing.lens, [...used], input.parentNoticing.innerConsent === true)
+      const item = selectNoticing(input.parentNoticing.lens, [...used], input.parentNoticing.allowInnerOffer === true)
       return wrap(item ? {id:item.id,routine:'noticing',prompt:item.prompt,reason:item.reason} : null)
     }
     const continuation = input.thinkTogether ?? (input.feedback?.response.trim() ? {response:input.feedback.response} : undefined)
