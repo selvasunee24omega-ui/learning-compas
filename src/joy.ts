@@ -1,4 +1,5 @@
 import type { Resource, Offering } from './pedagogy.js'
+import { decide } from './inquiry.js'
 import type { InquiryContext } from './inquiry.js'
 export const joyModes = ['story','humour','riddle','role-play','play','analogy'] as const
 export type JoyMode = typeof joyModes[number]
@@ -32,7 +33,7 @@ export type JoyContext = {
  // Only call with the existing signed-release pack and policy-approved encounter.
 export function selectJoy(ctx: JoyContext, matches: readonly Offering[], resources: readonly Resource[]): Resource | null {
  if(ctx.paused || ctx.declined || ctx.distressed || ctx.sensitive || ctx.privateInner || ctx.directAnswer ||
- ctx.inquiry.hazard !== 'none' || ctx.inquiry.ageBand !== '6-9' || ctx.inquiry.readiness === 'unknown' ||
+ ctx.inquiry.hazard !== 'none-reported' || ['safety','wait','reflect','toddler','teach'].includes(decide(ctx.inquiry).invitation.id) || ctx.inquiry.ageBand !== '6-9' || ctx.inquiry.readiness === 'unknown' ||
  !ctx.requestedMode || !ctx.conceptId.trim()) return null
  const ids = new Set(matches.filter(o=>o.status==='approved' && o.conceptId===ctx.conceptId && o.band===ctx.inquiry.ageBand &&
  (ctx.inquiry.readiness==='abstract'||['meaning','representation','relationships','procedure'].includes(o.depth)))
