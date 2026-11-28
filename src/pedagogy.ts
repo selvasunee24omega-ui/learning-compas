@@ -1,3 +1,4 @@
+import type { JoyDetail } from './joy.js'
 import type { ExperienceGuidance } from './thinking-practices.js'
 import {decide} from './inquiry.js'
 import type {AgeBand,InquiryContext,Intent} from './inquiry.js'
@@ -7,6 +8,7 @@ export type Offering = {id:string; conceptId:string; band:Band; provision:'found
 export const resourceKinds = ['read','look','listen','online','experiment','creative','project','field','math'] as const
 export type ResourceKind = typeof resourceKinds[number]
 export type ResourceDetail = {
+  joy?:JoyDetail;
   minutes:number; materials:readonly string[]; facilitation:string; safety:string;
   guidance?:ExperienceGuidance; nextIds?:readonly string[]; livingBook?:boolean; knowledge?:string;
   connections?:readonly string[];
