@@ -5,6 +5,8 @@ import { pathToFileURL } from 'node:url'
 import { stage, release } from '../.inquiry-test/content.js'
 import { stageToolkit, adaptToolkitRelease } from '../.inquiry-test/toolkit-release.js'
 
+import { adaptExpressionRelease } from '../.inquiry-test/expression-release.js'
+
 const hash = value => createHash('sha256').update(value).digest('hex')
 
 export function verifiedCandidate(snapshotBytes, reviewBytes, keyBytes, signature, trustedDigest) {
@@ -16,7 +18,9 @@ export function verifiedCandidate(snapshotBytes, reviewBytes, keyBytes, signatur
       || !Array.isArray(review.approvedIds) || new Set(review.approvedIds).size !== review.approvedIds.length) {
     throw Error('Review not bound to snapshot')
   }
-  const candidate = raw?.pack
+  const candidate = raw?.kind === 'expression-v1'
+    ? { expressions: adaptExpressionRelease(raw.records,review.approvedIds,review.resourceEvidence), offerings:[] }
+    : raw?.pack
     ? adaptToolkitRelease(stageToolkit(raw),review.approvedIds,review.resourceEvidence)
     : projectContent(stage(raw),review.approvedIds)
   const body = JSON.stringify({candidate, review, signature:signature.toString('base64'), reviewerKeySha256:trustedDigest}, null, 2)
@@ -40,8 +44,8 @@ function projectContent(snapshot,approvedIds) {
 export function verifyRollback(expectedDigest, artifact, inputs, withdrawnIds) {
   const verified = verifiedCandidate(...inputs)
   if (verified.digest !== expectedDigest || verified.body !== artifact) throw Error('Candidate does not match verified review')
-  const { concepts = [], offerings, edges = [], resources = [] } = verified.candidate
-  if ([...concepts,...offerings,...edges,...resources].some(row => withdrawnIds.has(row.id))
+  const { concepts = [], offerings, edges = [], resources = [], expressions = [] } = verified.candidate
+  if ([...concepts,...offerings,...edges,...resources,...expressions].some(row => withdrawnIds.has(row.id))
       || offerings.some(row => withdrawnIds.has(row.conceptId))) throw Error('Candidate includes withdrawn content')
   return verified.candidate
 }
