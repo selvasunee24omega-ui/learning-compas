@@ -76,3 +76,75 @@ Gate status: developmental draft populated; canonical registry and specialist so
 
 
 Additional source review: https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory ; https://doi.org/10.3389/feduc.2021.581216 ; https://journals.sagepub.com/stoken/rbtfl/Z10jaVH/60XQM/full . References only; no third-party assets copied. Canonical registry and claim-level rights remain open. GitHub code searches for concept and CAND-INR-006 returned no matches; not proof of absence.
+
+## MI-07.4A — superseding ownership disposition (review)
+All 64 rows classified against inspected Atlas candidate registry and Living Memory review records. Exact candidate reuse is not production approval. Specialist depth is not alias; related records require distinct semantic review; gap means not located in inspected records, not proven absent globally. {"Related, distinct":17,"Specialist depth":19,"Gap in inspected records":15,"Review-local reuse":11,"Exact candidate reuse":2}.
+
+| Row | Concept | Disposition | Reference or proposed owner |
+| --- | --- | --- | --- |
+| 1 | Sensory perception | Related, distinct | CAND-INR-001 |
+| 2 | Selective attention | Specialist depth | CAND-INR-003 / B2.3 row 1 |
+| 3 | Sustained attention | Specialist depth | CAND-INR-003 |
+| 4 | Divided attention | Specialist depth | CAND-INR-003 |
+| 5 | Attention switching | Specialist depth | CAND-INR-003 |
+| 6 | Inattentional blindness | Specialist depth | CAND-INR-003 |
+| 7 | Habituation | Gap in inspected records | D12 |
+| 8 | Cognitive load | Specialist depth | CAND-INR-003 / B2.3 row 7 |
+| 9 | Encoding | Review-local reuse | F3.1B.2.3 row 2 |
+| 10 | Working memory | Review-local reuse | F3.1B.2.3 row 7 |
+| 11 | Long-term memory | Specialist depth | B2.3 rows 8–10 (umbrella) |
+| 12 | Episodic memory | Review-local reuse | F3.1B.2.3 row 9 |
+| 13 | Semantic memory | Review-local reuse | F3.1B.2.3 row 8 |
+| 14 | Procedural memory | Review-local reuse | F3.1B.2.3 row 10 |
+| 15 | Retrieval | Review-local reuse | F3.1B.2.3 row 5 |
+| 16 | Memory reconstruction | Specialist depth | B2.3 row 13 (broader mechanism) |
+| 17 | Spaced practice | Review-local reuse | F3.1B.2.3 row 20 |
+| 18 | Retrieval practice | Review-local reuse | F3.1B.2.3 row 21 |
+| 19 | Metacognitive awareness | Specialist depth | CAND-INR-006 |
+| 20 | Metacognitive monitoring | Specialist depth | CAND-INR-006 |
+| 21 | Metacognitive regulation | Specialist depth | CAND-INR-006 |
+| 22 | Knowledge of strategies | Specialist depth | CAND-INR-006 |
+| 23 | Confidence calibration | Review-local reuse | F3.1B.2.3 row 29 |
+| 24 | Illusion of understanding | Specialist depth | CAND-INR-006 |
+| 25 | Reflective learning | Specialist depth | CAND-INR-006 |
+| 26 | Transfer | Review-local reuse | F3.1B.2.3 row 25 |
+| 27 | Confirmation bias | Gap in inspected records | D12 |
+| 28 | Anchoring | Gap in inspected records | D12 |
+| 29 | Availability heuristic | Gap in inspected records | D12 |
+| 30 | Framing effect | Gap in inspected records | D12 |
+| 31 | Halo effect | Gap in inspected records | D12 |
+| 32 | Sunk-cost effect | Gap in inspected records | D12 |
+| 33 | Loss aversion | Gap in inspected records | D12 |
+| 34 | Overconfidence | Gap in inspected records | D12 |
+| 35 | Conformity | Gap in inspected records | D12 |
+| 36 | Fundamental attribution error | Gap in inspected records | D12 |
+| 37 | Inhibitory control | Related, distinct | CAND-INR-003 |
+| 38 | Cognitive flexibility | Related, distinct | CAND-INR-006 |
+| 39 | Planning | Specialist depth | CAND-LIF-005 |
+| 40 | Prioritization | Specialist depth | CAND-LIF-005 |
+| 41 | Task initiation | Related, distinct | CAND-LIF-005 |
+| 42 | Time estimation | Related, distinct | CAND-LIF-005 |
+| 43 | Self-monitoring | Related, distinct | CAND-INR-006 |
+| 44 | Environmental scaffolding | Related, distinct | CAND-INR-003/008 |
+| 45 | Intrinsic motivation | Specialist depth | CAND-INR-007 |
+| 46 | Extrinsic motivation | Specialist depth | CAND-INR-007 |
+| 47 | Self-efficacy | Related, distinct | CAND-INR-007 |
+| 48 | Habit formation | Specialist depth | CAND-INR-008 |
+| 49 | Procrastination | Related, distinct | CAND-INR-007/008 |
+| 50 | Temporal discounting | Related, distinct | CAND-INR-007 |
+| 51 | Emotion-related avoidance | Related, distinct | CAND-INR-004/007 |
+| 52 | Implementation intentions | Related, distinct | CAND-INR-008 |
+| 53 | Synaptic plasticity | Gap in inspected records | D08/D01 |
+| 54 | Experience-dependent plasticity | Gap in inspected records | D08/D01 |
+| 55 | Skill acquisition | Related, distinct | B2.3 row 24 |
+| 56 | Sensitive periods | Gap in inspected records | D08/D01 |
+| 57 | Consolidation | Review-local reuse | F3.1B.2.3 row 3 |
+| 58 | Adaptive limits | Gap in inspected records | D08/D01 |
+| 59 | Emotional awareness | Exact candidate reuse | CAND-INR-004 |
+| 60 | Emotional regulation | Related, distinct | CAND-INR-004 |
+| 61 | Perspective-taking | Exact candidate reuse | CAND-REL-005 |
+| 62 | Theory of mind | Related, distinct | CAND-REL-005 |
+| 63 | Empathy | Related, distinct | CAND-REL-004/005 |
+| 64 | Social learning | Related, distinct | B2.3 row 27 |
+
+Release blockers: production registry not retrieved; specialist evidence and rights review open. No new canonical IDs. Preserve 384 cells and 24 pilots. Supersedes earlier unresolved disposition table, not developmental matrix.
