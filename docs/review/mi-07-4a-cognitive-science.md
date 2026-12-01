@@ -169,3 +169,15 @@ Review only. Sources retrieved 2 December: [S1 OpenStax critical reflection](htt
 | 56 | Sensitive periods | Circuit-specific heightened responsiveness; not universal deadline | S4/S5 | Older learner compare language and sensory examples |
 | 58 | Adaptive limits | Plasticity constrained by circuit and context; not limitless | S5 | Compare different supports for learning |
 Procrastination row 49: S6 supports associations with task aversion, delay, confidence and impulsivity, not child diagnosis or causal certainty. Distinguish rest, fatigue and refusal. Executive function: prior Diamond 2013 reference remains; targeted intervention/age evidence pending. Rights: links and original paraphrases only, no figures, tests, copied activities or third-party assets; asset-level permissions not cleared. No age threshold validated by these sources. All 15 gap dispositions remain provisional until production registry inspection. No canonical IDs, runtime ingestion or pilot scope change.
+
+## MI-07.4A-R2 — targeted source closure 2026-12-02
+Review-only; source abstracts/excerpts retrieved, not complete systematic review.
+| Row | Source | Supported claim and caveat |
+| --- | --- | --- |
+| 7 | Rankin et al 2009 https://pubmed.ncbi.nlm.nih.gov/18854219/ | Repeated stimulation can reduce responding; distinguish sensory adaptation and fatigue. |
+| 31 | Nisbett & Wilson 1977 https://doi.org/10.1037/0022-3514.35.4.250 | Overall impression can influence separate evaluations; adult student experiment, not universal. |
+| 32 | Arkes & Blumer 1985 https://doi.org/10.1016/0749-5978(85)90049-4 | Prior investment can bias continuation; distinguish future benefits and obligations. |
+| 33 | Neural dynamics of loss aversion https://pmc.ncbi.nlm.nih.gov/articles/PMC12007549/ | Relative sensitivity to losses can depend on context and processing; no universal multiplier. |
+| 34 | Moore & Healy 2008 https://pubmed.ncbi.nlm.nih.gov/18426301/ | Overestimation, relative ranking and excessive certainty differ; task-dependent reversals. |
+| 53 | Purves et al https://www.ncbi.nlm.nih.gov/books/NBK11136/ | LTP and LTD describe lasting increases/decreases in synaptic efficacy; no direct inference from children's behavior. |
+Child EF evidence: Takacs & Kassai 2019 https://pubmed.ncbi.nlm.nih.gov/31033315/ meta-analysis 90 studies, 8925 children up to 12; possible improvement but durability not convincingly established. Adolescent review https://pubmed.ncbi.nlm.nih.gov/35914534/ mixed/small effects in typical populations; real-world transfer uncertain. Prefer optional play and practical scaffolding, not promised cognitive enhancement. Child procrastination targeted evidence still open; adult Steel source insufficient. All 15 gap rows now have initial targeted or broad scientific sources, not age-specific validation. Links and original paraphrases only; no copied assets. Registry not independently verified; all 384 cells remain review-only.
