@@ -148,3 +148,24 @@ All 64 rows classified against inspected Atlas candidate registry and Living Mem
 | 64 | Social learning | Related, distinct | B2.3 row 27 |
 
 Release blockers: production registry not retrieved; specialist evidence and rights review open. No new canonical IDs. Preserve 384 cells and 24 pilots. Supersedes earlier unresolved disposition table, not developmental matrix.
+
+## MI-07.4A-R — specialist evidence checkpoint (2026-12-02)
+Review only. Sources retrieved 2 December: [S1 OpenStax critical reflection](https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection); [S2 OpenStax social psychology](https://openstax.org/books/psychology-2e/pages/12-summary); [S3 RAND taxonomy p21](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA100/RRA161-1/RAND_RRA161-1.pdf#page=41); [S4 National Academies childhood development](https://www.nationalacademies.org/read/9824/chapter/12); [S5 Knudsen 2004 review abstract](https://pubmed.ncbi.nlm.nih.gov/15509387/); [S6 Steel 2007 meta-analysis abstract](https://pubmed.ncbi.nlm.nih.gov/17201571/).
+| Row | Concept | Claim / limit | Evidence disposition | Original optional encounter |
+| --- | --- | --- | --- | --- |
+| 7 | Habituation | Reduced response with repetition; distinguish fatigue | Targeted source pending | Notice familiar clock sound |
+| 27 | Confirmation bias | Selective support of prior belief; not proof of dishonesty | S1 introductory support | Seek counterexample to leaf guess |
+| 28 | Anchoring | Initial value can influence estimates; not invariably | S1 | Compare estimates using neutral fictional prices |
+| 29 | Availability | Ease of recall may distort frequency judgment | S1 | Compare memorable event with tally |
+| 30 | Framing | Equivalent descriptions can alter choices | S3 secondary support | Compare 8 of 10 success vs 2 of 10 failure |
+| 31 | Halo effect | One impression may spill into unrelated judgment | Targeted source pending | Separate fictional character skill and appearance |
+| 32 | Sunk cost | Past unrecoverable cost can influence continuation | Targeted source pending | Choose whether to finish an unwanted fictional game |
+| 33 | Loss aversion | Losses may weigh differently from comparable gains; context dependent | Targeted source pending | Compare fictional token choices |
+| 34 | Overconfidence | Confidence can exceed accuracy | Targeted source pending | Guess then check neutral puzzle |
+| 35 | Conformity | Group norms can influence judgments; not always harmful | S2 | Compare independent story preferences |
+| 36 | Attribution error | Traits may be overweighted relative to context; cultural variation | S2 | Consider why fictional friend arrived late |
+| 53 | Synaptic plasticity | Changes in synaptic function or strength; behavior alone does not measure it | S4 broad support; molecular source pending | Older child model of connections |
+| 54 | Experience-dependent plasticity | Experience can alter neural organization across life | S4 | Observe practice without claiming measured brain change |
+| 56 | Sensitive periods | Circuit-specific heightened responsiveness; not universal deadline | S4/S5 | Older learner compare language and sensory examples |
+| 58 | Adaptive limits | Plasticity constrained by circuit and context; not limitless | S5 | Compare different supports for learning |
+Procrastination row 49: S6 supports associations with task aversion, delay, confidence and impulsivity, not child diagnosis or causal certainty. Distinguish rest, fatigue and refusal. Executive function: prior Diamond 2013 reference remains; targeted intervention/age evidence pending. Rights: links and original paraphrases only, no figures, tests, copied activities or third-party assets; asset-level permissions not cleared. No age threshold validated by these sources. All 15 gap dispositions remain provisional until production registry inspection. No canonical IDs, runtime ingestion or pilot scope change.
