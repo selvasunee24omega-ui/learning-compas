@@ -2,7 +2,7 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
-import { dateKey, hints, journalStore, prepareImage, readable, steps } from './journal'
+import { dateKey, findWonders, hints, journalStore, prepareImage, readable, steps } from './journal'
 import type { Journal } from './journal'
 import './style.css'
 
@@ -82,13 +82,14 @@ function App() {
   const [route, setRoute] = useState(getRoute)
   const [journal, setJournal] = useState(() => journalStore.read())
   const [filter, setFilter] = useState<Kind>('All')
+  const [wonderSearch, setWonderSearch] = useState('')
   const [message, setMessage] = useState('')
   const main = useRef<HTMLElement>(null)
   const [section, selected] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
   const date = new Date()
   const [promptTitle, prompt] = prompts[(date.getDate() - 1) % prompts.length]
-  const carrying = journal.questions.filter(item => !journal.explorations.some(exploration => exploration.questionId === item.id))
+  const carrying = journal.questions.filter(item => !item.archived)
   useEffect(() => {
     function change() {
       const next = getRoute()
@@ -167,18 +168,19 @@ function App() {
         <Form action="Save question" save={(data) => {
           const title = readText(data,'title')
           if (!title) throw new Error('Write the question you want to keep.')
-          commit(latest => ({...latest, questions:[makeQuestion(title), ...latest.questions]}), 'wonder', 'Question saved.')
-        }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" required/></Form>
-        <section className="collection"><h2>Our questions</h2>{questionRows(journal.questions)}</section>
+          commit(latest => ({...latest, questions:[{...makeQuestion(title), intention:readText(data,'intention'), context:readText(data,'context')}, ...latest.questions]}), 'wonder', 'Question saved.')
+        }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" required/><Field name="intention" label="What did your child want to discover? (optional)" multiline/><Field name="context" label="Where did this wonder begin? (optional)" multiline/></Form>
+        <section className="collection"><h2>Living wonders</h2><p>Return whenever you wish. No question is overdue.</p><label className="field"><span>Find an earlier wonder</span><input value={wonderSearch} onChange={e => setWonderSearch(e.target.value)} placeholder="Sun, particles, a conversation…"/></label>{questionRows(findWonders(journal.questions,wonderSearch))}{wonderSearch && !findWonders(journal.questions,wonderSearch).length && <p>No matching wonder. Try another word.</p>}<h3>Archived wonders</h3>{questionRows(journal.questions.filter(q => q.archived))}</section>
       </>}
       {section === 'explore' && <>
         <PageHeading label="Explore" title={question?.title ?? 'Follow a question'}>{question ? 'Try one small thing together. You can save your notes and return to the question later.' : 'Pick a question to explore together.'}</PageHeading>
+        {question && <section className="collection"><h2>Pick up the thread</h2>{question.intention && <p><strong>Child’s intention:</strong> {question.intention}</p>}{question.context && <p>{question.context}</p>}{question.parentQuestionId && questionRows(journal.questions.filter(q => q.id === question.parentQuestionId))}{journal.explorations.filter(e => e.questionId === question.id).map(e => <div key={e.id}><p>{readable(e.date)}</p>{e.notes.filter(Boolean).map((note,i) => <p key={i}>{note}</p>)}</div>)}<p>Ask whether your child wants to revisit. Check what is known, what is uncertain, and what evidence supports an explanation. It is fine to stop.</p><button className="text-link" onClick={() => commit(latest => ({...latest,questions:latest.questions.map(q => q.id === question.id ? {...q,archived:!q.archived} : q)}), 'wonder', question.archived ? 'Wonder restored.' : 'Wonder archived.')}>{question.archived ? 'Restore wonder' : 'Archive wonder'}</button></section>}
         {question ? <Form key={question.id} action="Save exploration" attachments save={(data, photo) => {
           const notes = steps.map((_, i) => readText(data, String(i)))
           if (!notes.some(Boolean) && !photo) throw new Error('Add a note or picture before saving.')
           const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes, photo}
-          commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [makeQuestion(notes[6]), ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
-        }}>{steps.map((step, i) => <Field key={step} name={String(i)} label={step} placeholder={hints[i]} multiline/>)}</Form> : questionRows(journal.questions)}
+          commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [{...makeQuestion(notes[6]), parentQuestionId:question.id, context:question.title}, ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
+        }}>{steps.map((step, i) => <Field key={step} name={String(i)} label={step} placeholder={hints[i]} multiline/>)}</Form> : questionRows(journal.questions.filter(q => !q.archived))}
       </>}
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
