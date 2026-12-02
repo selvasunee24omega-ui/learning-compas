@@ -4,6 +4,8 @@ import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
 import { dateKey, findWonders, hints, journalStore, prepareImage, readable, steps } from './journal'
 import type { Journal } from './journal'
+import { domains, inquiryPlan } from './inquiryPolicy'
+import type { DomainId } from './inquiryPolicy'
 import { knowledgeFor } from './wonderKnowledge'
 import './style.css'
 
@@ -83,12 +85,14 @@ function App() {
   const [route, setRoute] = useState(getRoute)
   const [journal, setJournal] = useState(() => journalStore.read())
   const [filter, setFilter] = useState<Kind>('All')
+  const [domain, setDomain] = useState<DomainId>('02')
   const [wonderSearch, setWonderSearch] = useState('')
   const [message, setMessage] = useState('')
   const main = useRef<HTMLElement>(null)
   const [section, selected] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
-  const knowledge = question ? knowledgeFor(question.title) : undefined
+  const knowledge = question && domain === '02' ? knowledgeFor(question.title) : undefined
+  const policy = inquiryPlan(question?.title ?? '', domain, [])
   const date = new Date()
   const [promptTitle, prompt] = prompts[(date.getDate() - 1) % prompts.length]
   const carrying = journal.questions.filter(item => !item.archived)
@@ -177,7 +181,7 @@ function App() {
       {section === 'explore' && <>
         <PageHeading label="Explore" title={question?.title ?? 'Follow a question'}>{question ? 'Try one small thing together. You can save your notes and return to the question later.' : 'Pick a question to explore together.'}</PageHeading>
         {question && <section className="collection"><h2>Pick up the thread</h2>{question.intention && <p><strong>Child’s intention:</strong> {question.intention}</p>}{question.context && <p>{question.context}</p>}{question.parentQuestionId && questionRows(journal.questions.filter(q => q.id === question.parentQuestionId))}{journal.explorations.filter(e => e.questionId === question.id).map(e => <div key={e.id}><p>{readable(e.date)}</p>{e.notes.filter(Boolean).map((note,i) => <p key={i}>{note}</p>)}</div>)}<p>Ask whether your child wants to revisit. Check what is known, what is uncertain, and what evidence supports an explanation. It is fine to stop.</p><button className="text-link" onClick={() => commit(latest => ({...latest,questions:latest.questions.map(q => q.id === question.id ? {...q,archived:!q.archived} : q)}), 'wonder', question.archived ? 'Wonder restored.' : 'Wonder archived.')}>{question.archived ? 'Restore wonder' : 'Archive wonder'}</button></section>}
-        {question && <section className="collection"><h2>Knowledge for the parent</h2>{knowledge ? <><p>{knowledge.simple}</p><details><summary>Go deeper: how and why</summary><p>{knowledge.mechanism}</p><h3>How do we know?</h3><p>{knowledge.evidence}</p><h3>What remains unknown?</h3><p>{knowledge.unknown}</p><p><a href={knowledge.source} target="_blank" rel="noreferrer">Background source — parent discretion</a></p></details><p>{knowledge.next}</p></> : <p>There is no matching explanation in this small knowledge pilot yet. Do not guess: check a reliable source together, or leave the question open.</p>}<p>Follow the next question only if your child wants to. You can stop here.</p></section>}
+        {question && <section className="collection"><h2>Knowledge for the parent</h2><label className="field"><span>Choose a relevant knowledge domain</span><select value={domain} onChange={e => setDomain(e.target.value as DomainId)}>{domains.map(d => <option key={d.id} value={d.id}>{d.name}</option>)}</select></label>{policy.kind !== 'pause' && <p>{policy.lens}</p>}{knowledge ? <><p><strong>Draft knowledge preview — editorial review pending.</strong></p><p>{knowledge.simple}</p><details><summary>Go deeper: how and why</summary><p>{knowledge.mechanism}</p><h3>How do we know?</h3><p>{knowledge.evidence}</p><h3>What remains unknown?</h3><p>{knowledge.unknown}</p><p><a href={knowledge.source} target="_blank" rel="noreferrer">Background source — parent discretion</a></p></details><p>{knowledge.next}</p></> : <p>There is no matching explanation in this small knowledge pilot yet. Do not guess: check a reliable source together, or leave the question open.</p>}<p>Follow the next question only if your child wants to. You can stop here.</p></section>}
         {question ? <Form key={question.id} action="Save exploration" attachments save={(data, photo) => {
           const notes = steps.map((_, i) => readText(data, String(i)))
           if (!notes.some(Boolean) && !photo) throw new Error('Add a note or picture before saving.')
