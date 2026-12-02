@@ -1,5 +1,5 @@
 export type Observation = { id: string; date: string; title: string; place: string; senses: string; surprise: string; question?: string; photo?: string }
-export type Question = { id: string; date: string; title: string; observationId?: string }
+export type Question = { id: string; date: string; title: string; observationId?: string; parentQuestionId?: string; intention?: string; context?: string; archived?: boolean }
 export type Exploration = { id: string; date: string; questionId: string; notes: string[]; photo?: string }
 export type Journal = { observations: Observation[]; questions: Question[]; explorations: Exploration[] }
 export const steps = ['What do we already think?', 'What can we observe?', 'What could we try?', 'What materials do we need?', 'What should we look for?', 'What did we discover?', 'What new question emerged?', 'What could we draw or make? How did exploring feel?']
@@ -50,4 +50,12 @@ export async function prepareImage(file: File) {
     context.drawImage(image, 0, 0, canvas.width, canvas.height)
     return canvas.toDataURL('image/jpeg', 0.78)
   } finally { image.close() }
+}
+
+export function findWonders(questions: Question[], query: string): Question[] {
+  const terms = query.toLowerCase().match(/[\p{L}\p{N}]+/gu)?.filter(t => t.length > 2 && !['the','what','was','when','about','she','wanted','something','find','out','we','were'].includes(t)) ?? []
+  const active = questions.filter(q => !q.archived)
+  if (!query.trim()) return active
+  if (!terms.length) return []
+  return active.map(q => ({q, score: terms.filter(t => [q.title,q.context,q.intention].join(' ').toLowerCase().includes(t)).length})).filter(x => x.score > 0).sort((a,b) => b.score-a.score).map(x => x.q)
 }

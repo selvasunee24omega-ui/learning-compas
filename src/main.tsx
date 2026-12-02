@@ -2,8 +2,14 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
-import { dateKey, hints, journalStore, prepareImage, readable, steps } from './journal'
+import { dateKey, findWonders, hints, journalStore, prepareImage, readable, steps } from './journal'
 import type { Journal } from './journal'
+import { depths, selectDepth, type Depth } from './conceptualDepth'
+import { particleDepthCandidate } from './particleDepthCandidate'
+import { lookup, runtimeGraph, related } from './knowledgeGraph'
+import { domains, inquiryPlan } from './inquiryPolicy'
+import type { DomainId } from './inquiryPolicy'
+import { knowledgeFor } from './wonderKnowledge'
 import './style.css'
 
 const routes = [
@@ -82,13 +88,20 @@ function App() {
   const [route, setRoute] = useState(getRoute)
   const [journal, setJournal] = useState(() => journalStore.read())
   const [filter, setFilter] = useState<Kind>('All')
+  const [depth, setDepth] = useState<Depth>('descriptive')
+  const [domain, setDomain] = useState<DomainId>('02')
+  const [wonderSearch, setWonderSearch] = useState('')
   const [message, setMessage] = useState('')
   const main = useRef<HTMLElement>(null)
   const [section, selected] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
+  const knowledge = question && domain === '02' ? knowledgeFor(question.title) : undefined
+  const depthDecision = selectDepth({depth,willing:true}, knowledge?.id === 'particle-structure' ? particleDepthCandidate : [])
+  const matches = question ? lookup(runtimeGraph, question.title).filter(n=>n.record.domain===domain) : []
+  const policy = inquiryPlan(question?.title ?? '', domain, matches.length === 1 ? matches.map(n=>({...n.record,question:question?.title ?? n.record.question})) : [])
   const date = new Date()
   const [promptTitle, prompt] = prompts[(date.getDate() - 1) % prompts.length]
-  const carrying = journal.questions.filter(item => !journal.explorations.some(exploration => exploration.questionId === item.id))
+  const carrying = journal.questions.filter(item => !item.archived)
   useEffect(() => {
     function change() {
       const next = getRoute()
@@ -167,18 +180,20 @@ function App() {
         <Form action="Save question" save={(data) => {
           const title = readText(data,'title')
           if (!title) throw new Error('Write the question you want to keep.')
-          commit(latest => ({...latest, questions:[makeQuestion(title), ...latest.questions]}), 'wonder', 'Question saved.')
-        }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" required/></Form>
-        <section className="collection"><h2>Our questions</h2>{questionRows(journal.questions)}</section>
+          commit(latest => ({...latest, questions:[{...makeQuestion(title), intention:readText(data,'intention'), context:readText(data,'context')}, ...latest.questions]}), 'wonder', 'Question saved.')
+        }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" required/><Field name="intention" label="What did your child want to discover? (optional)" multiline/><Field name="context" label="Where did this wonder begin? (optional)" multiline/></Form>
+        <section className="collection"><h2>Living wonders</h2><p>Return whenever you wish. No question is overdue.</p><label className="field"><span>Find an earlier wonder</span><input value={wonderSearch} onChange={e => setWonderSearch(e.target.value)} placeholder="Sun, particles, a conversation…"/></label>{questionRows(findWonders(journal.questions,wonderSearch))}{wonderSearch && !findWonders(journal.questions,wonderSearch).length && <p>No matching wonder. Try another word.</p>}<h3>Archived wonders</h3>{questionRows(journal.questions.filter(q => q.archived))}</section>
       </>}
       {section === 'explore' && <>
         <PageHeading label="Explore" title={question?.title ?? 'Follow a question'}>{question ? 'Try one small thing together. You can save your notes and return to the question later.' : 'Pick a question to explore together.'}</PageHeading>
+        {question && <section className="collection"><h2>Pick up the thread</h2>{question.intention && <p><strong>Child’s intention:</strong> {question.intention}</p>}{question.context && <p>{question.context}</p>}{question.parentQuestionId && questionRows(journal.questions.filter(q => q.id === question.parentQuestionId))}{journal.explorations.filter(e => e.questionId === question.id).map(e => <div key={e.id}><p>{readable(e.date)}</p>{e.notes.filter(Boolean).map((note,i) => <p key={i}>{note}</p>)}</div>)}<p>Ask whether your child wants to revisit. Check what is known, what is uncertain, and what evidence supports an explanation. It is fine to stop.</p><button className="text-link" onClick={() => commit(latest => ({...latest,questions:latest.questions.map(q => q.id === question.id ? {...q,archived:!q.archived} : q)}), 'wonder', question.archived ? 'Wonder restored.' : 'Wonder archived.')}>{question.archived ? 'Restore wonder' : 'Archive wonder'}</button></section>}
+        {question && <section className="collection"><h2>Knowledge for the parent</h2><label className="field"><span>Choose a relevant knowledge domain</span><select value={domain} onChange={e => setDomain(e.target.value as DomainId)}>{domains.map(d => <option key={d.id} value={d.id}>{d.name}</option>)}</select></label>{policy.kind !== 'pause' && <p>{policy.lens}</p>}<details><summary>Choose a different depth of understanding</summary><label className="field"><span>Explanation dimension</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth)}>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>{depthDecision.kind==='answer' ? <><p>{depthDecision.representation.text}</p>{depthDecision.bridge && <p>Helpful bridge: {depthDecision.bridge}</p>}</> : depthDecision.kind==='gap' ? <p>{depthDecision.message}</p> : null}</details>{policy.kind === 'answer' ? <><p>{policy.record.answer}</p><details><summary>Go deeper</summary><p>{policy.record.mechanism}</p><p>{policy.record.evidence}</p><p>{policy.record.uncertainty}</p><a href={policy.record.source} target="_blank" rel="noreferrer">Parent reference</a></details>{policy.record.next && <p>{policy.record.next}</p>}{matches.length === 1 && <details><summary>Related concepts (optional)</summary>{related(runtimeGraph,matches[0].id).map(n=><p key={n.id}>{n.record.question}</p>)}</details>}</> : <p>There is no matching explanation in this small knowledge pilot yet. Do not guess: check a reliable source together, or leave the question open.</p>}<p>Follow the next question only if your child wants to. You can stop here.</p></section>}
         {question ? <Form key={question.id} action="Save exploration" attachments save={(data, photo) => {
           const notes = steps.map((_, i) => readText(data, String(i)))
           if (!notes.some(Boolean) && !photo) throw new Error('Add a note or picture before saving.')
           const exploration = {id:crypto.randomUUID(), date:dateKey(), questionId:question.id, notes, photo}
-          commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [makeQuestion(notes[6]), ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
-        }}>{steps.map((step, i) => <Field key={step} name={String(i)} label={step} placeholder={hints[i]} multiline/>)}</Form> : questionRows(journal.questions)}
+          commit(latest => ({...latest, explorations:[exploration, ...latest.explorations], questions:notes[6] ? [{...makeQuestion(notes[6]), parentQuestionId:question.id, context:question.title}, ...latest.questions] : latest.questions}), 'library/' + exploration.id, 'Exploration saved.')
+        }}>{steps.map((step, i) => <Field key={step} name={String(i)} label={step} placeholder={hints[i]} multiline/>)}</Form> : questionRows(journal.questions.filter(q => !q.archived))}
       </>}
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
