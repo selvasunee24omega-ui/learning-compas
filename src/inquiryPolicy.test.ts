@@ -1,3 +1,4 @@
+import { depths, selectDepth, type Representation } from './conceptualDepth'
 import { loadGraph, lookup, related } from './knowledgeGraph'
 import { registryIds, sunCandidate } from './sunInquiryCandidate'
 import { domains, inquiryPlan, type InquiryRecord } from './inquiryPolicy'
@@ -5,6 +6,15 @@ import { knowledgeFor } from './wonderKnowledge'
 import { findWonders, type Question } from './journal'
 function check(value: unknown, label: string) { if (!value) throw new Error(label) }
 export function runInquiryRegression() {
+ for(const depth of depths) {
+  const rep:Representation={depth,text:'Synthetic explanation',source:'https://example.org',status:'reviewed',bridges:['A','B']}
+  check(selectDepth({depth,willing:true},[rep]).kind==='answer','Depth available '+depth)
+  check(selectDepth({depth,willing:false},[rep]).kind==='pause','Stop at '+depth)
+  check(selectDepth({depth,willing:true},[{...rep,status:'draft'}]).kind==='gap','Draft depth excluded')
+  const result=selectDepth({depth,willing:true,knownBridges:['A']},[rep])
+  check(result.kind==='answer' && result.bridge==='B','One missing bridge')
+  check(selectDepth({depth,willing:true},[rep,rep]).kind==='gap','Ambiguous depth excluded')
+ }
  const draft=loadGraph(sunCandidate,registryIds)
  check(draft.nodes.size===0,'Unapproved candidate excluded')
  const fixture={...sunCandidate,nodes:sunCandidate.nodes.map(n=>({...n,record:{...n.record,status:'reviewed' as const}})),edges:sunCandidate.edges.map(e=>({...e,status:'reviewed' as const}))}
