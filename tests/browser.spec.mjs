@@ -581,6 +581,7 @@ for (const width of [390,1280]) {
   const seed={observations:[],questions:[{id:'q',date:'2026-12-03',title:'Synthetic private question'}],explorations:[]}
   await page.evaluate(([key,seed])=>localStorage.setItem(key,JSON.stringify(seed)),[key,seed])
   await page.reload()
+  await page.evaluate(()=>{for(const prefix of ['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'])sessionStorage.setItem(prefix+'q','synthetic private draft');sessionStorage.setItem('unrelated-test-key','keep')})
   await page.getByRole('button',{name:'Delete all journal records',exact:true}).click()
   await page.getByRole('group',{name:'Confirm journal deletion'}).getByRole('button',{name:'Cancel',exact:true}).click()
   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(seed)
@@ -590,5 +591,7 @@ for (const width of [390,1280]) {
   await page.reload()
   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]})
   await expect(page.getByText('Synthetic private question',{exact:true})).toHaveCount(0)
+  expect(await page.evaluate(()=>Object.keys(sessionStorage).filter(k=>k.startsWith('learning-compass.')))).toEqual([])
+  expect(await page.evaluate(()=>sessionStorage.getItem('unrelated-test-key'))).toBe('keep')
  })
 }
