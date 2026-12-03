@@ -67,6 +67,7 @@ export function stageToolkit(raw:unknown): Staging {
           || new Set(record.nextIds).size !== record.nextIds.length
           || record.nextIds.some(id => !resources.has(id) || id === resource.id)))
         || (record.livingBook !== undefined && (typeof record.livingBook !== 'boolean' || resource.kind !== 'read'))
+        || (record.discovery !== undefined && (!record.discovery || resource.rights !== 'original' || ![record.discovery.question,record.discovery.representation,record.discovery.prerequisite,record.discovery.modelLimit,record.discovery.invitation,record.discovery.source].every(text) || !https(record.discovery.source)))
         || (record.knowledge !== undefined && !text(record.knowledge))
         || (record.connections !== undefined && (!Array.isArray(record.connections) || !record.connections.every(text)))
         || (record.curriculum !== undefined && (!Array.isArray(record.curriculum)
@@ -94,10 +95,11 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
       status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      ...(discovery && {discovery:{question:discovery.question,representation:discovery.representation,prerequisite:discovery.prerequisite,modelLimit:discovery.modelLimit,invitation:discovery.invitation,source:discovery.source}}),
       ...(joy && {joy:{mode:joy.mode,purpose:joy.purpose,fictional:joy.fictional,factualNote:joy.factualNote,culturalContext:joy.culturalContext,accessibleAlternative:joy.accessibleAlternative}}),
       curriculum:curriculum?.map(({pathway,connection,source}) => ({pathway,connection,source})),...(guidance && {guidance:{practice:guidance.practice,before:guidance.before,
         during:guidance.during,after:guidance.after,deeper:guidance.deeper,
