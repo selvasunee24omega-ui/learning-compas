@@ -1,4 +1,4 @@
-import { validClaims, knowledgeGap } from './epistemicIntegrity.js'
+import { revisionHistory, knowledgeGap } from './epistemicIntegrity.js'
 import type { Pack } from '../pedagogy.js'
 
 const normalize = (s:string) => s.trim().toLowerCase().replace(/[?!.]+$/,'').replace(/\s+/g,' ')
@@ -9,10 +9,11 @@ export function trustedKnowledge(question:string, verified:Pack|null|undefined, 
  const matches=verified.offerings.filter(o=>o.status==='approved' && o.terms.some(t=>normalize(t)===normalize(question)))
  if(new Set(matches.map(o=>o.conceptId)).size!==1) return gap
  const ids=new Set(matches.flatMap(o=>o.resourceIds??(o.resourceId?[o.resourceId]:[])))
- const resources=verified.resources.filter(r=>ids.has(r.id)&&r.status==='approved'&&r.safe===true&&r.rights==='original'&&r.language==='en'&&Boolean(r.source?.trim())&&(r.detail?.claims !== undefined ? validClaims(r.detail.claims) : Boolean(r.detail?.knowledge?.trim()))&&matches.some(o=>(o.resourceIds??(o.resourceId?[o.resourceId]:[])).includes(r.id)&&r.bands.includes(o.band)))
+ const resources=verified.resources.filter(r=>ids.has(r.id)&&r.status==='approved'&&r.safe===true&&r.rights==='original'&&r.language==='en'&&Boolean(r.source?.trim())&&(r.detail?.claims !== undefined ? revisionHistory(r.detail.claims,r.detail.claimRevisions??[]).kind==='valid' : Boolean(r.detail?.knowledge?.trim()))&&matches.some(o=>(o.resourceIds??(o.resourceId?[o.resourceId]:[])).includes(r.id)&&r.bands.includes(o.band)))
  if(resources.length!==1) return gap
  const r=resources[0]
- const claims=r.detail?.claims
- if(claims!==undefined && !validClaims(claims)) return {...gap,message:knowledgeGap.message}
- return {kind:'answer' as const, text:claims ? claims.map(c=>c.text).join(' ') : r.detail!.knowledge!,claims,integrity:claims?'structured' as const:'legacy' as const,source:r.source!,resourceId:r.id,version:verified.version}
+ const history=r.detail?.claims!==undefined?revisionHistory(r.detail.claims,r.detail.claimRevisions??[]):undefined
+ if(history?.kind==='invalid') return {...gap,message:knowledgeGap.message}
+ const claims=history?.kind==='valid'?history.active:undefined
+ return {kind:'answer' as const, text:claims ? claims.map(c=>c.text).join(' ') : r.detail!.knowledge!,claims,revisions:history?.kind==='valid'?history.revisions:undefined,integrity:claims?'structured' as const:'legacy' as const,source:r.source!,resourceId:r.id,version:verified.version}
 }
