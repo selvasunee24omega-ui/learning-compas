@@ -42,7 +42,7 @@ test('cross-case discovery routing with synthetic reviewed fixtures',()=>{
  ['rock-lively','Is a rock alive?','Compare observed properties of rocks and organisms.']
  ]
  for(const [id,q,representation] of cases){
-  const fixture={...pack,resources:[{...resource,detail:{...resource.detail,knowledge:'Synthetic explanation for routing only.',discovery:{...discovery,question:q,representation,prerequisite:'Synthetic prerequisite',modelLimit:'Synthetic limitation'}}}}],offerings:[{...pack.offerings[0],conceptId:'test:'+id,terms:[q]}]}
+  const fixture={...pack,resources:[{...resource,detail:{...resource.detail,knowledge:'Synthetic explanation for routing only.',discovery:{...discovery,question:q,representation,prerequisite:'Synthetic prerequisite',modelLimit:'Synthetic limitation'}}}],offerings:[{...pack.offerings[0],conceptId:'test:'+id,terms:[q]}]}
   const ctx={...input,question:q,context:{...input.context,text:q},verified:fixture}
   assert.equal(adaptiveDecision({...ctx,explorationChoice:'explore'}).kind,'discover',id)
   assert.equal(adaptiveDecision({...ctx,explorationChoice:'explore',verified:null}).kind,'gap',id)
