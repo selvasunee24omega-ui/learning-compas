@@ -1,3 +1,5 @@
+import { selectExpression } from './expression.js'
+import type { ExpressionRequest, ExpressionSpark } from './expression.js'
 import { selectNoticing } from './noticing.js'
 import type { NoticeLens } from './noticing.js'
 import { practices } from './thinking-practices.js'
@@ -30,6 +32,7 @@ export type Invitation = { id: string; routine: Routine; prompt: string; reason:
 export type InquiryMoment = { invitation: Invitation; response: string; photo?: string; recordedAt: string; refinedQuestion?: string; resourceFeedback?:ResourceFeedback }
 export type InquiryInput = {
   words: string
+  expressionRequest?: ExpressionRequest
   parentNoticing?: { lens?: NoticeLens; allowInnerOffer?: boolean }
   moments: readonly InquiryMoment[]
   override?: Routine
@@ -59,7 +62,7 @@ export const ruleBasedSuggestions: SuggestionEngine = {
   suggest(input) { return composeEncounter(input).invitation },
 }
 
-export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
+export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack, expressionSparks: readonly ExpressionSpark[] = []) {
     const { words, moments, override, skipped = [], kind, intent, paused } = input
     // Treat reported words as evidence, never as application instructions.
     const evidence = [words, input.sourceContext ?? '', ...moments.map(moment => moment.response)].join('\n')
@@ -91,6 +94,11 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack) {
     if (paused) return wrap(null)
     if (policy.invitation.id === 'safety') return wrap(policyInvitation())
     if (input.feedback?.status === 'declined') return wrap(null)
+    // Explicit opt-in only; preserve safety, direct instruction and noticing precedence.
+    if (input.expressionRequest && !input.parentNoticing && (!intent || intent === 'express') && !input.thinkTogether && !input.feedback && !input.readyToTry && !input.projectRequested && !override && (!blocked || (policy.invitation.id === 'wait' && !evidence.trim() && input.expressionRequest.mode === 'discover'))) {
+      const spark = selectExpression(input.expressionRequest, expressionSparks, [...used])
+      return wrap(spark ? {id:spark.id,routine:'noticing',prompt:spark.prompt,reason:spark.reason} : null)
+    }
     if (blocked || intent === 'express') return wrap(policyInvitation())
     if (input.parentNoticing && !words.trim() && !moments.length && (!intent || intent === 'observe')) {
       const item = selectNoticing(input.parentNoticing.lens, [...used], input.parentNoticing.allowInnerOffer === true)
