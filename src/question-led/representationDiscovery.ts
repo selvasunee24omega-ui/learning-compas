@@ -12,3 +12,15 @@ export function representationDiscovery(question:string, released:readonly Disco
  const {representation,prerequisite,modelLimit,invitation,source,id}=matches[0]
  return {kind:'discover' as const,representation,prerequisite,modelLimit,invitation,source,id}
 }
+
+import type { Pack } from '../pedagogy.js'
+export function releasedDiscovery(question:string, pack:Pack|null|undefined,willing:boolean) {
+ const records:DiscoveryRepresentation[]=[]
+ for(const r of pack?.resources??[]) {
+  if(r.status!=='approved'||!r.safe||r.rights!=='original'||r.language!=='en'||!r.detail?.discovery) continue
+  const concepts=new Set(pack!.offerings.filter(o=>o.status==='approved'&&r.bands.includes(o.band)&&(o.resourceIds??[]).includes(r.id)).map(o=>o.conceptId))
+  if(concepts.size!==1) continue
+  records.push({...r.detail.discovery,id:r.id,conceptId:[...concepts][0],status:'reviewed',safe:true})
+ }
+ return representationDiscovery(question,records,willing)
+}
