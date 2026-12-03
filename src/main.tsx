@@ -5,7 +5,7 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
-import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
+import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, parseJournalBackup, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
 import type { UnderstandingEntry, Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
 import { facilitationQuestions } from './facilitation'
 import { composeEncounter, eveningSkyKnowledge, routines } from './encounter'
@@ -13,8 +13,7 @@ import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
-import { releasedDiscovery } from './question-led/representationDiscovery'
-import { trustedKnowledge } from './question-led/trustedKnowledge'
+import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
 import type { EvidenceKind } from './question-led/understandingCompass'
@@ -228,15 +227,17 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
 function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
   const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>(direct?'explain':'')
-  const discovery = releasedDiscovery(words ?? '', verifiedToolkit, willing)
-  const result = trustedKnowledge(words ?? '', verifiedToolkit, willing)
-  if (result.kind === 'pause') return null
+  const decision = adaptiveDecision({context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
+  if (!willing) return null
+  if (decision.kind==='safety') return <p>{decision.message}</p>
+  const discovery=decision
+  const result=decision.kind==='explain'?decision.knowledge:undefined
   return <div>
     <label className="field"><span>How would your child like to continue?</span><select value={choice} onChange={e=>setChoice(e.target.value as typeof choice)}><option value="">Choose when ready</option><option value="explore">Try to figure it out</option><option value="explain">Share an explanation</option><option value="pause">Keep for later</option></select></label>
     {choice==='explore' && (discovery.kind==='discover' ? <section><p>{discovery.prerequisite}</p><p>{discovery.representation}</p><p>{discovery.invitation}</p><p className="step-hint">Parent note: {discovery.modelLimit} · Source: {discovery.source}</p></section> : <p>No reviewed representation is available yet. You can find out together or choose an explanation.</p>)}
     {choice==='pause' && <p>Keep this wonder open. Nothing needs to be completed now.</p>}
     {choice==='explain' && <>
-    {result.kind === 'answer' ? <>{result.claims ? result.claims.map(c=><section key={c.id}><p>{c.text}</p><details><summary>About this knowledge · {c.kind.replaceAll('-',' ')}</summary><p>Scope: {c.scope}</p><p>Basis: {c.basis}</p>{c.limitation && <p>Limitation: {c.limitation}</p>}{c.perspectives?.map(p=><div key={p.position}><p>{p.position} — {p.basis}</p><p>Source: {p.source}</p></div>)}<p>Source: {c.source}</p><p>Version: {c.version}</p>{c.supersedes && <p>Revises claim: {c.supersedes}</p>}</details></section>) : <><p>{result.text}</p><p className="step-hint">Source: {result.source} · Earlier reviewed resource; structured claim metadata not yet available.</p></>}</> : <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
+    {result?.kind === 'answer' ? <>{result.claims ? result.claims.map(c=><section key={c.id}><p>{c.text}</p><details><summary>About this knowledge · {c.kind.replaceAll('-',' ')}</summary><p>Scope: {c.scope}</p><p>Basis: {c.basis}</p>{c.limitation && <p>Limitation: {c.limitation}</p>}{c.perspectives?.map(p=><div key={p.position}><p>{p.position} — {p.basis}</p><p>Source: {p.source}</p></div>)}<p>Source: {c.source}</p><p>Version: {c.version}</p>{c.supersedes && <p>Revises claim: {c.supersedes}</p>}</details></section>) : <><p>{result.text}</p><p className="step-hint">Source: {result.source} · Earlier reviewed resource; structured claim metadata not yet available.</p></>}</> : <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
     <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
     : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>}
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
@@ -679,6 +680,14 @@ function App() {
   const [message, setMessage] = useState('')
   const [wonderQuery,setWonderQuery] = useState('')
   const [showArchived,setShowArchived] = useState(false)
+  const [confirmErase,setConfirmErase] = useState(false)
+  const [erasing,setErasing] = useState(false)
+  const [eraseError,setEraseError] = useState('')
+  const [restoreCandidate,setRestoreCandidate]=useState<Journal|null>(null)
+  const [restoreError,setRestoreError]=useState('')
+  const [restoring,setRestoring]=useState(false)
+  const restoreRequest=useRef(0)
+  const restoreBaseline=useRef('')
   const main = useRef<HTMLElement>(null)
   const [section, selected, explorationId] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
@@ -850,6 +859,7 @@ function App() {
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
       {section === 'today' && <>
         <header className="welcome"><p className="eyebrow"><Sun size={15}/>{date.toLocaleDateString('en', {weekday:'long',month:'long',day:'numeric'})}</p><h1>Hello, curious family.</h1><p>What might we notice together today?</p></header>
+        <details className="collection"><summary>New here? A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day. There is no required lesson or reflection to finish.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them. Keep safety boundaries clear while welcoming questions.</p><p>Recording is optional. Avoid unnecessary personal details and review <a className="text-link" href="#library">journal privacy and backup information</a> before saving family notes or images.</p></details>
         <section className="hero" aria-labelledby="daily-title">
           <MomentToNotice/>
           <img src="/meadow.jpg" alt="Soft morning light across a grassy meadow"/>
@@ -915,8 +925,11 @@ function App() {
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
         <div className="journal-backup">
-          <p>This journal is stored in this browser on this device. Download a copy of your notes and images. This version cannot restore a journal from that file.</p>
+          <p>This journal is stored in this browser on this device. Anyone with access to this browser profile may be able to read it. Avoid recording identifying or sensitive details that are not needed for learning. Download a copy of your notes and images if you wish, and keep that file private. You can restore a supported backup below after reviewing and confirming replacement. Clearing browser data may erase your journal; exported copies are not erased when you delete a journal entry.</p>
           <button className="secondary-button" onClick={() => downloadJournal(journalStore.read())}>Download JSON backup</button>
+          <div><label>Choose journal backup<input style={{display:"block",width:"100%",minWidth:0,maxWidth:"100%",boxSizing:"border-box"}} type="file" accept=".json,application/json" disabled={restoring||erasing||confirmErase} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';const request=++restoreRequest.current;setRestoreCandidate(null);setRestoreError('');if(!file)return;try{if(file.size>12000000)throw new Error('Large backup');const candidate=parseJournalBackup(await file.text());if(request===restoreRequest.current){restoreBaseline.current=JSON.stringify(journalStore.read());setRestoreCandidate(candidate)}}catch{if(request===restoreRequest.current)setRestoreError('This backup is invalid, too large or unsupported. Your journal has not changed.')}}}/></label>
+          {restoreCandidate&&<div role="group" aria-label="Confirm journal restoration"><p>Backup contains {restoreCandidate.observations.length} observations, {restoreCandidate.questions.length} questions, {restoreCandidate.explorations.length} explorations, {restoreCandidate.inquiries?.length??0} inquiries and {restoreCandidate.understanding?.length??0} thinking moments.</p><p>Restoring replaces your current saved journal and clears temporary learning drafts in this tab. Download a backup first if needed. Close other journal tabs before restoring.</p><button type="button" disabled={restoring} onClick={()=>{++restoreRequest.current;setRestoreCandidate(null)}}>Cancel restoration</button><button type="button" disabled={restoring||erasing} onClick={async()=>{setRestoring(true);setRestoreError('');try{await commit(latest=>{if(JSON.stringify(latest)!==restoreBaseline.current)throw new Error('Journal changed');return restoreCandidate},'library','Journal backup restored.');for(const key of Object.keys(sessionStorage)){if(['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'].some(prefix=>key.startsWith(prefix)))sessionStorage.removeItem(key)};setRestoreCandidate(null)}catch{setRestoreError('Could not restore the backup. Your journal may have changed; select the backup again and review before replacing.')}finally{setRestoring(false)}}}>Replace journal with backup</button></div>}{restoreError&&<p role="alert">{restoreError}</p>}</div>
+          <div><button type="button" className="secondary-button" disabled={erasing||restoring} onClick={()=>{++restoreRequest.current;setRestoreCandidate(null);setConfirmErase(true);setEraseError('')}}>Delete all journal records</button>{confirmErase&&<div role="group" aria-label="Confirm journal deletion"><p>This permanently clears saved observations, questions, discoveries, images and thinking moments in this browser. Drafts in this tab are also cleared. Drafts in other open tabs may remain; close those tabs first. Exported backups are unchanged. Download a backup first if you want to keep a copy.</p><button type="button" disabled={erasing} onClick={()=>setConfirmErase(false)}>Cancel</button><button type="button" disabled={erasing} onClick={async()=>{setErasing(true);setEraseError('');try{await commit(()=>({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]}),'library','Journal records deleted.');for(const key of Object.keys(sessionStorage)){if(['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'].some(prefix=>key.startsWith(prefix)))sessionStorage.removeItem(key)};setConfirmErase(false)}catch{setEraseError('Could not clear the journal. Please try again.')}finally{setErasing(false)}}}>Permanently delete journal records</button></div>}{eraseError&&<p role="alert">{eraseError}</p>}</div>
         </div>
         <div className="filters" aria-label="Filter journal">{kinds.map(kind => <button key={kind} aria-pressed={filter === kind} onClick={() => {setFilter(kind); if (selected) location.hash = 'library'}}>{kind}</button>)}</div>
         <section className="timeline" aria-label="Journal entries">

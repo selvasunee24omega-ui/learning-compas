@@ -503,3 +503,146 @@ test('invalid optional wonder metadata retains original storage',async({page})=>
  await expect(page.getByRole('heading',{name:'Journal needs recovery'})).toBeVisible()
  expect(await page.evaluate(key=>localStorage.getItem(key),key)).toBe(raw)
 })
+
+for(const width of [390,1280]){
+ test('Understanding journal voluntary recording, recall and privacy deletion at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/')
+  const key='learning-compass.journal.v1'
+  const seed={observations:[],explorations:[],questions:[{id:'q',date:'2026-12-03',title:'Synthetic inquiry'},{id:'legacy',date:'2026-12-02',title:'Unrelated question'}]}
+  await page.evaluate(([key,seed])=>localStorage.setItem(key,JSON.stringify(seed)),[key,seed])
+  await page.goto('/#library/q')
+  await page.reload()
+  // Scope to the selected question's actual entry, not other library cards.
+  const entry=page.locator('#entry-q')
+  const timeline=entry.locator('details').filter({hasText:'Living understanding · optional'})
+  const read=()=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)
+  await timeline.locator('summary').click()
+  await timeline.getByLabel('Words to remember').fill('  Synthetic quartz hypothesis  ')
+  expect(await read()).toEqual(seed)
+  await timeline.getByLabel('Kind of thinking').selectOption('hypothesis')
+  await timeline.getByRole('button',{name:'Save thinking moment'}).click()
+  await expect.poll(async()=>(await read()).understanding?.length).toBe(1)
+  const first=(await read()).understanding[0]
+  expect(first.words).toBe('  Synthetic quartz hypothesis  ')
+  expect(first.voice).toBe('child')
+  await page.reload()
+  await timeline.locator('summary').click()
+  await expect(timeline.getByRole('listitem').getByText('Synthetic quartz hypothesis',{exact:true})).toBeVisible()
+  await timeline.getByLabel('Whose words?').selectOption('parent')
+  await timeline.getByLabel('Kind of thinking').selectOption('revision')
+  await timeline.getByLabel('Words to remember').fill('Synthetic revised observation')
+  await timeline.getByLabel('Revisits earlier thinking (optional)').selectOption(first.id)
+  await timeline.getByRole('button',{name:'Save thinking moment'}).click()
+  await expect.poll(async()=>(await read()).understanding?.length).toBe(2)
+  const second=(await read()).understanding[1]
+  expect(second.revises).toBe(first.id)
+  expect(second.voice).toBe('parent')
+  await page.goto('/#wonder')
+  await page.getByLabel('Recall a question').fill('quartz')
+  await expect(page.getByText('Earlier hypothesis · child')).toBeVisible()
+  await page.getByRole('link',{name:'Synthetic inquiry',exact:true}).click()
+  await timeline.locator('summary').click()
+  const firstRow=timeline.locator('li').filter({hasText:'Synthetic quartz hypothesis'}).first()
+  await firstRow.getByRole('button',{name:'Delete thinking moment'}).click()
+  await firstRow.getByRole('button',{name:'Cancel',exact:true}).click()
+  expect((await read()).understanding).toEqual([first,second])
+  await firstRow.getByRole('button',{name:'Delete thinking moment'}).click()
+  await expect(firstRow.getByText(/Existing exported backups are unchanged/)).toBeVisible()
+  await firstRow.getByRole('button',{name:'Confirm deletion'}).click()
+  await expect.poll(async()=>(await read()).understanding?.length).toBe(1)
+  const {revises,...retained}=second
+  expect((await read()).understanding).toEqual([retained])
+  expect((await read()).questions).toEqual(seed.questions)
+  await page.reload()
+  await page.goto('/#wonder')
+  await page.getByLabel('Recall a question').fill('quartz')
+  await expect(page.getByRole('link',{name:'Synthetic inquiry',exact:true})).toHaveCount(0)
+  await page.getByLabel('Recall a question').fill('revised')
+  await expect(page.getByRole('link',{name:'Synthetic inquiry',exact:true})).toBeVisible()
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+ })
+}
+test('invalid understanding revision retains original storage',async({page})=>{
+ await page.goto('/')
+ const key='learning-compass.journal.v1'
+ const raw=JSON.stringify({observations:[],explorations:[],questions:[{id:'q',date:'2026-12-03',title:'Synthetic inquiry'}],understanding:[{id:'m',questionId:'q',date:'2026-12-03',words:'Synthetic',kind:'revision',voice:'child',revises:'missing'}]})
+ await page.evaluate(([key,raw])=>localStorage.setItem(key,raw),[key,raw])
+ await page.reload()
+ await expect(page.getByRole('heading',{name:'Journal needs recovery'})).toBeVisible()
+ expect(await page.evaluate(key=>localStorage.getItem(key),key)).toBe(raw)
+})
+
+for (const width of [390,1280]) {
+ test('journal erasure requires confirmation and persists at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/#library')
+  const key='learning-compass.journal.v1'
+  const seed={observations:[],questions:[{id:'q',date:'2026-12-03',title:'Synthetic private question'}],explorations:[]}
+  await page.evaluate(([key,seed])=>localStorage.setItem(key,JSON.stringify(seed)),[key,seed])
+  await page.reload()
+  await page.evaluate(()=>{for(const prefix of ['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'])sessionStorage.setItem(prefix+'q','synthetic private draft');sessionStorage.setItem('unrelated-test-key','keep')})
+  await page.getByRole('button',{name:'Delete all journal records',exact:true}).click()
+  await page.getByRole('group',{name:'Confirm journal deletion'}).getByRole('button',{name:'Cancel',exact:true}).click()
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(seed)
+  await page.getByRole('button',{name:'Delete all journal records',exact:true}).click()
+  await page.getByRole('button',{name:'Permanently delete journal records',exact:true}).click()
+  await expect(page.getByRole('status')).toContainText('Journal records deleted.')
+  await page.reload()
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]})
+  await expect(page.getByText('Synthetic private question',{exact:true})).toHaveCount(0)
+  expect(await page.evaluate(()=>Object.keys(sessionStorage).filter(k=>k.startsWith('learning-compass.')))).toEqual([])
+  expect(await page.evaluate(()=>sessionStorage.getItem('unrelated-test-key'))).toBe('keep')
+ })
+}
+
+for(const width of [390,1280]){
+ test('backup restoration validates and confirms replacement at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850});await page.goto('/#library')
+  const key='learning-compass.journal.v1'
+  const original={observations:[],questions:[{id:'old',date:'2026-12-03',title:'Synthetic original'}],explorations:[]}
+  const backup={version:1,observations:[],questions:[{id:'new',date:'2026-12-03',title:'Synthetic restored'}],explorations:[]}
+  await page.evaluate(([key,original])=>localStorage.setItem(key,JSON.stringify(original)),[key,original]);await page.reload()
+  const input=page.getByLabel('Choose journal backup')
+  const upload=async value=>input.setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(value))})
+  await upload({...backup,version:99});await expect(page.getByRole('alert')).toContainText('This backup is invalid')
+  for(const invalid of [{...backup,questions:[...backup.questions,...backup.questions]},{...backup,questions:[{...backup.questions[0],observationId:'missing'}]},{...backup,questions:[{...backup.questions[0],parentQuestionId:'missing'}]}]){
+   await upload(invalid);await expect(page.getByRole('alert')).toContainText('This backup is invalid')
+   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
+  }
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
+  await upload(backup);await page.getByRole('button',{name:'Cancel restoration'}).click()
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
+  await upload(backup);await expect(page.getByRole('group',{name:'Confirm journal restoration'})).toBeVisible()
+  const changed={...original,questions:[...original.questions,{id:'concurrent',date:'2026-12-03',title:'Synthetic concurrent change'}]}
+  await page.evaluate(([key,changed])=>localStorage.setItem(key,JSON.stringify(changed)),[key,changed])
+  await page.getByRole('button',{name:'Replace journal with backup'}).click()
+  await expect(page.getByRole('alert')).toContainText('Your journal may have changed')
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(changed)
+  await page.evaluate(()=>{sessionStorage.setItem('learning-compass.draft.v1.synthetic','old draft');sessionStorage.setItem('unrelated-test-key','retain')})
+  await upload(backup);await page.getByRole('button',{name:'Replace journal with backup'}).click()
+  await expect(page.getByRole('status')).toContainText('Journal backup restored.')
+  expect(await page.evaluate(()=>sessionStorage.getItem('learning-compass.draft.v1.synthetic'))).toBeNull()
+  expect(await page.evaluate(()=>sessionStorage.getItem('unrelated-test-key'))).toBe('retain')
+  await page.reload();await expect(page.getByText('Synthetic restored',{exact:true})).toBeVisible()
+  await expect(page.getByText('Synthetic original',{exact:true})).toHaveCount(0)
+ })
+}
+
+test('failed journal deletion preserves saved records and temporary drafts',async({page})=>{
+ await page.goto('/#library')
+ const key='learning-compass.journal.v1'
+ const seed={observations:[],questions:[{id:'q',date:'2026-12-03',title:'Synthetic retained question'}],explorations:[]}
+ await page.evaluate(([key,seed])=>localStorage.setItem(key,JSON.stringify(seed)),[key,seed])
+ await page.reload()
+ await page.evaluate(key=>{
+  sessionStorage.setItem('learning-compass.draft.v1.q','retain draft')
+  const original=Storage.prototype.setItem
+  Storage.prototype.setItem=function(k,v){if(this===localStorage&&k===key)throw new DOMException('Synthetic quota failure','QuotaExceededError');return original.call(this,k,v)}
+ },key)
+ await page.getByRole('button',{name:'Delete all journal records',exact:true}).click()
+ await page.getByRole('button',{name:'Permanently delete journal records',exact:true}).click()
+ await expect(page.getByRole('alert')).toContainText('Could not clear the journal')
+ expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(seed)
+ expect(await page.evaluate(()=>sessionStorage.getItem('learning-compass.draft.v1.q'))).toBe('retain draft')
+})

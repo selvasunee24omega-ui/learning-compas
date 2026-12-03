@@ -35,7 +35,7 @@ async function check(browser, width) {
     await go(editor, 'library')
     await editor.evaluate(([key, seed]) => localStorage.setItem(key, JSON.stringify(seed)), [key, seed])
     await editor.reload()
-    await editor.getByText('This version cannot restore a journal', { exact: false }).waitFor()
+    await editor.getByText('You can restore a supported backup below after reviewing and confirming replacement.', { exact: false }).waitFor()
     await go(editor, 'explore/q/completed')
     await prompt(editor).fill('An edited guess')
     await jump(editor, 6)
