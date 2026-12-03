@@ -92,6 +92,13 @@ export const journalStore = {
     return navigator.locks ? navigator.locks.request(key, write) : write()
   },
 }
+export function parseJournalBackup(raw:string):Journal {
+  if(raw.length>12_000_000) throw new Error('Backup is too large')
+  const parsed:unknown=JSON.parse(raw)
+  if(!parsed || typeof parsed!=='object' || !('version' in parsed) || parsed.version!==1 || !validJournal(parsed)) throw new Error('Unsupported or invalid journal backup')
+  const {observations,questions,explorations,inquiries,understanding}=parsed
+  return {observations,questions,explorations,inquiries:inquiries??[],understanding:understanding??[]}
+}
 export function downloadJournal(journal: Journal) {
   const backup = new Blob([JSON.stringify({ version: 1, ...journal }, null, 2)], { type: 'application/json' })
   const url = URL.createObjectURL(backup)
