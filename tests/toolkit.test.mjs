@@ -101,3 +101,33 @@ test('GIC-007 signed paths exclude missing or withdrawn resources and retain opt
   assert.ok(oil.detail.connections[0].includes('indirect evidence'))
   assert.throws(() => verifyRollback(result.digest,result.body,inputs,new Set(['gic-007:math'])), /withdrawn/)
 })
+
+import {releasedDiscovery} from '../.inquiry-test/question-led/representationDiscovery.js'
+import {releasedBridge} from '../.inquiry-test/question-led/conceptualDepth.js'
+import {trustedKnowledge,resourceKnowledge} from '../.inquiry-test/question-led/trustedKnowledge.js'
+test('signed release preserves discovery, active claims and bounded bridges; drafts stay unavailable',()=>{
+ const {snapshot,evidence,offering}=toolkitFixture()
+ const id='synthetic:experiment',question='evening sky',source='https://example.org/fixture'
+ const record=snapshot.editorial.records.find(r=>r.resourceId===id)
+ const claim={id:'fixture:1',kind:'fact',text:'Old synthetic claim',scope:'Fixture only',basis:'Fixture',source,version:'1'}
+ const replacement={...claim,id:'fixture:2',text:'Current synthetic claim',version:'2',supersedes:claim.id}
+ Object.assign(record,{knowledge:'Legacy fixture',claims:[claim,replacement],claimRevisions:[{previousId:claim.id,replacementId:replacement.id,reason:'Fixture correction',kind:'correction',source,date:'2026-12-03'}],discovery:{question,representation:'Synthetic representation',prerequisite:'Synthetic foundation',modelLimit:'Synthetic limitation',invitation:'What might happen?',source},conceptualBridge:{id:'fixture:bridge',target:offering.conceptId,familiarSource:'fixture:familiar',sharedRelationship:'Synthetic relationship',limitation:'Synthetic limitation',source}})
+ const draft=stageToolkit(snapshot).pack
+ assert.equal(releasedDiscovery(question,draft,true).kind,'gap')
+ assert.equal(releasedBridge(question,'6-9',['fixture:familiar'],draft,true),undefined)
+ const pack=verifiedCandidate(...signToolkit(snapshot,[offering.id,id],evidence)).candidate
+ assert.equal(releasedDiscovery(question,pack,true).kind,'discover')
+ assert.equal(trustedKnowledge(question,pack,true).text,replacement.text)
+ assert.equal(resourceKnowledge(pack.resources[0],pack,true).text,replacement.text)
+ assert.equal(resourceKnowledge(pack.resources[0],null,true).kind,'gap')
+ assert.equal(releasedBridge(question,'6-9',['fixture:familiar'],pack,true)?.id,'fixture:bridge')
+ assert.equal(releasedBridge(question,'6-9',[],pack,true),undefined)
+ for(const field of ['discovery','conceptualBridge','claimRevisions']){
+  const invalid=structuredClone(snapshot)
+  const r=invalid.editorial.records.find(r=>r.resourceId===id)
+  if(field==='discovery')r.discovery.modelLimit=''
+  if(field==='conceptualBridge')r.conceptualBridge.limitation=''
+  if(field==='claimRevisions')r.claimRevisions=[]
+  assert.throws(()=>stageToolkit(invalid),/detail/)
+ }
+})
