@@ -595,3 +595,23 @@ for (const width of [390,1280]) {
   expect(await page.evaluate(()=>sessionStorage.getItem('unrelated-test-key'))).toBe('keep')
  })
 }
+
+for(const width of [390,1280]){
+ test('backup restoration validates and confirms replacement at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850});await page.goto('/#library')
+  const key='learning-compass.journal.v1'
+  const original={observations:[],questions:[{id:'old',date:'2026-12-03',title:'Synthetic original'}],explorations:[]}
+  const backup={version:1,observations:[],questions:[{id:'new',date:'2026-12-03',title:'Synthetic restored'}],explorations:[]}
+  await page.evaluate(([key,original])=>localStorage.setItem(key,JSON.stringify(original)),[key,original]);await page.reload()
+  const input=page.getByLabel('Choose journal backup')
+  const upload=async value=>input.setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(value))})
+  await upload({...backup,version:99});await expect(page.getByRole('alert')).toContainText('This backup is invalid')
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
+  await upload(backup);await page.getByRole('button',{name:'Cancel restoration'}).click()
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
+  await upload(backup);await page.getByRole('button',{name:'Replace journal with backup'}).click()
+  await expect(page.getByRole('status')).toContainText('Journal backup restored.')
+  await page.reload();await expect(page.getByText('Synthetic restored',{exact:true})).toBeVisible()
+  await expect(page.getByText('Synthetic original',{exact:true})).toHaveCount(0)
+ })
+}
