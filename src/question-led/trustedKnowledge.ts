@@ -1,8 +1,9 @@
+import { validCivicClaim } from './civicIntegrity.js'
 import { revisionHistory, knowledgeGap } from './epistemicIntegrity.js'
 import type { Pack } from '../pedagogy.js'
 
 const normalize = (s:string) => s.trim().toLowerCase().replace(/[?!.]+$/,'').replace(/\s+/g,' ')
-export function trustedKnowledge(question:string, verified:Pack|null|undefined, willing:boolean) {
+export function trustedKnowledge(question:string, verified:Pack|null|undefined, willing:boolean, asOf = new Date().toISOString().slice(0,10)) {
  if(!willing) return {kind:'pause' as const}
  const gap = {kind:'gap' as const,message:'We do not have a unique reviewed explanation here yet. That does not mean nobody knows the answer.'}
  if(!verified || !question.trim()) return gap
@@ -15,5 +16,6 @@ export function trustedKnowledge(question:string, verified:Pack|null|undefined, 
  const history=r.detail?.claims!==undefined?revisionHistory(r.detail.claims,r.detail.claimRevisions??[]):undefined
  if(history?.kind==='invalid') return {...gap,message:knowledgeGap.message}
  const claims=history?.kind==='valid'?history.active:undefined
+ if(claims?.some(c => 'civic' in c && !validCivicClaim(c,asOf))) return {...gap,message:'Current affairs information needs renewed review before it can be shared.'}
  return {kind:'answer' as const, text:claims ? claims.map(c=>c.text).join(' ') : r.detail!.knowledge!,claims,revisions:history?.kind==='valid'?history.revisions:undefined,integrity:claims?'structured' as const:'legacy' as const,source:r.source!,resourceId:r.id,version:verified.version}
 }
