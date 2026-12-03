@@ -447,3 +447,55 @@ for (const width of [390,1280]) {
   expect(await snapshot()).toBe(before)
  })
 }
+
+
+// Living Wonders: synthetic family records only.
+for (const width of [390,1280]) {
+ test('Living Wonders recall, archive, restore and legacy preservation at '+width, async ({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/#wonder')
+  const key='learning-compass.journal.v1'
+  const seed={observations:[],questions:[{id:'legacy',date:'2026-11-18',title:'Why do leaves change?'}],explorations:[]}
+  await page.evaluate(([key,seed])=>localStorage.setItem(key,JSON.stringify(seed)),[key,seed])
+  await page.reload()
+  await page.getByLabel('What are we wondering?').fill('What is inside an electron?')
+  await page.getByLabel('What does your child want to discover? (optional)').fill('I want to discover it.')
+  await page.getByLabel('Where did this question come from? (optional)').fill('Sun and hydrogen conversation')
+  await page.getByRole('button',{name:'Save question',exact:true}).click()
+  await expect(page.getByText('I want to discover it.',{exact:false})).toBeVisible()
+  await page.reload()
+  const read=()=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)
+  const saved=await read()
+  const q=saved.questions.find(q=>q.title==='What is inside an electron?')
+  expect(q.intention).toBe('I want to discover it.')
+  expect(q.context).toBe('Sun and hydrogen conversation')
+  expect(saved.questions.find(q=>q.id==='legacy')).toEqual(seed.questions[0])
+  await page.goto('/#wonder')
+  await page.getByLabel('Recall a question').fill('Sun')
+  const link=page.getByRole('link',{name:'What is inside an electron?',exact:true})
+  await expect(link).toBeVisible()
+  await expect(page.getByRole('link',{name:'Why do leaves change?',exact:true})).toHaveCount(0)
+  await page.getByRole('button',{name:'Archive',exact:true}).click()
+  await expect(link).toHaveCount(0)
+  await expect.poll(async()=>(await read()).questions.find(x=>x.id===q.id).archived).toBe(true)
+  await page.reload()
+  await page.getByLabel('Recall a question').fill('Sun')
+  await expect(link).toHaveCount(0)
+  await page.getByLabel('Include archived wonders').check()
+  await expect(page.getByRole('link',{name:'What is inside an electron? (archived)',exact:true})).toBeVisible()
+  await page.getByRole('button',{name:'Restore',exact:true}).click()
+  await expect(link).toBeVisible()
+  expect((await read()).questions.find(x=>x.id===q.id)).toEqual({...q,archived:false})
+  expect((await read()).questions.find(x=>x.id==='legacy')).toEqual(seed.questions[0])
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+ })
+}
+test('invalid optional wonder metadata retains original storage',async({page})=>{
+ await page.goto('/')
+ const key='learning-compass.journal.v1'
+ const raw=JSON.stringify({observations:[],explorations:[],questions:[{id:'q',date:'2026-12-03',title:'A question',archived:'yes'}]})
+ await page.evaluate(([key,raw])=>localStorage.setItem(key,raw),[key,raw])
+ await page.reload()
+ await expect(page.getByRole('heading',{name:'Journal needs recovery'})).toBeVisible()
+ expect(await page.evaluate(key=>localStorage.getItem(key),key)).toBe(raw)
+})
