@@ -851,6 +851,7 @@ function App() {
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
       {section === 'today' && <>
         <header className="welcome"><p className="eyebrow"><Sun size={15}/>{date.toLocaleDateString('en', {weekday:'long',month:'long',day:'numeric'})}</p><h1>Hello, curious family.</h1><p>What might we notice together today?</p></header>
+        <details className="collection"><summary>New here? A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day. There is no required lesson or reflection to finish.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them. Keep safety boundaries clear while welcoming questions.</p><p>Recording is optional. Avoid unnecessary personal details and review <a className="text-link" href="#library">journal privacy and backup information</a> before saving family notes or images.</p></details>
         <section className="hero" aria-labelledby="daily-title">
           <MomentToNotice/>
           <img src="/meadow.jpg" alt="Soft morning light across a grassy meadow"/>
