@@ -225,9 +225,9 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
   </>
 }
 
-function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boolean; words?:string; willing?:boolean}) {
+function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
-  const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>('')
+  const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>(direct?'explain':'')
   const discovery = releasedDiscovery(words ?? '', verifiedToolkit, willing)
   const result = trustedKnowledge(words ?? '', verifiedToolkit, willing)
   if (result.kind === 'pause') return null
@@ -523,7 +523,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       })}
     </details>}
     feedback={<ExperienceFeedback note={resourceNotes[item.id] ?? ''} onNote={updateResourceNote}/>}
-    wonder={wonderForm} knowledge={item.detail?.knowledge ? <p>{item.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
+    wonder={wonderForm} knowledge={item.detail?.knowledge ? <p>{item.detail.knowledge}</p> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
     contextPrompt={active && reportedResource === item.id && invitation?.id.startsWith('think-') ? invitation.prompt : undefined}
     guide={<><button type="button" className="text-link" onClick={() => {
       setTrail([]); chooseSection('think')
@@ -554,7 +554,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     </> : <>
     <p className="eyebrow">Suggested next step</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
-    {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
+    {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
     {focalResource && !composed.blocked && !resource && (!details || !section) && renderExperience(focalResource)}
     {invitation && !focalResource && <p className="step-hint">{!invitation.id.startsWith('think-') && !['teach','safety','wait','reflect','express'].includes(invitation.id) && <>{routines[invitation.routine].title} · </>}{invitation.reason}</p>}
