@@ -14,6 +14,8 @@ import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import { trustedKnowledge } from './question-led/trustedKnowledge'
+import { depths } from './question-led/conceptualDepth'
+import type { Depth } from './question-led/conceptualDepth'
 import './style.css'
 
 const routes = [
@@ -221,12 +223,16 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
 }
 
 function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boolean; words?:string; willing?:boolean}) {
+  const [depth,setDepth] = useState<Depth | ''>('')
   const result = trustedKnowledge(words ?? '', verifiedToolkit, willing)
   if (result.kind === 'pause') return null
-  if (result.kind === 'answer') return <div><p>{result.text}</p><p className="step-hint">Source: {result.source}</p></div>
-  return <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
+  return <div>
+    {result.kind === 'answer' ? <><p>{result.text}</p><p className="step-hint">Source: {result.source}</p></> : <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
     <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
-    : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>
+    : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>}
+    <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
+    {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
+  </div>
 }
 
 function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
