@@ -5,7 +5,7 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
-import { appendUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
+import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
 import type { UnderstandingEntry, Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
 import { facilitationQuestions } from './facilitation'
 import { composeEncounter, eveningSkyKnowledge, routines } from './encounter'
@@ -650,17 +650,18 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   </Form>
 }
 
-function UnderstandingTimeline({entries,onSave}:{entries:UnderstandingEntry[];onSave:(entry:Omit<UnderstandingEntry,'id'|'questionId'|'date'>)=>Promise<void>}) {
+function UnderstandingTimeline({entries,onSave,onDelete}:{entries:UnderstandingEntry[];onDelete:(id:string)=>Promise<void>;onSave:(entry:Omit<UnderstandingEntry,'id'|'questionId'|'date'>)=>Promise<void>}) {
  const [words,setWords]=useState('')
  const [kind,setKind]=useState<UnderstandingEntry['kind']>('unclear')
  const [voice,setVoice]=useState<UnderstandingEntry['voice']>('child')
  const [context,setContext]=useState('')
  const [revises,setRevises]=useState('')
  const [busy,setBusy]=useState(false)
+ const [deleteId,setDeleteId]=useState('')
  const [error,setError]=useState('')
  return <details><summary>Living understanding · optional</summary>
  <p>Keep a moment of thinking only if you wish. No assessment or completion is required.</p>
- {entries.length>0&&<ol>{entries.map(e=><li key={e.id}><p><strong>{e.kind} · {e.voice}</strong> · {readable(e.date)}</p><p>{e.words}</p>{e.context&&<p>{e.context}</p>}{e.revises&&<p>Revisits: {entries.find(p=>p.id===e.revises)?.words}</p>}</li>)}</ol>}
+ {entries.length>0&&<ol>{entries.map(e=><li key={e.id}><p><strong>{e.kind} · {e.voice}</strong> · {readable(e.date)}</p><p>{e.words}</p>{e.context&&<p>{e.context}</p>}{e.revises&&<p>Revisits: {entries.find(p=>p.id===e.revises)?.words}</p>}{deleteId===e.id?<div><p>Delete this recorded moment? Later entries will remain, but links to this moment will be removed. Existing exported backups are unchanged.</p><button type="button" disabled={busy} onClick={async()=>{setBusy(true);setError('');try{await onDelete(e.id);if(revises===e.id)setRevises('');setDeleteId('')}catch{setError('Could not delete this moment. Please try again.')}finally{setBusy(false)}}}>Confirm deletion</button><button type="button" disabled={busy} onClick={()=>setDeleteId('')}>Cancel</button></div>:<button type="button" disabled={busy} onClick={()=>setDeleteId(e.id)}>Delete thinking moment</button>}</li>)}</ol>}
  <form onSubmit={async e=>{e.preventDefault();if(busy||!words.trim())return;setBusy(true);setError('');try{await onSave({words,kind,voice,context:context.trim()||undefined,revises:revises||undefined});setWords('');setContext('');setRevises('')}catch{setError('Could not save this moment. Your words are still here.')}finally{setBusy(false)}}}>
  <label className="field"><span>Whose words?</span><select value={voice} onChange={e=>setVoice(e.target.value as UnderstandingEntry['voice'])}><option value="child">Child</option><option value="parent">Parent</option></select></label>
  <label className="field"><span>Kind of thinking</span><select value={kind} onChange={e=>setKind(e.target.value as UnderstandingEntry['kind'])}>{understandingKinds.map(k=><option key={k} value={k}>{k}</option>)}</select></label>
@@ -798,7 +799,7 @@ function App() {
     ...journal.questions.map(item => ({...item, kind:'Questions', label:'Question', detail:<div>
       {inquiryLink({ kind:'question', id:item.id }, item.title)}
       {item.intention && <p><strong>Discovery intention</strong> {item.intention}</p>}{item.context && <p><strong>Context</strong> {item.context}</p>}{item.parentQuestionId && <a className="text-link" href={'#library/'+item.parentQuestionId}>View previous question</a>}
-      <UnderstandingTimeline key={item.id} entries={understandingJourney(journal,item.id)} onSave={entry=>commit(latest=>appendUnderstanding(latest,{...entry,id:crypto.randomUUID(),questionId:item.id,date:dateKey()}),'library/'+item.id,'Thinking moment saved.')}/>
+      <UnderstandingTimeline key={item.id} entries={understandingJourney(journal,item.id)} onDelete={id=>commit(latest=>deleteUnderstanding(latest,id),'library/'+item.id,'Thinking moment deleted.')} onSave={entry=>commit(latest=>appendUnderstanding(latest,{...entry,id:crypto.randomUUID(),questionId:item.id,date:dateKey()}),'library/'+item.id,'Thinking moment saved.')}/>
       {item.parentInquiry && <a className="text-link" href={'#library/' + item.parentInquiry.inquiryId}>View previous inquiry</a>}
       {item.observationId && <a className="text-link" href={'#library/' + item.observationId}>View source observation</a>}
     </div>, editHref:'#wonder/' + item.id})),
