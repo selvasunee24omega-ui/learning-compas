@@ -1,0 +1,11 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { validCivicClaim } from '../src/question-led/civicIntegrity.ts'
+const base = {id:'fictional-1',kind:'fact',text:'A fictional council proposal exists.',scope:'Synthetic fixture',basis:'Synthetic document',source:'https://example.org/fixture',version:'1',civic:{role:'verified-fact',jurisdiction:'Fictional council',publishedOn:'2026-01-01',verifiedOn:'2026-01-02',reviewBy:'2026-01-10',sourceType:'primary',legislativeStatus:'proposal'}}
+const check = (patch={}, claim={}) => validCivicClaim({...base,...claim,civic:{...base.civic,...patch}},'2026-01-05')
+test('valid synthetic proposal',()=>assert.equal(check(),true))
+test('reject expired, future and impossible dates',()=>{for(const patch of [{reviewBy:'2026-01-04'},{verifiedOn:'2026-01-06'},{publishedOn:'2026-02-30'}]) assert.equal(check(patch),false)})
+test('reject unknown status and missing attribution',()=>{assert.equal(check({legislativeStatus:'rumour'}),false);assert.equal(check({role:'allegation'},{kind:'interpretation',limitation:'Unverified'}),false)})
+test('allegation cannot be presented as fact',()=>assert.equal(check({role:'allegation',attribution:'Fictional speaker'},{limitation:'Unverified'}),false))
+test('attributed allegation with explicit uncertainty',()=>assert.equal(check({role:'allegation',attribution:'Fictional speaker'},{kind:'interpretation',limitation:'Unverified'}),true))
+test('legacy claim cannot enter civic freshness gate',()=>assert.equal(validCivicClaim({...base,civic:undefined},'2026-01-05'),false))
