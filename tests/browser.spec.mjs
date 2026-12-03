@@ -609,6 +609,12 @@ for(const width of [390,1280]){
   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
   await upload(backup);await page.getByRole('button',{name:'Cancel restoration'}).click()
   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
+  await upload(backup);await expect(page.getByRole('group',{name:'Confirm journal restoration'})).toBeVisible()
+  const changed={...original,questions:[...original.questions,{id:'concurrent',date:'2026-12-03',title:'Synthetic concurrent change'}]}
+  await page.evaluate(([key,changed])=>localStorage.setItem(key,JSON.stringify(changed)),[key,changed])
+  await page.getByRole('button',{name:'Replace journal with backup'}).click()
+  await expect(page.getByRole('alert')).toContainText('Your journal may have changed')
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(changed)
   await upload(backup);await page.getByRole('button',{name:'Replace journal with backup'}).click()
   await expect(page.getByRole('status')).toContainText('Journal backup restored.')
   await page.reload();await expect(page.getByText('Synthetic restored',{exact:true})).toBeVisible()
