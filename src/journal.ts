@@ -161,3 +161,12 @@ export function recallUnderstanding(journal:Journal,query:string,includeArchived
   return {question,matching,score}
  }).filter(r=>r.score>0).sort((a,b)=>b.score-a.score)
 }
+
+export function deleteUnderstanding(journal:Journal,id:string):Journal {
+ if(!journal.understanding?.some(e=>e.id===id))return journal
+ return {...journal,understanding:journal.understanding.filter(e=>e.id!==id).map(e=>{
+  if(e.revises!==id)return e
+  const {revises,...retained}=e
+  return retained
+ })}
+}
