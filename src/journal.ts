@@ -97,6 +97,18 @@ export function parseJournalBackup(raw:string):Journal {
   const parsed:unknown=JSON.parse(raw)
   if(!parsed || typeof parsed!=='object' || !('version' in parsed) || parsed.version!==1 || !validJournal(parsed)) throw new Error('Unsupported or invalid journal backup')
   const {observations,questions,explorations,inquiries,understanding}=parsed
+  const unique=(records:{id:string}[])=>{
+    const ids=new Set(records.map(record=>record.id))
+    if(ids.size!==records.length||records.some(record=>!record.id.trim()))throw new Error('Duplicate or empty record identifier')
+    return ids
+  }
+  const observationIds=unique(observations),questionIds=unique(questions),inquiryIds=unique(inquiries??[])
+  unique(explorations)
+  const linked=(id:unknown,ids:Set<string>)=>id===undefined||(typeof id==='string'&&ids.has(id))
+  if(questions.some(q=>!linked(q.observationId,observationIds)||!linked(q.parentQuestionId,questionIds)||!linked(q.parentInquiry?.inquiryId,inquiryIds))||
+    explorations.some(e=>!questionIds.has(e.questionId)||!linked(e.followUpQuestionId,questionIds))||
+    (inquiries??[]).some(i=>!(i.source.kind==='question'?questionIds:observationIds).has(i.source.id)||!linked(i.parent?.inquiryId,inquiryIds)))
+    throw new Error('Backup contains missing record references')
   return {observations,questions,explorations,inquiries:inquiries??[],understanding:understanding??[]}
 }
 export function downloadJournal(journal: Journal) {
