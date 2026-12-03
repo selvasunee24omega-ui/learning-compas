@@ -606,6 +606,10 @@ for(const width of [390,1280]){
   const input=page.getByLabel('Choose journal backup')
   const upload=async value=>input.setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(value))})
   await upload({...backup,version:99});await expect(page.getByRole('alert')).toContainText('This backup is invalid')
+  for(const invalid of [{...backup,questions:[...backup.questions,...backup.questions]},{...backup,questions:[{...backup.questions[0],observationId:'missing'}]},{...backup,questions:[{...backup.questions[0],parentQuestionId:'missing'}]}]){
+   await upload(invalid);await expect(page.getByRole('alert')).toContainText('This backup is invalid')
+   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
+  }
   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
   await upload(backup);await page.getByRole('button',{name:'Cancel restoration'}).click()
   expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(original)
