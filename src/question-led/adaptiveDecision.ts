@@ -1,3 +1,4 @@
+import { releasedDiscovery } from './representationDiscovery.js'
 import { decide } from '../inquiry.js'
 import type { InquiryContext } from '../inquiry.js'
 import type { Pack } from '../pedagogy.js'
@@ -11,7 +12,7 @@ export function adaptiveDecision(input:{context:InquiryContext; question:string;
  if(!input.willing||decision.invitation.id==='wait') return {kind:'pause' as const,message:'Keep this wonder for another time.'}
  if(['reflect','toddler'].includes(decision.invitation.id)) return {kind:'existing' as const,message:decision.invitation.prompt}
  const evidence=understandingCompass(input.evidence,true)
- if(input.explorationChoice==='explore') return {kind:'explore' as const,message:'Offer one reviewed representation or observation without revealing the conclusion. Invite a possible explanation, then follow the child’s thinking.',evidence}
+ if(input.explorationChoice==='explore') return {...releasedDiscovery(input.question,input.verified,true),evidence}
  if(input.context.intent==='explain' && input.explorationChoice!=='explain') return {kind:'offer-choice' as const,message:'Would your child like to investigate using a representation, or hear an explanation?',evidence}
  if(input.context.intent==='explain' || input.explorationChoice==='explain') {
   const knowledge=trustedKnowledge(input.question,input.verified,true)
