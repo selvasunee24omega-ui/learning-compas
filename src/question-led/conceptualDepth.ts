@@ -21,3 +21,19 @@ export function selectBridge(target:string, familiar:readonly string[], bridges:
 function validSource(source:string) {
  try {const u=new URL(source);return u.protocol==='https:'&&!u.username&&!u.password} catch {return false}
 }
+
+import type { Pack } from '../pedagogy.js'
+// The caller must supply the existing verified release, never a draft catalogue.
+export function releasedBridge(question:string,band:string,familiar:readonly string[],verified:Pack|null|undefined,willing:boolean){
+ if(!willing||!verified||!question.trim())return undefined
+ const normalize=(s:string)=>s.trim().toLowerCase().replace(/[?!.]+$/,'').replace(/\s+/g,' ')
+ const offerings=verified.offerings.filter(o=>o.status==='approved'&&o.band===band&&o.terms.some(t=>normalize(t)===normalize(question)))
+ const targets=[...new Set(offerings.map(o=>o.conceptId))]
+ if(targets.length!==1)return undefined
+ const ids=new Set(offerings.flatMap(o=>o.resourceIds??(o.resourceId?[o.resourceId]:[])))
+ const bridges:ConceptBridge[]=verified.resources.flatMap(r=>{
+  const b=r.detail?.conceptualBridge
+  return b&&ids.has(r.id)&&r.status==='approved'&&r.safe===true&&r.rights==='original'&&r.language==='en'&&r.bands.some(x=>x===band)?[{...b,status:'reviewed' as const,safe:true}]:[]
+ })
+ return selectBridge(targets[0],familiar,bridges,willing)
+}
