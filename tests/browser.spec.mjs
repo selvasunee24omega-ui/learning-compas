@@ -628,3 +628,21 @@ for(const width of [390,1280]){
   await expect(page.getByText('Synthetic original',{exact:true})).toHaveCount(0)
  })
 }
+
+test('failed journal deletion preserves saved records and temporary drafts',async({page})=>{
+ await page.goto('/#library')
+ const key='learning-compass.journal.v1'
+ const seed={observations:[],questions:[{id:'q',date:'2026-12-03',title:'Synthetic retained question'}],explorations:[]}
+ await page.evaluate(([key,seed])=>localStorage.setItem(key,JSON.stringify(seed)),[key,seed])
+ await page.reload()
+ await page.evaluate(key=>{
+  sessionStorage.setItem('learning-compass.draft.v1.q','retain draft')
+  const original=Storage.prototype.setItem
+  Storage.prototype.setItem=function(k,v){if(this===localStorage&&k===key)throw new DOMException('Synthetic quota failure','QuotaExceededError');return original.call(this,k,v)}
+ },key)
+ await page.getByRole('button',{name:'Delete all journal records',exact:true}).click()
+ await page.getByRole('button',{name:'Permanently delete journal records',exact:true}).click()
+ await expect(page.getByRole('alert')).toContainText('Could not clear the journal')
+ expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(seed)
+ expect(await page.evaluate(()=>sessionStorage.getItem('learning-compass.draft.v1.q'))).toBe('retain draft')
+})
