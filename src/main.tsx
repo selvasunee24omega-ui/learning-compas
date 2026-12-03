@@ -680,6 +680,9 @@ function App() {
   const [message, setMessage] = useState('')
   const [wonderQuery,setWonderQuery] = useState('')
   const [showArchived,setShowArchived] = useState(false)
+  const [confirmErase,setConfirmErase] = useState(false)
+  const [erasing,setErasing] = useState(false)
+  const [eraseError,setEraseError] = useState('')
   const main = useRef<HTMLElement>(null)
   const [section, selected, explorationId] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
@@ -919,6 +922,7 @@ function App() {
         <div className="journal-backup">
           <p>This journal is stored in this browser on this device. Anyone with access to this browser profile may be able to read it. Avoid recording identifying or sensitive details that are not needed for learning. Download a copy of your notes and images if you wish, and keep that file private. This version cannot restore a journal from that file. Clearing browser data may erase your journal; exported copies are not erased when you delete a journal entry.</p>
           <button className="secondary-button" onClick={() => downloadJournal(journalStore.read())}>Download JSON backup</button>
+          <div><button type="button" className="secondary-button" disabled={erasing} onClick={()=>{setConfirmErase(true);setEraseError('')}}>Delete all journal records</button>{confirmErase&&<div role="group" aria-label="Confirm journal deletion"><p>This permanently clears saved observations, questions, discoveries, images and thinking moments in this browser. Exported backups are unchanged. Download a backup first if you want to keep a copy.</p><button type="button" disabled={erasing} onClick={()=>setConfirmErase(false)}>Cancel</button><button type="button" disabled={erasing} onClick={async()=>{setErasing(true);setEraseError('');try{await commit(()=>({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]}),'library','Journal records deleted.');setConfirmErase(false)}catch{setEraseError('Could not clear the journal. Please try again.')}finally{setErasing(false)}}}>Permanently delete journal records</button></div>}{eraseError&&<p role="alert">{eraseError}</p>}</div>
         </div>
         <div className="filters" aria-label="Filter journal">{kinds.map(kind => <button key={kind} aria-pressed={filter === kind} onClick={() => {setFilter(kind); if (selected) location.hash = 'library'}}>{kind}</button>)}</div>
         <section className="timeline" aria-label="Journal entries">
