@@ -5,7 +5,7 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
-import { dateKey, downloadJournal, hints, journalStore, prepareImage, readable, steps } from './journal'
+import { dateKey, downloadJournal, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
 import type { Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
 import { facilitationQuestions } from './facilitation'
 import { composeEncounter, eveningSkyKnowledge, routines } from './encounter'
@@ -627,6 +627,8 @@ function App() {
   const [{ route, legacy }, setNavigation] = useState(() => readNavigation(getRoute(), journal))
   const [filter, setFilter] = useState<Kind>('All')
   const [message, setMessage] = useState('')
+  const [wonderQuery,setWonderQuery] = useState('')
+  const [showArchived,setShowArchived] = useState(false)
   const main = useRef<HTMLElement>(null)
   const [section, selected, explorationId] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
@@ -643,7 +645,7 @@ function App() {
   const inquiryContext = inquiryObservation ? [inquiryObservation.senses,inquiryObservation.surprise,inquiryObservation.question].filter(Boolean).join('\n') : undefined
   const inquiryWords = inquiry?.words ?? sourceObservation?.title ?? sourceQuestion?.title ?? question?.title
   const date = new Date()
-  const carrying = journal.questions
+  const carrying = journal.questions.filter(q=>!q.archived)
   useEffect(() => {
     function change() {
       const next = getRoute()
@@ -699,7 +701,7 @@ function App() {
       }
       const finishing = resumeStep === undefined && (!previous || previous.resumeStep !== undefined)
       const addingFollowUp = resumeStep === undefined && !previous?.followUpQuestionId && !previous?.notes[6]
-      const followUp = (finishing || addingFollowUp) && notes[6] ? makeQuestion(notes[6]) : undefined
+      const followUp = (finishing || addingFollowUp) && notes[6] ? {...makeQuestion(notes[6]),parentQuestionId:question.id} : undefined
       const followUpQuestionId = followUp?.id ?? previous?.followUpQuestionId
       const questions = followUp ? [followUp, ...latest.questions] : followUpQuestionId && notes[6]
         ? latest.questions.map(item => item.id === followUpQuestionId ? { ...item, title:notes[6] } : item)
@@ -713,7 +715,7 @@ function App() {
     }, 'library/' + id, resumeStep === undefined ? (entry?.resumeStep === undefined && entry ? 'Exploration updated.' : 'Exploration saved.') : 'Exploration saved for later.')
   }
   function saveInquiry(item: Inquiry, original?: Inquiry, branch?: {words:string; resourceId?:string}) {
-    const question = branch && { ...makeQuestion(branch.words), parentInquiry:{inquiryId:item.id,resourceId:branch.resourceId} }
+    const question = branch && { ...makeQuestion(branch.words), parentInquiry:{inquiryId:item.id,resourceId:branch.resourceId},parentQuestionId:item.source.kind==='question'?item.source.id:undefined }
     return commit(latest => {
       const records = latest.inquiries ?? []
       const previous = records.find(record => record.source.id === item.source.id && record.source.kind === item.source.kind)
@@ -746,6 +748,7 @@ function App() {
     }),
     ...journal.questions.map(item => ({...item, kind:'Questions', label:'Question', detail:<div>
       {inquiryLink({ kind:'question', id:item.id }, item.title)}
+      {item.intention && <p><strong>Discovery intention</strong> {item.intention}</p>}{item.context && <p><strong>Context</strong> {item.context}</p>}{item.parentQuestionId && <a className="text-link" href={'#library/'+item.parentQuestionId}>View previous question</a>}
       {item.parentInquiry && <a className="text-link" href={'#library/' + item.parentInquiry.inquiryId}>View previous inquiry</a>}
       {item.observationId && <a className="text-link" href={'#library/' + item.observationId}>View source observation</a>}
     </div>, editHref:'#wonder/' + item.id})),
@@ -818,21 +821,23 @@ function App() {
         {selected && !question ? <p>That question could not be found. <a className="text-link" href="#library">Open the journal</a></p> :
           <Form key={question?.id ?? 'new'} action={question ? 'Save changes' : 'Save question'} attachments initialPhoto={question?.photo} save={(data, photo) => {
             const title = originalText(data,'title')
+            const intention = originalText(data,'intention') || undefined
+            const context = originalText(data,'context') || undefined
             if (!title.trim()) throw new Error('Write the question you want to keep.')
             if (question) {
               return commit(latest => ({
                 ...latest,
-                questions:latest.questions.map(item => item.id === question.id ? {...item, title, photo} : item),
+                questions:latest.questions.map(item => item.id === question.id ? {...item, title, photo, intention, context} : item),
                 observations:latest.observations.map(item => item.id === question.observationId && item.question ? {...item, question:title} : item),
                 explorations:latest.explorations.map(item => item.followUpQuestionId === question.id && item.notes[6]
                   ? {...item, notes:item.notes.map((note, index) => index === 6 ? title : note)} : item),
               }), 'library/' + question.id, 'Question updated.')
             } else {
-              const newQuestion = { ...makeQuestion(title), photo }
+              const newQuestion = { ...makeQuestion(title), photo, intention, context }
               return commit(latest => ({...latest, questions:[newQuestion, ...latest.questions]}), 'library/' + newQuestion.id, 'Question saved.')
             }
-          }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" value={question?.title} required/></Form>}
-        {!selected && <section className="collection"><h2>Our questions</h2>{questionRows(journal.questions)}</section>}
+          }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" value={question?.title} required/><Field name="intention" label="What does your child want to discover? (optional)" value={question?.intention} multiline/><Field name="context" label="Where did this question come from? (optional)" value={question?.context} multiline/></Form>}
+        {!selected && <section className="collection"><h2>Living Wonders</h2><p>Return whenever curiosity returns. Nothing needs to be completed.</p><label className="field"><span>Recall a question</span><input value={wonderQuery} onChange={e=>setWonderQuery(e.target.value)} /></label><label><input type="checkbox" checked={showArchived} onChange={e=>setShowArchived(e.target.checked)}/> Include archived wonders</label>{findWonders(journal.questions,wonderQuery,showArchived).map(q=><div key={q.id} className="question-rows"><a className="question-row" href={'#library/'+q.id}>{q.title}{q.archived?' (archived)':''}</a>{q.intention&&<p>{q.intention}</p>}{q.context&&<p>{q.context}</p>}<button type="button" onClick={()=>{void commit(j=>setWonderArchived(j,q.id,!q.archived),'wonder',q.archived?'Wonder restored.':'Wonder archived.').catch(()=>setMessage('Could not update wonder. Please try again.'))}}>{q.archived?'Restore':'Archive'}</button></div>)}</section>}
       </>}
       {section === 'explore' && <>
         <PageHeading label={editingExploration ? 'Edit exploration' : legacy ? 'Saved exploration' : 'Explore'}
