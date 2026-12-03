@@ -528,7 +528,7 @@ for(const width of [390,1280]){
   expect(first.voice).toBe('child')
   await page.reload()
   await timeline.locator('summary').click()
-  await expect(timeline.getByText('Synthetic quartz hypothesis',{exact:true})).toBeVisible()
+  await expect(timeline.getByRole('listitem').getByText('Synthetic quartz hypothesis',{exact:true})).toBeVisible()
   await timeline.getByLabel('Whose words?').selectOption('parent')
   await timeline.getByLabel('Kind of thinking').selectOption('revision')
   await timeline.getByLabel('Words to remember').fill('Synthetic revised observation')
