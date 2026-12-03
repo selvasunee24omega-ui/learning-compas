@@ -13,6 +13,7 @@ import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
+import { releasedDiscovery } from './question-led/representationDiscovery'
 import { trustedKnowledge } from './question-led/trustedKnowledge'
 import { depths } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
@@ -226,14 +227,21 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
 
 function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boolean; words?:string; willing?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
+  const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>('')
+  const discovery = releasedDiscovery(words ?? '', verifiedToolkit, willing)
   const result = trustedKnowledge(words ?? '', verifiedToolkit, willing)
   if (result.kind === 'pause') return null
   return <div>
+    <label className="field"><span>How would your child like to continue?</span><select value={choice} onChange={e=>setChoice(e.target.value as typeof choice)}><option value="">Choose when ready</option><option value="explore">Try to figure it out</option><option value="explain">Share an explanation</option><option value="pause">Keep for later</option></select></label>
+    {choice==='explore' && (discovery.kind==='discover' ? <section><p>{discovery.prerequisite}</p><p>{discovery.representation}</p><p>{discovery.invitation}</p><p className="step-hint">Parent note: {discovery.modelLimit} · Source: {discovery.source}</p></section> : <p>No reviewed representation is available yet. You can find out together or choose an explanation.</p>)}
+    {choice==='pause' && <p>Keep this wonder open. Nothing needs to be completed now.</p>}
+    {choice==='explain' && <>
     {result.kind === 'answer' ? <><p>{result.text}</p><p className="step-hint">Source: {result.source}</p></> : <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
     <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
     : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>}
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
+    </>}
   </div>
 }
 
