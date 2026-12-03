@@ -50,3 +50,30 @@ test('cross-case discovery routing with synthetic reviewed fixtures',()=>{
   assert.equal(adaptiveDecision({...ctx,willing:false,explorationChoice:'explore'}).kind,'pause',id)
  }
 })
+
+test('direct explanation and uncertainty respect agency',()=>{
+ assert.equal(adaptiveDecision(input).kind,'explain')
+ assert.equal(adaptiveDecision({...input,explorationChoice:'unsure'}).kind,'pause')
+})
+test('historical context requires explicit selection and confirmation and is not current evidence',()=>{
+ const moments=[{id:'m1',questionId:'q1',words:'Earlier hypothesis',voice:'child',kind:'hypothesis'},{id:'m2',questionId:'q1',words:'Other words',voice:'parent',kind:'explanation'}]
+ const continuity={moments,selectedIds:['m1'],parentConfirmed:true}
+ const result=adaptiveDecision({...input,continuity})
+ assert.equal(result.continuity.length,1)
+ assert.equal(result.continuity[0].status,'historical-context')
+ assert.equal(result.evidence.kind,'not-observed')
+ assert.deepEqual(adaptiveDecision({...input,continuity:{...continuity,parentConfirmed:false}}).continuity,[])
+ assert.equal(adaptiveDecision({...input,continuity,willing:false}).continuity,undefined)
+})
+test('bridge requires released unique target, matching band and confirmed familiarity',()=>{
+ const conceptualBridge={id:'bridge1',target:'test:sun',familiarSource:'test:atoms',sharedRelationship:'Synthetic connection',limitation:'Synthetic limitation',source:discovery.source}
+ const verified={...pack,resources:[{...resource,detail:{...resource.detail,conceptualBridge}}]}
+ const familiarity={conceptIds:['test:atoms'],parentConfirmed:true}
+ const ctx={...input,verified,familiarity}
+ assert.equal(adaptiveDecision(ctx).bridge?.id,'bridge1')
+ assert.equal(adaptiveDecision({...ctx,familiarity:{...familiarity,parentConfirmed:false}}).bridge,undefined)
+ assert.equal(adaptiveDecision({...ctx,familiarity:{...familiarity,conceptIds:[]}}).bridge,undefined)
+ assert.equal(adaptiveDecision({...ctx,context:{...ctx.context,ageBand:'9-12'}}).bridge,undefined)
+ assert.equal(adaptiveDecision({...ctx,verified:{...verified,resources:[verified.resources[0],verified.resources[0]]}}).bridge,undefined)
+ assert.equal(adaptiveDecision({...ctx,context:{...ctx.context,hazard:'present'}}).bridge,undefined)
+})
