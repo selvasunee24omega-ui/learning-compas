@@ -1,5 +1,5 @@
 import { revisionHistory, knowledgeGap } from './epistemicIntegrity.js'
-import type { Pack } from '../pedagogy.js'
+import type { Pack, Resource } from '../pedagogy.js'
 
 const normalize = (s:string) => s.trim().toLowerCase().replace(/[?!.]+$/,'').replace(/\s+/g,' ')
 export function trustedKnowledge(question:string, verified:Pack|null|undefined, willing:boolean) {
@@ -16,4 +16,19 @@ export function trustedKnowledge(question:string, verified:Pack|null|undefined, 
  if(history?.kind==='invalid') return {...gap,message:knowledgeGap.message}
  const claims=history?.kind==='valid'?history.active:undefined
  return {kind:'answer' as const, text:claims ? claims.map(c=>c.text).join(' ') : r.detail!.knowledge!,claims,revisions:history?.kind==='valid'?history.revisions:undefined,integrity:claims?'structured' as const:'legacy' as const,source:r.source!,resourceId:r.id,version:verified.version}
+}
+
+export function resourceKnowledge(resource:Resource,verified:Pack|null|undefined,willing:boolean){
+ if(!willing)return {kind:'pause' as const}
+ const gap={kind:'gap' as const,message:knowledgeGap.message}
+ const matches=verified?.resources.filter(r=>r.id===resource.id&&r.status==='approved'&&r.safe===true&&r.rights==='original'&&r.language==='en'&&Boolean(r.source?.trim()))??[]
+ if(matches.length!==1)return gap
+ const r=matches[0]
+ if(r.detail?.claims!==undefined){
+  const history=revisionHistory(r.detail.claims,r.detail.claimRevisions??[])
+  if(history.kind!=='valid')return gap
+  return {kind:'answer' as const,text:history.active.map(c=>c.text).join(' '),claims:history.active,source:r.source!}
+ }
+ if(r.detail?.claimRevisions!==undefined||!r.detail?.knowledge?.trim())return gap
+ return {kind:'answer' as const,text:r.detail.knowledge,claims:undefined,source:r.source!}
 }
