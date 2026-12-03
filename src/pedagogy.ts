@@ -1,4 +1,4 @@
-import type { Claim } from './question-led/epistemicIntegrity.js'
+import type { Claim, ClaimRevision } from './question-led/epistemicIntegrity.js'
 import type { JoyDetail } from './joy.js'
 import type { ExperienceGuidance } from './thinking-practices.js'
 import {decide} from './inquiry.js'
@@ -10,6 +10,7 @@ export const resourceKinds = ['read','look','listen','online','experiment','crea
 export type ResourceKind = typeof resourceKinds[number]
 export type ResourceDetail = {
   claims?:readonly Claim[];
+  claimRevisions?:readonly ClaimRevision[];
   discovery?: {question:string; representation:string; prerequisite:string; modelLimit:string; invitation:string; source:string};
   joy?:JoyDetail;
   minutes:number; materials:readonly string[]; facilitation:string; safety:string;
