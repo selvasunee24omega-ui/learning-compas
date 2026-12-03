@@ -5,7 +5,7 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
-import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
+import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, parseJournalBackup, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
 import type { UnderstandingEntry, Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
 import { facilitationQuestions } from './facilitation'
 import { composeEncounter, eveningSkyKnowledge, routines } from './encounter'
@@ -683,6 +683,10 @@ function App() {
   const [confirmErase,setConfirmErase] = useState(false)
   const [erasing,setErasing] = useState(false)
   const [eraseError,setEraseError] = useState('')
+  const [restoreCandidate,setRestoreCandidate]=useState<Journal|null>(null)
+  const [restoreError,setRestoreError]=useState('')
+  const [restoring,setRestoring]=useState(false)
+  const restoreRequest=useRef(0)
   const main = useRef<HTMLElement>(null)
   const [section, selected, explorationId] = route.split('/')
   const question = journal.questions.find(item => item.id === selected)
@@ -920,8 +924,10 @@ function App() {
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
         <div className="journal-backup">
-          <p>This journal is stored in this browser on this device. Anyone with access to this browser profile may be able to read it. Avoid recording identifying or sensitive details that are not needed for learning. Download a copy of your notes and images if you wish, and keep that file private. This version cannot restore a journal from that file. Clearing browser data may erase your journal; exported copies are not erased when you delete a journal entry.</p>
+          <p>This journal is stored in this browser on this device. Anyone with access to this browser profile may be able to read it. Avoid recording identifying or sensitive details that are not needed for learning. Download a copy of your notes and images if you wish, and keep that file private. You can restore a supported backup below after reviewing and confirming replacement. Clearing browser data may erase your journal; exported copies are not erased when you delete a journal entry.</p>
           <button className="secondary-button" onClick={() => downloadJournal(journalStore.read())}>Download JSON backup</button>
+          <div><label>Choose journal backup<input type="file" accept=".json,application/json" disabled={restoring||erasing} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';const request=++restoreRequest.current;setRestoreCandidate(null);setRestoreError('');if(!file)return;try{if(file.size>12000000)throw new Error('Large backup');const candidate=parseJournalBackup(await file.text());if(request===restoreRequest.current)setRestoreCandidate(candidate)}catch{if(request===restoreRequest.current)setRestoreError('This backup is invalid, too large or unsupported. Your journal has not changed.')}}}/></label>
+          {restoreCandidate&&<div role="group" aria-label="Confirm journal restoration"><p>Backup contains {restoreCandidate.observations.length} observations, {restoreCandidate.questions.length} questions, {restoreCandidate.explorations.length} explorations, {restoreCandidate.inquiries?.length??0} inquiries and {restoreCandidate.understanding?.length??0} thinking moments.</p><p>Restoring replaces your current saved journal. Download a backup first if needed. Close other journal tabs before restoring.</p><button type="button" disabled={restoring} onClick={()=>{++restoreRequest.current;setRestoreCandidate(null)}}>Cancel restoration</button><button type="button" disabled={restoring||erasing} onClick={async()=>{setRestoring(true);setRestoreError('');try{await commit(()=>restoreCandidate,'library','Journal backup restored.');setRestoreCandidate(null)}catch{setRestoreError('Could not restore the backup. Please try again.')}finally{setRestoring(false)}}}>Replace journal with backup</button></div>}{restoreError&&<p role="alert">{restoreError}</p>}</div>
           <div><button type="button" className="secondary-button" disabled={erasing} onClick={()=>{setConfirmErase(true);setEraseError('')}}>Delete all journal records</button>{confirmErase&&<div role="group" aria-label="Confirm journal deletion"><p>This permanently clears saved observations, questions, discoveries, images and thinking moments in this browser. Drafts in this tab are also cleared. Drafts in other open tabs may remain; close those tabs first. Exported backups are unchanged. Download a backup first if you want to keep a copy.</p><button type="button" disabled={erasing} onClick={()=>setConfirmErase(false)}>Cancel</button><button type="button" disabled={erasing} onClick={async()=>{setErasing(true);setEraseError('');try{for(const key of Object.keys(sessionStorage)){if(['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'].some(prefix=>key.startsWith(prefix)))sessionStorage.removeItem(key)};await commit(()=>({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]}),'library','Journal records deleted.');setConfirmErase(false)}catch{setEraseError('Could not clear the journal. Please try again.')}finally{setErasing(false)}}}>Permanently delete journal records</button></div>}{eraseError&&<p role="alert">{eraseError}</p>}</div>
         </div>
         <div className="filters" aria-label="Filter journal">{kinds.map(kind => <button key={kind} aria-pressed={filter === kind} onClick={() => {setFilter(kind); if (selected) location.hash = 'library'}}>{kind}</button>)}</div>
