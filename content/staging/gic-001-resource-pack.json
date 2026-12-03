@@ -403,7 +403,19 @@
               "example": "The globe rotates while the torch stays still."
             }
           ]
-        }
+        },
+        "knowledge": "Earth rotates around its axis. A location experiences daylight when it faces the Sun and night when it faces away.",
+        "claims": [
+          {
+            "id": "gic-001:rotation-claim-1",
+            "kind": "fact",
+            "text": "Earth rotates around its axis. A location experiences daylight when it faces the Sun and night when it faces away.",
+            "scope": "Ordinary day and night away from polar exceptions; twilight is not represented.",
+            "basis": "Earth rotation and illumination",
+            "source": "https://spaceplace.nasa.gov/earth/en/",
+            "version": "1"
+          }
+        ]
       },
       {
         "resourceId": "gic-001:R08",
@@ -432,7 +444,37 @@
               "example": "The globe keeps the same tilt as we move it."
             }
           ]
-        }
+        },
+        "discovery": {
+          "question": "Why can days become shorter?",
+          "prerequisite": "Earth spins around its axis and travels around the Sun. Its axis is tilted.",
+          "representation": "Keep a tilted globe's axis pointing in the same direction as an adult moves it to opposite sides of a fixed cool LED light. Mark one northern location and compare how much of one rotation it spends in light.",
+          "modelLimit": "The globe and lamp are not to scale. This model shows changing daylight duration, not weather, exact sunset times or the apparent size of the Sun.",
+          "invitation": "What do you notice about the time the marked place spends in the light?",
+          "source": "https://spaceplace.nasa.gov/seasons/en/"
+        },
+        "claims": [
+          {
+            "id": "gic-001:daylight-claim-1",
+            "kind": "fact",
+            "text": "Earth's tilted axis and its orbit around the Sun change the duration of daylight through the year at most latitudes.",
+            "scope": "Seasonal daylight duration; not daily cloud cover or exact local sunset time.",
+            "basis": "Earth-Sun geometry",
+            "source": "https://spaceplace.nasa.gov/seasons/en/",
+            "version": "1"
+          },
+          {
+            "id": "gic-001:daylight-claim-2",
+            "kind": "model",
+            "text": "A tilted globe and fixed light can help compare the illuminated portion of a rotation at different orbital positions.",
+            "scope": "Qualitative model of seasonal daylight",
+            "basis": "Geometric representation",
+            "limitation": "The globe and lamp are not to scale. This model shows changing daylight duration, not weather, exact sunset times or the apparent size of the Sun.",
+            "source": "https://spaceplace.nasa.gov/seasons/en/",
+            "version": "1"
+          }
+        ],
+        "knowledge": "Earth's tilted axis and its orbit around the Sun change the duration of daylight through the year at most latitudes."
       },
       {
         "resourceId": "gic-001:R09",
