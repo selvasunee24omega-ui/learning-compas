@@ -16,6 +16,7 @@ export function trustedKnowledge(question:string, verified:Pack|null|undefined, 
  const history=r.detail?.claims!==undefined?revisionHistory(r.detail.claims,r.detail.claimRevisions??[]):undefined
  if(history?.kind==='invalid') return {...gap,message:knowledgeGap.message}
  const claims=history?.kind==='valid'?history.active:undefined
+ if(r.detail?.knowledgeMode === 'current-affairs' && (!claims?.length || !claims.every(c => validCivicClaim(c,asOf)))) return {...gap,message:'Current affairs information needs renewed review before it can be shared.'}
  if(claims?.some(c => 'civic' in c && !validCivicClaim(c,asOf))) return {...gap,message:'Current affairs information needs renewed review before it can be shared.'}
  return {kind:'answer' as const, text:claims ? claims.map(c=>c.text).join(' ') : r.detail!.knowledge!,claims,revisions:history?.kind==='valid'?history.revisions:undefined,integrity:claims?'structured' as const:'legacy' as const,source:r.source!,resourceId:r.id,version:verified.version}
 }
