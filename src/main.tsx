@@ -13,6 +13,7 @@ import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
+import { resourceKnowledge } from './question-led/trustedKnowledge'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
@@ -222,6 +223,13 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
       {note.trim() && <button className="text-link" value="feedback:note">Keep this note</button>}
     </div>
   </>
+}
+
+function ReviewedResourceKnowledge({resource,willing}:{resource:Resource;willing:boolean}) {
+ const result=resourceKnowledge(resource,verifiedToolkit,willing)
+ if(result.kind==='pause')return null
+ if(result.kind!=='answer')return <p>{result.message}</p>
+ return <>{result.claims ? result.claims.map(c=><section key={c.id}><p>{c.text}</p><details><summary>About this knowledge · {c.kind.replaceAll('-',' ')}</summary><p>Scope: {c.scope}</p><p>Basis: {c.basis}</p>{c.limitation && <p>Limitation: {c.limitation}</p>}{c.perspectives?.map(p=><div key={p.position}><p>{p.position} — {p.basis}</p><p>Source: {p.source}</p></div>)}<p>Source: {c.source}</p><p>Version: {c.version}</p>{c.supersedes && <p>Revises claim: {c.supersedes}</p>}</details></section>) : <><p>{result.text}</p><p className="step-hint">Source: {result.source} · Earlier reviewed resource; structured claim metadata not yet available.</p></>}</>
 }
 
 function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
@@ -524,7 +532,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       })}
     </details>}
     feedback={<ExperienceFeedback note={resourceNotes[item.id] ?? ''} onNote={updateResourceNote}/>}
-    wonder={wonderForm} knowledge={item.detail?.knowledge ? <p>{item.detail.knowledge}</p> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
+    wonder={wonderForm} knowledge={(item.detail?.knowledge || item.detail?.claims) ? <ReviewedResourceKnowledge resource={item} willing={!composed.blocked}/> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
     contextPrompt={active && reportedResource === item.id && invitation?.id.startsWith('think-') ? invitation.prompt : undefined}
     guide={<><button type="button" className="text-link" onClick={() => {
       setTrail([]); chooseSection('think')
@@ -555,7 +563,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     </> : <>
     <p className="eyebrow">Suggested next step</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
-    {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
+    {invitation?.id === 'teach' && (explanation && (explanation.detail?.knowledge || explanation.detail?.claims) ? <ReviewedResourceKnowledge resource={explanation} willing={!composed.blocked}/> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
     {focalResource && !composed.blocked && !resource && (!details || !section) && renderExperience(focalResource)}
     {invitation && !focalResource && <p className="step-hint">{!invitation.id.startsWith('think-') && !['teach','safety','wait','reflect','express'].includes(invitation.id) && <>{routines[invitation.routine].title} · </>}{invitation.reason}</p>}
