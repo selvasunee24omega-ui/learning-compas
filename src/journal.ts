@@ -18,7 +18,9 @@ export type Inquiry = {
   override?: Routine
   parent?: InquiryParent
 }
-export type Journal = { observations: Observation[]; questions: Question[]; explorations: Exploration[]; inquiries?: Inquiry[] }
+export const understandingKinds = ['question','hypothesis','observation','explanation','revision','unclear'] as const
+export type UnderstandingEntry = {id:string;questionId:string;date:string;words:string;kind:typeof understandingKinds[number];voice:'child'|'parent';context?:string;revises?:string}
+export type Journal = { observations: Observation[]; questions: Question[]; explorations: Exploration[]; inquiries?: Inquiry[]; understanding?: UnderstandingEntry[] }
 export const steps = ['What do we already think?', 'What can we observe?', 'What could we try?', 'What materials do we need?', 'What should we look for?', 'What did we discover?', 'What new question emerged?', 'What could we draw or make? How did exploring feel?']
 export const hints = ['Take turns sharing a guess. What made you think of it?', 'Choose something nearby you can look at or listen to together.', 'Try changing one thing and see what happens.', 'Start with things you already have at home.', 'What might stay the same? What could change?', 'Describe what happened in your own words.', 'Did something you saw make you wonder again?', 'A sketch, a few words, or a quiet moment are all welcome.']
 export function dateKey(date = new Date()) {
@@ -67,7 +69,7 @@ function validJournal(v: unknown): v is Journal {
    && Array.isArray(i.moments) && i.moments.every(m => m && invitation(m.invitation)
      && validFeedback(m.resourceFeedback) && typeof m.response === 'string' && (m.refinedQuestion === undefined || typeof m.refinedQuestion === 'string')
      && typeof m.recordedAt === 'string' && photo(m))))
- return inquiries && Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&parent(x.parentInquiry)&&[x.parentQuestionId,x.intention,x.context].every(v=>v===undefined||typeof v==='string')&&(x.archived===undefined||typeof x.archived==='boolean')&&typeof x.title==='string'&&photo(x))&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x)
+ return inquiries && validUnderstanding(j.understanding,j.questions) && Array.isArray(j.observations)&&Array.isArray(j.questions)&&Array.isArray(j.explorations)&&j.observations.every(x=>base(x)&&['title','place','senses','surprise'].every(k=>typeof (x as any)[k]==='string')&&photo(x))&&j.questions.every(x=>base(x)&&parent(x.parentInquiry)&&[x.parentQuestionId,x.intention,x.context].every(v=>v===undefined||typeof v==='string')&&(x.archived===undefined||typeof x.archived==='boolean')&&typeof x.title==='string'&&photo(x))&&j.explorations.every(x=>base(x)&&typeof x.questionId==='string'&&Array.isArray(x.notes)&&x.notes.length===steps.length&&x.notes.every(n=>typeof n==='string')&&photo(x)
    && (x.resumeStep === undefined || (Number.isInteger(x.resumeStep) && x.resumeStep >= 0 && x.resumeStep < steps.length)))
 }
 function readJournal(): Journal {
@@ -127,4 +129,24 @@ export function findWonders(questions: readonly Question[], query: string, inclu
 }
 export function setWonderArchived(journal: Journal, id: string, archived: boolean): Journal {
  return {...journal,questions:journal.questions.map(q=>q.id===id?{...q,archived}:q)}
+}
+
+export function validUnderstanding(value:unknown,questions:unknown):value is UnderstandingEntry[]|undefined {
+ if(value===undefined)return true
+ if(!Array.isArray(value)||!Array.isArray(questions))return false
+ const ids=new Map<string,UnderstandingEntry>()
+ for(const e of value){
+  if(!e||typeof e.id!=='string'||!e.id.trim()||ids.has(e.id)||typeof e.questionId!=='string'||!questions.some(q=>q?.id===e.questionId)||typeof e.date!=='string'||typeof e.words!=='string'||!e.words.trim()||!understandingKinds.includes(e.kind)||!['child','parent'].includes(e.voice)||(e.context!==undefined&&typeof e.context!=='string'))return false
+  if(e.revises!==undefined&&(typeof e.revises!=='string'||ids.get(e.revises)?.questionId!==e.questionId))return false
+  ids.set(e.id,e)
+ }
+ return true
+}
+export function appendUnderstanding(journal:Journal,entry:UnderstandingEntry):Journal {
+ const understanding=[...(journal.understanding??[]),{...entry}]
+ if(!validUnderstanding(understanding,journal.questions))throw new Error('Invalid understanding entry')
+ return {...journal,understanding}
+}
+export function understandingJourney(journal:Journal,questionId:string){
+ return (journal.understanding??[]).filter(e=>e.questionId===questionId)
 }
