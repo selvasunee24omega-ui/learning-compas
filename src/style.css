@@ -19,7 +19,7 @@ nav{display:flex;gap:11px}
 nav a{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 13px;border-radius:8px;font-size:.9rem;font-weight:650;color:#535d51}
 nav a:hover,nav a[aria-current=page]{background:#e9ede1;color:#31452f}
 .shell{min-height:70vh;padding:39px 0 56px;outline:none}
-.eyebrow{color:#687457;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:750;display:flex;align-items:center;gap:8px;line-height:1.35}
+.eyebrow{color:#5c684d;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:750;display:flex;align-items:center;gap:8px;line-height:1.35}
 .welcome{margin-bottom:29px}
 .welcome h1,.page-heading h1{font-size:clamp(2.45rem,5.05vw,4.05rem);letter-spacing:-.045em;margin:10px 0}
 .welcome>p:last-child,.page-heading>p:last-child{color:var(--muted);font-size:1.08rem}
