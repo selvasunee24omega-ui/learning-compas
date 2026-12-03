@@ -572,3 +572,23 @@ test('invalid understanding revision retains original storage',async({page})=>{
  await expect(page.getByRole('heading',{name:'Journal needs recovery'})).toBeVisible()
  expect(await page.evaluate(key=>localStorage.getItem(key),key)).toBe(raw)
 })
+
+for (const width of [390,1280]) {
+ test('journal erasure requires confirmation and persists at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/#library')
+  const key='learning-compass.journal.v1'
+  const seed={observations:[],questions:[{id:'q',date:'2026-12-03',title:'Synthetic private question'}],explorations:[]}
+  await page.evaluate(([key,seed])=>localStorage.setItem(key,JSON.stringify(seed)),[key,seed])
+  await page.reload()
+  await page.getByRole('button',{name:'Delete all journal records',exact:true}).click()
+  await page.getByRole('group',{name:'Confirm journal deletion'}).getByRole('button',{name:'Cancel',exact:true}).click()
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(seed)
+  await page.getByRole('button',{name:'Delete all journal records',exact:true}).click()
+  await page.getByRole('button',{name:'Permanently delete journal records',exact:true}).click()
+  await expect(page.getByRole('status')).toContainText('Journal records deleted.')
+  await page.reload()
+  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]})
+  await expect(page.getByText('Synthetic private question',{exact:true})).toHaveCount(0)
+ })
+}
