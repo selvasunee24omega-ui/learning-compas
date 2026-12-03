@@ -150,3 +150,14 @@ export function appendUnderstanding(journal:Journal,entry:UnderstandingEntry):Jo
 export function understandingJourney(journal:Journal,questionId:string){
  return (journal.understanding??[]).filter(e=>e.questionId===questionId)
 }
+
+export function recallUnderstanding(journal:Journal,query:string,includeArchived=false){
+ const terms=[...new Set(query.toLowerCase().match(/[\p{L}\p{N}]+/gu)?.filter(t=>t.length>2&&!['the','what','was','when','about','she','wanted','something','find','out','were','how','does','why','and','with','this','that'].includes(t))??[])]
+ if(!terms.length)return []
+ return journal.questions.filter(q=>includeArchived||!q.archived).map(question=>{
+  const entries=understandingJourney(journal,question.id)
+  const matching=entries.filter(e=>terms.some(t=>[e.words,e.context].join(' ').toLowerCase().includes(t)))
+  const score=terms.filter(t=>[question.title,question.context,question.intention,...matching.flatMap(e=>[e.words,e.context])].join(' ').toLowerCase().includes(t)).length
+  return {question,matching,score}
+ }).filter(r=>r.score>0).sort((a,b)=>b.score-a.score)
+}
