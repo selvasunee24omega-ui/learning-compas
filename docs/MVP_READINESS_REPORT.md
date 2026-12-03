@@ -8,14 +8,14 @@ The candidate remains India-first, parent-facing, and intended for ages 6–9 wi
 
 | Evidence | Exact commit or result |
 | --- | --- |
-| Starting audit head, [PR #20](https://github.com/selvasunee24omega-ui/learning-compas/pull/20) | `e68a1f6b8f972990c4bf0e8c6db3baad61b7941b` |
-| Incoming implementation head, [PR #24](https://github.com/selvasunee24omega-ui/learning-compas/pull/24) | `327973f2e828f09031f86b73894ab9533ec5f92d` |
+| Starting audit head, [PR #24](https://github.com/selvasunee24omega-ui/learning-compas/pull/24) | `e68a1f6b8f972990c4bf0e8c6db3baad61b7941b` |
+| Incoming implementation head, [PR #20](https://github.com/selvasunee24omega-ui/learning-compas/pull/20) | `327973f2e828f09031f86b73894ab9533ec5f92d` |
 | Shared ancestor | `07e3c90ddc3293ae7f1866092db7001b8fe51127` |
-| Synchronized audit branch | `f6289cfa9102f5e8c7145a9a66ee04afd61168c3`, two-parent merge, no conflicts. The tree differed from PR #24 only by the four audit documents. [Verify job](https://github.com/selvasunee24omega-ui/learning-compas/actions/runs/47097346816/job/144221730799) |
+| Synchronized audit branch | `f6289cfa9102f5e8c7145a9a66ee04afd61168c3`, two-parent merge, no conflicts. The tree differed from PR #20 only by the four audit documents. [Verify job](https://github.com/selvasunee24omega-ui/learning-compas/actions/runs/47097346816/job/144221730799) |
 | Tested implementation with accessibility fixes | `88f2b768bb668c409fa9e217b53bc696ae48cb73`. Darkened Today eyebrow text and gave the journal filters a named group. [Verify job](https://github.com/selvasunee24omega-ui/learning-compas/actions/runs/47097647605/job/144222767318) |
-| Preserved documents | [Consolidation](MVP_CONSOLIDATION.md), [canonical reconciliation](MVP_CANONICAL_UX_RECONCILIATION.md), [screen traceability](MVP_SCREEN_TRACEABILITY.md), [verified baseline](MVP_VERIFIED_BASELINE.md). All four are byte-identical to PR #20's starting head. |
+| Preserved documents | [Consolidation](MVP_CONSOLIDATION.md), [canonical reconciliation](MVP_CANONICAL_UX_RECONCILIATION.md), [screen traceability](MVP_SCREEN_TRACEABILITY.md), [verified baseline](MVP_VERIFIED_BASELINE.md). All four are byte-identical to PR #24's starting head. |
 
-PR #24 already contains overlapping Living Wonders and journal continuity behavior. [PR #19](https://github.com/selvasunee24omega-ui/learning-compas/pull/19) at `edf58616d5f266c6dfdbcaa565ece48ba4ea0fc2` remains separate. This audit verified recall, archive/restore and legacy continuity on the candidate without importing its separate code. [PR #22](https://github.com/selvasunee24omega-ui/learning-compas/pull/22) at `ad0fa1fc1ecd0872eac69ad4f5666c344fe8dc61` also remains separate. Existing safety and evidence policies were exercised. Advanced civic/media expansion has no release decision in this phase.
+PR #20 already contains overlapping Living Wonders and journal continuity behavior. [PR #19](https://github.com/selvasunee24omega-ui/learning-compas/pull/19) at `edf58616d5f266c6dfdbcaa565ece48ba4ea0fc2` remains separate. This audit verified recall, archive/restore and legacy continuity on the candidate without importing its separate code. [PR #22](https://github.com/selvasunee24omega-ui/learning-compas/pull/22) at `ad0fa1fc1ecd0872eac69ad4f5666c344fe8dc61` also remains separate. Existing safety and evidence policies were exercised. Advanced civic/media expansion has no release decision in this phase.
 
 ## CI and regression results
 
