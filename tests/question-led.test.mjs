@@ -31,3 +31,22 @@ test('hypothesis preserved without mastery inference',()=>{
  assert.equal(result.kind,'context-specific')
  assert.equal(understandingCompass([],true).kind,'not-observed')
 })
+
+test('cross-case discovery routing with synthetic reviewed fixtures',()=>{
+ const cases=[
+ ['evening-sky','Why is it dark earlier?','Compare sunset observations.'],
+ ['egg-quiet','What happens inside an egg?','Compare development-stage models.'],
+ ['olive-ridley','Why do turtles return to beaches?','Compare nesting and migration observations.'],
+ ['ants','How do ants carry loads?','Compare body and load sizes.'],
+ ['migratory-birds','Why do birds migrate?','Compare seasonal maps.'],
+ ['rock-lively','Is a rock alive?','Compare observed properties of rocks and organisms.']
+ ]
+ for(const [id,q,representation] of cases){
+  const fixture={...pack,resources:[{...resource,detail:{...resource.detail,knowledge:'Synthetic explanation for routing only.',discovery:{...discovery,question:q,representation,prerequisite:'Synthetic prerequisite',modelLimit:'Synthetic limitation'}}}}],offerings:[{...pack.offerings[0],conceptId:'test:'+id,terms:[q]}]}
+  const ctx={...input,question:q,context:{...input.context,text:q},verified:fixture}
+  assert.equal(adaptiveDecision({...ctx,explorationChoice:'explore'}).kind,'discover',id)
+  assert.equal(adaptiveDecision({...ctx,explorationChoice:'explore',verified:null}).kind,'gap',id)
+  assert.equal(adaptiveDecision({...ctx,explorationChoice:'explain'}).kind,'explain',id)
+  assert.equal(adaptiveDecision({...ctx,willing:false,explorationChoice:'explore'}).kind,'pause',id)
+ }
+})
