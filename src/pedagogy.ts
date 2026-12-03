@@ -9,6 +9,7 @@ export type Offering = {id:string; conceptId:string; band:Band; provision:'found
 export const resourceKinds = ['read','look','listen','online','experiment','creative','project','field','math'] as const
 export type ResourceKind = typeof resourceKinds[number]
 export type ResourceDetail = {
+  knowledgeMode?: 'stable' | 'current-affairs';
   claims?:readonly Claim[];
   claimRevisions?:readonly ClaimRevision[];
   discovery?: {question:string; representation:string; prerequisite:string; modelLimit:string; invitation:string; source:string};
