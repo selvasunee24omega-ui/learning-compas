@@ -15,6 +15,8 @@ import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import { trustedKnowledge } from './question-led/trustedKnowledge'
 import { depths } from './question-led/conceptualDepth'
+import { understandingCompass } from './question-led/understandingCompass'
+import type { EvidenceKind } from './question-led/understandingCompass'
 import type { Depth } from './question-led/conceptualDepth'
 import './style.css'
 
@@ -278,6 +280,8 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     ? composed.invitation : savedInvitation
   const [trying, setTrying] = useState(Boolean(draft?.trying ?? previousDraft) && !composed.blocked)
   const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
+  const [evidenceKind,setEvidenceKind] = useState<EvidenceKind>('unclear')
+  const compass = understandingCompass([{words:responseText,kind:evidenceKind,support:'unknown'}],!composed.blocked)
   const [refinedQuestion,setRefinedQuestion] = useState<string>(
     typeof draft?.refinedQuestion === 'string' ? draft.refinedQuestion : '')
   const [questionOpen,setQuestionOpen] = useState(Boolean(refinedQuestion))
@@ -581,6 +585,12 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
             <textarea ref={responseRef} name="response" rows={3} value={responseText}
               onChange={event => setResponseText(event.target.value)}/>
           </label>
+          <details><summary>Understanding Compass (optional)</summary>
+            <p>Notice the thinking expressed, without judging the child.</p>
+            <label className="field"><span>What did these words express? (optional)</span><select value={evidenceKind} onChange={e=>setEvidenceKind(e.target.value as EvidenceKind)}><option value="unclear">Not sure</option><option value="question">A question</option><option value="hypothesis">A possible explanation or guess</option><option value="observation">An observation</option><option value="explanation">An explanation</option></select></label>
+            {compass.kind!=='pause' && <p role="status">{compass.message}</p>}
+            <p className="step-hint">This reflection is not saved as a score or assessment.</p>
+          </details>
           <button type="button" className="text-link" aria-expanded={questionOpen} aria-controls="child-question"
             onClick={() => setQuestionOpen(!questionOpen)}>Record their new question</button>
           <div id="child-question" hidden={!questionOpen}>
