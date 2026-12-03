@@ -10,6 +10,7 @@ export const resourceKinds = ['read','look','listen','online','experiment','crea
 export type ResourceKind = typeof resourceKinds[number]
 export type ResourceDetail = {
   claims?:readonly Claim[];
+  conceptualBridge?: {id:string;target:string;familiarSource:string;sharedRelationship:string;limitation:string;source:string};
   claimRevisions?:readonly ClaimRevision[];
   discovery?: {question:string; representation:string; prerequisite:string; modelLimit:string; invitation:string; source:string};
   joy?:JoyDetail;
