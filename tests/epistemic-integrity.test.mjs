@@ -37,3 +37,15 @@ test('corrections preserve original claims and expose only current versions',()=
  assert.equal(revisionHistory([claim,replacement],[revision,revision]).kind,'invalid')
  assert.equal(revisionHistory([{...claim,supersedes:replacement.id},replacement],[revision,{...revision,previousId:replacement.id,replacementId:claim.id}]).kind,'invalid')
 })
+
+test('trusted retrieval excludes superseded claims and rejects undocumented replacements',()=>{
+ const replacement={...claim,id:'test:2',version:'2',supersedes:claim.id,text:'Current fixture'}
+ const revision={previousId:claim.id,replacementId:replacement.id,reason:'Correction',kind:'correction',source:claim.source,date:'2026-12-03'}
+ const fixture=claimRevisions=>({...pack,resources:[{...resource,detail:{...resource.detail,claims:[claim,replacement],claimRevisions}}]})
+ const result=trustedKnowledge(question,fixture([revision]),true)
+ assert.equal(result.kind,'answer')
+ assert.equal(result.text,replacement.text)
+ assert.deepEqual(result.claims,[replacement])
+ assert.deepEqual(result.revisions,[revision])
+ assert.equal(trustedKnowledge(question,fixture([]),true).kind,'gap')
+})
