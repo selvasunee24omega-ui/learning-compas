@@ -13,6 +13,7 @@ import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
+import { trustedKnowledge } from './question-led/trustedKnowledge'
 import './style.css'
 
 const routes = [
@@ -219,7 +220,10 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
   </>
 }
 
-function SubjectKnowledge({ eveningSky }: {eveningSky:boolean}) {
+function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boolean; words?:string; willing?:boolean}) {
+  const result = trustedKnowledge(words ?? '', verifiedToolkit, willing)
+  if (result.kind === 'pause') return null
+  if (result.kind === 'answer') return <div><p>{result.text}</p><p className="step-hint">Source: {result.source}</p></div>
   return <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
     <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
     : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>
@@ -501,7 +505,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       })}
     </details>}
     feedback={<ExperienceFeedback note={resourceNotes[item.id] ?? ''} onNote={updateResourceNote}/>}
-    wonder={wonderForm} knowledge={item.detail?.knowledge ? <p>{item.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky}/>}
+    wonder={wonderForm} knowledge={item.detail?.knowledge ? <p>{item.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
     contextPrompt={active && reportedResource === item.id && invitation?.id.startsWith('think-') ? invitation.prompt : undefined}
     guide={<><button type="button" className="text-link" onClick={() => {
       setTrail([]); chooseSection('think')
@@ -532,7 +536,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     </> : <>
     <p className="eyebrow">Suggested next step</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
-    {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky}/>)}
+    {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
     {focalResource && !composed.blocked && !resource && (!details || !section) && renderExperience(focalResource)}
     {invitation && !focalResource && <p className="step-hint">{!invitation.id.startsWith('think-') && !['teach','safety','wait','reflect','express'].includes(invitation.id) && <>{routines[invitation.routine].title} · </>}{invitation.reason}</p>}
@@ -563,7 +567,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
           <p>{composed.parentNextStep}</p>
           {practice && <p>Thinking practice · {practice}</p>}
         </>}
-        {section === 'knowledge' && invitation?.id !== 'teach' && <SubjectKnowledge eveningSky={composed.eveningSky}/>}
+        {section === 'knowledge' && invitation?.id !== 'teach' && <SubjectKnowledge eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
         {thinking && <section aria-label="Think together">
           {savedChildQuestion && <p><strong>Their last question</strong>{' '}{savedChildQuestion}</p>}
           <p>Use this if your child wants to keep thinking together. Give them time to answer or pass. If they ask for an explanation, you can share it straight away.</p>
