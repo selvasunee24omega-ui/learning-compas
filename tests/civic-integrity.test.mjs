@@ -19,3 +19,12 @@ test('trusted retrieval rejects expired civic claims without fallback',()=>{
  assert.equal(trustedKnowledge(question,pack([{...base,civic:null}]),true,'2026-01-05').kind,'gap')
  assert.equal(trustedKnowledge(question,pack([base]),false,'2026-01-05').kind,'pause')
 })
+
+test('declared current affairs cannot use legacy or unmarked claims',()=>{
+ const p=pack([base]); const r=p.resources[0]; r.detail.knowledgeMode='current-affairs';
+ assert.equal(trustedKnowledge(question,p,true,'2026-01-05').kind,'answer');
+ r.detail.claims=[{...base,civic:undefined}];
+ assert.equal(trustedKnowledge(question,p,true,'2026-01-05').kind,'gap');
+ delete r.detail.claims;
+ assert.equal(trustedKnowledge(question,p,true,'2026-01-05').kind,'gap');
+})
