@@ -17,3 +17,20 @@ export function validClaims(value:unknown):value is readonly Claim[]{
  return Array.isArray(value)&&value.length>0&&value.every(validClaim)&&new Set(value.map(c=>c.id)).size===value.length
 }
 export const knowledgeGap={kind:'application-gap' as const,message:'We do not have a reviewed explanation here yet. That does not mean nobody knows the answer.'}
+
+export type ClaimRevision={previousId:string;replacementId:string;reason:string;kind:'correction'|'new-evidence'|'clarification';source:string;date:string}
+export function revisionHistory(claims:unknown,revisions:unknown){
+ if(!validClaims(claims)||!Array.isArray(revisions))return {kind:'invalid' as const}
+ const byId=new Map(claims.map(c=>[c.id,c]))
+ const next=new Map<string,string>()
+ for(const r of revisions as ClaimRevision[]){
+  if(!r||!byId.has(r.previousId)||!byId.has(r.replacementId)||r.previousId===r.replacementId||next.has(r.previousId)||!nonempty(r.reason)||!['correction','new-evidence','clarification'].includes(r.kind)||!https(r.source)||!nonempty(r.date)||!/^\d{4}-\d{2}-\d{2}$/.test(r.date)||!Number.isFinite(Date.parse(r.date))||byId.get(r.replacementId)?.supersedes!==r.previousId)return {kind:'invalid' as const}
+  next.set(r.previousId,r.replacementId)
+ }
+ for(const c of claims){
+  if(c.supersedes&&next.get(c.supersedes)!==c.id)return {kind:'invalid' as const}
+  const seen=new Set<string>();let id:string|undefined=c.id
+  while(id!==undefined){if(seen.has(id))return {kind:'invalid' as const};seen.add(id);id=next.get(id)}
+ }
+ return {kind:'valid' as const,active:claims.filter(c=>!next.has(c.id)),historical:claims.filter(c=>next.has(c.id)),revisions:revisions as readonly ClaimRevision[]}
+}
