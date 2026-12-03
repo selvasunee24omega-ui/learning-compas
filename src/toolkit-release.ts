@@ -69,6 +69,7 @@ export function stageToolkit(raw:unknown): Staging {
           || record.nextIds.some(id => !resources.has(id) || id === resource.id)))
         || (record.livingBook !== undefined && (typeof record.livingBook !== 'boolean' || resource.kind !== 'read'))
         || (record.discovery !== undefined && (!record.discovery || resource.rights !== 'original' || ![record.discovery.question,record.discovery.representation,record.discovery.prerequisite,record.discovery.modelLimit,record.discovery.invitation,record.discovery.source].every(text) || !https(record.discovery.source)))
+        || (record.knowledgeMode !== undefined && !['stable','current-affairs'].includes(record.knowledgeMode))
         || (record.claimRevisions !== undefined && record.claims === undefined)
         || (record.claims !== undefined && (revisionHistory(record.claims,record.claimRevisions??[]).kind !== 'valid' || resource.rights !== 'original'))
         || (record.knowledge !== undefined && !text(record.knowledge))
@@ -98,10 +99,12 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions} = record
+    // Fail closed until independent civic source review and signed provenance are implemented.
+    if (record.knowledgeMode === 'current-affairs' || record.claims?.some(c => 'civic' in c)) throw Error('Civic release requires dedicated provenance review: ' + resource.id)
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,knowledgeMode} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
-      status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      status:'approved',safe:true,detail:{knowledgeMode,minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
       ...(claimRevisions && {claimRevisions:claimRevisions.map(r=>({previousId:r.previousId,replacementId:r.replacementId,reason:r.reason,kind:r.kind,source:r.source,date:r.date}))}),
       ...(claims && {claims:claims.map(c=>({id:c.id,kind:c.kind,text:c.text,scope:c.scope,basis:c.basis,source:c.source,version:c.version,limitation:c.limitation,supersedes:c.supersedes,perspectives:c.perspectives?.map(p=>({position:p.position,basis:p.basis,source:p.source}))}))}),
       ...(discovery && {discovery:{question:discovery.question,representation:discovery.representation,prerequisite:discovery.prerequisite,modelLimit:discovery.modelLimit,invitation:discovery.invitation,source:discovery.source}}),
