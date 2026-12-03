@@ -68,6 +68,7 @@ export function stageToolkit(raw:unknown): Staging {
           || new Set(record.nextIds).size !== record.nextIds.length
           || record.nextIds.some(id => !resources.has(id) || id === resource.id)))
         || (record.livingBook !== undefined && (typeof record.livingBook !== 'boolean' || resource.kind !== 'read'))
+        || (record.conceptualBridge !== undefined && (!record.conceptualBridge || resource.rights !== 'original' || ![record.conceptualBridge.id,record.conceptualBridge.target,record.conceptualBridge.familiarSource,record.conceptualBridge.sharedRelationship,record.conceptualBridge.limitation,record.conceptualBridge.source].every(text) || !https(record.conceptualBridge.source)))
         || (record.discovery !== undefined && (!record.discovery || resource.rights !== 'original' || ![record.discovery.question,record.discovery.representation,record.discovery.prerequisite,record.discovery.modelLimit,record.discovery.invitation,record.discovery.source].every(text) || !https(record.discovery.source)))
         || (record.claimRevisions !== undefined && record.claims === undefined)
         || (record.claims !== undefined && (revisionHistory(record.claims,record.claimRevisions??[]).kind !== 'valid' || resource.rights !== 'original'))
@@ -98,10 +99,11 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
       status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      ...(conceptualBridge && {conceptualBridge:{id:conceptualBridge.id,target:conceptualBridge.target,familiarSource:conceptualBridge.familiarSource,sharedRelationship:conceptualBridge.sharedRelationship,limitation:conceptualBridge.limitation,source:conceptualBridge.source}}),
       ...(claimRevisions && {claimRevisions:claimRevisions.map(r=>({previousId:r.previousId,replacementId:r.replacementId,reason:r.reason,kind:r.kind,source:r.source,date:r.date}))}),
       ...(claims && {claims:claims.map(c=>({id:c.id,kind:c.kind,text:c.text,scope:c.scope,basis:c.basis,source:c.source,version:c.version,limitation:c.limitation,supersedes:c.supersedes,perspectives:c.perspectives?.map(p=>({position:p.position,basis:p.basis,source:p.source}))}))}),
       ...(discovery && {discovery:{question:discovery.question,representation:discovery.representation,prerequisite:discovery.prerequisite,modelLimit:discovery.modelLimit,invitation:discovery.invitation,source:discovery.source}}),
