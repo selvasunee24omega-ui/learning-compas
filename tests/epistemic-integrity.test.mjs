@@ -23,3 +23,17 @@ test('structured claims preferred; malformed claims never fall back to legacy te
  assert.equal(trustedKnowledge(question,pack,false).kind,'pause')
  assert.equal(knowledgeGap.kind,'application-gap')
 })
+
+import {revisionHistory} from '../.inquiry-test/question-led/epistemicIntegrity.js'
+test('corrections preserve original claims and expose only current versions',()=>{
+ const replacement={...claim,id:'test:2',version:'2',supersedes:claim.id,text:'Corrected fixture'}
+ const revision={previousId:claim.id,replacementId:replacement.id,reason:'Correct a fixture',kind:'correction',source:claim.source,date:'2026-12-03'}
+ const result=revisionHistory([claim,replacement],[revision])
+ assert.equal(result.kind,'valid')
+ assert.deepEqual(result.active,[replacement])
+ assert.deepEqual(result.historical,[claim])
+ assert.equal(revisionHistory([claim,replacement],[]).kind,'invalid')
+ assert.equal(revisionHistory([claim,replacement],[{...revision,reason:''}]).kind,'invalid')
+ assert.equal(revisionHistory([claim,replacement],[revision,revision]).kind,'invalid')
+ assert.equal(revisionHistory([{...claim,supersedes:replacement.id},replacement],[revision,{...revision,previousId:replacement.id,replacementId:claim.id}]).kind,'invalid')
+})
