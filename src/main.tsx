@@ -916,7 +916,7 @@ function App() {
       {section === 'library' && <>
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
         <div className="journal-backup">
-          <p>This journal is stored in this browser on this device. Download a copy of your notes and images. This version cannot restore a journal from that file.</p>
+          <p>This journal is stored in this browser on this device. Anyone with access to this browser profile may be able to read it. Avoid recording identifying or sensitive details that are not needed for learning. Download a copy of your notes and images if you wish, and keep that file private. This version cannot restore a journal from that file. Clearing browser data may erase your journal; exported copies are not erased when you delete a journal entry.</p>
           <button className="secondary-button" onClick={() => downloadJournal(journalStore.read())}>Download JSON backup</button>
         </div>
         <div className="filters" aria-label="Filter journal">{kinds.map(kind => <button key={kind} aria-pressed={filter === kind} onClick={() => {setFilter(kind); if (selected) location.hash = 'library'}}>{kind}</button>)}</div>
