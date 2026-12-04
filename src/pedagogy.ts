@@ -8,7 +8,10 @@ type Depth = 'meaning'|'representation'|'relationships'|'procedure'|'reasoning'|
 export type Offering = {id:string; conceptId:string; band:Band; provision:'foundation'|'discovery'; depth:Depth; target:string; terms:readonly string[]; status:'draft'|'approved'; source:string; resourceId?:string; resourceIds?:readonly string[]}
 export const resourceKinds = ['read','look','listen','online','experiment','creative','project','field','math'] as const
 export type ResourceKind = typeof resourceKinds[number]
+export const libraryMedia=['living-book','picture-book','biography','poetry-literature','scientific-source','documentary','music','visual-art','oral-tradition','museum-archive'] as const
+export type LibraryDetail={medium:typeof libraryMedia[number];creator:string;identifier:string;culturalContext:string;purpose:string;readiness:string;accessRoute:string;availabilityChecked:string;permittedUse:string;accessibleAlternative:string;introduction:string}
 export type ResourceDetail = {
+  library?:LibraryDetail;
   claims?:readonly Claim[];
   conceptualBridge?: {id:string;target:string;familiarSource:string;sharedRelationship:string;limitation:string;source:string};
   claimRevisions?:readonly ClaimRevision[];
