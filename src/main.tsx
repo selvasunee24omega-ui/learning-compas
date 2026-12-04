@@ -9,6 +9,8 @@ import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus,
 import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, parseJournalBackup, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
 import type { UnderstandingEntry, Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
 import { facilitationQuestions } from './facilitation'
+import { expressionRegistry } from './expression'
+import type { ExpressionKey } from './expression'
 import { composeEncounter, eveningSkyKnowledge, routines } from './encounter'
 import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
@@ -297,6 +299,8 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const invitation = composed.blocked || (savedInvitation?.id.startsWith('toolkit:') && !focalResource)
     ? composed.invitation : savedInvitation
   const [trying, setTrying] = useState(Boolean(draft?.trying ?? previousDraft) && !composed.blocked)
+  const [expressionMedium,setExpressionMedium]=useState<ExpressionKey|''>('')
+  const [expressionMaterials,setExpressionMaterials]=useState('')
   const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
   const reviewedQuestions=reviewedContextualQuestions(words,responseText,composed.matches,encounterPack)
   const latestGuidance=composeEncounter({...context,moments,thinkTogether:{response:responseText}},encounterPack)
@@ -458,7 +462,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       ...context,moments:nextMoments,override:nextOverride,skipped:nextSkipped,...options,
     },encounterPack).invitation
     const nextInvitation = intent === 'stop' ? null
-      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined})
+      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined,...(intent==='express'?{expressionRequest:{mode:'discover',chosen:expressionMedium||undefined,contextTags:composed.matches.map(m=>m.offering.conceptId),availableMaterials:expressionMaterials.split(',').map(m=>m.trim().toLowerCase()).filter(Boolean)}}:{})})
       : feedbackAction && reportId ? suggestion({feedback:{status:feedbackStatus,response:resourceNotes[reportId] ?? '',current:invitation}})
       : thinkAction ? suggestion({thinkTogether:{response,refine:intent === 'think-refine'}})
       : requestedResourceId ? suggestion({requestedResourceId,readyToTry:readyResource === requestedResourceId})
@@ -635,7 +639,13 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
             }}>Close Think together</button>
           </div>
         </section>}
-        {section === 'expression' && <button className="secondary-button" value="express">Try an expression invitation</button>}
+        {section === 'expression' && <section aria-label="Expression Studio">
+          <p>Choose a medium your child enjoys, or discover something different. Expression is optional.</p>
+          <label className="field"><span>Preferred expression medium</span><select value={expressionMedium} onChange={e=>setExpressionMedium(e.target.value as ExpressionKey|'')}><option value="">Discover a medium</option>{expressionRegistry.map(f=><option key={f.key} value={f.key}>{f.label}</option>)}</select></label>
+          <label className="field"><span>Available materials (comma separated, optional)</span><input value={expressionMaterials} onChange={e=>setExpressionMaterials(e.target.value)}/></label>
+          <button className="secondary-button" value="express" disabled={latestGuidance.blocked}>Find an expression invitation</button>
+          <button type="button" className="text-link" onClick={()=>chooseSection('family-resource')}>Record our own creative idea</button>
+        </section>}
         {section === 'family-resource' && <section aria-label="Our own activity">
           <p>Keep a private note about a resource or activity your family chose.</p>
           <label className="field"><span>Activity or resource title (optional)</span>
