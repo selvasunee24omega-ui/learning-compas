@@ -41,7 +41,7 @@ export default defineConfig(async () => {
     const read = name => readFileSync(join(visualDirectory,name))
     visuals = await verifyVisualRelease({
       manifest:read('manifest.json'),signature:read('signature.bin'),key:read('reviewer.pem'),
-      trustedKeyDigest:process.env.COMPASS_TRUSTED_REVIEWER_KEY_SHA256,
+      trustedKeyDigest:process.env.COMPASS_VISUAL_TRUSTED_REVIEWER_KEY_SHA256 ?? process.env.COMPASS_TRUSTED_REVIEWER_KEY_SHA256,
       trustedManifestDigest:process.env.COMPASS_VISUAL_RELEASE_SHA256,
       withdrawals:JSON.parse(readFileSync(process.env.COMPASS_VISUAL_WITHDRAWALS_FILE ?? '', 'utf8')),
       pack,read:async path=>Uint8Array.from(read(path.slice(1))).buffer
