@@ -200,6 +200,10 @@ export const expressionRegistry = [
     "family": "literary",
     "label": "reflective writing"
   },
+  { "key": "literary-11", "family": "literary", "label": "notebooking" },
+  { "key": "literary-12", "family": "literary", "label": "nature journaling" },
+  { "key": "literary-13", "family": "literary", "label": "visual journaling" },
+  { "key": "literary-14", "family": "literary", "label": "inquiry notebooking" },
   {
     "key": "sound-1",
     "family": "sound",
