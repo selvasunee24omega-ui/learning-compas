@@ -243,6 +243,25 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
     </>}
+    {(choice==='explore'||choice==='explain') && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
+      <summary>More ways to explore (optional)</summary>
+      {Object.entries(decision.resources).map(([category,ids])=>{
+        const labels:Record<string,string>={representation:'See it another way',practical:'Try together',storyAndHumour:'Stories and humour',expression:'Expression Studio',library:'Living Library',parentDepth:'Parent knowledge',vocabulary:'Words',connections:'Learning connections'}
+        return <section key={category}><h4>{labels[category]}</h4>{ids.map(id=>{
+          const resource=verifiedToolkit?.resources.find(r=>r.id===id)
+          if(!resource) return null
+          return <details key={id}><summary>{resource.title}</summary>
+            <p>{resource.instruction}</p>
+            {category==='vocabulary' && resource.detail?.guidance?.vocabulary?.map(word=><p key={word.word}><strong>{word.word}</strong>: {word.meaning} {word.example}</p>)}
+            {category==='parentDepth' && !resource.detail?.claims && resource.detail?.knowledge && <p>{resource.detail.knowledge}</p>}
+            {category==='connections' && resource.detail?.connections?.map(connection=><p key={connection}>{connection}</p>)}
+            {resource.detail?.safety && <p className="step-hint">Safety: {resource.detail.safety}</p>}
+            <p className="step-hint">Source: {resource.source}</p>
+            {resource.href && <a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}
+          </details>
+        })}</section>
+      })}
+    </details>}
   </div>
 }
 
