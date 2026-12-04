@@ -178,7 +178,7 @@
       {
         "id": "llc63:food-texture:book",
         "kind": "read",
-        "title": "The Science Chef — candidate",
+        "title": "The Science Chef: 100 Fun Food Experiments and Recipes for Kids (2nd edition)",
         "instruction": "Candidate by Joan D’Amico and Karen Eich Drummond; verify edition, relevance and access before linking.",
         "language": "en",
         "bands": [
@@ -187,7 +187,8 @@
         "status": "draft",
         "safe": false,
         "rights": "unknown",
-        "source": "Bibliographic candidate; verification pending"
+        "source": "https://books.google.com/books?id=P_H3DwAAQBAJ",
+        "href": "https://books.google.com/books?id=P_H3DwAAQBAJ"
       }
     ]
   },
@@ -363,13 +364,26 @@
         "resourceId": "llc63:food-texture:book",
         "tool": "read",
         "approval": "blocked",
-        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "review": "Bibliographic identity verified against Wiley catalogue and Google Books; local access, full content, developmental suitability and independent rights review pending. Remains blocked.",
         "minutes": 5,
         "materials": [],
         "facilitation": "Candidate by Joan D’Amico and Karen Eich Drummond; verify edition, relevance and access before linking.",
         "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
         "entry": "any-suitable-stage",
-        "livingBook": true
+        "livingBook": true,
+        "library": {
+          "medium": "living-book",
+          "creator": "Joan D'Amico and Karen E. Drummond",
+          "identifier": "ISBN 9781119608301 (2020 paperback)",
+          "culturalContext": "US-published kitchen science; connect to familiar Indian cooking without assuming recipes cover idli or dosa.",
+          "purpose": "Extend curiosity about food transformations; not evidence for the specific idli-dosa mechanism.",
+          "readiness": "Parent preview required; older edition listed for ages 9–12 by USDA. Younger child may need adult mediation.",
+          "accessRoute": "Bibliographic listing only; Indian purchase or library access unverified.",
+          "availabilityChecked": "2026-12-04",
+          "permittedUse": "Proposed bibliographic link only; no reproduction; rights review pending.",
+          "accessibleAlternative": "Original parent-led comparison of cooled idli and dosa, without reproducing book content.",
+          "introduction": "If interested, explore how other foods change during cooking; parent previews any activity first."
+        }
       }
     ]
   }
