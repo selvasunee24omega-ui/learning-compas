@@ -646,3 +646,28 @@ test('failed journal deletion preserves saved records and temporary drafts',asyn
  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(seed)
  expect(await page.evaluate(()=>sessionStorage.getItem('learning-compass.draft.v1.q'))).toBe('retain draft')
 })
+
+for(const width of [390,1280]){
+ test('LLC-63 temporary encounter context and willingness at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/#observe')
+  await page.getByLabel('What did we notice?').fill('The evening sky changed and the sunset moved.')
+  await page.getByRole('button',{name:'Save observation'}).click()
+  await page.getByRole('link',{name:'Explore this noticing'}).click()
+  await page.getByRole('button',{name:'Explore further'}).click()
+  await page.getByRole('button',{name:'Subject knowledge'}).click()
+  await page.getByText('Tell us a little more (optional)',{exact:true}).click()
+  const note='Synthetic transient observation LLC63'
+  await page.getByLabel('What did your child say or do?').fill(note)
+  await page.getByLabel('What kind of support would they like?').selectOption('listen')
+  await expect(page.getByText('Keep this wonder for another time.',{exact:true})).toBeVisible()
+  await page.getByLabel('My child wants to continue.',{exact:true}).check()
+  await expect(page.getByText(/Give your child space to express/)).toBeVisible()
+  await page.getByLabel('My child wants to continue.',{exact:true}).uncheck()
+  await expect(page.getByText(/Give your child space to express/)).toHaveCount(0)
+  expect(await page.evaluate(n=>JSON.stringify([Object.entries(localStorage),Object.entries(sessionStorage)]).includes(n),note)).toBe(false)
+  await page.reload()
+  expect(await page.evaluate(n=>JSON.stringify([Object.entries(localStorage),Object.entries(sessionStorage)]).includes(n),note)).toBe(false)
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+ })
+}
