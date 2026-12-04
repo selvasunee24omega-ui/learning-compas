@@ -664,3 +664,11 @@ for (const width of [390,1280]) test('LLC-61 private preview and no journal save
  await expect(page.getByText(/Listen calmly/)).toBeVisible();
  await expect(page.getByRole('button',{name:'Revisit later'})).toHaveCount(0);
 });
+
+test('LLC-61 observation cannot persist recognized sensitive text',async({page})=>{
+ await page.goto('/#observe'); const words='Why are dragonflies mating?';
+ await page.getByLabel('What did we notice?').fill(words);
+ await page.getByRole('button',{name:'Save observation'}).click();
+ await expect(page.getByRole('alert')).toContainText('Sensitive details are not saved');
+ expect(await page.evaluate(()=>JSON.stringify({...localStorage,...sessionStorage}))).not.toContain(words);
+});
