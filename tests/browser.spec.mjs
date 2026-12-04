@@ -653,3 +653,26 @@ test('failed journal deletion preserves saved records and temporary drafts',asyn
  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),key)).toEqual(seed)
  expect(await page.evaluate(()=>sessionStorage.getItem('learning-compass.draft.v1.q'))).toBe('retain draft')
 })
+
+for(const width of [390,1280]){
+ test('contextual dragonfly questions adapt without forcing a sequence at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/#wonder')
+  await page.getByLabel('What are we wondering?').fill('How does a dragonfly egg survive in summer?')
+  await page.getByRole('button',{name:'Save question'}).click()
+  await page.getByRole('link',{name:'Explore this question'}).click()
+  await page.getByRole('button',{name:'Explore further'}).click()
+  await page.getByRole('button',{name:'Think together',exact:true}).click()
+  const region=page.getByRole('region',{name:'Contextual inquiry questions'})
+  await expect(region.getByRole('listitem')).toHaveCount(3)
+  const response=page.getByLabel('Your child’s words or what happened (optional)')
+  await response.fill('Maybe the egg has many layers')
+  await expect(region.getByRole('listitem').first()).toContainText('Evidence')
+  await response.fill('I saw a train yesterday')
+  await expect(region).toHaveCount(0)
+  await response.fill('Please tell me')
+  await expect(region).toHaveCount(0)
+  await response.fill('I want to stop')
+  await expect(region).toHaveCount(0)
+ })
+}
