@@ -3,6 +3,7 @@ import { sharedResources } from './pedagogy.js'
 import { selectFacilitation, validateFacilitationQuestion } from './facilitation.js'
 // Reviewed-style authored candidates, pending editorial acceptance. Never infer a child's belief.
 export type ContextualQuestion={prompt:string;purpose:string}
+const quality=(questions:readonly ContextualQuestion[])=>questions.filter(q=>validateFacilitationQuestion({prompt:q.prompt,anchor:'puzzle',reason:q.purpose})).slice(0,3)
 const topics=[
  {match:/\bdragonfl(?:y|ies)\b/i,focus:/\b(egg|eggs|summer|heat|water|layers?)\b/i,questions:[
  {prompt:'What might happen to the water inside an egg on a hot day?',purpose:'Mechanism'},
@@ -26,17 +27,17 @@ export function contextualQuestions(words:string,response:string):readonly Conte
  const decision=selectFacilitation({response:reply,narrative:words,eveningSky:false,used:new Set(),refine:false})
  if(reply&&(decision.kind==='pause'||decision.kind==='explain'||decision.kind==='observe'))return []
  // Prioritize the actual layer hypothesis rather than merely reordering generic candidates.
- if(/\bdragonfl(?:y|ies)\b/i.test(words)&&/\blayers?\b/i.test(reply))return [
+ if(/\bdragonfl(?:y|ies)\b/i.test(words)&&/\blayers?\b/i.test(reply))return quality([
   {prompt:'How could we find out how many layers a dragonfly egg has?',purpose:'Evidence'},
   {prompt:'What do you think those layers might do?',purpose:'Mechanism'},
   {prompt:'What might we see if we could look closely at the egg?',purpose:'Prediction'}
- ]
+ ])
  const topic=topics.find(t=>t.match.test(words)&&t.focus.test(words))
  if(!topic)return []
  // An unrelated reply is a reason to listen, not to continue the authored path.
  if(reply&&!topic.focus.test(reply)&&!topic.match.test(reply))return []
- if(reply&&/\b(i think|maybe|perhaps|because)\b/i.test(reply))return [...topic.questions.filter(q=>q.purpose==='Evidence'),...topic.questions.filter(q=>q.purpose!=='Evidence')]
- return topic.questions.filter(q=>validateFacilitationQuestion({prompt:q.prompt,anchor:'puzzle',reason:q.purpose}))
+ if(reply&&/\b(i think|maybe|perhaps|because)\b/i.test(reply))return quality([...topic.questions.filter(q=>q.purpose==='Evidence'),...topic.questions.filter(q=>q.purpose!=='Evidence')])
+ return quality(topic.questions)
 }
 
 export function reviewedContextualQuestions(words:string,response:string,matches:Parameters<typeof sharedResources>[0],pack:Pack):readonly ContextualQuestion[]{
