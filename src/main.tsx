@@ -299,7 +299,8 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const [trying, setTrying] = useState(Boolean(draft?.trying ?? previousDraft) && !composed.blocked)
   const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
   const reviewedQuestions=reviewedContextualQuestions(words,responseText,composed.matches,encounterPack)
-  const inquiryQuestions=composed.blocked?[]:reviewedQuestions.length?reviewedQuestions:contextualQuestions(words,responseText)
+  const latestGuidance=composeEncounter({...context,moments,thinkTogether:{response:responseText}},encounterPack)
+  const inquiryQuestions=composed.blocked||latestGuidance.blocked?[]:reviewedQuestions.length?reviewedQuestions:contextualQuestions(words,responseText)
   const [evidenceKind,setEvidenceKind] = useState<EvidenceKind>('unclear')
   const compass = understandingCompass([{words:responseText,kind:evidenceKind,support:'unknown'}],!composed.blocked)
   const [refinedQuestion,setRefinedQuestion] = useState<string>(
