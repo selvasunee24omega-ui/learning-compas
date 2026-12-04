@@ -1,5 +1,5 @@
 import { ExperienceShell } from './experience-shell'
-import { contextualQuestions } from './contextual-questions'
+import { contextualQuestions, reviewedContextualQuestions } from './contextual-questions'
 import { feedbackLabels, practices } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
 import { createRoot } from "react-dom/client"
@@ -290,6 +290,8 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const context = { words, sourceContext, kind:source.kind }
   const [projectRequested,setProjectRequested] = useState(Boolean(draft?.projectRequested))
   const composed = composeEncounter({...context,moments,override,skipped,projectRequested},encounterPack)
+  const reviewedQuestions=reviewedContextualQuestions(words,responseText,composed.matches,encounterPack)
+  const inquiryQuestions=composed.blocked?[]:reviewedQuestions.length?reviewedQuestions:contextualQuestions(words,responseText)
   const availableTools = resourceKinds.filter(kind => kind !== 'project').flatMap(composed.toolkit)
   const [savedInvitation, setInvitation] = useState<Inquiry['invitation']>(() => draft ? draft.invitation
     : entry ? entry.invitation : composed.invitation)
@@ -603,10 +605,10 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
             <textarea ref={responseRef} name="response" rows={3} value={responseText}
               onChange={event => setResponseText(event.target.value)}/>
           </label>
-          {!composed.blocked && contextualQuestions(words,responseText).length>0 && <section aria-label="Contextual inquiry questions">
+          {inquiryQuestions.length>0 && <section aria-label="Contextual inquiry questions">
             <h3>Gently deepen the wonder</h3>
             <p>Choose one question if it feels natural. There is no need to ask them all.</p>
-            <ul>{contextualQuestions(words,responseText).map(q=><li key={q.prompt}><strong>{q.purpose}</strong> — {q.prompt}</li>)}</ul>
+            <ul>{inquiryQuestions.map(q=><li key={q.prompt}><strong>{q.purpose}</strong> — {q.prompt}</li>)}</ul>
           </section>}
           <details><summary>Understanding Compass (optional)</summary>
             <p>Notice the thinking expressed, without judging the child.</p>
