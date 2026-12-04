@@ -741,7 +741,16 @@ function App() {
     if (section === 'library' && selected) document.getElementById('entry-' + selected)?.scrollIntoView({ block: 'nearest' })
   }, [section, selected])
   async function commit(update: (latest: Journal) => Journal, next: string, notice: string) {
-    const updated = await journalStore.update(update)
+    const updated = await journalStore.update(latest => {
+      const candidate = update(latest)
+      // Compare records rather than rejecting unrelated edits to historical entries.
+      const previous = new Set([ ...latest.observations, ...latest.questions, ...latest.explorations, ...(latest.inquiries ?? []), ...(latest.understanding ?? []) ].map(item=>JSON.stringify(item)))
+      for (const item of [...candidate.observations,...candidate.questions,...candidate.explorations,...(candidate.inquiries ?? []),...(candidate.understanding ?? [])]) {
+        const encoded = JSON.stringify(item)
+        if (!previous.has(encoded) && (reproductiveInquiry(encoded) || bodySafetyInquiry(encoded))) throw new Error('Sensitive details are not saved by default. Use Explore without saving in Wonder.')
+      }
+      return candidate
+    })
     setJournal(updated)
     setFilter('All')
     setMessage(notice)
