@@ -97,5 +97,85 @@
     "prompt": "In a clear space, use comfortable movements to express an idea or feeling from your inquiry.",
     "reason": "Optional child-led representation of the current inquiry; no required product.",
     "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  },
+  {
+    "id": "open:literary-11",
+    "form": "literary-11",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "notebook",
+      "pencil"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Use a notebook to collect a drawing, a question or an idea from this inquiry. Choose what belongs on the page.",
+    "reason": "Optional child-owned expression; no required writing, sharing or assessment.",
+    "source": "Original LLC invitation; adult checks suitability; child controls sharing."
+  },
+  {
+    "id": "open:literary-12",
+    "form": "literary-12",
+    "tags": [
+      "nature"
+    ],
+    "materials": [
+      "notebook",
+      "pencil"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "If this inquiry involves nature, observe from a safe place and record a sketch or detail. Leave living things undisturbed.",
+    "reason": "Optional child-owned expression; no required writing, sharing or assessment.",
+    "source": "Original LLC invitation; adult checks suitability; child controls sharing."
+  },
+  {
+    "id": "open:literary-13",
+    "form": "literary-13",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "notebook",
+      "pencil"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Use colours, sketches or personal symbols to express what this inquiry brings to mind.",
+    "reason": "Optional child-owned expression; no required writing, sharing or assessment.",
+    "source": "Original LLC invitation; adult checks suitability; child controls sharing."
+  },
+  {
+    "id": "open:literary-14",
+    "form": "literary-14",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "notebook",
+      "pencil"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Record a question, a possible explanation or something to investigate later. Distinguish observations from guesses.",
+    "reason": "Optional child-owned expression; no required writing, sharing or assessment.",
+    "source": "Original LLC invitation; adult checks suitability; child controls sharing."
+  },
+  {
+    "id": "open:literary-1",
+    "form": "literary-1",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "notebook",
+      "pencil"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Write or draw something you want to remember or reflect on. You may keep it private.",
+    "reason": "Optional child-owned expression; no required writing, sharing or assessment.",
+    "source": "Original LLC invitation; adult checks suitability; child controls sharing."
   }
 ]
