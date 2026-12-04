@@ -511,3 +511,14 @@ export function selectExpression(request:ExpressionRequest, sparks:readonly Expr
  const eligible = sparks.filter(s=>s.review==='approved' && s.ageBand==='6-9' && !skipped.includes(s.id) && expressionRegistry.some(f=>f.key===s.form) && s.tags.some(t=>request.contextTags.includes(t)) && s.materials.every(m=>request.availableMaterials.includes(m)) && (!request.chosen || s.form===request.chosen))
  return eligible.find(s=>request.chosen ? true : request.mode==='familiar' ? familiar.includes(s.form) : request.mode==='bridge' ? !familiar.includes(s.form) && s.bridgeFrom?.some(f=>familiar.includes(f)) : !familiar.includes(s.form)) ?? null
 }
+
+/** Compose only from approved reusable invitations explicitly tagged for open-subject use.
+ * The subject remains the parent's own words, not an inferred scientific fact.
+ * Existing exact-context sparks take precedence. No automatic tool or material assumptions.
+ */
+export function selectOpenSubjectExpression(request:ExpressionRequest,sparks:readonly ExpressionSpark[]=[],skipped:readonly string[]=[]){
+ const exact=selectExpression(request,sparks,skipped)
+ if(exact)return exact
+ if(!request.contextTags.length||request.declined||request.creating)return null
+ return selectExpression({...request,contextTags:['open-subject']},sparks.filter(s=>s.tags.includes('open-subject')),skipped)
+}
