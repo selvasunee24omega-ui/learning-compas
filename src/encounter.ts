@@ -6,6 +6,7 @@ import { practices } from './thinking-practices.js'
 import type { ResourceFeedback } from './thinking-practices.js'
 import { enrich, pilotPack, resourceKinds, sharedResources } from './pedagogy.js'
 import type { Pack, ResourceKind } from './pedagogy.js'
+import { reproductiveInquiry } from './inquiry.js'
 import type { Intent } from './inquiry.js'
 import { facilitationQuestions, selectFacilitation } from './facilitation.js'
 
@@ -74,7 +75,8 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack, ex
       intent:paused ? 'wait' : intent,
     }, pack, 'en', conceptId)
     const used = new Set([...skipped, ...moments.map(moment => moment.invitation.id)])
-    const blocked = ['safety','wait','reflect','toddler'].includes(policy.invitation.id)
+    const reproductive = reproductiveInquiry([evidence,input.thinkTogether?.response,...moments.map(m=>m.refinedQuestion)].filter(Boolean).join(' '))
+    const blocked = reproductive || ['safety','wait','reflect','toddler'].includes(policy.invitation.id)
     const evidenceDays = moments.filter(m => m.response.trim() && /^\d{4}-\d{2}-\d{2}/.test(m.recordedAt))
       .map(m => m.recordedAt.slice(0,10))
     const sustainedInterest = new Set(evidenceDays).size >= 2
@@ -91,8 +93,9 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack, ex
       id:policy.invitation.id, routine:'noticing' as const,
       prompt:policy.invitation.prompt, reason:policy.reason,
     })
-    if (paused) return wrap(null)
     if (policy.invitation.id === 'safety') return wrap(policyInvitation())
+    if (paused) return wrap(null)
+    if (reproductive) return wrap({id:'reproductive-preview',routine:'noticing',prompt:'This is a natural question about life or bodies. Choose privately how much to explain, or revisit later.',reason:'Parent-guided depth; no unsolicited resources or activities.'})
     if (input.feedback?.status === 'declined') return wrap(null)
     // Explicit opt-in only; preserve safety, direct instruction and noticing precedence.
     if (input.expressionRequest && !input.parentNoticing && (!intent || intent === 'express') && !input.thinkTogether && !input.feedback && !input.readyToTry && !input.projectRequested && !override && (!blocked || (policy.invitation.id === 'wait' && !evidence.trim() && input.expressionRequest.mode === 'discover'))) {
