@@ -538,7 +538,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     feedback={<ExperienceFeedback note={resourceNotes[item.id] ?? ''} onNote={updateResourceNote}/>}
     wonder={wonderForm} knowledge={(item.detail?.knowledge || item.detail?.claims) ? <ReviewedResourceKnowledge resource={item} willing={!composed.blocked}/> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
     contextPrompt={active && reportedResource === item.id && invitation?.id.startsWith('think-') ? invitation.prompt : undefined}
-    guide={<>{inquiryQuestions.length>0 && <section aria-label="Contextual inquiry questions"><p>Choose one if it feels natural.</p><ul>{inquiryQuestions.map(q=><li key={q.prompt}>{q.prompt}</li>)}</ul></section>}<button type="button" className="text-link" onClick={() => {
+    guide={<>{latestGuidance.invitation?.id==='safety' && <p role="alert">{latestGuidance.invitation.prompt}</p>}{inquiryQuestions.length>0 && <section aria-label="Contextual inquiry questions"><p>Choose one if it feels natural.</p><ul>{inquiryQuestions.map(q=><li key={q.prompt}>{q.prompt}</li>)}</ul></section>}<button type="button" className="text-link" onClick={() => {
       setTrail([]); chooseSection('think')
     }}>Think together about what happened</button>
     <button className="text-link" value="explain">Share an explanation</button></>}>
@@ -606,6 +606,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
             <textarea ref={responseRef} name="response" rows={3} value={responseText}
               onChange={event => setResponseText(event.target.value)}/>
           </label>
+          {latestGuidance.invitation?.id==='safety' && <p role="alert">{latestGuidance.invitation.prompt}</p>}
           {inquiryQuestions.length>0 && <section aria-label="Contextual inquiry questions">
             <h3>Gently deepen the wonder</h3>
             <p>Choose one question if it feels natural. There is no need to ask them all.</p>
