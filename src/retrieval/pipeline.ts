@@ -35,6 +35,12 @@ export function runContextualRetrieval(ctx:RetrievalContext,verified:Pack|null,c
  const index=buildReleaseIndex(verified,ctx.locale,ctx.asOf)
  const current=new Set(index.entries.filter(e=>e.band===ctx.band&&e.aliases.includes(normalizeAlias(ctx.question))).map(e=>e.conceptId))
  if(current.size!==1)return {outcome,connections:[]}
- const connections=confirmedContinuity(continuity).filter(m=>index.entries.some(e=>e.band===ctx.band&&current.has(e.conceptId)&&e.aliases.includes(normalizeAlias(m.words)))).slice(0,3)
+ const scoped=index.entries.filter(e=>e.band===ctx.band)
+ const connections=confirmedContinuity(continuity).flatMap((moment,order)=>{
+  const words=normalizeAlias(moment.words)
+  const matches=scoped.flatMap(e=>e.aliases.filter(a=>a===words||(a.split(' ').length>=2&&(' '+words+' ').includes(' '+a+' '))).map(a=>({conceptId:e.conceptId,score:a===words?2:1})))
+  if(new Set(matches.map(m=>m.conceptId)).size!==1||!current.has(matches[0]?.conceptId))return []
+  return [{moment,order,score:Math.max(...matches.map(m=>m.score))}]
+ }).sort((a,b)=>b.score-a.score||a.order-b.order).slice(0,3).map(x=>x.moment)
  return {outcome,connections}
 }
