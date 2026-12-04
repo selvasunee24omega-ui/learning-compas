@@ -15,6 +15,7 @@ import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import verifiedExpressions from 'virtual:compass-expression'
 import { contextualExpression } from './question-led/contextualExpression'
+import type { EncounterContext } from './question-led/encounterContext'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
@@ -229,16 +230,29 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
 function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
   const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>(direct?'explain':'')
-  const decision = adaptiveDecision({context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
+  const [observed,setObserved]=useState('')
+  const [interpretation,setInterpretation]=useState('')
+  const [preference,setPreference]=useState<EncounterContext['preference']|''>('')
+  const [confirmed,setConfirmed]=useState(false)
+  const encounter:EncounterContext|undefined=preference?{question:words??'',observations:[{kind:'observed-action',text:observed},{kind:'parent-interpretation',text:interpretation}],preference,willingness:confirmed?'yes':'unknown'}:undefined
+  const decision = adaptiveDecision({encounter,context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
   const discovery=decision
   const result=decision.kind==='explain'?decision.knowledge:undefined
   return <div>
-    <label className="field"><span>How would your child like to continue?</span><select value={choice} onChange={e=>setChoice(e.target.value as typeof choice)}><option value="">Choose when ready</option><option value="explore">Try to figure it out</option><option value="explain">Share an explanation</option><option value="pause">Keep for later</option></select></label>
-    {choice==='explore' && (discovery.kind==='discover' ? <section><p>{discovery.prerequisite}</p><p>{discovery.representation}</p><p>{discovery.invitation}</p><p className="step-hint">Parent note: {discovery.modelLimit} · Source: {discovery.source}</p></section> : <p>No reviewed representation is available yet. You can find out together or choose an explanation.</p>)}
+    <details><summary>Tell us a little more (optional)</summary>
+      <label className="field"><span>What did your child say or do?</span><textarea value={observed} onChange={e=>{setObserved(e.target.value);setConfirmed(false)}} rows={3}/></label>
+      <label className="field"><span>What do you think might help? (optional)</span><textarea value={interpretation} onChange={e=>{setInterpretation(e.target.value);setConfirmed(false)}} rows={2}/></label>
+      <label className="field"><span>What kind of support would they like?</span><select value={preference} onChange={e=>{setPreference(e.target.value as typeof preference);setConfirmed(false);setChoice('')}}><option value="">Use the usual guidance</option><option value="question">Think together</option><option value="explanation">Hear an explanation</option><option value="vocabulary">Find a useful word</option><option value="demonstration">See how it works</option><option value="listen">Just be heard</option><option value="unsure">Not sure yet</option></select></label>
+      {preference && <label><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> My child wants to continue.</label>}
+      <p className="step-hint">These notes are temporary and are not added to the journal.</p>
+    </details>
+    {preference && 'message' in decision && <p role="status">{decision.message}</p>}
+    <label className="field"><span>How would your child like to continue?</span><select value={choice} onChange={e=>{setPreference('');setConfirmed(false);setChoice(e.target.value as typeof choice)}}><option value="">Choose when ready</option><option value="explore">Try to figure it out</option><option value="explain">Share an explanation</option><option value="pause">Keep for later</option></select></label>
+    {(choice==='explore'||(confirmed&&preference==='demonstration')) && (discovery.kind==='discover' ? <section><p>{discovery.prerequisite}</p><p>{discovery.representation}</p><p>{discovery.invitation}</p><p className="step-hint">Parent note: {discovery.modelLimit} · Source: {discovery.source}</p></section> : <p>No reviewed representation is available yet. You can find out together or choose an explanation.</p>)}
     {choice==='pause' && <p>Keep this wonder open. Nothing needs to be completed now.</p>}
-    {choice==='explain' && <>
+    {(choice==='explain'||(confirmed&&preference==='explanation')) && <>
     {result?.kind === 'answer' ? <>{result.claims ? result.claims.map(c=><section key={c.id}><p>{c.text}</p><details><summary>About this knowledge · {c.kind.replaceAll('-',' ')}</summary><p>Scope: {c.scope}</p><p>Basis: {c.basis}</p>{c.limitation && <p>Limitation: {c.limitation}</p>}{c.perspectives?.map(p=><div key={p.position}><p>{p.position} — {p.basis}</p><p>Source: {p.source}</p></div>)}<p>Source: {c.source}</p><p>Version: {c.version}</p>{c.supersedes && <p>Revises claim: {c.supersedes}</p>}</details></section>) : <><p>{result.text}</p><p className="step-hint">Source: {result.source} · Earlier reviewed resource; structured claim metadata not yet available.</p></>}</> : <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
     <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
     : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>}
@@ -246,7 +260,7 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
     </>}
     {(choice==='explore'||choice==='explain') && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing}/>}
-    {(choice==='explore'||choice==='explain') && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
+    {(choice==='explore'||choice==='explain'||(confirmed&&preference==='vocabulary')) && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
       <summary>More ways to explore (optional)</summary>
       {Object.entries(decision.resources).map(([category,ids])=>{
         const labels:Record<string,string>={representation:'See it another way',practical:'Try together',storyAndHumour:'Stories and humour',expression:'Expression Studio',library:'Living Library',parentDepth:'Parent knowledge',vocabulary:'Words',connections:'Learning connections'}
