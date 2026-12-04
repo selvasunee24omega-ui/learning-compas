@@ -690,6 +690,10 @@ for(const width of [390,1280]){
   await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true)
   await expect(page.getByText('Synthetic visual description',{exact:true})).toBeVisible()
   await expect(page.getByText('Model limitation: Not educational content',{exact:true})).toBeVisible()
+  await img.evaluate(el=>el.dispatchEvent(new Event('error')))
+  await expect(img).toHaveCount(0)
+  await expect(page.getByText('Synthetic visual description',{exact:true})).toBeVisible()
+  await expect(page.getByText('Model limitation: Not educational content',{exact:true})).toBeVisible()
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
  })
 }
