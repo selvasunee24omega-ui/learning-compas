@@ -24,9 +24,10 @@ export function responseResources(question:string, band:AgeBand, pack:Pack|null|
   else if(r.rights!=='original'||r.kind==='online') continue
   if(r.detail.discovery||r.kind==='look') add('representation',r)
   if(r.kind==='experiment'||r.kind==='field') add('practical',r)
-  if(r.detail.joy) add('storyAndHumour',r)
-  if(r.kind==='creative') add('expression',r)
-  if(r.detail.livingBook||r.kind==='read'||r.kind==='online') add('library',r)
+  // Joy requires its dedicated contextual policy; do not expose via generic retrieval.
+  // Creative invitations likewise use the dedicated expression selector.
+  
+  if(!r.detail.joy && (r.detail.livingBook||r.kind==='online'||(r.kind==='read'&&!r.detail.knowledge&&!r.detail.claims?.length))) add('library',r)
   if(r.detail.knowledge||r.detail.claims?.length) add('parentDepth',r)
   if(r.detail.guidance?.vocabulary?.length) add('vocabulary',r)
   if(r.detail.connections?.length) add('connections',r)
