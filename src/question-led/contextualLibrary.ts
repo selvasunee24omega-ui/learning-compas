@@ -8,5 +8,7 @@ export function contextualLibrary(question:string,pack:Pack|null|undefined,ctx:L
  const concept=reviewedConcept(question,ctx.band,pack)
  if(!concept)return null
  const ids=new Set(pack.offerings.filter(o=>o.status==='approved'&&o.band===ctx.band&&o.conceptId===concept).flatMap(o=>o.resourceIds??(o.resourceId?[o.resourceId]:[])))
- return pack.resources.find(r=>ids.has(r.id)&&!ctx.skipped.includes(r.id)&&r.status==='approved'&&r.safe===true&&r.language===ctx.language&&r.bands.includes(ctx.band)&&Boolean(r.source?.trim())&&r.detail?.entry==='any-suitable-stage'&&r.detail.livingBook===true&&!r.detail.joy&&['original','link-only'].includes(r.rights)&&(r.rights!=='link-only'||Boolean(r.href))&&(!r.href||/^https:\/\/[^\s]+$/i.test(r.href)))??null
+ return pack.resources.find(r=>ids.has(r.id)&&!ctx.skipped.includes(r.id)&&r.status==='approved'&&r.safe===true&&r.language===ctx.language&&r.bands.some(b=>b===ctx.band)&&Boolean(r.source?.trim())&&r.detail?.entry==='any-suitable-stage'&&Boolean(r.detail.library)&&!r.detail.joy&&['original','link-only'].includes(r.rights)&&(r.rights!=='link-only'||Boolean(r.href))&&validLink(r.href))??null
 }
+
+function validLink(href:string|undefined){if(!href)return true;try{const u=new URL(href);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}}
