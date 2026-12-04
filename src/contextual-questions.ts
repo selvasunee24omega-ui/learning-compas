@@ -11,9 +11,9 @@ const topics=[
  {match:/\b(hydrogen|helium|fusion|atoms?)\b/i,focus:/\b(hydrogen|helium|fusion|atoms?)\b/i,questions:[
  {prompt:'What would you look for in a model of a hydrogen atom?',purpose:'Observation'},
  {prompt:'How might we compare hydrogen and helium nuclei?',purpose:'Comparison'},
- {prompt:'What could a model leave out about what happens inside the Sun?',purpose:'Model limits'}]},
+ {prompt:'What might an atom model leave out?',purpose:'Model limits'}]},
  {match:/\b(dosas?|chapatis?|pieces?|portions?)\b/i,focus:/\b(share|sharing|equal|divide|each)\b/i,questions:[
- {prompt:'How could we arrange the portions so everyone gets the same amount?',purpose:'Problem solving'},
+ {prompt:'How could we share the portions so everyone gets the same amount?',purpose:'Problem solving'},
  {prompt:'How could we check whether the portions are equal?',purpose:'Evidence'},
  {prompt:'What other way could we share the food?',purpose:'Alternatives'}]},
  {match:/\b(fair|unfair|fairness|left out|taking turns)\b/i,focus:/\b(fair|unfair|fairness|left out|taking turns)\b/i,questions:[
@@ -36,7 +36,7 @@ export function contextualQuestions(words:string,response:string):readonly Conte
  // An unrelated reply is a reason to listen, not to continue the authored path.
  if(reply&&!topic.focus.test(reply)&&!topic.match.test(reply))return []
  if(reply&&/\b(i think|maybe|perhaps|because)\b/i.test(reply))return [...topic.questions.filter(q=>q.purpose==='Evidence'),...topic.questions.filter(q=>q.purpose!=='Evidence')]
- return topic.questions
+ return topic.questions.filter(q=>validateFacilitationQuestion({prompt:q.prompt,anchor:'puzzle',reason:q.purpose}))
 }
 
 export function reviewedContextualQuestions(words:string,response:string,matches:Parameters<typeof sharedResources>[0],pack:Pack):readonly ContextualQuestion[]{
