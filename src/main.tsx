@@ -463,7 +463,9 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       ...context,moments:nextMoments,override:nextOverride,skipped:nextSkipped,...options,
     },encounterPack,verifiedExpressions).invitation
     const nextInvitation = intent === 'stop' ? null
-      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined,...(intent==='express'?{expressionRequest:{mode:'discover',chosen:expressionMedium||undefined,contextTags:[...composed.matches.map(m=>m.offering.conceptId),...(words.trim()?['inquiry-present']:[])],availableMaterials:expressionMaterials.split(',').map(m=>m.trim().toLowerCase()).filter(Boolean)}}:{})})
+      : intent === 'express' ? (latestGuidance.blocked ? null : suggestion({intent,thinkTogether:undefined}))
+      : intent === 'express-discover' ? (latestGuidance.blocked ? null : suggestion({intent:'express',expressionRequest:{mode:'discover',chosen:expressionMedium||undefined,contextTags:[...composed.matches.map(m=>m.offering.conceptId),...(words.trim()?['inquiry-present']:[])],availableMaterials:expressionMaterials.split(',').map(m=>m.trim().toLowerCase()).filter(Boolean)}}))
+      : intent === 'explain' ? suggestion({intent,thinkTogether:{response}})
       : feedbackAction && reportId ? suggestion({feedback:{status:feedbackStatus,response:resourceNotes[reportId] ?? '',current:invitation}})
       : thinkAction ? suggestion({thinkTogether:{response,refine:intent === 'think-refine'}})
       : requestedResourceId ? suggestion({requestedResourceId,readyToTry:readyResource === requestedResourceId})
@@ -644,7 +646,8 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
           <p>Choose a medium your child enjoys, or discover something different. Expression is optional.</p>
           <label className="field"><span>Preferred expression medium</span><select value={expressionMedium} onChange={e=>setExpressionMedium(e.target.value as ExpressionKey|'')}><option value="">Discover a medium</option>{expressionRegistry.map(f=><option key={f.key} value={f.key}>{f.label}</option>)}</select></label>
           <label className="field"><span>Available materials (comma separated, optional)</span><input value={expressionMaterials} onChange={e=>setExpressionMaterials(e.target.value)}/></label>
-          <button className="secondary-button" value="express" disabled={latestGuidance.blocked}>Find an expression invitation</button>
+          <button className="secondary-button" value="express-discover" disabled={latestGuidance.blocked}>Find an expression invitation</button>
+          <button className="secondary-button" value="express" disabled={latestGuidance.blocked}>Try an expression invitation</button>
           <button type="button" className="text-link" onClick={()=>chooseSection('family-resource')}>Record our own creative idea</button>
         </section>}
         {section === 'family-resource' && <section aria-label="Our own activity">
