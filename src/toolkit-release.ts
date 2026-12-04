@@ -1,7 +1,7 @@
 import { revisionHistory } from './question-led/epistemicIntegrity.js'
 import { validJoy } from './joy.js'
 import { practices } from './thinking-practices.js'
-import { resourceKinds } from './pedagogy.js'
+import { resourceKinds, libraryMedia } from './pedagogy.js'
 import type { Offering, Pack, Resource, ResourceDetail } from './pedagogy.js'
 
 type EditorialRecord = ResourceDetail & {
@@ -67,6 +67,7 @@ export function stageToolkit(raw:unknown): Staging {
         || (record.nextIds !== undefined && (!Array.isArray(record.nextIds)
           || new Set(record.nextIds).size !== record.nextIds.length
           || record.nextIds.some(id => !resources.has(id) || id === resource.id)))
+        || (record.library !== undefined && (!record.library || !libraryMedia.includes(record.library.medium) || ![record.library.creator,record.library.identifier,record.library.culturalContext,record.library.purpose,record.library.readiness,record.library.accessRoute,record.library.availabilityChecked,record.library.permittedUse,record.library.accessibleAlternative,record.library.introduction].every(text) || !/^\d{4}-\d{2}-\d{2}$/.test(record.library.availabilityChecked) || record.joy !== undefined))
         || (record.livingBook !== undefined && (typeof record.livingBook !== 'boolean' || resource.kind !== 'read'))
         || (record.conceptualBridge !== undefined && (!record.conceptualBridge || resource.rights !== 'original' || ![record.conceptualBridge.id,record.conceptualBridge.target,record.conceptualBridge.familiarSource,record.conceptualBridge.sharedRelationship,record.conceptualBridge.limitation,record.conceptualBridge.source].every(text) || !https(record.conceptualBridge.source)))
         || (record.discovery !== undefined && (!record.discovery || resource.rights !== 'original' || ![record.discovery.question,record.discovery.representation,record.discovery.prerequisite,record.discovery.modelLimit,record.discovery.invitation,record.discovery.source].every(text) || !https(record.discovery.source)))
@@ -99,10 +100,11 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge,library} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
       status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      ...(library && {library:{medium:library.medium,creator:library.creator,identifier:library.identifier,culturalContext:library.culturalContext,purpose:library.purpose,readiness:library.readiness,accessRoute:library.accessRoute,availabilityChecked:library.availabilityChecked,permittedUse:library.permittedUse,accessibleAlternative:library.accessibleAlternative,introduction:library.introduction}}),
       ...(conceptualBridge && {conceptualBridge:{id:conceptualBridge.id,target:conceptualBridge.target,familiarSource:conceptualBridge.familiarSource,sharedRelationship:conceptualBridge.sharedRelationship,limitation:conceptualBridge.limitation,source:conceptualBridge.source}}),
       ...(claimRevisions && {claimRevisions:claimRevisions.map(r=>({previousId:r.previousId,replacementId:r.replacementId,reason:r.reason,kind:r.kind,source:r.source,date:r.date}))}),
       ...(claims && {claims:claims.map(c=>({id:c.id,kind:c.kind,text:c.text,scope:c.scope,basis:c.basis,source:c.source,version:c.version,limitation:c.limitation,supersedes:c.supersedes,perspectives:c.perspectives?.map(p=>({position:p.position,basis:p.basis,source:p.source}))}))}),
