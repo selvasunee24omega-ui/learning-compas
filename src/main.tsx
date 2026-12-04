@@ -1,3 +1,6 @@
+import {contextualLibrary} from './question-led/contextualLibrary'
+import {libraryMedia} from './pedagogy'
+import type {LibraryDetail} from './pedagogy'
 import {VerifiedVisual} from './VerifiedVisual'
 import {reviewedConcept as visualConcept} from './question-led/reviewedConcept'
 import { ExperienceShell } from './experience-shell'
@@ -263,13 +266,14 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
     </>}
+    {(choice==='explore'||choice==='explain') && !preference && decision.kind!=='pause' && <ContextualLibraryOffer key={words??''} question={words??''} willing={willing}/>}
     {choice==='explore' && !preference && decision.kind!=='pause' && <ContextualJoyOffer key={words??''} question={words??''}/>}
     {(choice==='explore'||choice==='explain') && decision.kind!=='pause' && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing}/>}
     {(choice==='explore'||choice==='explain'||(confirmed&&preference==='vocabulary')) && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
       <summary>More ways to explore (optional)</summary>
       {Object.entries(decision.resources).map(([category,ids])=>{
         const labels:Record<string,string>={representation:'See it another way',practical:'Try together',storyAndHumour:'Stories and humour',expression:'Expression Studio',library:'Living Library',parentDepth:'Parent knowledge',vocabulary:'Words',connections:'Learning connections'}
-        if(category==='expression') return null
+        if(category==='expression'||category==='library') return null
         return <section key={category}><h4>{labels[category]}</h4>{ids.map(id=>{
           const resource=verifiedToolkit?.resources.find(r=>r.id===id)
           if(!resource) return null
@@ -288,6 +292,19 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
   </div>
 }
 
+function ContextualLibraryOffer({question,willing}:{question:string;willing:boolean}){
+ const [medium,setMedium]=useState<LibraryDetail['medium']|''>('')
+ const [ready,setReady]=useState(false)
+ const [skipped,setSkipped]=useState<string[]>([])
+ const resource=ready?contextualLibrary(question,verifiedToolkit,{band:'6-9',language:'en',willing,safe:ready,paused:false,sensitive:false,privateInner:false,requested:true,readinessConfirmed:ready,medium:medium||undefined,skipped,today:new Date().toISOString().slice(0,10)}):null
+ const library=resource?.detail?.library
+ return <details><summary>Living Library (optional)</summary>
+  <label className="field"><span>What would your child enjoy exploring?</span><select value={medium} onChange={e=>{setMedium(e.target.value as typeof medium);setReady(false);setSkipped([])}}><option value="">Any medium</option>{libraryMedia.map(m=><option key={m} value={m}>{m.replaceAll('-',' ')}</option>)}</select></label>
+  <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> My child wants a resource, is ready to explore, and this is a safe, non-sensitive moment.</label>
+  {ready && (resource&&library?<section><h4>{resource.title}</h4><p>{library.creator} · {library.medium.replaceAll('-',' ')}</p><p>Why this resource: {library.purpose}</p><p>Readiness: {library.readiness}</p><p>Introduce it: {library.introduction}</p><p>Access: {library.accessRoute} (checked {library.availabilityChecked})</p><p>Alternative: {library.accessibleAlternative}</p><p>Permitted use: {library.permittedUse}</p><p>Source: {resource.source}</p>{resource.href&&<a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}<button type="button" onClick={()=>setSkipped(ids=>[...ids,resource.id])}>Another resource</button></section>:<p role="status">No reviewed resource matches these preferences right now.</p>)}
+  {ready&&<button type="button" onClick={()=>setReady(false)}>Not now</button>}
+ </details>
+}
 function ContextualJoyOffer({question}:{question:string}) {
   const [mode,setMode]=useState<JoyMode|''>('')
   const [confirmed,setConfirmed]=useState(false)
