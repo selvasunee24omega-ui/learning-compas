@@ -9,6 +9,7 @@ export type Offering = {id:string; conceptId:string; band:Band; provision:'found
 export const resourceKinds = ['read','look','listen','online','experiment','creative','project','field','math'] as const
 export type ResourceKind = typeof resourceKinds[number]
 export type ResourceDetail = {
+  knowledgeMode?: 'stable' | 'current-affairs';
   claims?:readonly Claim[];
   conceptualBridge?: {id:string;target:string;familiarSource:string;sharedRelationship:string;limitation:string;source:string};
   claimRevisions?:readonly ClaimRevision[];
