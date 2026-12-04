@@ -676,3 +676,22 @@ for(const width of [390,1280]){
   await expect(region).toHaveCount(0)
  })
 }
+
+for(const [wonder,expected] of [
+ ['How can we compare hydrogen and helium atoms?','hydrogen atom'],
+ ['How can we share five dosas equally?','same amount'],
+ ['Why is taking turns fair?','each person']
+]){
+ test('contextual guidance across domains: '+wonder,async({page})=>{
+  await page.goto('/#wonder')
+  await page.getByLabel('What are we wondering?').fill(wonder)
+  await page.getByRole('button',{name:'Save question'}).click()
+  await page.getByRole('link',{name:'Explore this question'}).click()
+  await page.getByRole('button',{name:'Explore further'}).click()
+  await page.getByRole('button',{name:'Think together',exact:true}).click()
+  const region=page.getByRole('region',{name:'Contextual inquiry questions'})
+  await expect(region).toContainText(expected)
+  await page.getByLabel('Your child’s words or what happened (optional)').fill('I am tired')
+  await expect(region).toHaveCount(0)
+ })
+}
