@@ -28,10 +28,10 @@ function hasRisk(words: string) {
 }
 // Encounter-level routing only; never infer a child's readiness.
 export function reproductiveInquiry(text: string) {
- return /\b(mating|mate|fertili[sz](?:ation|ed|e)|reproduction|reproduce|reproductive|sperm|gametes?|puberty|pregnan\w*|intercourse|uterus|vagina|penis|how (?:are|were) babies made|how (?:does|did) (?:a |the |my )?baby (?:begin|start|grow|get into|come into))\b/i.test(text)
+ return /\b(mating|fertili[sz](?:ation|ed|e)|reproduction|reproduce|reproductive|sperm|gametes?|puberty|pregnan\w*|intercourse|uterus|vagina|penis|how (?:are|were) babies made|how (?:does|did) (?:a |the |my )?baby (?:begin|start|grow|get into|come into))\b/i.test(text) || /\b(?:how|why|where)\b.{0,80}\b(?:babies come from|baby got inside|baby in (?:the|my|her|your) (?:tummy|belly)|animals make babies|insects make babies|egg and sperm|dragonflies (?:join|attach|stick) together)\b/i.test(text)
 }
 export function bodySafetyInquiry(text: string) {
- return /\b(inappropriate touch\w*|unwanted touch\w*|private parts|sexual abuse|touched me|touch(?:es|ed|ing)? (?:my|their|her|his) (?:body|private|genitals)|without (?:my |their )?consent)\b/i.test(text)
+ return /\b(inappropriate touch\w*|unwanted touch\w*|private parts|sexual abuse|touched me|made me touch|touching my underwear|secret touching|touch(?:es|ed|ing)? (?:my|their|her|his) (?:body|private|genitals)|without (?:my |their )?consent)\b/i.test(text)
 }
 export function decide(ctx: InquiryContext): Decision {
  const byId = (id:string) => registry.find(r=>r.id===id)!
