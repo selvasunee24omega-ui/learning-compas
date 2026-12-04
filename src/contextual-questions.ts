@@ -21,6 +21,12 @@ const topics=[
 export function contextualQuestions(words:string,response:string):readonly ContextualQuestion[]{
  const reply=response.trim()
  if(/\b(stop|too tired|not now|don't know|not sure|please tell|just tell|explain to me|tell me|want the answer)\b/i.test(reply))return []
+ // Prioritize the actual layer hypothesis rather than merely reordering generic candidates.
+ if(/\bdragonfl(?:y|ies)\b/i.test(words)&&/\blayers?\b/i.test(reply))return [
+  {prompt:'How could we find out how many layers a dragonfly egg has?',purpose:'Evidence'},
+  {prompt:'What do you think those layers might do?',purpose:'Mechanism'},
+  {prompt:'What might we see if we could look closely at the egg?',purpose:'Prediction'}
+ ]
  const topic=topics.find(t=>t.match.test(words)&&t.focus.test(words))
  if(!topic)return []
  // An unrelated reply is a reason to listen, not to continue the authored path.
