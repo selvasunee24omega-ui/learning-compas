@@ -1,7 +1,7 @@
 import type { Pack, Resource } from '../pedagogy.js'
 import type { AgeBand } from '../inquiry.js'
 
-const normalize = (s:string) => s.trim().toLowerCase().replace(/[?!.]+$/,'').replace(/\s+/g,' ')
+import {reviewedConcept} from './reviewedConcept.js'
 export type ResponseCategory = 'representation'|'practical'|'storyAndHumour'|'expression'|'library'|'parentDepth'|'vocabulary'|'connections'
 export type ResponseResources = Partial<Record<ResponseCategory, readonly string[]>>
 
@@ -9,8 +9,9 @@ export type ResponseResources = Partial<Record<ResponseCategory, readonly string
 // Exact, unambiguous concept matching deliberately fails closed.
 export function responseResources(question:string, band:AgeBand, pack:Pack|null|undefined, willing:boolean):ResponseResources {
  if(!willing || !pack || band==='unknown' || !question.trim()) return {}
- const offerings=pack.offerings.filter(o=>o.status==='approved' && o.band===band && o.terms.some(t=>normalize(t)===normalize(question)))
- if(new Set(offerings.map(o=>o.conceptId)).size!==1) return {}
+ const concept=reviewedConcept(question,band,pack)
+ if(!concept) return {}
+ const offerings=pack.offerings.filter(o=>o.status==='approved' && o.band===band && o.conceptId===concept && o.terms.length>0)
  const ids=new Set(offerings.flatMap(o=>o.resourceIds??(o.resourceId?[o.resourceId]:[])))
  const result:Partial<Record<ResponseCategory,string[]>>={}
  const add=(category:ResponseCategory,r:Resource)=>{
