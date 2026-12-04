@@ -13,3 +13,12 @@ test('only confirmed selected same-concept history is returned separately',()=>{
 test('no history for refusal, missing release, unsafe or ambiguous current question',()=>{
  for(const [c,p,i] of [[ctx,pack,{...input,parentConfirmed:false}],[ctx,pack,{...input,willing:false}],[{...ctx,willing:false},pack,input],[{...ctx,safetyHold:true},pack,input],[ctx,null,input],[{...ctx,question:'sun'},pack,input],[{...ctx,asOf:'invalid'},pack,input]])assert.deepEqual(runContextualRetrieval(c,p,i).connections,[])
 })
+
+test('exact history outranks embedded phrase; cap and ambiguity preserved',()=>{
+ const words=['how does solar fusion work','sun energy','solar fusion and music rhythm','solar fusion','why solar fusion happens','unrelated']
+ const moments=words.map((words,i)=>({id:String(i),questionId:'q',words,voice:'child',kind:'question'}))
+ const p={...pack,offerings:[...pack.offerings,{...pack.offerings[0],id:'o2',conceptId:'music',terms:['music rhythm'],resourceId:'r2'}],resources:[...pack.resources,{...pack.resources[0],id:'r2'}]}
+ const r=runContextualRetrieval(ctx,p,{moments,selectedIds:moments.map(m=>m.id),parentConfirmed:true,willing:true})
+ assert.deepEqual(r.connections.map(m=>m.id),['1','3','0'])
+ assert.deepEqual(r.outcome,runRetrieval(ctx,p))
+})
