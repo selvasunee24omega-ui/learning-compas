@@ -9,3 +9,9 @@ Expression invitations: invent a dragonfly visiting school (fiction, not biology
 Resource review: seek species-specific odonate egg microscopy and authoritative natural history sources before approving factual claims or recommending external books/videos. No invented titles or citations. Parent preview required. Preserve the child's actual words and optional future investigation intention; no required output.
 
 Acceptance: source verification, independent editorial approval, signed content integration, safe model review, UI journey test, journal/revisit and resource selection. This draft is not release content.
+
+## Primary source evidence checked
+- Gaino, Piersanti & Rebora (2008), Tissue and Cell 40:317–324, https://pubmed.ncbi.nlm.nih.gov/18407305/ — abstract describes vitelline envelope, inner and outer chorion in Libellula depressa; outer material swells in water. Protective function is proposed, not proven drought tolerance.
+- Andrew (2009), Odonatologica 38:359–363, https://natuurtijdschriften.nl/pub/592677 — microscopy of two central Indian species documents inner and outer chorion and differences in fine structure. Useful India-context parent reading; link only pending image rights and suitability review.
+- https://pubmed.ncbi.nlm.nih.gov/37707765/ — 2023 study abstract distinguishes egg morphology by laying method and suggests environmental adaptation. Does not establish universal layer count or summer survival.
+Child-facing candidate: Scientists have looked very closely at eggs from different kinds of dragonflies. Some have several coverings, and in some kinds the outside becomes jelly-like in water. We do not yet know how many layers the egg you are imagining has. Which dragonfly should we investigate? The water-dish model only investigates evaporation, not egg survival. Independent review still required.
