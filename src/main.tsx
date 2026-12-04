@@ -463,7 +463,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       ...context,moments:nextMoments,override:nextOverride,skipped:nextSkipped,...options,
     },encounterPack,verifiedExpressions).invitation
     const nextInvitation = intent === 'stop' ? null
-      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined,...(intent==='express'?{expressionRequest:{mode:'discover',chosen:expressionMedium||undefined,contextTags:[...composed.matches.map(m=>m.offering.conceptId),...(words.trim()?['open-subject']:[])],availableMaterials:expressionMaterials.split(',').map(m=>m.trim().toLowerCase()).filter(Boolean)}}:{})})
+      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined,...(intent==='express'?{expressionRequest:{mode:'discover',chosen:expressionMedium||undefined,contextTags:[...composed.matches.map(m=>m.offering.conceptId),...(words.trim()?['inquiry-present']:[])],availableMaterials:expressionMaterials.split(',').map(m=>m.trim().toLowerCase()).filter(Boolean)}}:{})})
       : feedbackAction && reportId ? suggestion({feedback:{status:feedbackStatus,response:resourceNotes[reportId] ?? '',current:invitation}})
       : thinkAction ? suggestion({thinkTogether:{response,refine:intent === 'think-refine'}})
       : requestedResourceId ? suggestion({requestedResourceId,readyToTry:readyResource === requestedResourceId})
