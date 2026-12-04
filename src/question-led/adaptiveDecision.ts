@@ -1,3 +1,5 @@
+import { contextualJoy } from './contextualJoy.js'
+import type { JoyContext } from '../joy.js'
 import { interpretEncounter } from './encounterContext.js'
 import type { EncounterContext } from './encounterContext.js'
 import { responseResources } from './responseResources.js'
@@ -12,7 +14,7 @@ import { trustedKnowledge } from './trustedKnowledge.js'
 import { understandingCompass } from './understandingCompass.js'
 import type { Evidence } from './understandingCompass.js'
 
-export function adaptiveDecision(input:{context:InquiryContext; question:string; willing:boolean; explorationChoice?:'explore'|'explain'|'unsure'; evidence:readonly Evidence[]; continuity?:{moments:readonly RecalledMoment[];selectedIds:readonly string[];parentConfirmed:boolean}; familiarity?:{conceptIds:readonly string[];parentConfirmed:boolean}; verified:Pack|null|undefined; encounter?:EncounterContext}) {
+export function adaptiveDecision(input:{context:InquiryContext; question:string; willing:boolean; explorationChoice?:'explore'|'explain'|'unsure'; evidence:readonly Evidence[]; continuity?:{moments:readonly RecalledMoment[];selectedIds:readonly string[];parentConfirmed:boolean}; familiarity?:{conceptIds:readonly string[];parentConfirmed:boolean}; verified:Pack|null|undefined; encounter?:EncounterContext; joy?:Omit<JoyContext,'conceptId'|'inquiry'>}) {
  const encounter=input.encounter?interpretEncounter(input.encounter):undefined
  const decision=decide({...input.context,safetyContext:[input.context.safetyContext,input.question,...(input.encounter?.observations.map(o=>o.text)??[])].filter(Boolean).join(' ')})
  if(decision.invitation.id==='safety') return {kind:'safety' as const,message:decision.invitation.prompt}
@@ -21,6 +23,8 @@ export function adaptiveDecision(input:{context:InquiryContext; question:string;
  if(encounter?.intervention==='listen') return {kind:'existing' as const,message:'Give your child space to express what they notice, without requiring an answer.'}
  if(encounter?.intervention==='clarify') return {kind:'existing' as const,message:'Would your child prefer an explanation, a demonstration, a useful word, or time to think?'}
  const resources=responseResources(input.question,input.context.ageBand,input.verified,input.willing)
+ const joy=input.joy&&(!encounter||encounter.intervention==='question'||encounter.intervention==='demonstration')?contextualJoy(input.question,input.verified,{...input.joy,inquiry:input.context,directAnswer:input.joy.directAnswer||input.context.intent==='explain'||input.explorationChoice==='explain'}):null
+ if(joy) resources.storyAndHumour=[joy.id]
  const evidence=understandingCompass(input.evidence,true)
  const bridge=input.familiarity?.parentConfirmed?releasedBridge(input.question,input.context.ageBand,input.familiarity.conceptIds,input.verified,input.willing):undefined
  const continuity=input.continuity?confirmedContinuity({...input.continuity,willing:input.willing}):[]
