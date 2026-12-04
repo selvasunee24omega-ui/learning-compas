@@ -77,3 +77,15 @@ test('bridge requires released unique target, matching band and confirmed famili
  assert.equal(adaptiveDecision({...ctx,verified:{...verified,resources:[verified.resources[0],verified.resources[0]]}}).bridge,undefined)
  assert.equal(adaptiveDecision({...ctx,context:{...ctx.context,hazard:'present'}}).bridge,undefined)
 })
+
+ test('LLC-61 parent preview does not bypass released content or safety',()=>{
+ for(const q of ['Why are dragonflies mating?','What is fertilization?','How are babies made?','What is puberty?','What is intercourse?']){
+ const ctx={...input,question:q,context:{...input.context,text:q},verified:null};
+ assert.equal(adaptiveDecision(ctx).kind,'reproductive-preview');
+ assert.equal(adaptiveDecision(ctx).knowledge,undefined);
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'preview'}).knowledge.kind,'gap');
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'revisit'}).kind,'pause');
+ }
+ const q='Someone touched me without consent';
+ assert.equal(adaptiveDecision({...input,question:q,context:{...input.context,text:q},willing:false}).kind,'safety');
+ });
