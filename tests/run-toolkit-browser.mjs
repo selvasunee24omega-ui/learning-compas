@@ -1,7 +1,8 @@
-import {mkdtempSync,writeFileSync,rmSync,readFileSync,readdirSync} from 'node:fs'
+import {mkdirSync,mkdtempSync,writeFileSync,rmSync,readFileSync,readdirSync} from 'node:fs'
 import {tmpdir} from 'node:os'
 import {join} from 'node:path'
 import {spawnSync} from 'node:child_process'
+import {createHash,generateKeyPairSync,sign} from 'node:crypto'
 import assert from 'node:assert/strict'
 import {signToolkit,toolkitFixture} from './toolkit-fixture.mjs'
 import {verifiedCandidate} from '../scripts/editorial-release.mjs'
@@ -25,6 +26,22 @@ try {
   const buildEnv = {...process.env,COMPASS_TOOLKIT_RELEASE_DIR:directory,
     COMPASS_TOOLKIT_WITHDRAWALS_FILE:withdrawals,COMPASS_TOOLKIT_RELEASE_SHA256:result.digest,
     COMPASS_TRUSTED_REVIEWER_KEY_SHA256:inputs[4]}
+  const visualDir=join(directory,'visual-release')
+  mkdirSync(join(visualDir,'visuals'),{recursive:true})
+  const hash=b=>createHash('sha256').update(b).digest('hex')
+  const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aWZkAAAAASUVORK5CYII=','base64')
+  const offering=result.candidate.offerings.find(o=>(o.resourceIds??[o.resourceId]).includes('synthetic:look'))
+  assert.ok(offering,'Synthetic visual resource binding exists')
+  const asset={id:'synthetic-visual',version:'1',resourceId:'synthetic:look',conceptId:offering.conceptId,kind:'diagram',path:'/visuals/test.png',sha256:hash(png),creator:'Synthetic fixture',source:'Synthetic fixture',rights:'original',attribution:'Synthetic fixture',alt:'Synthetic visual pixel',description:'Synthetic visual description',limitation:'Not educational content',status:'approved',accessibilityReviewed:true,withdrawn:false}
+  // Separate visual key is not trusted by the toolkit configuration. Use a dedicated visual-only build test with its own trusted key in future.
+  // For now exercise the signed visual release module directly with the real verified toolkit candidate.
+  const {privateKey,publicKey}=generateKeyPairSync('ed25519')
+  const key=publicKey.export({type:'spki',format:'pem'})
+  const manifest=Buffer.from(JSON.stringify({kind:'visual-v1',reviewer:'Synthetic reviewer',rationale:'Test only',assets:[asset]}))
+  const {verifyVisualRelease}=await import('../scripts/visual-release.mjs')
+  const visuals=await verifyVisualRelease({manifest,signature:sign(null,manifest,privateKey),key,trustedKeyDigest:hash(key),trustedManifestDigest:hash(manifest),withdrawals:[],pack:result.candidate,read:async()=>Uint8Array.from(png).buffer})
+  assert.equal(visuals[0].asset,undefined)
+  assert.equal(visuals[0].dataUrl,'data:image/png;base64,'+png.toString('base64'))
   const buildArgs = ['node_modules/vite/bin/vite.js','build','--outDir',outDir]
   const run = (args,env) => spawnSync(process.execPath,args,{stdio:'inherit',env})
   const build = run(buildArgs,buildEnv)
