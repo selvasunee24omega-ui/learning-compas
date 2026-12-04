@@ -1,4 +1,4 @@
-import { selectExpression } from './expression.js'
+import { selectOpenSubjectExpression } from './expression.js'
 import type { ExpressionRequest, ExpressionSpark } from './expression.js'
 import { selectNoticing } from './noticing.js'
 import type { NoticeLens } from './noticing.js'
@@ -96,7 +96,7 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack, ex
     if (input.feedback?.status === 'declined') return wrap(null)
     // Explicit opt-in only; preserve safety, direct instruction and noticing precedence.
     if (input.expressionRequest && !input.parentNoticing && (!intent || intent === 'express') && !input.thinkTogether && !input.feedback && !input.readyToTry && !input.projectRequested && !override && (!blocked || (policy.invitation.id === 'wait' && !evidence.trim() && input.expressionRequest.mode === 'discover'))) {
-      const spark = selectExpression(input.expressionRequest, expressionSparks, [...used])
+      const spark = selectOpenSubjectExpression(input.expressionRequest, expressionSparks, [...used])
       return wrap(spark ? {id:spark.id,routine:'noticing',prompt:spark.prompt,reason:spark.reason} : null)
     }
     if (blocked || intent === 'express') return wrap(policyInvitation())
