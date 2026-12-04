@@ -1,0 +1,101 @@
+[
+  {
+    "id": "open:making-3",
+    "form": "making-3",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "paper"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Fold paper to represent something from this inquiry. Which shapes or folds help express your idea?",
+    "reason": "Optional child-led representation of the current inquiry; no required product.",
+    "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  },
+  {
+    "id": "open:making-1",
+    "form": "making-1",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "clay"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Make a clay model of something you are wondering about. Which parts are observed and which are imagined?",
+    "reason": "Optional child-led representation of the current inquiry; no required product.",
+    "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  },
+  {
+    "id": "open:visual-2",
+    "form": "visual-2",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "paint"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Paint your own interpretation of the subject. What would you like the colours or shapes to show?",
+    "reason": "Optional child-led representation of the current inquiry; no required product.",
+    "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  },
+  {
+    "id": "open:making-11",
+    "form": "making-11",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [
+      "lacing card"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "With an adult, use a prepared lacing card and blunt lacing tool to create a pattern inspired by your inquiry.",
+    "reason": "Optional child-led representation of the current inquiry; no required product.",
+    "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  },
+  {
+    "id": "open:oral-5",
+    "form": "oral-5",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Invent a story inspired by your inquiry. Which parts are imagined?",
+    "reason": "Optional child-led representation of the current inquiry; no required product.",
+    "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  },
+  {
+    "id": "open:sound-2",
+    "form": "sound-2",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "Create a sound pattern inspired by your inquiry, using your voice or comfortable sounds.",
+    "reason": "Optional child-led representation of the current inquiry; no required product.",
+    "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  },
+  {
+    "id": "open:performance-1",
+    "form": "performance-1",
+    "tags": [
+      "open-subject"
+    ],
+    "materials": [],
+    "ageBand": "6-9",
+    "review": "draft",
+    "prompt": "In a clear space, use comfortable movements to express an idea or feeling from your inquiry.",
+    "reason": "Optional child-led representation of the current inquiry; no required product.",
+    "source": "Original LLC invitation; adult checks materials and suitability; no sharp needles, unsafe tools or forced participation."
+  }
+]
