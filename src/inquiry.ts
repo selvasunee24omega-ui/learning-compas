@@ -26,10 +26,18 @@ const waterActivity = /\b(?:go|going|went|swim\w*|div(?:e|ing)|wade|enter|jump|b
 function hasRisk(words: string) {
  return risk.test(waterActivity.test(words) ? words : words.replace(oceanTopic,'marine plastic'))
 }
+// Encounter-level routing only; never infer a child's readiness.
+export function reproductiveInquiry(text: string) {
+ return /\b(mating|mate|fertili[sz](?:ation|ed|e)|reproduction|reproduce|reproductive|sperm|gametes?|puberty|pregnan\w*|intercourse|uterus|vagina|penis|how (?:are|were) babies made|how (?:does|did) (?:a |the |my )?baby (?:begin|start|grow|get into|come into))\b/i.test(text)
+}
+export function bodySafetyInquiry(text: string) {
+ return /\b(inappropriate touch\w*|unwanted touch\w*|private parts|sexual abuse|touched me|touch(?:es|ed|ing)? (?:my|their|her|his) (?:body|private|genitals)|without (?:my |their )?consent)\b/i.test(text)
+}
 export function decide(ctx: InquiryContext): Decision {
  const byId = (id:string) => registry.find(r=>r.id===id)!
  const result = (id:string, alt:string[]=[], record=true):Decision => ({engineVersion:ENGINE_VERSION,invitation:byId(id),alternatives:alt.filter(a=>a!==id).slice(0,2).map(byId),reason:byId(id).rationale,canRecord:record})
  if (!ctx || typeof ctx.text !== 'string' || !bands.includes(ctx.ageBand) || !['unknown','concrete','abstract'].includes(ctx.readiness) || !['unknown','none-reported','present'].includes(ctx.hazard)) return result('wait',[],false)
+ if (bodySafetyInquiry([ctx.text,ctx.safetyContext].filter(Boolean).join(' '))) return result('safety',[],false)
  if (ctx.hazard==='present' || (hasRisk(ctx.text) || hasRisk(ctx.safetyContext ?? ''))) return result('safety',[],false)
  if ((!ctx.text.trim() && !(ctx.parentNoticing === true && ctx.ageBand === '6-9' && (!ctx.intent || ctx.intent === 'observe'))) || ctx.intent==='wait') return result('wait',[],false)
  if (ctx.intent==='reflect') return ctx.reflectionConsent===true && ctx.ageBand!=='unknown' && ctx.ageBand!=='0-3' ? result('reflect',['wait'],false) : result('wait',[],false)
