@@ -33,14 +33,18 @@ try {
   const offering=result.candidate.offerings.find(o=>(o.resourceIds??[o.resourceId]).includes('synthetic:look'))
   assert.ok(offering,'Synthetic visual resource binding exists')
   const asset={id:'synthetic-visual',version:'1',resourceId:'synthetic:look',conceptId:offering.conceptId,kind:'diagram',path:'/visuals/test.png',sha256:hash(png),creator:'Synthetic fixture',source:'Synthetic fixture',rights:'original',attribution:'Synthetic fixture',alt:'Synthetic visual pixel',description:'Synthetic visual description',limitation:'Not educational content',status:'approved',accessibilityReviewed:true,withdrawn:false}
-  // Separate visual key is not trusted by the toolkit configuration. Use a dedicated visual-only build test with its own trusted key in future.
-  // For now exercise the signed visual release module directly with the real verified toolkit candidate.
   const {privateKey,publicKey}=generateKeyPairSync('ed25519')
   const key=publicKey.export({type:'spki',format:'pem'})
   const manifest=Buffer.from(JSON.stringify({kind:'visual-v1',reviewer:'Synthetic reviewer',rationale:'Test only',assets:[asset]}))
   const {verifyVisualRelease}=await import('../scripts/visual-release.mjs')
   const visuals=await verifyVisualRelease({manifest,signature:sign(null,manifest,privateKey),key,trustedKeyDigest:hash(key),trustedManifestDigest:hash(manifest),withdrawals:[],pack:result.candidate,read:async()=>Uint8Array.from(png).buffer})
-  assert.equal(visuals[0].asset,undefined)
+  assert.equal(visuals[0].id,asset.id)
+  writeFileSync(join(visualDir,'manifest.json'),manifest)
+  writeFileSync(join(visualDir,'reviewer.pem'),key)
+  writeFileSync(join(visualDir,'signature.bin'),sign(null,manifest,privateKey))
+  writeFileSync(join(visualDir,'visuals','test.png'),png)
+  writeFileSync(join(visualDir,'withdrawals.json'),'[]')
+  Object.assign(buildEnv,{COMPASS_VISUAL_RELEASE_DIR:visualDir,COMPASS_VISUAL_RELEASE_SHA256:hash(manifest),COMPASS_VISUAL_TRUSTED_REVIEWER_KEY_SHA256:hash(key),COMPASS_VISUAL_WITHDRAWALS_FILE:join(visualDir,'withdrawals.json')})
   assert.equal(visuals[0].dataUrl,'data:image/png;base64,'+png.toString('base64'))
   const buildArgs = ['node_modules/vite/bin/vite.js','build','--outDir',outDir]
   const run = (args,env) => spawnSync(process.execPath,args,{stdio:'inherit',env})
@@ -48,6 +52,7 @@ try {
   assert.equal(build.status,0, 'Signed fixture builds through the actual release wiring')
   const script = bundle(outDir)
   assert.ok(script.includes('Synthetic experiment'))
+  assert.ok(script.includes('Synthetic visual pixel') && script.includes(png.toString('base64')))
   assert.ok(!script.includes('Synthetic test key') && !script.includes('Sun Up, Sun Down'))
   writeFileSync(withdrawals,'["synthetic:experiment"]')
   const withdrawn = spawnSync(process.execPath,buildArgs,{encoding:'utf8',env:buildEnv})
