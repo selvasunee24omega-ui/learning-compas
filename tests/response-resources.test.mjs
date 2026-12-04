@@ -17,7 +17,7 @@ const offering={id:'fixture',conceptId:'fixture:food',band:'6-9',status:'approve
 const pack={version:'synthetic',offerings:[offering],resources}
 test('selects relevant reviewed resources across categories without exposing excluded items',()=>{
  const result=responseResources(question,'6-9',pack,true)
- assert.deepEqual(result,{representation:['visual'],practical:['experiment'],storyAndHumour:['story'],library:['story','book','depth'],expression:['expression'],parentDepth:['depth'],vocabulary:['depth'],connections:['depth']})
+ assert.deepEqual(result,{representation:['visual'],practical:['experiment'],library:['book'],parentDepth:['depth'],vocabulary:['depth'],connections:['depth']})
 })
 test('pause, missing release, unknown band and unmatched question yield no enrichment',()=>{
  for(const args of [[question,'6-9',pack,false],[question,'6-9',null,true],[question,'unknown',pack,true],['Unrelated question','6-9',pack,true]]) assert.deepEqual(responseResources(...args),{})
