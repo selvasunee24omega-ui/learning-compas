@@ -23,7 +23,8 @@ const topics=[
 ] as const
 export function contextualQuestions(words:string,response:string):readonly ContextualQuestion[]{
  const reply=response.trim()
- if(/\b(stop|too tired|not now|don't know|not sure|please tell|just tell|explain to me|tell me|want the answer)\b/i.test(reply))return []
+ const decision=selectFacilitation({response:reply,narrative:words,eveningSky:false,used:new Set(),refine:false})
+ if(reply&&(decision.kind==='pause'||decision.kind==='explain'||decision.kind==='observe'))return []
  // Prioritize the actual layer hypothesis rather than merely reordering generic candidates.
  if(/\bdragonfl(?:y|ies)\b/i.test(words)&&/\blayers?\b/i.test(reply))return [
   {prompt:'How could we find out how many layers a dragonfly egg has?',purpose:'Evidence'},
