@@ -1,6 +1,6 @@
 import { feedbackLabels } from './thinking-practices.js'
-import { routines } from './encounter'
-import type { InquiryMoment, Invitation, Routine } from './encounter'
+import { routines } from './encounter.js'
+import type { InquiryMoment, Invitation, Routine } from './encounter.js'
 
 export type Observation = { id: string; date: string; title: string; place: string; senses: string; surprise: string; question?: string; photo?: string }
 export type InquiryParent = { inquiryId:string; resourceId?:string }
