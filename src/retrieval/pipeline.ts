@@ -1,0 +1,24 @@
+import type {Pack} from '../pedagogy.js'
+import {buildReleaseIndex,normalizeAlias,rankCandidates} from './releaseIndex.js'
+import {rankBM25} from './bm25.js'
+import {expandConcepts,type ReviewedEdge} from './graph.js'
+import {rankVectors,type VectorIndex,type QueryVector} from './vector.js'
+import {decideRetrieval,type RetrievalContext} from './decision.js'
+import type {RankedChannel,Channel} from './fusion.js'
+// Research only. Verified pack and edges must be authenticated by caller.
+export function runRetrieval(ctx:RetrievalContext,verified:Pack|null,options:{edges?:readonly ReviewedEdge[];vectors?:VectorIndex;queryVector?:QueryVector}={}){
+ if(ctx.safetyHold)return {kind:'safety' as const}
+ if(!ctx.willing||ctx.intent==='unsure')return {kind:'pause' as const}
+ if(!verified)return {kind:'gap' as const,candidates:[]}
+ const date=new Date(ctx.asOf+'T00:00:00Z')
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(ctx.asOf)||!Number.isFinite(date.getTime())||date.toISOString().slice(0,10)!==ctx.asOf||ctx.locale!=='en'||!ctx.question.trim())return {kind:'gap' as const,candidates:[]}
+ const index=buildReleaseIndex(verified,ctx.locale,ctx.asOf)
+ const channel=(name:Channel,entries:RankedChannel['entries']):RankedChannel=>({channel:name,releaseVersion:index.version,locale:index.locale,entries})
+ const exact=index.entries.filter(e=>e.band===ctx.band&&e.aliases.includes(normalizeAlias(ctx.question)))
+ const lexical=rankCandidates(index,ctx.question,ctx.band).map(x=>x.entry)
+ const bm25=rankBM25(index,ctx.question,ctx.band).map(x=>x.entry)
+ const channels=[channel('exact',exact),channel('jaccard',lexical),channel('bm25',bm25)]
+ if(options.edges&&new Set(exact.map(e=>e.conceptId)).size===1)channels.push(channel('graph',expandConcepts(index,exact.map(e=>e.conceptId),options.edges,ctx.band).map(x=>x.entry)))
+ if(options.vectors&&options.queryVector)channels.push(channel('vector',rankVectors(index,options.vectors,options.queryVector,ctx.band).map(x=>x.entry)))
+ return decideRetrieval(ctx,verified,index,channels)
+}
