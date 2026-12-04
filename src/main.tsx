@@ -228,15 +228,16 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
 function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
   const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>(direct?'explain':'')
-  const [parentChoice,setParentChoice] = useState<'preview'|'revisit'|undefined>()
+  const [parentChoice,setParentChoice] = useState<'preview'|'deeper'|'revisit'|undefined>()
   const decision = adaptiveDecision({parentReproductiveChoice:parentChoice,context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
   if (decision.kind==='reproductive-preview' || parentChoice==='revisit' && decision.kind==='pause') return <section>
     <p>{decision.message}</p>
     <button type="button" onClick={()=>setParentChoice('preview')}>Preview reviewed explanation</button>
+    <button type="button" onClick={()=>setParentChoice('deeper')}>Preview deeper explanation</button>
     <button type="button" onClick={()=>setParentChoice('revisit')}>Revisit later</button>
-    {decision.kind==='reproductive-preview' && parentChoice==='preview' && (decision.knowledge?.kind==='answer' ? <><p>{decision.knowledge.text}</p><p>Source: {decision.knowledge.source}</p></> : <p>No released explanation is available yet. You can acknowledge the question and find out together.</p>)}
+    {decision.kind==='reproductive-preview' && (parentChoice==='preview'||parentChoice==='deeper') && (decision.knowledge?.kind==='answer' ? <><p>{decision.knowledge.text}</p><p>Source: {decision.knowledge.source}</p></> : <p>No released explanation is available yet. You can acknowledge the question and find out together.</p>)}
   </section>
   const discovery=decision
   const result=decision.kind==='explain'?decision.knowledge:undefined
