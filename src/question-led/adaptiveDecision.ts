@@ -1,3 +1,5 @@
+import { interpretEncounter } from './encounterContext.js'
+import type { EncounterContext } from './encounterContext.js'
 import { responseResources } from './responseResources.js'
 import { releasedBridge } from './conceptualDepth.js'
 import { confirmedContinuity } from './continuityContext.js'
@@ -10,17 +12,23 @@ import { trustedKnowledge } from './trustedKnowledge.js'
 import { understandingCompass } from './understandingCompass.js'
 import type { Evidence } from './understandingCompass.js'
 
-export function adaptiveDecision(input:{context:InquiryContext; question:string; willing:boolean; explorationChoice?:'explore'|'explain'|'unsure'; evidence:readonly Evidence[]; continuity?:{moments:readonly RecalledMoment[];selectedIds:readonly string[];parentConfirmed:boolean}; familiarity?:{conceptIds:readonly string[];parentConfirmed:boolean}; verified:Pack|null|undefined}) {
- const decision=decide({...input.context,safetyContext:[input.context.safetyContext,input.question].filter(Boolean).join(' ')})
+export function adaptiveDecision(input:{context:InquiryContext; question:string; willing:boolean; explorationChoice?:'explore'|'explain'|'unsure'; evidence:readonly Evidence[]; continuity?:{moments:readonly RecalledMoment[];selectedIds:readonly string[];parentConfirmed:boolean}; familiarity?:{conceptIds:readonly string[];parentConfirmed:boolean}; verified:Pack|null|undefined; encounter?:EncounterContext}) {
+ const encounter=input.encounter?interpretEncounter(input.encounter):undefined
+ const decision=decide({...input.context,safetyContext:[input.context.safetyContext,input.question,...(input.encounter?.observations.map(o=>o.text)??[])].filter(Boolean).join(' ')})
  if(decision.invitation.id==='safety') return {kind:'safety' as const,message:decision.invitation.prompt}
- if(!input.willing||input.explorationChoice==='unsure'||decision.invitation.id==='wait') return {kind:'pause' as const,message:'Keep this wonder for another time.'}
+ if(encounter?.intervention==='pause'||!input.willing||input.explorationChoice==='unsure'||decision.invitation.id==='wait') return {kind:'pause' as const,message:'Keep this wonder for another time.'}
  if(['reflect','toddler'].includes(decision.invitation.id)) return {kind:'existing' as const,message:decision.invitation.prompt}
+ if(encounter?.intervention==='listen') return {kind:'existing' as const,message:'Give your child space to express what they notice, without requiring an answer.'}
+ if(encounter?.intervention==='clarify') return {kind:'existing' as const,message:'Would your child prefer an explanation, a demonstration, a useful word, or time to think?'}
  const resources=responseResources(input.question,input.context.ageBand,input.verified,input.willing)
  const evidence=understandingCompass(input.evidence,true)
  const bridge=input.familiarity?.parentConfirmed?releasedBridge(input.question,input.context.ageBand,input.familiarity.conceptIds,input.verified,input.willing):undefined
  const continuity=input.continuity?confirmedContinuity({...input.continuity,willing:input.willing}):[]
- if(input.explorationChoice==='explore') return {...releasedDiscovery(input.question,input.verified,true),evidence,continuity,bridge,resources}
- if(input.context.intent==='explain' || input.explorationChoice==='explain') {
+ if(encounter?.intervention==='vocabulary') return {kind:'existing' as const,message:resources.vocabulary?.length?'Offer a useful reviewed word if your child wants it; do not assume a conceptual gap.':'No reviewed vocabulary is available here yet.',resources,evidence,continuity,bridge}
+ if(encounter?.intervention==='demonstration') return {...releasedDiscovery(input.question,input.verified,true),evidence,continuity,bridge,resources}
+ if(encounter?.intervention==='question') return {kind:'existing' as const,message:decision.invitation.prompt,evidence,continuity,bridge,resources}
+ if(encounter?.intervention!=='explanation' && input.explorationChoice==='explore') return {...releasedDiscovery(input.question,input.verified,true),evidence,continuity,bridge,resources}
+ if(encounter?.intervention==='explanation' || input.context.intent==='explain' || input.explorationChoice==='explain') {
   const knowledge=trustedKnowledge(input.question,input.verified,true)
   return knowledge.kind==='answer'?{kind:'explain' as const,knowledge,evidence,continuity,bridge,resources}:{kind:'gap' as const,message:'No unique reviewed explanation is available. It is fine to find out together.',evidence,continuity,bridge,resources}
  }
