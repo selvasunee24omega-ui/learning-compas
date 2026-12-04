@@ -15,6 +15,8 @@ import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import verifiedExpressions from 'virtual:compass-expression'
 import { contextualExpression } from './question-led/contextualExpression'
+import { contextualJoy } from './question-led/contextualJoy'
+import type { JoyMode } from './joy'
 import type { EncounterContext } from './question-led/encounterContext'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
@@ -259,7 +261,8 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
     </>}
-    {(choice==='explore'||choice==='explain') && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing}/>}
+    {choice==='explore' && !preference && decision.kind!=='pause' && <ContextualJoyOffer key={words??''} question={words??''}/>}
+    {(choice==='explore'||choice==='explain') && decision.kind!=='pause' && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing}/>}
     {(choice==='explore'||choice==='explain'||(confirmed&&preference==='vocabulary')) && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
       <summary>More ways to explore (optional)</summary>
       {Object.entries(decision.resources).map(([category,ids])=>{
@@ -281,6 +284,17 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
       })}
     </details>}
   </div>
+}
+
+function ContextualJoyOffer({question}:{question:string}) {
+  const [mode,setMode]=useState<JoyMode|''>('')
+  const [confirmed,setConfirmed]=useState(false)
+  const joy=confirmed&&mode?contextualJoy(question,verifiedToolkit,{inquiry:{text:question,ageBand:'6-9',readiness:'concrete',hazard:'none-reported'},language:'en',paused:false,declined:false,distressed:false,sensitive:false,privateInner:false,directAnswer:false,requestedMode:mode}):null
+  return <details><summary>Stories and playful ideas (optional)</summary>
+    <label className="field"><span>What would your child enjoy?</span><select value={mode} onChange={e=>{setMode(e.target.value as JoyMode|'');setConfirmed(false)}}><option value="">Choose only if interested</option><option value="story">Story</option><option value="humour">Humour</option><option value="riddle">Riddle</option><option value="role-play">Role-play</option><option value="play">Play</option><option value="analogy">Analogy</option></select></label>
+    {mode && <label><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> My child wants this, can follow a concrete example, and this is a safe, non-sensitive moment without distress.</label>}
+    {confirmed && (joy?<section><h4>{joy.title}</h4><p>{joy.instruction}</p><p>{joy.detail?.joy?.factualNote}</p><p>{joy.detail?.joy?.accessibleAlternative}</p><p className="step-hint">Source: {joy.source}</p><button type="button" onClick={()=>{setConfirmed(false);setMode('')}}>Not now</button></section>:<p>No reviewed playful resource is available for this moment.</p>)}
+  </details>
 }
 
 function ContextualExpressionOffer({question,willing}:{question:string;willing:boolean}) {
