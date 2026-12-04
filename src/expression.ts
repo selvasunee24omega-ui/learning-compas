@@ -350,6 +350,7 @@ export const expressionRegistry = [
     "family": "making",
     "label": "inventing"
   },
+  { "key": "making-11", "family": "making", "label": "embroidery" },
   {
     "key": "symbolic-1",
     "family": "symbolic",
