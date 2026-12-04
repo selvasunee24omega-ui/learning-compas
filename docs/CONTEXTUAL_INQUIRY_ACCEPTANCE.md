@@ -1,0 +1,7 @@
+# Contextual inquiry guidance — existing MVP release gate
+
+Current implementation: contextual-questions.ts authored prototype, Think together UI, dragonfly response regression. Not a general adaptive engine.
+
+Reuse approved Offering.conceptId, band, depth and ResourceDetail guidance/discovery metadata. Do not promote draft offerings or signed synthetic fixtures to production. Candidate records should carry stable ID, concept ID, developmental band, thinking purpose, prompt, response applicability, source/editorial status and safety constraints. Selection must distinguish the original encounter from newest response; a topic change must not be forced back onto the original path. Respect pause, explanation and safety using the existing facilitation policy rather than competing regex policies. Unknown concept: acknowledge limited reviewed guidance, offer listening/clarification without pretending specificity.
+
+Acceptance: contextual relevance, one demand per prompt, non-leading wording, accessible evidence, no invented beliefs, no mandatory sequence; one suggested question and optional alternatives; adapt content (not just order) to a hypothesis; no stale prompts after topic shift. Verify across dragonfly layers, Sun/atoms, sharing, fairness, unfamiliar concepts, safety, decline, direct explanation and unexpected replies. Guide me and Think together should share one selector. No new feature family. Editorial review and production coverage remain outstanding.
