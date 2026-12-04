@@ -684,7 +684,7 @@ for(const width of [390,1280]){
   await page.getByRole('button',{name:'Subject knowledge'}).click()
   await page.getByLabel('How would your child like to continue?').selectOption('explore')
   await page.getByText('More ways to explore (optional)',{exact:true}).click()
-  await page.locator('details summary').filter({hasText:/^Synthetic look$/}).click()
+  await page.locator('section').filter({has:page.getByRole('heading',{name:'See it another way',exact:true})}).locator('details summary').filter({hasText:/^Synthetic look$/}).click()
   const img=page.getByRole('img',{name:'Synthetic visual pixel'})
   await expect(img).toBeVisible()
   await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true)
