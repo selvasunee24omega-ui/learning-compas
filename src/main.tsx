@@ -13,6 +13,8 @@ import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
+import verifiedExpressions from 'virtual:compass-expression'
+import { contextualExpression } from './question-led/contextualExpression'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
@@ -243,10 +245,12 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
     </>}
+    {(choice==='explore'||choice==='explain') && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing}/>}
     {(choice==='explore'||choice==='explain') && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
       <summary>More ways to explore (optional)</summary>
       {Object.entries(decision.resources).map(([category,ids])=>{
         const labels:Record<string,string>={representation:'See it another way',practical:'Try together',storyAndHumour:'Stories and humour',expression:'Expression Studio',library:'Living Library',parentDepth:'Parent knowledge',vocabulary:'Words',connections:'Learning connections'}
+        if(category==='expression') return null
         return <section key={category}><h4>{labels[category]}</h4>{ids.map(id=>{
           const resource=verifiedToolkit?.resources.find(r=>r.id===id)
           if(!resource) return null
@@ -263,6 +267,16 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
       })}
     </details>}
   </div>
+}
+
+function ContextualExpressionOffer({question,willing}:{question:string;willing:boolean}) {
+  const [ready,setReady]=useState(false)
+  const [skipped,setSkipped]=useState<string[]>([])
+  const spark=ready?contextualExpression(question,verifiedToolkit,verifiedExpressions,{mode:'discover',availableMaterials:[]},{willing,safe:ready,paused:false},skipped):null
+  return <details><summary>Expression Studio (optional)</summary>
+    <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> My child wants an expression invitation, is not already creating, and the situation is safe.</label>
+    {ready && (spark?<><p>{spark.prompt}</p><p className="step-hint">{spark.reason}</p><button type="button" onClick={()=>setSkipped(ids=>[...ids,spark.id])}>Another invitation</button><button type="button" onClick={()=>setReady(false)}>Not now</button></>:<p>No reviewed no-material invitation is available for this question.</p>)}
+  </details>
 }
 
 function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
