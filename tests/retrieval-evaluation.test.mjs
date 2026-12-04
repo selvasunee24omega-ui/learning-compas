@@ -13,3 +13,21 @@ test('compare exact and lexical baseline without claiming candidate relevance is
 import {rankBM25} from '../.inquiry-test/retrieval/bm25.js'
 test('BM25 shared benchmark',()=>{const result=evaluate(cases,c=>rankBM25(index,c.question,c.band,3).map(x=>x.entry.resourceId),3);assert.equal(result.cases,11);console.log(JSON.stringify({bm25:result}))})
 test('BM25 exact topic, no overlap and band filtering',()=>{assert.equal(rankBM25(index,'dragonfly egg','6-9')[0].entry.resourceId,'egg');assert.deepEqual(rankBM25(index,'unrelated','6-9'),[]);assert.deepEqual(rankBM25(index,'dragonfly','12-15'),[]);assert.deepEqual(rankBM25(index,'dragonfly','6-9',0),[])})
+
+import {fuseRanks} from '../.inquiry-test/retrieval/fusion.js'
+test('lexical fusion ablation report',()=>{
+ const methods={
+ exact:c=>entries.filter(e=>e.aliases.includes(normalizeAlias(c.question))),
+ jaccard:c=>rankCandidates(index,c.question,c.band,3).map(x=>x.entry),
+ bm25:c=>rankBM25(index,c.question,c.band,3).map(x=>x.entry)
+ }
+ const configs=[['exact'],['jaccard'],['bm25'],['exact','jaccard','bm25'],['jaccard','bm25'],['exact','bm25'],['exact','jaccard']]
+ const reports=configs.map(names=>{
+ const report=evaluate(cases,c=>fuseRanks(index,names.map(channel=>({channel,releaseVersion:index.version,locale:index.locale,entries:methods[channel](c)})),c.band,3).map(x=>x.entry.resourceId),3)
+ return {channels:names,...report,failures:report.rows.filter(r=>r.expected.length?r.hits<r.expected.length:r.ids.length>0).map(r=>r.id)}
+ })
+ assert.equal(reports.length,7)
+ assert.equal(reports[0].negativeAbstentionRate,1)
+ assert.ok(reports[3].failures.includes('paraphrase'))
+ console.log('RETRIEVAL_ABLATION '+JSON.stringify(reports))
+})
