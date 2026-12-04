@@ -1,4 +1,5 @@
 import { ExperienceShell } from './experience-shell'
+import { contextualQuestions } from './contextual-questions'
 import { feedbackLabels, practices } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
 import { createRoot } from "react-dom/client"
@@ -602,6 +603,11 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
             <textarea ref={responseRef} name="response" rows={3} value={responseText}
               onChange={event => setResponseText(event.target.value)}/>
           </label>
+          {!composed.blocked && contextualQuestions(words,responseText).length>0 && <section aria-label="Contextual inquiry questions">
+            <h3>Gently deepen the wonder</h3>
+            <p>Choose one question if it feels natural. There is no need to ask them all.</p>
+            <ul>{contextualQuestions(words,responseText).map(q=><li key={q.prompt}><strong>{q.purpose}</strong> — {q.prompt}</li>)}</ul>
+          </section>}
           <details><summary>Understanding Compass (optional)</summary>
             <p>Notice the thinking expressed, without judging the child.</p>
             <label className="field"><span>What did these words express? (optional)</span><select value={evidenceKind} onChange={e=>setEvidenceKind(e.target.value as EvidenceKind)}><option value="unclear">Not sure</option><option value="question">A question</option><option value="hypothesis">A possible explanation or guess</option><option value="observation">An observation</option><option value="explanation">An explanation</option></select></label>
