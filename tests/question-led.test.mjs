@@ -89,3 +89,8 @@ test('bridge requires released unique target, matching band and confirmed famili
  const q='Someone touched me without consent';
  assert.equal(adaptiveDecision({...input,question:q,context:{...input.context,text:q},willing:false}).kind,'safety');
  });
+
+test('LLC-61 contextual wording and ordinary inquiry controls',()=>{
+ for(const q of ['Where do babies come from?','Why do dragonflies join together?','How do animals make babies?']) assert.equal(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
+ for(const q of ['My class mate likes leaves','What happens inside an egg?','Why do birds migrate?']) assert.notEqual(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
+});
