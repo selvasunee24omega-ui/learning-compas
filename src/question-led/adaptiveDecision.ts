@@ -29,9 +29,9 @@ export function adaptiveDecision(input:{context:InquiryContext; question:string;
  const bridge=input.familiarity?.parentConfirmed?releasedBridge(input.question,input.context.ageBand,input.familiarity.conceptIds,input.verified,input.willing):undefined
  const continuity=input.continuity?confirmedContinuity({...input.continuity,willing:input.willing}):[]
  if(encounter?.intervention==='vocabulary') return {kind:'existing' as const,message:resources.vocabulary?.length?'Offer a useful reviewed word if your child wants it; do not assume a conceptual gap.':'No reviewed vocabulary is available here yet.',resources,evidence,continuity,bridge}
- if(encounter?.intervention==='demonstration') return {...releasedDiscovery(input.question,input.verified,true),evidence,continuity,bridge,resources}
+ if(encounter?.intervention==='demonstration') return {...releasedDiscovery(input.question,input.verified,true,input.context.ageBand),evidence,continuity,bridge,resources}
  if(encounter?.intervention==='question') return {kind:'existing' as const,message:decision.invitation.prompt,evidence,continuity,bridge,resources}
- if(encounter?.intervention!=='explanation' && input.explorationChoice==='explore') return {...releasedDiscovery(input.question,input.verified,true),evidence,continuity,bridge,resources}
+ if(encounter?.intervention!=='explanation' && input.explorationChoice==='explore') return {...releasedDiscovery(input.question,input.verified,true,input.context.ageBand),evidence,continuity,bridge,resources}
  if(encounter?.intervention==='explanation' || input.context.intent==='explain' || input.explorationChoice==='explain') {
   const knowledge=trustedKnowledge(input.question,input.verified,true)
   return knowledge.kind==='answer'?{kind:'explain' as const,knowledge,evidence,continuity,bridge,resources}:{kind:'gap' as const,message:'No unique reviewed explanation is available. It is fine to find out together.',evidence,continuity,bridge,resources}
