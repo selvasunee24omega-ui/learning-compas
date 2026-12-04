@@ -1,3 +1,5 @@
+import {VerifiedVisual} from './VerifiedVisual'
+import {reviewedConcept as visualConcept} from './question-led/reviewedConcept'
 import { ExperienceShell } from './experience-shell'
 import { feedbackLabels, practices } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
@@ -272,7 +274,7 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
           const resource=verifiedToolkit?.resources.find(r=>r.id===id)
           if(!resource) return null
           return <details key={id}><summary>{resource.title}</summary>
-            <p>{resource.instruction}</p>
+            {category==='representation'?<VerifiedVisual resourceId={id} conceptId={visualConcept(words??'','6-9',verifiedToolkit)??''} fallback={resource.instruction}/>:<p>{resource.instruction}</p>}
             {category==='vocabulary' && resource.detail?.guidance?.vocabulary?.map(word=><p key={word.word}><strong>{word.word}</strong>: {word.meaning} {word.example}</p>)}
             {category==='parentDepth' && !resource.detail?.claims && resource.detail?.knowledge && <p>{resource.detail.knowledge}</p>}
             {category==='connections' && resource.detail?.connections?.map(connection=><p key={connection}>{connection}</p>)}
