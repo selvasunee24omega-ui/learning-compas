@@ -22,3 +22,19 @@ export function runRetrieval(ctx:RetrievalContext,verified:Pack|null,options:{ed
  if(options.vectors&&options.queryVector)channels.push(channel('vector',rankVectors(index,options.vectors,options.queryVector,ctx.band).map(x=>x.entry)))
  return decideRetrieval(ctx,verified,index,channels)
 }
+
+import {confirmedContinuity} from '../question-led/continuityContext.js'
+type ContinuityInput=Parameters<typeof confirmedContinuity>[0]
+// Local, ephemeral sidecar: never concatenate journal text into a knowledge query.
+export function runContextualRetrieval(ctx:RetrievalContext,verified:Pack|null,continuity:ContinuityInput,options:Parameters<typeof runRetrieval>[2]={}){
+ const outcome=runRetrieval(ctx,verified,options)
+ if(outcome.kind==='safety'||outcome.kind==='pause'||!verified||ctx.locale!=='en'||!ctx.question.trim())return {outcome,connections:[]}
+ const date=new Date(ctx.asOf+'T00:00:00Z')
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(ctx.asOf)||!Number.isFinite(date.getTime())||date.toISOString().slice(0,10)!==ctx.asOf)return {outcome,connections:[]}
+ if(!continuity.parentConfirmed||!continuity.willing)return {outcome,connections:[]}
+ const index=buildReleaseIndex(verified,ctx.locale,ctx.asOf)
+ const current=new Set(index.entries.filter(e=>e.band===ctx.band&&e.aliases.includes(normalizeAlias(ctx.question))).map(e=>e.conceptId))
+ if(current.size!==1)return {outcome,connections:[]}
+ const connections=confirmedContinuity(continuity).filter(m=>index.entries.some(e=>e.band===ctx.band&&current.has(e.conceptId)&&e.aliases.includes(normalizeAlias(m.words)))).slice(0,3)
+ return {outcome,connections}
+}
