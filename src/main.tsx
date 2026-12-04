@@ -227,9 +227,16 @@ function ExperienceFeedback({note, onNote}: {note:string; onNote:(value:string)=
 function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
   const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>(direct?'explain':'')
-  const decision = adaptiveDecision({context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
+  const [parentChoice,setParentChoice] = useState<'preview'|'revisit'|undefined>()
+  const decision = adaptiveDecision({parentReproductiveChoice:parentChoice,context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
+  if (decision.kind==='reproductive-preview' || parentChoice==='revisit' && decision.kind==='pause') return <section>
+    <p>{decision.message}</p>
+    <button type="button" onClick={()=>setParentChoice('preview')}>Preview reviewed explanation</button>
+    <button type="button" onClick={()=>setParentChoice('revisit')}>Revisit later</button>
+    {decision.kind==='reproductive-preview' && parentChoice==='preview' && (decision.knowledge?.kind==='answer' ? <><p>{decision.knowledge.text}</p><p>Source: {decision.knowledge.source}</p></> : <p>No released explanation is available yet. You can acknowledge the question and find out together.</p>)}
+  </section>
   const discovery=decision
   const result=decision.kind==='explain'?decision.knowledge:undefined
   return <div>
@@ -555,6 +562,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     </> : <>
     <p className="eyebrow">Suggested next step</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
+    {invitation?.id === 'reproductive-preview' && <SubjectKnowledge key={words} eveningSky={false} words={words}/>}
     {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
     {focalResource && !composed.blocked && !resource && (!details || !section) && renderExperience(focalResource)}
