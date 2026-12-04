@@ -200,7 +200,7 @@
         "facilitation": "Fermented batter contains gas bubbles. Thick batter cooked in steam sets around bubbles and stays moist; thin batter on a hot tawa loses moisture and can crisp. Thickness, heat and time matter.",
         "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
         "entry": "any-suitable-stage",
-        "knowledge": "Fermented batter contains gas bubbles. Thick batter cooked in steam sets around bubbles and stays moist; thin batter on a hot tawa loses moisture and can crisp. Thickness, heat and time matter.",
+        "knowledge": "Fermented batter contains gas bubbles. Thick batter cooked in steam sets around bubbles and stays moist; thin batter on a hot tawa loses moisture and can crisp. Thickness, heat and time matter. Fermentation can generate carbon dioxide and acids. Steam condensation transfers heat; the tawa transfers heat mainly by contact. Starch gelatinisation helps set batter. Evaporation and browning contribute to texture and colour.",
         "connections": [
           "Fermentation",
           "Heat transfer",
@@ -220,6 +220,26 @@
               "word": "Texture",
               "meaning": "How food feels",
               "example": "Idli feels soft."
+            },
+            {
+              "word": "Spread",
+              "meaning": "Make a thin layer",
+              "example": "Spread batter on the tawa."
+            },
+            {
+              "word": "Porous",
+              "meaning": "Containing small holes",
+              "example": "Look at the holes in cooled idli."
+            },
+            {
+              "word": "Evaporation",
+              "meaning": "Liquid becoming vapour",
+              "example": "Water leaves the dosa as vapour."
+            },
+            {
+              "word": "Steam",
+              "meaning": "Water in gas form",
+              "example": "Steam cooks idli; visible mist is droplets."
             }
           ]
         }
@@ -257,7 +277,15 @@
         "materials": [],
         "facilitation": "Two batter twins thought the tawa alone made food crispy, until soft uthappam arrived from the same tawa. Fictional talking food.",
         "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
-        "entry": "any-suitable-stage"
+        "entry": "any-suitable-stage",
+        "joy": {
+          "mode": "story",
+          "purpose": "explanation",
+          "fictional": true,
+          "factualNote": "Thickness, moisture, heat and time affect texture; a tawa alone does not determine crispness.",
+          "culturalContext": "Familiar South Indian breakfast foods; invite other household examples.",
+          "accessibleAlternative": "Read aloud or retell without pictures."
+        }
       },
       {
         "resourceId": "llc63:food-texture:comic",
