@@ -16,3 +16,13 @@ export function localKnowledgeRepository(verified:Pack|null):KnowledgeRepository
 export const localContextSelection:ContextSelection<Parameters<typeof confirmedContinuity>[0]> = {
  select(input){return {ok:true,value:confirmedContinuity(input)}}
 }
+
+import {adaptiveDecision} from '../question-led/adaptiveDecision.js'
+import {selectOpenSubjectExpression,type ExpressionRequest,type ExpressionSpark} from '../expression.js'
+// Preserve complete domain outcomes, including existing prompts, evidence and bridges.
+export function localInquiryDecision(input:Parameters<typeof adaptiveDecision>[0]) {
+ return adaptiveDecision(input)
+}
+export function localExpressionSelection(request:ExpressionRequest,verified:readonly ExpressionSpark[],skipped:readonly string[]=[]) {
+ return selectOpenSubjectExpression(request,verified,skipped)
+}
