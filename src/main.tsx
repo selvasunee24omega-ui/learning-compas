@@ -290,8 +290,6 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const context = { words, sourceContext, kind:source.kind }
   const [projectRequested,setProjectRequested] = useState(Boolean(draft?.projectRequested))
   const composed = composeEncounter({...context,moments,override,skipped,projectRequested},encounterPack)
-  const reviewedQuestions=reviewedContextualQuestions(words,responseText,composed.matches,encounterPack)
-  const inquiryQuestions=composed.blocked?[]:reviewedQuestions.length?reviewedQuestions:contextualQuestions(words,responseText)
   const availableTools = resourceKinds.filter(kind => kind !== 'project').flatMap(composed.toolkit)
   const [savedInvitation, setInvitation] = useState<Inquiry['invitation']>(() => draft ? draft.invitation
     : entry ? entry.invitation : composed.invitation)
@@ -300,6 +298,8 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     ? composed.invitation : savedInvitation
   const [trying, setTrying] = useState(Boolean(draft?.trying ?? previousDraft) && !composed.blocked)
   const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
+  const reviewedQuestions=reviewedContextualQuestions(words,responseText,composed.matches,encounterPack)
+  const inquiryQuestions=composed.blocked?[]:reviewedQuestions.length?reviewedQuestions:contextualQuestions(words,responseText)
   const [evidenceKind,setEvidenceKind] = useState<EvidenceKind>('unclear')
   const compass = understandingCompass([{words:responseText,kind:evidenceKind,support:'unknown'}],!composed.blocked)
   const [refinedQuestion,setRefinedQuestion] = useState<string>(
@@ -537,7 +537,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     feedback={<ExperienceFeedback note={resourceNotes[item.id] ?? ''} onNote={updateResourceNote}/>}
     wonder={wonderForm} knowledge={(item.detail?.knowledge || item.detail?.claims) ? <ReviewedResourceKnowledge resource={item} willing={!composed.blocked}/> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
     contextPrompt={active && reportedResource === item.id && invitation?.id.startsWith('think-') ? invitation.prompt : undefined}
-    guide={<><button type="button" className="text-link" onClick={() => {
+    guide={<>{inquiryQuestions.length>0 && <section aria-label="Contextual inquiry questions"><p>Choose one if it feels natural.</p><ul>{inquiryQuestions.map(q=><li key={q.prompt}>{q.prompt}</li>)}</ul></section>}<button type="button" className="text-link" onClick={() => {
       setTrail([]); chooseSection('think')
     }}>Think together about what happened</button>
     <button className="text-link" value="explain">Share an explanation</button></>}>
