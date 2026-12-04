@@ -16,6 +16,7 @@ import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
+import verifiedExpressions from 'virtual:compass-expression'
 import { resourceKnowledge } from './question-led/trustedKnowledge'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
@@ -460,9 +461,9 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     const requestedResourceId = intent?.startsWith('tool-') ? intent.slice(5) : undefined
     const suggestion = (options:Partial<Parameters<typeof composeEncounter>[0]> = {}) => composeEncounter({
       ...context,moments:nextMoments,override:nextOverride,skipped:nextSkipped,...options,
-    },encounterPack).invitation
+    },encounterPack,verifiedExpressions).invitation
     const nextInvitation = intent === 'stop' ? null
-      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined,...(intent==='express'?{expressionRequest:{mode:'discover',chosen:expressionMedium||undefined,contextTags:composed.matches.map(m=>m.offering.conceptId),availableMaterials:expressionMaterials.split(',').map(m=>m.trim().toLowerCase()).filter(Boolean)}}:{})})
+      : intent === 'express' || intent === 'explain' ? suggestion({intent,thinkTogether:intent === 'explain' ? {response} : undefined,...(intent==='express'?{expressionRequest:{mode:'discover',chosen:expressionMedium||undefined,contextTags:[...composed.matches.map(m=>m.offering.conceptId),...(words.trim()?['open-subject']:[])],availableMaterials:expressionMaterials.split(',').map(m=>m.trim().toLowerCase()).filter(Boolean)}}:{})})
       : feedbackAction && reportId ? suggestion({feedback:{status:feedbackStatus,response:resourceNotes[reportId] ?? '',current:invitation}})
       : thinkAction ? suggestion({thinkTogether:{response,refine:intent === 'think-refine'}})
       : requestedResourceId ? suggestion({requestedResourceId,readyToTry:readyResource === requestedResourceId})
