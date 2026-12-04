@@ -674,6 +674,11 @@ for(const width of [390,1280]){
   await expect(region).toHaveCount(0)
   await response.fill('I want to stop')
   await expect(region).toHaveCount(0)
+  await response.fill('Can we put the egg near a flame?')
+  await expect(region).toHaveCount(0)
+  await expect(page.getByRole('alert').filter({hasText:'Keep everyone away from potential danger'})).toBeVisible()
+  await response.fill('Maybe the egg has many layers')
+  await expect(region).toBeVisible()
  })
 }
 
