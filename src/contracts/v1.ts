@@ -34,3 +34,12 @@ export function isKnowledgeRequest(v:unknown):v is KnowledgeRequest {
  const d=new Date(date+'T00:00:00Z')
  return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===date
 }
+
+export interface InquiryDecision<T> { decide(input:T):Result<InquiryOutcome> }
+export interface ContextSelection<T> { select(input:T):Result<readonly {id:string;words:string;voice:'child'|'parent';status:'historical-context'}[]> }
+export interface ExpressionSelection<T> { select(input:T):Result<{offeringId:string}|null> }
+export type ModelRequest = {purpose:string;modelVersion:string;context:readonly string[]}
+export interface ModelGateway<T> { generate(request:ModelRequest):Promise<Result<T>> }
+export type AnalyticsEvent = {name:'invitation-offered'|'invitation-declined'|'knowledge-gap';version:1}
+export interface AnalyticsSink { record(event:AnalyticsEvent):Promise<Result<null>> }
+// No external provider or telemetry enabled by these declarations.
