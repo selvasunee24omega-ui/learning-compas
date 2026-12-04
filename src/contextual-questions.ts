@@ -1,3 +1,6 @@
+import type { Pack } from './pedagogy.js'
+import { sharedResources } from './pedagogy.js'
+import { selectFacilitation, validateFacilitationQuestion } from './facilitation.js'
 // Reviewed-style authored candidates, pending editorial acceptance. Never infer a child's belief.
 export type ContextualQuestion={prompt:string;purpose:string}
 const topics=[
@@ -33,4 +36,16 @@ export function contextualQuestions(words:string,response:string):readonly Conte
  if(reply&&!topic.focus.test(reply)&&!topic.match.test(reply))return []
  if(reply&&/\b(i think|maybe|perhaps|because)\b/i.test(reply))return [...topic.questions.filter(q=>q.purpose==='Evidence'),...topic.questions.filter(q=>q.purpose!=='Evidence')]
  return topic.questions
+}
+
+export function reviewedContextualQuestions(words:string,response:string,matches:Parameters<typeof sharedResources>[0],pack:Pack):readonly ContextualQuestion[]{
+ const decision=selectFacilitation({response,narrative:words,eveningSky:false,used:new Set(),refine:false})
+ if(response.trim()&&(decision.kind==='pause'||decision.kind==='explain'||decision.kind==='observe'))return []
+ // Do not carry original resource prompts into an unrecognized new topic.
+ if(response.trim()&&!matches.some(({offering})=>offering.terms.some(term=>response.toLowerCase().includes(term.toLowerCase()))))return []
+ const resources=['read','look','listen','online','experiment','creative','project','field','math'] as const
+ const candidates=resources.flatMap(kind=>sharedResources(matches,pack,kind)).flatMap(r=>[
+  r.detail?.discovery?.question,r.detail?.guidance?.deeper,r.detail?.followUp
+ ]).filter((q):q is string=>typeof q==='string'&&validateFacilitationQuestion({prompt:q,anchor:'puzzle',reason:'Reviewed concept resource'}))
+ return [...new Set(candidates)].slice(0,3).map(prompt=>({prompt,purpose:'Explore the concept'}))
 }
