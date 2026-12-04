@@ -1,7 +1,13 @@
 import type {JournalRepository,Result} from './v1.js'
 import {journalStore,parseJournalBackup,type Journal} from '../journal.js'
-// Snapshot token is local only; never transmit or log it. Existing storage format unchanged.
-const revision=(record:Journal)=>JSON.stringify(record)
+// Opaque session-local tokens; snapshots stay in memory and are never exported.
+const snapshots=new Map<string,string>()
+function revision(record:Journal){
+ const token=crypto.randomUUID()
+ snapshots.set(token,JSON.stringify(record))
+ if(snapshots.size>8)snapshots.delete(snapshots.keys().next().value!)
+ return token
+}
 class Conflict extends Error {}
 class Invalid extends Error {}
 export const localJournalRepository:JournalRepository<Journal,Journal> = {
@@ -15,8 +21,9 @@ export const localJournalRepository:JournalRepository<Journal,Journal> = {
   if(typeof navigator==='undefined'||!navigator.locks)return {ok:false,error:'unavailable'}
   try{
    const record=await journalStore.update(latest=>{
-    if(revision(latest)!==request.expectedRevision)throw new Conflict()
+    if(snapshots.get(request.expectedRevision)!==JSON.stringify(latest))throw new Conflict()
     try{parseJournalBackup(JSON.stringify({...request.payload,version:1}))}catch{throw new Invalid()}
+    snapshots.delete(request.expectedRevision)
     return request.payload
    })
    return {ok:true,value:{revision:revision(record),record}}
