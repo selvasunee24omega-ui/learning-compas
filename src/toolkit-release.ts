@@ -70,6 +70,7 @@ export function stageToolkit(raw:unknown): Staging {
         || (record.livingBook !== undefined && (typeof record.livingBook !== 'boolean' || resource.kind !== 'read'))
         || (record.conceptualBridge !== undefined && (!record.conceptualBridge || resource.rights !== 'original' || ![record.conceptualBridge.id,record.conceptualBridge.target,record.conceptualBridge.familiarSource,record.conceptualBridge.sharedRelationship,record.conceptualBridge.limitation,record.conceptualBridge.source].every(text) || !https(record.conceptualBridge.source)))
         || (record.discovery !== undefined && (!record.discovery || resource.rights !== 'original' || ![record.discovery.question,record.discovery.representation,record.discovery.prerequisite,record.discovery.modelLimit,record.discovery.invitation,record.discovery.source].every(text) || !https(record.discovery.source)))
+        || (record.knowledgeMode !== undefined && !['stable','current-affairs'].includes(record.knowledgeMode))
         || (record.claimRevisions !== undefined && record.claims === undefined)
         || (record.claims !== undefined && (revisionHistory(record.claims,record.claimRevisions??[]).kind !== 'valid' || resource.rights !== 'original'))
         || (record.knowledge !== undefined && !text(record.knowledge))
@@ -99,6 +100,8 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
     if (record.approval === 'blocked' || !proof || ![proof.source,proof.rights,proof.safety,proof.access].every(text)
         || resource.rights === 'unknown' || (resource.rights === 'link-only' && !resource.href)
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
+    // Civic content remains blocked until dedicated signed provenance review exists.
+    if (record.knowledgeMode === 'current-affairs' || record.claims?.some(c => 'civic' in c)) throw Error('Civic release requires dedicated provenance review: ' + resource.id)
     const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
