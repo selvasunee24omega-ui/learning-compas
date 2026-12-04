@@ -662,6 +662,8 @@ for (const width of [390,1280]) test('LLC-61 private preview and no journal save
  await page.reload(); await expect(page.getByLabel('Private question')).toHaveValue('');
  await page.getByLabel('Private question').fill('Someone touched me without consent');
  await expect(page.getByText(/Listen calmly/)).toBeVisible();
+ await expect(page.getByText(/1098.*Special Juvenile Police Unit/)).toBeVisible();
+ await expect(page.getByText(/This app does not submit a report/)).toBeVisible();
  await expect(page.getByRole('button',{name:'Revisit later'})).toHaveCount(0);
 });
 
