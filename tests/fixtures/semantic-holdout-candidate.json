@@ -1,0 +1,89 @@
+{
+  "status": "draft-not-independent-not-frozen",
+  "cases": [
+    {
+      "domain": "01",
+      "concept": "seed dispersal",
+      "question": "How do seeds travel away from their parent plant?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "02",
+      "concept": "sound vibration",
+      "question": "Why can I feel a speaker shaking?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "03",
+      "concept": "place value",
+      "question": "Why does the same digit mean more when it moves left?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "04",
+      "concept": "alliteration",
+      "question": "Why do these words begin with the same sound?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "05",
+      "concept": "migration",
+      "question": "Why do families move from one region to another?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "06",
+      "concept": "perspective drawing",
+      "question": "Why do faraway things look smaller in a picture?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "07",
+      "concept": "pulley",
+      "question": "How can a rope over a wheel help lift something?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "08",
+      "concept": "circulation",
+      "question": "How does blood reach my toes?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "09",
+      "concept": "conflict repair",
+      "question": "How can we reconnect after hurting each other's feelings?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "10",
+      "concept": "saving",
+      "question": "How can I keep some money for something later?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "11",
+      "concept": "public goods",
+      "question": "Why do we share things like streetlights?",
+      "band": "6-9",
+      "review": "pending"
+    },
+    {
+      "domain": "12",
+      "concept": "metacognition",
+      "question": "How can I notice which way of learning helps me understand?",
+      "band": "6-9",
+      "review": "pending"
+    }
+  ]
+}
