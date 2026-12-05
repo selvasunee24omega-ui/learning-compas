@@ -860,10 +860,20 @@ function App() {
       {section === 'today' && <>
         <header className="welcome"><p className="eyebrow"><Sun size={15}/>{date.toLocaleDateString('en', {weekday:'long',month:'long',day:'numeric'})}</p><h1>Hello, curious family.</h1><p>What might we notice together today?</p></header>
         <details className="collection"><summary>New here? A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day. There is no required lesson or reflection to finish.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them. Keep safety boundaries clear while welcoming questions.</p><p>Recording is optional. Avoid unnecessary personal details and review <a className="text-link" href="#library">journal privacy and backup information</a> before saving family notes or images.</p></details>
+        <section className="collection today-entry" aria-labelledby="today-entry-title">
+          <h2 id="today-entry-title">What caught your child’s attention?</h2>
+          <p>A question, an observation, or a little discovery. Begin wherever curiosity begins.</p>
+          <div className="form-actions">
+            <a className="button" href="#wonder">Bring a question</a>
+            <a className="secondary-button" href="#observe">Share a noticing</a>
+          </div>
+        </section>
+        <details className="collection today-inspiration" open={false}><summary>I’d love a little inspiration <ChevronRight size={17}/></summary>
         <section className="hero" aria-labelledby="daily-title">
           <MomentToNotice/>
           <img src="/meadow.jpg" alt="Soft morning light across a grassy meadow"/>
         </section>
+        </details>
         <div className="home-grid">
           <section className="home-questions"><div className="section-bar"><h2>Questions we’re carrying</h2><a className="text-link" href="#wonder"><Plus size={16}/> Add a question</a></div>
             {carrying.length ? questionRows(carrying.slice(0,3)) : <p>What did you wonder about today?</p>}
