@@ -325,3 +325,26 @@ export const practiceRegistry = {
     "nonUse": "Forced artifact; unsafe materials; judging artistic polish"
   }
 } as const satisfies Record<PracticeId, PracticeDefinition>
+
+export type PracticeBranchId = (typeof practiceRegistry)[PracticeId]['branches'][number]['id']
+export type PracticeSelectionContext = {
+  readonly intervention: 'question'|'explanation'|'demonstration'|'listen'|'pause'|'safety'|'vocabulary'
+  readonly willing: boolean
+  readonly safe: boolean
+  readonly candidates: readonly {
+    readonly branchId: PracticeBranchId
+    readonly contextConfirmed: boolean
+    readonly prerequisitesConfirmed: boolean
+    readonly nonUseExcluded: boolean
+  }[]
+}
+
+// Internal candidate filter only. No generated questions, learner labels, or persisted profiles.
+// Evidence must be explicitly supplied by a trusted caller; absence is not assent.
+// Until a reviewed question adapter exists, these IDs must not become parent-facing invitations.
+export function eligiblePracticeBranches(input: PracticeSelectionContext): PracticeBranchId[] {
+  if (input.intervention !== 'question' || input.willing !== true || input.safe !== true) return []
+  const known = new Set<string>(Object.values(practiceRegistry).flatMap(p => p.branches.map(b => b.id)))
+  const blocked = new Set(input.candidates.filter(c => c.contextConfirmed !== true || c.prerequisitesConfirmed !== true || c.nonUseExcluded !== true).map(c => c.branchId))
+  return [...new Set(input.candidates.filter(c => known.has(c.branchId) && !blocked.has(c.branchId) && !c.branchId.startsWith('LTP-10:')).map(c => c.branchId))]
+}
