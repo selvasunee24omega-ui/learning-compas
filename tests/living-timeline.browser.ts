@@ -1,0 +1,25 @@
+import {test,expect} from '@playwright/test'
+for(const width of [360,1280]){
+ test('timeline encounter-only preview at '+width,async({page})=>{
+  await page.setViewportSize({width,height:800})
+  await page.goto('http://127.0.0.1:4191/tests/fixtures/living-timeline.html')
+  await expect(page.getByRole('heading',{name:'My Living Timeline'})).toBeVisible()
+  await expect(page.getByRole('listitem')).toHaveCount(2)
+  await expect(page.getByRole('listitem').first()).toContainText('Example ancient event')
+  await expect(page.getByText('Unencountered fixture')).toHaveCount(0)
+  await page.getByLabel('Subject').selectOption('Science')
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await expect(page.getByRole('listitem')).toContainText('Example scientific discovery')
+  await page.getByLabel('Place').selectOption('Example region')
+  await expect(page.getByRole('listitem')).toHaveCount(1)
+  await page.getByText('Source',{exact:true}).click()
+  await expect(page.getByText('Synthetic fixture — not a historical source')).toBeVisible()
+  await page.getByRole('button',{name:'Dismiss note'}).focus()
+  await page.keyboard.press('Enter')
+  await expect(page.getByRole('complementary',{name:'Make time your own'})).toHaveCount(0)
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+  await page.goto('http://127.0.0.1:4191/tests/fixtures/living-timeline.html?empty')
+  await expect(page.getByRole('status')).toContainText('No recorded encounters')
+  await expect(page.getByRole('listitem')).toHaveCount(0)
+ })
+}
