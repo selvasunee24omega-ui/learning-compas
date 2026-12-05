@@ -11,7 +11,12 @@ INSERT INTO llc.child_grant SELECT family_id,'20000000-0000-0000-0000-0000000000
 INSERT INTO llc.consent(family_id,child_id,purpose,active) SELECT family_id,id,'learning',true FROM llc.child;
 INSERT INTO llc.private_record(family_id,child_id,id,kind,payload) SELECT family_id,id,'30000000-0000-0000-0000-000000000001','journal','{}'::jsonb FROM llc.child;
 INSERT INTO llc.child_grant VALUES ('10000000-0000-0000-0000-000000000001','20000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000001','write',true);
+INSERT INTO llc.child_grant VALUES ('10000000-0000-0000-0000-000000000001','20000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000001','export',true);
 SET SESSION AUTHORIZATION llc_fixture_alice;
+DO $$ BEGIN
+ IF (SELECT count(*) FROM llc.fixture_export('10000000-0000-0000-0000-000000000001','20000000-0000-0000-0000-000000000001'))<>1 THEN RAISE EXCEPTION 'Export count'; END IF;
+ BEGIN PERFORM llc.fixture_export('10000000-0000-0000-0000-000000000002','20000000-0000-0000-0000-000000000001'); RAISE EXCEPTION 'Cross family export'; EXCEPTION WHEN insufficient_privilege THEN NULL; END;
+END $$;
 DO $$ BEGIN IF (SELECT count(*) FROM llc.private_record)<>1 OR EXISTS(SELECT 1 FROM llc.private_record WHERE family_id<>'10000000-0000-0000-0000-000000000001' OR child_id<>'20000000-0000-0000-0000-000000000001') THEN RAISE EXCEPTION 'Alice isolation failed'; END IF; END $$;
 DO $$ BEGIN
  UPDATE llc.private_record SET payload='{"fixture":true}',revision=2;
@@ -24,6 +29,9 @@ DO $$ BEGIN
 END $$;
 RESET SESSION AUTHORIZATION;
 SET SESSION AUTHORIZATION llc_fixture_bob;
+DO $$ BEGIN
+ BEGIN PERFORM llc.fixture_export('10000000-0000-0000-0000-000000000002','20000000-0000-0000-0000-000000000001'); RAISE EXCEPTION 'Read only export'; EXCEPTION WHEN insufficient_privilege THEN NULL; END;
+END $$;
 DO $$ BEGIN IF (SELECT count(*) FROM llc.private_record)<>1 OR EXISTS(SELECT 1 FROM llc.private_record WHERE family_id<>'10000000-0000-0000-0000-000000000002') THEN RAISE EXCEPTION 'Bob isolation failed'; END IF; END $$;
 DO $$ BEGIN UPDATE llc.private_record SET revision=2; IF FOUND THEN RAISE EXCEPTION 'Read-only update succeeded'; END IF; END $$;
 RESET SESSION AUTHORIZATION;
