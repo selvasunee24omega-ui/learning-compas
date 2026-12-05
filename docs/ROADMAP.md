@@ -65,3 +65,7 @@ The next review of GIC-001 includes switching between painting, book, music, and
 - Restore the previous experience and its drafts on return. Keep linked questions and their source resource references in the browser-local journal.
 - Stage 13 GIC-002–007 candidates, including a GIC-007 path from the crude-oil inference model through geology, storytelling, the Cauvery, Kallanai and irrigation mathematics. The new catalogue requires trusted editorial approval. Test it with an isolated signed fixture.
 - Pending release gates include independent editorial approval, suitability and access review for living books, curriculum mapping beyond the staged concept connections, family usability and assistive-technology validation.
+
+## MVP integration stabilization
+
+The audit branch includes PR #24’s journal and guidance changes and retains all four original audit documents. The full Verify workflow passed on the stabilized implementation. Pilot release remains blocked by editorial review and signed content for the 24 encounters, pilot consent and accessibility checks, and unresolved canonical UX acceptance gates. See the [MVP readiness report](MVP_READINESS_REPORT.md).
