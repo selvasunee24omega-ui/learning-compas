@@ -8,7 +8,7 @@
     "build": "npm run compile:content && tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "test": "npm run compile:content && node --test tests/*.test.mjs",
-    "compile:content": "tsc src/family-engine-policy.ts src/family-engine-context.ts src/family-repository.ts src/family-authorization.ts src/encounter.ts src/inquiry.ts src/pedagogy.ts src/content.ts src/release-adapter.ts src/toolkit-release.ts src/expression-release.ts src/question-led/adaptiveDecision.ts src/question-led/conceptualDepth.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict",
+    "compile:content": "tsc src/family-development.ts src/family-engine-policy.ts src/family-engine-context.ts src/family-repository.ts src/family-authorization.ts src/encounter.ts src/inquiry.ts src/pedagogy.ts src/content.ts src/release-adapter.ts src/toolkit-release.ts src/expression-release.ts src/question-led/adaptiveDecision.ts src/question-led/conceptualDepth.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict",
     "validate:toolkit": "npm run compile:content && node scripts/validate-toolkit.mjs"
   },
   "dependencies": {
