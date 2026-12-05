@@ -10,11 +10,22 @@ INSERT INTO llc.child(family_id,id,active) VALUES ('10000000-0000-0000-0000-0000
 INSERT INTO llc.child_grant SELECT family_id,'20000000-0000-0000-0000-000000000001',account_id,'read',true FROM llc.membership;
 INSERT INTO llc.consent(family_id,child_id,purpose,active) SELECT family_id,id,'learning',true FROM llc.child;
 INSERT INTO llc.private_record(family_id,child_id,id,kind,payload) SELECT family_id,id,'30000000-0000-0000-0000-000000000001','journal','{}'::jsonb FROM llc.child;
+INSERT INTO llc.child_grant VALUES ('10000000-0000-0000-0000-000000000001','20000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000001','write',true);
 SET SESSION AUTHORIZATION llc_fixture_alice;
 DO $$ BEGIN IF (SELECT count(*) FROM llc.private_record)<>1 OR EXISTS(SELECT 1 FROM llc.private_record WHERE family_id<>'10000000-0000-0000-0000-000000000001' OR child_id<>'20000000-0000-0000-0000-000000000001') THEN RAISE EXCEPTION 'Alice isolation failed'; END IF; END $$;
+DO $ BEGIN
+ UPDATE llc.private_record SET payload='{"fixture":true}',revision=2;
+ IF NOT FOUND THEN RAISE EXCEPTION 'Authorized update missing'; END IF;
+ BEGIN
+ INSERT INTO llc.private_record(family_id,child_id,id,kind,payload) VALUES ('10000000-0000-0000-0000-000000000002','20000000-0000-0000-0000-000000000001','30000000-0000-0000-0000-000000000002','journal','{}');
+ RAISE EXCEPTION 'Cross-family insert succeeded';
+ EXCEPTION WHEN insufficient_privilege THEN NULL; END;
+ INSERT INTO llc.private_record(family_id,child_id,id,kind,payload) VALUES ('10000000-0000-0000-0000-000000000001','20000000-0000-0000-0000-000000000001','30000000-0000-0000-0000-000000000002','journal','{}');
+END $;
 RESET SESSION AUTHORIZATION;
 SET SESSION AUTHORIZATION llc_fixture_bob;
 DO $$ BEGIN IF (SELECT count(*) FROM llc.private_record)<>1 OR EXISTS(SELECT 1 FROM llc.private_record WHERE family_id<>'10000000-0000-0000-0000-000000000002') THEN RAISE EXCEPTION 'Bob isolation failed'; END IF; END $$;
+DO $ BEGIN UPDATE llc.private_record SET revision=2; IF FOUND THEN RAISE EXCEPTION 'Read-only update succeeded'; END IF; END $;
 RESET SESSION AUTHORIZATION;
 UPDATE llc.consent SET active=false WHERE family_id='10000000-0000-0000-0000-000000000001';
 SET SESSION AUTHORIZATION llc_fixture_alice;
