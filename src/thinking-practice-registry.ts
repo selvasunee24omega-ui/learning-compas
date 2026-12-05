@@ -348,3 +348,38 @@ export function eligiblePracticeBranches(input: PracticeSelectionContext): Pract
   const blocked = new Set(input.candidates.filter(c => c.contextConfirmed !== true || c.prerequisitesConfirmed !== true || c.nonUseExcluded !== true).map(c => c.branchId))
   return [...new Set(input.candidates.filter(c => known.has(c.branchId) && !blocked.has(c.branchId) && !c.branchId.startsWith('LTP-10:')).map(c => c.branchId))]
 }
+
+/** Internal projection from an independently verified question catalogue.
+ * The caller must establish release authenticity and contextual concept identity.
+ * No catalogue is loaded or approved by this module.
+ */
+export type ReviewedQuestionRecord = {
+  readonly id: string
+  readonly conceptId: string
+  readonly branchId: PracticeBranchId
+  readonly wording: string
+  readonly purpose: string
+  readonly prerequisiteIds: readonly string[]
+  readonly triggerIds: readonly string[]
+  readonly nonUseIds: readonly string[]
+}
+export function eligibleReviewedQuestions(input: {
+  readonly context: PracticeSelectionContext
+  readonly conceptId: string
+  readonly verifiedCatalogue: readonly ReviewedQuestionRecord[] | null
+  readonly confirmedPrerequisiteIds: readonly string[]
+  readonly confirmedTriggerIds: readonly string[]
+  readonly excludedNonUseIds: readonly string[]
+}): ReviewedQuestionRecord[] {
+  const branches = new Set(eligiblePracticeBranches(input.context))
+  if (!input.verifiedCatalogue || !input.conceptId.trim() || !branches.size) return []
+  const counts = new Map<string,number>()
+  for (const q of input.verifiedCatalogue) counts.set(q.id,(counts.get(q.id) ?? 0)+1)
+  return input.verifiedCatalogue.filter(q =>
+    counts.get(q.id) === 1 && q.id.trim() && q.conceptId === input.conceptId &&
+    branches.has(q.branchId) && q.wording.trim() && q.purpose.trim() &&
+    q.triggerIds.length > 0 && q.nonUseIds.length > 0 &&
+    q.prerequisiteIds.every(id => id.trim() && input.confirmedPrerequisiteIds.includes(id)) &&
+    q.triggerIds.every(id => id.trim() && input.confirmedTriggerIds.includes(id)) &&
+    q.nonUseIds.every(id => id.trim() && input.excludedNonUseIds.includes(id)))
+}
