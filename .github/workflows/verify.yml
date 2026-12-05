@@ -19,6 +19,7 @@ jobs:
       - run: npm run validate:toolkit
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
+      - run: npx playwright test --config playwright.family.config.ts
       - run: node tests/run-toolkit-browser.mjs
       - name: Run inherited journal and adaptive regressions
         run: |
