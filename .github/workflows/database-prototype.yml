@@ -20,6 +20,6 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y postgresql-client
       - run: |
-          for file in database/prototype/001_family_schema.sql database/prototype/002_authorization.sql database/prototype/003_immutable_records.sql database/prototype/test_security.sql database/prototype/004_fixture_identity.sql database/prototype/005_fixture_read_policy.sql database/prototype/006_fixture_write_policy.sql database/prototype/007_fixture_delete.sql database/prototype/test_fixture_identity.sql; do
+          for file in database/prototype/001_family_schema.sql database/prototype/002_authorization.sql database/prototype/003_immutable_records.sql database/prototype/test_security.sql database/prototype/004_fixture_identity.sql database/prototype/005_fixture_read_policy.sql database/prototype/006_fixture_write_policy.sql database/prototype/007_fixture_delete.sql database/prototype/008_fixture_export.sql database/prototype/test_fixture_identity.sql; do
             psql -h localhost -U postgres -d llc_fixture -v ON_ERROR_STOP=1 -f "$file" || exit 1
           done
