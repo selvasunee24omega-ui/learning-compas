@@ -17,6 +17,8 @@ for(const width of [360,1280]){
   await page.getByRole('button',{name:'Dismiss note'}).focus()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('complementary',{name:'Make time your own'})).toHaveCount(0)
+  await expect(page.getByRole('heading',{name:'My Living Timeline'})).toBeFocused()
+  await expect(page.getByRole('status')).toContainText('1 recorded encounter')
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
   await page.goto('http://127.0.0.1:4191/tests/fixtures/living-timeline.html?empty')
   await expect(page.getByRole('status')).toContainText('No recorded encounters')
