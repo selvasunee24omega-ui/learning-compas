@@ -26,3 +26,12 @@ test('ambiguous concepts fail closed; duplicate links do not duplicate results',
  assert.deepEqual(responseResources(question,'6-9',{...pack,offerings:[offering,{...offering,conceptId:'other'}]},true),{})
  assert.deepEqual(responseResources(question,'6-9',{...pack,offerings:[offering,{...offering,id:'duplicate'}]},true),responseResources(question,'6-9',pack,true))
 })
+
+test('observations reorder eligible resources without changing membership or matching unrelated questions',()=>{
+ const baseline=responseResources(question,'6-9',pack,true)
+ const contextual=responseResources(question,'6-9',pack,true,['project'])
+ assert.deepEqual(contextual.practical,['project','experiment'])
+ assert.deepEqual({...contextual,practical:[...contextual.practical].sort()},{...baseline,practical:[...baseline.practical].sort()})
+ assert.deepEqual(responseResources('Unrelated question','6-9',pack,true,['project']),{})
+ assert.deepEqual(responseResources(question,'6-9',pack,false,['project']),{})
+})
