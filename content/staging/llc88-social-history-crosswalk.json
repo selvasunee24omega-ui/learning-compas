@@ -1,0 +1,2469 @@
+{
+  "version": 1,
+  "status": "draft",
+  "sourcePage": "424ff1fa-bf18-8150-80f0-c49380828fa6",
+  "history": [
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical chronology",
+      "definition": "order events in context",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical duration",
+      "definition": "elapsed time in historical processes",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Continuity and change",
+      "definition": "compare persistence and transformation",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical causation",
+      "definition": "explain interacting causes",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical consequences",
+      "definition": "trace outcomes",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical significance",
+      "definition": "judge importance by criteria",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical perspective",
+      "definition": "contextualize viewpoints",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Periodization",
+      "definition": "justify temporal divisions",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical interpretation",
+      "definition": "construct accounts from evidence",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical reasoning",
+      "label": "Historical ethics",
+      "definition": "contextualize moral questions",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Source classification",
+      "definition": "distinguish source roles by question",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Source provenance",
+      "definition": "trace origin and transmission",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Source contextualization",
+      "definition": "locate circumstances",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Corroboration",
+      "definition": "compare independent evidence",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Historical inference",
+      "definition": "draw qualified conclusions",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Historical uncertainty",
+      "definition": "recognize evidential limits",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Oral history",
+      "definition": "investigate remembered experiences",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Historical sources",
+      "label": "Historiography",
+      "definition": "compare changing historical interpretations",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Archaeological context",
+      "definition": "relate remains to find context",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Material remains",
+      "definition": "interpret physical traces",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Stratigraphy",
+      "definition": "interpret layers",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Archaeological dating",
+      "definition": "estimate ages through methods",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Human dispersal",
+      "definition": "trace human movements",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Subsistence systems",
+      "definition": "explain ways of sustaining life",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Domestication",
+      "definition": "historical human species relationships",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Archaeology",
+      "label": "Archaeological reconstruction",
+      "definition": "build provisional accounts",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "Settlement development",
+      "definition": "formation and transformation of communities",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "Urban development",
+      "definition": "historical town organization",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "Social organization",
+      "definition": "roles and relationships",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "State formation",
+      "definition": "emergence of authority",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "Empires",
+      "definition": "rule across diverse territories",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "Social stratification",
+      "definition": "structured inequality",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "Historical trade networks",
+      "definition": "exchange across societies",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Societies",
+      "label": "Technological transformation",
+      "definition": "social change associated with technology",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Agrarian transformation",
+      "definition": "rural change",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Industrialization",
+      "definition": "production and labour transformation",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Colonialism",
+      "definition": "control over other peoples and territories",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Imperialism",
+      "definition": "extension of power",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Resistance",
+      "definition": "responses to domination",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Decolonization",
+      "definition": "ending or challenging colonial rule",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Nation formation",
+      "definition": "construction of national communities",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Transformations",
+      "label": "Historical social reform",
+      "definition": "organized institutional change",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Place",
+      "definition": "location with characteristics and meanings",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Space",
+      "definition": "spatial relationships",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Relative location",
+      "definition": "position relative to another place",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Absolute location",
+      "definition": "position in a reference system",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Direction and orientation",
+      "definition": "position relative to reference direction",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Spatial distribution",
+      "definition": "arrangement of phenomena",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Geographical region",
+      "definition": "area defined by characteristics",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Spatial thinking",
+      "label": "Geographical scale",
+      "definition": "levels of spatial analysis",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Map representation",
+      "definition": "selective spatial depiction",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Cartographic symbols",
+      "definition": "conventions representing features",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Map scale",
+      "definition": "map distance to actual distance",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Geographical coordinates",
+      "definition": "latitude and longitude",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Topographic representation",
+      "definition": "terrain and relief depiction",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Map projections",
+      "definition": "curved Earth on flat surface",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Geographical fieldwork",
+      "definition": "systematic place investigation",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Cartography",
+      "label": "Spatial data and GIS",
+      "definition": "analysis of georeferenced information",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Landform geography",
+      "definition": "distribution of landforms",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Drainage systems",
+      "definition": "connected rivers and catchments",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Watersheds",
+      "definition": "areas draining to an outlet",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Coastal geography",
+      "definition": "land sea relationships",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Climate regions",
+      "definition": "distribution of climate properties",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Biogeography",
+      "definition": "distribution of organisms",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Soil geography",
+      "definition": "distribution of soils",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Physical geography",
+      "label": "Geographical hazards",
+      "definition": "spatial hazard exposure",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Population geography",
+      "definition": "human population composition and distribution",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Population density",
+      "definition": "people per area",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Migration",
+      "definition": "change in usual residence",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Settlement patterns",
+      "definition": "spatial arrangements of settlements",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Urbanization",
+      "definition": "urban population share and transformation",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Livelihood geography",
+      "definition": "spatial variation in livelihoods",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Transport networks",
+      "definition": "movement connections",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Land use",
+      "definition": "purposes of land",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Political geography",
+      "definition": "territory and authority",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human geography",
+      "label": "Global interdependence",
+      "definition": "connections across places",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human environment",
+      "label": "Environmental interaction",
+      "definition": "reciprocal human environment relationships",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human environment",
+      "label": "Resource geography",
+      "definition": "distribution and use of resources",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human environment",
+      "label": "Water management geography",
+      "definition": "spatial organization of water access",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human environment",
+      "label": "Environmental adaptation",
+      "definition": "human responses to environments",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human environment",
+      "label": "Disaster vulnerability",
+      "definition": "factors affecting harm",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Human environment",
+      "label": "Geographical sustainability",
+      "definition": "long term implications of spatial decisions",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Culture",
+      "definition": "learned changing meanings and practices",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Cultural diversity",
+      "definition": "variation within and across groups",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Material culture",
+      "definition": "objects in cultural context",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Cultural transmission",
+      "definition": "learning practices and knowledge",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Cultural exchange",
+      "definition": "interaction across cultural boundaries",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Kinship and family systems",
+      "definition": "socially recognized relationships",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Cultural identity",
+      "definition": "belonging and identification",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology",
+      "label": "Ethnographic inquiry",
+      "definition": "context-sensitive investigation of practices",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Heritage",
+      "label": "Tangible heritage",
+      "definition": "valued physical objects and places",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Heritage",
+      "label": "Intangible heritage",
+      "definition": "community recognized living practices",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Heritage",
+      "label": "Heritage safeguarding",
+      "definition": "responsible continuity and preservation",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Heritage",
+      "label": "Historical memory",
+      "definition": "collective remembering",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Heritage",
+      "label": "Comparative religious traditions",
+      "definition": "descriptive study of worldviews",
+      "sourceSection": "H1.1"
+    },
+    {
+      "domain": "D05",
+      "group": "Heritage",
+      "label": "Myth and historical narrative",
+      "definition": "distinguish narrative meanings and historical evidence",
+      "sourceSection": "H1.1"
+    }
+  ],
+  "social": [
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Power",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Authority",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Legitimacy",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Sovereignty",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Government",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Governance",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Political institutions",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Constitutionalism",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Rule of law",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Citizenship",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Human rights",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Political participation",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Public policy",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Public services",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Diplomacy",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "International institutions",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Political science",
+      "label": "Conflict resolution",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Scarcity",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Opportunity cost",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Factors of production",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Resource allocation",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Production possibility frontier",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Demand",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Supply",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Market equilibrium",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Elasticity",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Market failure",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Public goods",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Externalities",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Economic systems",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Money functions",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Labour markets",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Firm costs and revenue",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Competition",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Fiscal policy",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Monetary policy",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Economic growth",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Unemployment",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Inflation",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Living standards",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Poverty",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Economic inequality",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Specialization",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "International trade",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Trade barriers",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Exchange rates",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Economics",
+      "label": "Balance of payments",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social norms",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social roles",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social status",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Socialization",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social institutions",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social mobility",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social inequality",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social change",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Sociology",
+      "label": "Social research methods",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Perception",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Attention",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Memory",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Learning",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Motivation",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Emotion",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Cognitive bias",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Human development",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Social influence",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Psychology",
+      "label": "Psychological research methods",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Epistemology",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Inference",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Testimony",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Argument validity",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Counterexample",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Personhood",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Metaphysics",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Philosophy of science",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D12",
+      "group": "Philosophy",
+      "label": "Comparative philosophy",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Ethics",
+      "label": "Moral reasoning",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Ethics",
+      "label": "Justice",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Ethics",
+      "label": "Ethical frameworks",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Ethics",
+      "label": "Applied ethics",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D11",
+      "group": "Ethics",
+      "label": "Research ethics",
+      "sourceSection": "Social sciences R1",
+      "reuse": false
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Culture",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Cultural diversity",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Material culture",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Cultural exchange",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Kinship and family systems",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Cultural identity",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Ethnographic inquiry",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Social organization",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    },
+    {
+      "domain": "D05",
+      "group": "Anthropology reuse",
+      "label": "Cultural transmission",
+      "sourceSection": "Social sciences R1",
+      "reuse": true
+    }
+  ],
+  "matrix": [
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Power",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Authority",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Legitimacy",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Sovereignty",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Government",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Governance",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Political institutions",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Constitutionalism",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Rule of law",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Citizenship",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Human rights",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Political participation",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Public policy",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Public services",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Diplomacy",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "International institutions",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Politics",
+      "label": "Conflict resolution",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Scarcity",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Opportunity cost",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Factors of production",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Resource allocation",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Production possibility frontier",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "O",
+        "15-18": "A"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Demand",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Supply",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Market equilibrium",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Elasticity",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "O",
+        "15-18": "A"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Market failure",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Public goods",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Externalities",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Economic systems",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Money functions",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Labour markets",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Firm costs and revenue",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Competition",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Fiscal policy",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Monetary policy",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "O",
+        "15-18": "A"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Economic growth",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Unemployment",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Inflation",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Living standards",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Poverty",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Economic inequality",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Specialization",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "International trade",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Trade barriers",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Exchange rates",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Economics",
+      "label": "Balance of payments",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "-",
+        "15-18": "A"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social norms",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social roles",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social status",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Socialization",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social institutions",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social mobility",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "O",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social inequality",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social change",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Sociology",
+      "label": "Social research methods",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Perception",
+      "bands": {
+        "0-3": "O",
+        "3-6": "E",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Attention",
+      "bands": {
+        "0-3": "O",
+        "3-6": "E",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Memory",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Learning",
+      "bands": {
+        "0-3": "O",
+        "3-6": "E",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Motivation",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Emotion",
+      "bands": {
+        "0-3": "O",
+        "3-6": "E",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Cognitive bias",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Human development",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Social influence",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Psychology",
+      "label": "Psychological research methods",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "O",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Epistemology",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Inference",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Testimony",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Argument validity",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Counterexample",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "O",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Personhood",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "O",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Metaphysics",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "O",
+        "15-18": "A"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Philosophy of science",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "O",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D12",
+      "discipline": "Philosophy",
+      "label": "Comparative philosophy",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "O",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Ethics",
+      "label": "Moral reasoning",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Ethics",
+      "label": "Justice",
+      "bands": {
+        "0-3": "-",
+        "3-6": "O",
+        "6-9": "E",
+        "9-12": "E",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Ethics",
+      "label": "Ethical frameworks",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "-",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Ethics",
+      "label": "Applied ethics",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    },
+    {
+      "domain": "D11",
+      "discipline": "Ethics",
+      "label": "Research ethics",
+      "bands": {
+        "0-3": "-",
+        "3-6": "-",
+        "6-9": "-",
+        "9-12": "O",
+        "12-15": "E",
+        "15-18": "E"
+      }
+    }
+  ],
+  "links": [
+    {
+      "nodeId": "everyday:04:10",
+      "candidates": [
+        {
+          "domain": "D05",
+          "group": "Spatial thinking",
+          "label": "Space",
+          "sourceSection": "H1.1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:05:06",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Governance",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:05:11",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Public services",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:08:15",
+      "candidates": [
+        {
+          "domain": "D05",
+          "group": "Anthropology",
+          "label": "Cultural diversity",
+          "sourceSection": "H1.1"
+        },
+        {
+          "domain": "D05",
+          "group": "Anthropology reuse",
+          "label": "Cultural diversity",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:09:08",
+      "candidates": [
+        {
+          "domain": "D12",
+          "group": "Psychology",
+          "label": "Attention",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:11:03",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Governance",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:11:06",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Human rights",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:12:02",
+      "candidates": [
+        {
+          "domain": "D12",
+          "group": "Psychology",
+          "label": "Attention",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:06:09",
+      "candidates": [
+        {
+          "domain": "D05",
+          "group": "Anthropology",
+          "label": "Cultural exchange",
+          "sourceSection": "H1.1"
+        },
+        {
+          "domain": "D05",
+          "group": "Anthropology reuse",
+          "label": "Cultural exchange",
+          "sourceSection": "Social sciences R1"
+        }
+      ],
+      "status": "review-required"
+    }
+  ],
+  "note": "Source label locators only; no canonical IDs assigned; developmental classifications are not release approvals."
+}
