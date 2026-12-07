@@ -1,0 +1,103 @@
+{
+  "status": "draft",
+  "rows": [
+    {
+      "from": "gic-001:seasonal-daylight",
+      "targets": [
+        "science:SCI-ES-013",
+        "science:SCI-ES-012",
+        "science:SCI-SI-001",
+        "science:SCI-SI-012"
+      ],
+      "relation": "contextual-candidate",
+      "status": "draft"
+    },
+    {
+      "from": "gic-002:egg-structure",
+      "targets": [
+        "science:SCI-LS-010",
+        "science:SCI-MT-001",
+        "science:SCI-FM-005"
+      ],
+      "relation": "contextual-candidate",
+      "status": "draft"
+    },
+    {
+      "from": "gic-003:ocean-plastic",
+      "targets": [
+        "science:SCI-EC-012",
+        "science:SCI-ES-005",
+        "science:SCI-MT-001"
+      ],
+      "relation": "contextual-candidate",
+      "status": "draft"
+    },
+    {
+      "from": "gic-004:ant-load",
+      "targets": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-008",
+        "science:SCI-LS-013"
+      ],
+      "relation": "contextual-candidate",
+      "status": "draft"
+    },
+    {
+      "from": "gic-005:flocks",
+      "targets": [
+        "science:SCI-FM-003",
+        "science:SCI-SI-001"
+      ],
+      "relation": "contextual-candidate",
+      "status": "draft"
+    },
+    {
+      "from": "gic-006:thunder",
+      "targets": [
+        "science:SCI-WE-002",
+        "science:SCI-WE-004",
+        "science:SCI-ES-006"
+      ],
+      "relation": "contextual-candidate",
+      "status": "draft"
+    },
+    {
+      "from": "gic-007:indirect-evidence",
+      "targets": [
+        "science:SCI-SI-015",
+        "science:SCI-ES-002",
+        "science:SCI-ES-005",
+        "science:SCI-SI-014"
+      ],
+      "relation": "contextual-candidate",
+      "status": "draft"
+    }
+  ],
+  "sun": [
+    {
+      "id": "science:SCI-ES-016",
+      "label": "Stars",
+      "scope": "fusion depth candidate",
+      "status": "draft"
+    },
+    {
+      "id": "science:SCI-EN-001",
+      "label": "Energy transfer",
+      "scope": "radiation example",
+      "status": "draft"
+    },
+    {
+      "id": "science:SCI-MT-010",
+      "label": "Atoms",
+      "scope": "atomic structure depth candidate",
+      "status": "draft"
+    },
+    {
+      "id": "science:SCI-SI-015",
+      "label": "Evidence",
+      "scope": "scattering evidence example",
+      "status": "draft"
+    }
+  ],
+  "notes": "Context links not equivalences; flock social behaviour, egg structure and nuclear fusion need distinct ownership review. Resource-level suitability not inherited from case links."
+}
