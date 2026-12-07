@@ -57,11 +57,11 @@ for (const width of [390, 1280]) {
   await expect(page.getByLabel('How would your child like to continue?')).toHaveCount(0)
   await expect(page.getByText(/Earth’s rotation/)).toBeVisible()
   const beforePause=await page.evaluate(()=>localStorage.getItem('learning-compass.journal.v1'))
-  await page.getByLabel('How would your child like to continue?').selectOption('pause')
+  await page.getByRole('button',{name:'Keep for later',exact:true}).click()
   await expect(page.getByText('Keep this wonder open. Nothing needs to be completed now.')).toBeVisible()
   await expect(page.getByText(/Earth’s rotation/)).toHaveCount(0)
   expect(await page.evaluate(()=>localStorage.getItem('learning-compass.journal.v1'))).toBe(beforePause)
-  await page.getByLabel('How would your child like to continue?').selectOption('explain')
+  await page.getByRole('button',{name:'Return to this wonder',exact:true}).click()
   await expect(page.getByText(/Earth’s rotation/)).toBeVisible()
   const listen=categoryPanel(page,'Listen')
   await expect(listen.getByText(/No reviewed resource/)).toBeHidden()
@@ -661,7 +661,7 @@ test('failed journal deletion preserves saved records and temporary drafts',asyn
 
 for (const width of [390,1280]) test('LLC-61 private preview and no journal save at '+width,async({page})=>{
  await page.setViewportSize({width,height:850}); await page.goto('/#wonder');
- const q='Why are dragonflies mating?';
+ const q='How are human babies made?';
  await page.getByLabel('Private question').fill(q);
  await page.getByRole('button',{name:'Preview reviewed explanation'}).click();
  await expect(page.getByText('No released explanation is available yet.',{exact:false})).toBeVisible();
@@ -680,7 +680,7 @@ for (const width of [390,1280]) test('LLC-61 private preview and no journal save
 });
 
 test('LLC-61 observation cannot persist recognized sensitive text',async({page})=>{
- await page.goto('/#observe'); const words='Why are dragonflies mating?';
+ await page.goto('/#observe'); const words='How are human babies made?';
  await page.getByLabel('What did we notice?').fill(words);
  await page.getByRole('button',{name:'Save observation'}).click();
  await expect(page.getByRole('alert')).toContainText('Sensitive details are not saved');
