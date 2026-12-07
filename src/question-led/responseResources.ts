@@ -23,7 +23,7 @@ export function responseResources(question:string, band:AgeBand, pack:Pack|null|
   if(r.href) {try {const u=new URL(r.href);if(u.protocol!=='https:'||u.username||u.password) continue}catch{continue}}
   else if(r.rights!=='original'||r.kind==='online') continue
   if(r.detail.discovery||r.kind==='look') add('representation',r)
-  if(r.kind==='experiment'||r.kind==='field') add('practical',r)
+  if(r.kind==='experiment'||r.kind==='field'||r.kind==='project') add('practical',r)
   // Joy requires its dedicated contextual policy; do not expose via generic retrieval.
   // Creative invitations likewise use the dedicated expression selector.
   
