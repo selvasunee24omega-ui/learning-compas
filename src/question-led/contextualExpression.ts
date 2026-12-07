@@ -9,3 +9,11 @@ export function contextualExpression(question:string,pack:Pack|null|undefined,sp
  if(!concept) return null
  return selectExpression({...request,contextTags:[concept]},sparks,skipped)
 }
+
+// Discovery lists reviewed forms and material requirements, not activity instructions.
+export function contextualExpressionOptions(question:string,pack:Pack|null|undefined,sparks:readonly ExpressionSpark[],policy:{willing:boolean;safe:boolean;paused:boolean}) {
+ if(!policy.willing||!policy.safe||policy.paused||!pack||!question.trim()) return []
+ const concept=reviewedConcept(question,'6-9',pack)
+ if(!concept)return []
+ return sparks.filter(s=>s.review==='approved'&&s.ageBand==='6-9'&&s.tags.includes(concept)).map(s=>({id:s.id,form:s.form,materials:s.materials}))
+}
