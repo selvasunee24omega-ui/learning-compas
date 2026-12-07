@@ -1,0 +1,950 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "source": "https://app.notion.com/424ff1fabf18815080f0c49380828fa6",
+  "scope": "Cross-reference evidence only; not canonical concept definitions or runtime edges",
+  "references": [
+    {
+      "sourceId": "SCI-EC-001",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-001",
+          "label": "Habitats",
+          "disposition": "E",
+          "sourceRow": "| EC-001 | Habitats | E | SCI-EC-001 |"
+        },
+        {
+          "localId": "EC-006",
+          "label": "Biomes",
+          "disposition": "P",
+          "sourceRow": "| EC-006 | Biomes | P | SCI-EC-001 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-002",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-003",
+          "label": "Populations",
+          "disposition": "E",
+          "sourceRow": "| EC-003 | Populations | E | SCI-EC-002 |"
+        },
+        {
+          "localId": "EC-021",
+          "label": "Population dynamics",
+          "disposition": "P",
+          "sourceRow": "| EC-021 | Population dynamics | P | SCI-EC-002 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-003",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-004",
+          "label": "Communities",
+          "disposition": "E",
+          "sourceRow": "| EC-004 | Communities | E | SCI-EC-003 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-004",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-005",
+          "label": "Ecosystems",
+          "disposition": "E",
+          "sourceRow": "| EC-005 | Ecosystems | E | SCI-EC-004 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-005",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-007",
+          "label": "Food chains",
+          "disposition": "E",
+          "sourceRow": "| EC-007 | Food chains | E | SCI-EC-005 |"
+        },
+        {
+          "localId": "EC-009",
+          "label": "Trophic levels",
+          "disposition": "P",
+          "sourceRow": "| EC-009 | Trophic levels | P | SCI-EC-005 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-006",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-008",
+          "label": "Food webs",
+          "disposition": "E",
+          "sourceRow": "| EC-008 | Food webs | E | SCI-EC-006 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-007",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "MI-012",
+          "label": "Decomposition",
+          "disposition": "E",
+          "sourceRow": "| MI-012 | Decomposition | E | SCI-EC-007 |"
+        },
+        {
+          "localId": "EC-011",
+          "label": "Decomposition",
+          "disposition": "E",
+          "sourceRow": "| EC-011 | Decomposition | E | SCI-EC-007 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-008",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-012",
+          "label": "Carbon cycle",
+          "disposition": "P",
+          "sourceRow": "| EC-012 | Carbon cycle | P | SCI-EC-008 |"
+        },
+        {
+          "localId": "EC-013",
+          "label": "Nitrogen cycle",
+          "disposition": "P",
+          "sourceRow": "| EC-013 | Nitrogen cycle | P | SCI-EC-008 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-009",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BO-027",
+          "label": "Crop diversity",
+          "disposition": "P",
+          "sourceRow": "| BO-027 | Crop diversity | P | SCI-EC-009 |"
+        },
+        {
+          "localId": "EV-016",
+          "label": "Biodiversity and evolutionary history",
+          "disposition": "P",
+          "sourceRow": "| EV-016 | Biodiversity and evolutionary history | P | SCI-EC-009 |"
+        },
+        {
+          "localId": "EC-023",
+          "label": "Biodiversity",
+          "disposition": "E",
+          "sourceRow": "| EC-023 | Biodiversity | E | SCI-EC-009 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-010",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "MI-011",
+          "label": "Symbiosis",
+          "disposition": "E",
+          "sourceRow": "| MI-011 | Symbiosis | E | SCI-EC-010 |"
+        },
+        {
+          "localId": "MY-008",
+          "label": "Mycorrhizae",
+          "disposition": "P",
+          "sourceRow": "| MY-008 | Mycorrhizae | P | SCI-EC-010 |"
+        },
+        {
+          "localId": "MY-009",
+          "label": "Lichens",
+          "disposition": "P",
+          "sourceRow": "| MY-009 | Lichens | P | SCI-EC-010 |"
+        },
+        {
+          "localId": "EC-017",
+          "label": "Mutualism",
+          "disposition": "P",
+          "sourceRow": "| EC-017 | Mutualism | P | SCI-EC-010 |"
+        },
+        {
+          "localId": "EC-018",
+          "label": "Commensalism",
+          "disposition": "P",
+          "sourceRow": "| EC-018 | Commensalism | P | SCI-EC-010 |"
+        },
+        {
+          "localId": "EC-019",
+          "label": "Parasitism",
+          "disposition": "P",
+          "sourceRow": "| EC-019 | Parasitism | P | SCI-EC-010 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-011",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EC-020",
+          "label": "Succession",
+          "disposition": "E",
+          "sourceRow": "| EC-020 | Succession | E | SCI-EC-011 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-EC-012",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BO-028",
+          "label": "Plant uses and sustainable agriculture",
+          "disposition": "P",
+          "sourceRow": "| BO-028 | Plant uses and sustainable agriculture | P | SCI-EC-012 |"
+        },
+        {
+          "localId": "EC-026",
+          "label": "Pollution",
+          "disposition": "P",
+          "sourceRow": "| EC-026 | Pollution | P | SCI-EC-012 |"
+        },
+        {
+          "localId": "EC-027",
+          "label": "Habitat loss",
+          "disposition": "P",
+          "sourceRow": "| EC-027 | Habitat loss | P | SCI-EC-012 |"
+        },
+        {
+          "localId": "EC-028",
+          "label": "Climate impacts",
+          "disposition": "P",
+          "sourceRow": "| EC-028 | Climate impacts | P | SCI-EC-012 |"
+        },
+        {
+          "localId": "EC-029",
+          "label": "Conservation",
+          "disposition": "P",
+          "sourceRow": "| EC-029 | Conservation | P | SCI-EC-012 |"
+        },
+        {
+          "localId": "EC-031",
+          "label": "Human impacts",
+          "disposition": "P",
+          "sourceRow": "| EC-031 | Human impacts | P | SCI-EC-012 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-001",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "FL-001",
+          "label": "Living and nonliving",
+          "disposition": "E",
+          "sourceRow": "| FL-001 | Living and nonliving | E | SCI-LS-001 |"
+        },
+        {
+          "localId": "FL-002",
+          "label": "Characteristics of life",
+          "disposition": "P",
+          "sourceRow": "| FL-002 | Characteristics of life | P | SCI-LS-001 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-002",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "FL-004",
+          "label": "Water and nutrients",
+          "disposition": "P",
+          "sourceRow": "| FL-004 | Water and nutrients | P | SCI-LS-002 |"
+        },
+        {
+          "localId": "BC-001",
+          "label": "Water in living systems",
+          "disposition": "P",
+          "sourceRow": "| BC-001 | Water in living systems | P | SCI-LS-002 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-003",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "CB-001",
+          "label": "Cell theory",
+          "disposition": "P",
+          "sourceRow": "| CB-001 | Cell theory | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-003",
+          "label": "Unicellular organisms",
+          "disposition": "P",
+          "sourceRow": "| CB-003 | Unicellular organisms | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-004",
+          "label": "Multicellular organisms",
+          "disposition": "P",
+          "sourceRow": "| CB-004 | Multicellular organisms | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-005",
+          "label": "Prokaryotic cells",
+          "disposition": "P",
+          "sourceRow": "| CB-005 | Prokaryotic cells | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-006",
+          "label": "Eukaryotic cells",
+          "disposition": "P",
+          "sourceRow": "| CB-006 | Eukaryotic cells | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-007",
+          "label": "Cell membrane",
+          "disposition": "P",
+          "sourceRow": "| CB-007 | Cell membrane | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-008",
+          "label": "Cell wall",
+          "disposition": "P",
+          "sourceRow": "| CB-008 | Cell wall | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-009",
+          "label": "Cytoplasm",
+          "disposition": "P",
+          "sourceRow": "| CB-009 | Cytoplasm | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-010",
+          "label": "Nucleus",
+          "disposition": "P",
+          "sourceRow": "| CB-010 | Nucleus | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-011",
+          "label": "Mitochondria",
+          "disposition": "P",
+          "sourceRow": "| CB-011 | Mitochondria | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-012",
+          "label": "Chloroplasts",
+          "disposition": "P",
+          "sourceRow": "| CB-012 | Chloroplasts | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-013",
+          "label": "Ribosomes",
+          "disposition": "P",
+          "sourceRow": "| CB-013 | Ribosomes | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-014",
+          "label": "Endoplasmic reticulum",
+          "disposition": "P",
+          "sourceRow": "| CB-014 | Endoplasmic reticulum | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-015",
+          "label": "Golgi apparatus",
+          "disposition": "P",
+          "sourceRow": "| CB-015 | Golgi apparatus | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-016",
+          "label": "Vacuoles",
+          "disposition": "P",
+          "sourceRow": "| CB-016 | Vacuoles | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-017",
+          "label": "Lysosomes",
+          "disposition": "P",
+          "sourceRow": "| CB-017 | Lysosomes | P | SCI-LS-003 |"
+        },
+        {
+          "localId": "CB-018",
+          "label": "Cytoskeleton",
+          "disposition": "P",
+          "sourceRow": "| CB-018 | Cytoskeleton | P | SCI-LS-003 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-004",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "FL-003",
+          "label": "Levels of organization",
+          "disposition": "P",
+          "sourceRow": "| FL-003 | Levels of organization | P | SCI-LS-004 |"
+        },
+        {
+          "localId": "BO-012",
+          "label": "Plant tissues",
+          "disposition": "P",
+          "sourceRow": "| BO-012 | Plant tissues | P | SCI-LS-004 |"
+        },
+        {
+          "localId": "CB-027",
+          "label": "Tissues and organs",
+          "disposition": "E",
+          "sourceRow": "| CB-027 | Tissues and organs | E | SCI-LS-004 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-005",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BO-001",
+          "label": "Plant growth forms",
+          "disposition": "P",
+          "sourceRow": "| BO-001 | Plant growth forms | P | SCI-LS-005 |"
+        },
+        {
+          "localId": "BO-006",
+          "label": "Root systems",
+          "disposition": "P",
+          "sourceRow": "| BO-006 | Root systems | P | SCI-LS-005 |"
+        },
+        {
+          "localId": "BO-007",
+          "label": "Modified roots",
+          "disposition": "P",
+          "sourceRow": "| BO-007 | Modified roots | P | SCI-LS-005 |"
+        },
+        {
+          "localId": "BO-008",
+          "label": "Stem structure",
+          "disposition": "P",
+          "sourceRow": "| BO-008 | Stem structure | P | SCI-LS-005 |"
+        },
+        {
+          "localId": "BO-009",
+          "label": "Modified stems",
+          "disposition": "P",
+          "sourceRow": "| BO-009 | Modified stems | P | SCI-LS-005 |"
+        },
+        {
+          "localId": "BO-010",
+          "label": "Leaf structure and venation",
+          "disposition": "P",
+          "sourceRow": "| BO-010 | Leaf structure and venation | P | SCI-LS-005 |"
+        },
+        {
+          "localId": "BO-011",
+          "label": "Stomata",
+          "disposition": "P",
+          "sourceRow": "| BO-011 | Stomata | P | SCI-LS-005 |"
+        },
+        {
+          "localId": "BO-019",
+          "label": "Seed structure",
+          "disposition": "P",
+          "sourceRow": "| BO-019 | Seed structure | P | SCI-LS-005 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-006",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BO-021",
+          "label": "Dormancy and germination",
+          "disposition": "P",
+          "sourceRow": "| BO-021 | Dormancy and germination | P | SCI-LS-006 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-007",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BC-012",
+          "label": "Photosynthesis",
+          "disposition": "E",
+          "sourceRow": "| BC-012 | Photosynthesis | E | SCI-LS-007 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-008",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BC-011",
+          "label": "Cellular respiration",
+          "disposition": "E",
+          "sourceRow": "| BC-011 | Cellular respiration | E | SCI-LS-008 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-009",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "FL-007",
+          "label": "Transport",
+          "disposition": "P",
+          "sourceRow": "| FL-007 | Transport | P | SCI-LS-009 |"
+        },
+        {
+          "localId": "BO-013",
+          "label": "Xylem and phloem",
+          "disposition": "P",
+          "sourceRow": "| BO-013 | Xylem and phloem | P | SCI-LS-009 |"
+        },
+        {
+          "localId": "BO-014",
+          "label": "Transpiration",
+          "disposition": "P",
+          "sourceRow": "| BO-014 | Transpiration | P | SCI-LS-009 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-010",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "FL-012",
+          "label": "Reproduction",
+          "disposition": "E",
+          "sourceRow": "| FL-012 | Reproduction | E | SCI-LS-010 |"
+        },
+        {
+          "localId": "BO-015",
+          "label": "Flower anatomy",
+          "disposition": "P",
+          "sourceRow": "| BO-015 | Flower anatomy | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "BO-016",
+          "label": "Pollination",
+          "disposition": "P",
+          "sourceRow": "| BO-016 | Pollination | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "BO-017",
+          "label": "Fertilization",
+          "disposition": "P",
+          "sourceRow": "| BO-017 | Fertilization | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "BO-018",
+          "label": "Fruit formation",
+          "disposition": "P",
+          "sourceRow": "| BO-018 | Fruit formation | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "BO-020",
+          "label": "Seed dispersal",
+          "disposition": "P",
+          "sourceRow": "| BO-020 | Seed dispersal | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "BO-022",
+          "label": "Plant life cycles",
+          "disposition": "P",
+          "sourceRow": "| BO-022 | Plant life cycles | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "BO-025",
+          "label": "Vegetative propagation",
+          "disposition": "P",
+          "sourceRow": "| BO-025 | Vegetative propagation | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "ZO-030",
+          "label": "Reproductive strategies",
+          "disposition": "P",
+          "sourceRow": "| ZO-030 | Reproductive strategies | P | SCI-LS-010 |"
+        },
+        {
+          "localId": "MY-007",
+          "label": "Spores and reproduction",
+          "disposition": "P",
+          "sourceRow": "| MY-007 | Spores and reproduction | P | SCI-LS-010 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-011",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EV-002",
+          "label": "Inheritance",
+          "disposition": "E",
+          "sourceRow": "| EV-002 | Inheritance | E | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-001",
+          "label": "Heredity",
+          "disposition": "E",
+          "sourceRow": "| GE-001 | Heredity | E | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-002",
+          "label": "DNA structure and base pairing",
+          "disposition": "P",
+          "sourceRow": "| GE-002 | DNA structure and base pairing | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-003",
+          "label": "Genes",
+          "disposition": "P",
+          "sourceRow": "| GE-003 | Genes | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-004",
+          "label": "Chromosomes",
+          "disposition": "P",
+          "sourceRow": "| GE-004 | Chromosomes | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-005",
+          "label": "Genome",
+          "disposition": "P",
+          "sourceRow": "| GE-005 | Genome | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-012",
+          "label": "Alleles",
+          "disposition": "P",
+          "sourceRow": "| GE-012 | Alleles | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-013",
+          "label": "Genotype and phenotype",
+          "disposition": "P",
+          "sourceRow": "| GE-013 | Genotype and phenotype | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-014",
+          "label": "Mendelian inheritance",
+          "disposition": "P",
+          "sourceRow": "| GE-014 | Mendelian inheritance | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-015",
+          "label": "Dominance and recessiveness",
+          "disposition": "P",
+          "sourceRow": "| GE-015 | Dominance and recessiveness | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-016",
+          "label": "Punnett squares and probability",
+          "disposition": "R",
+          "sourceRow": "| GE-016 | Punnett squares and probability | R | SCI-LS-011 |"
+        },
+        {
+          "localId": "GE-017",
+          "label": "Polygenic and multifactorial traits",
+          "disposition": "P",
+          "sourceRow": "| GE-017 | Polygenic and multifactorial traits | P | SCI-LS-011 |"
+        },
+        {
+          "localId": "BT-003",
+          "label": "Selective breeding",
+          "disposition": "P",
+          "sourceRow": "| BT-003 | Selective breeding | P | SCI-LS-011 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-012",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EV-001",
+          "label": "Variation",
+          "disposition": "E",
+          "sourceRow": "| EV-001 | Variation | E | SCI-LS-012 |"
+        },
+        {
+          "localId": "GE-020",
+          "label": "Genetic variation",
+          "disposition": "P",
+          "sourceRow": "| GE-020 | Genetic variation | P | SCI-LS-012 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-013",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BO-026",
+          "label": "Plant adaptations",
+          "disposition": "P",
+          "sourceRow": "| BO-026 | Plant adaptations | P | SCI-LS-013 |"
+        },
+        {
+          "localId": "ZO-028",
+          "label": "Camouflage and mimicry",
+          "disposition": "P",
+          "sourceRow": "| ZO-028 | Camouflage and mimicry | P | SCI-LS-013 |"
+        },
+        {
+          "localId": "EV-004",
+          "label": "Adaptation",
+          "disposition": "E",
+          "sourceRow": "| EV-004 | Adaptation | E | SCI-LS-013 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-014",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "EV-003",
+          "label": "Natural selection",
+          "disposition": "P",
+          "sourceRow": "| EV-003 | Natural selection | P | SCI-LS-014 |"
+        },
+        {
+          "localId": "EV-008",
+          "label": "Common ancestry",
+          "disposition": "P",
+          "sourceRow": "| EV-008 | Common ancestry | P | SCI-LS-014 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-015",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "BO-002",
+          "label": "Flowering plants",
+          "disposition": "P",
+          "sourceRow": "| BO-002 | Flowering plants | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "BO-003",
+          "label": "Conifers",
+          "disposition": "P",
+          "sourceRow": "| BO-003 | Conifers | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "BO-004",
+          "label": "Ferns",
+          "disposition": "P",
+          "sourceRow": "| BO-004 | Ferns | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "BO-005",
+          "label": "Mosses",
+          "disposition": "P",
+          "sourceRow": "| BO-005 | Mosses | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-001",
+          "label": "Animal body plans",
+          "disposition": "P",
+          "sourceRow": "| ZO-001 | Animal body plans | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-002",
+          "label": "Vertebrates and invertebrates",
+          "disposition": "P",
+          "sourceRow": "| ZO-002 | Vertebrates and invertebrates | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-003",
+          "label": "Mammals",
+          "disposition": "P",
+          "sourceRow": "| ZO-003 | Mammals | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-004",
+          "label": "Birds",
+          "disposition": "P",
+          "sourceRow": "| ZO-004 | Birds | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-005",
+          "label": "Reptiles",
+          "disposition": "P",
+          "sourceRow": "| ZO-005 | Reptiles | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-006",
+          "label": "Amphibians",
+          "disposition": "P",
+          "sourceRow": "| ZO-006 | Amphibians | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-007",
+          "label": "Fish diversity",
+          "disposition": "P",
+          "sourceRow": "| ZO-007 | Fish diversity | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-008",
+          "label": "Insects",
+          "disposition": "P",
+          "sourceRow": "| ZO-008 | Insects | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-009",
+          "label": "Arachnids",
+          "disposition": "P",
+          "sourceRow": "| ZO-009 | Arachnids | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-010",
+          "label": "Crustaceans",
+          "disposition": "P",
+          "sourceRow": "| ZO-010 | Crustaceans | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-011",
+          "label": "Molluscs",
+          "disposition": "P",
+          "sourceRow": "| ZO-011 | Molluscs | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-012",
+          "label": "Annelids",
+          "disposition": "P",
+          "sourceRow": "| ZO-012 | Annelids | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-013",
+          "label": "Cnidarians",
+          "disposition": "P",
+          "sourceRow": "| ZO-013 | Cnidarians | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-014",
+          "label": "Sponges",
+          "disposition": "P",
+          "sourceRow": "| ZO-014 | Sponges | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-015",
+          "label": "Echinoderms",
+          "disposition": "P",
+          "sourceRow": "| ZO-015 | Echinoderms | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "ZO-016",
+          "label": "Other animal diversity",
+          "disposition": "P",
+          "sourceRow": "| ZO-016 | Other animal diversity | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "MY-001",
+          "label": "Fungal diversity",
+          "disposition": "P",
+          "sourceRow": "| MY-001 | Fungal diversity | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "MY-004",
+          "label": "Mushrooms",
+          "disposition": "P",
+          "sourceRow": "| MY-004 | Mushrooms | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "EV-014",
+          "label": "Classification and nomenclature",
+          "disposition": "P",
+          "sourceRow": "| EV-014 | Classification and nomenclature | P | SCI-LS-015 |"
+        },
+        {
+          "localId": "EV-015",
+          "label": "Three domains",
+          "disposition": "P",
+          "sourceRow": "| EV-015 | Three domains | P | SCI-LS-015 |"
+        }
+      ]
+    },
+    {
+      "sourceId": "SCI-LS-016",
+      "status": "unresolved",
+      "evidence": [
+        {
+          "localId": "MI-001",
+          "label": "Microbial diversity",
+          "disposition": "P",
+          "sourceRow": "| MI-001 | Microbial diversity | P | SCI-LS-016 |"
+        },
+        {
+          "localId": "MI-002",
+          "label": "Bacteria",
+          "disposition": "P",
+          "sourceRow": "| MI-002 | Bacteria | P | SCI-LS-016 |"
+        },
+        {
+          "localId": "MI-003",
+          "label": "Archaea",
+          "disposition": "P",
+          "sourceRow": "| MI-003 | Archaea | P | SCI-LS-016 |"
+        },
+        {
+          "localId": "MI-004",
+          "label": "Microscopic eukaryotes",
+          "disposition": "P",
+          "sourceRow": "| MI-004 | Microscopic eukaryotes | P | SCI-LS-016 |"
+        },
+        {
+          "localId": "MI-005",
+          "label": "Algae diversity",
+          "disposition": "P",
+          "sourceRow": "| MI-005 | Algae diversity | P | SCI-LS-016 |"
+        },
+        {
+          "localId": "MI-006",
+          "label": "Protozoan diversity",
+          "disposition": "P",
+          "sourceRow": "| MI-006 | Protozoan diversity | P | SCI-LS-016 |"
+        },
+        {
+          "localId": "MY-002",
+          "label": "Yeasts",
+          "disposition": "P",
+          "sourceRow": "| MY-002 | Yeasts | P | SCI-LS-016 |"
+        },
+        {
+          "localId": "MY-003",
+          "label": "Moulds",
+          "disposition": "P",
+          "sourceRow": "| MY-003 | Moulds | P | SCI-LS-016 |"
+        }
+      ]
+    }
+  ]
+}
