@@ -691,7 +691,107 @@
               "id": "everyday:11:06",
               "label": "Poetry and wordplay",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "everyday:11:06:01",
+                  "label": "Rhymes and sound patterns",
+                  "conceptIds": [],
+                  "mappingStatus": "pending",
+                  "children": [
+                    {
+                      "id": "everyday:11:06:01:01",
+                      "label": "Rhyming words",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "everyday:11:06:01:02",
+                      "label": "Syllables",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "everyday:11:06:01:03",
+                      "label": "Alliteration",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "everyday:11:06:01:04",
+                      "label": "Assonance and consonance",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "everyday:11:06:01:05",
+                      "label": "Onomatopoeia",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "everyday:11:06:01:06",
+                      "label": "Repetition and refrains",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "everyday:11:06:01:07",
+                      "label": "Rhyme schemes",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "everyday:11:06:01:08",
+                      "label": "Inventing words",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    }
+                  ]
+                },
+                {
+                  "id": "everyday:11:06:02",
+                  "label": "Rhythm and musicality",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "everyday:11:06:03",
+                  "label": "Painting with words",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "everyday:11:06:04",
+                  "label": "Playing with words",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "everyday:11:06:05",
+                  "label": "Poetry and feelings",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "everyday:11:06:06",
+                  "label": "Poetry across cultures",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "everyday:11:06:07",
+                  "label": "Forms of poetry",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "everyday:11:06:08",
+                  "label": "Becoming a poet",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "everyday:11:07",
@@ -1713,73 +1813,941 @@
               "id": "interests:03:01",
               "label": "Sound",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:01:01",
+                  "label": "Vibration",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:02",
+                  "label": "Propagation",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:03",
+                  "label": "Pitch and frequency",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:04",
+                  "label": "Loudness",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:05",
+                  "label": "Resonance",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:06",
+                  "label": "Timbre",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:07",
+                  "label": "Harmonics",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:08",
+                  "label": "Acoustics",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:01:09",
+                  "label": "Hearing",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:02",
               "label": "Musical language",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:02:01",
+                  "label": "Pulse",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:02",
+                  "label": "Rhythm",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:03",
+                  "label": "Tempo",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:04",
+                  "label": "Melody",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:05",
+                  "label": "Scales",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:06",
+                  "label": "Raga",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:07",
+                  "label": "Tala",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:08",
+                  "label": "Harmony",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:09",
+                  "label": "Notation",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:02:10",
+                  "label": "Musical form",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:03",
               "label": "Voice",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:03:01",
+                  "label": "Vocal mechanism",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:03:02",
+                  "label": "Speech and singing",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:03:03",
+                  "label": "Traditions",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:03:04",
+                  "label": "Lyrics",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:03:05",
+                  "label": "Group singing",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:03:06",
+                  "label": "Technology",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:03:07",
+                  "label": "Vocal care",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:04",
               "label": "Instruments",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:04:01",
+                  "label": "Wind instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending",
+                  "children": [
+                    {
+                      "id": "interests:03:04:01:01",
+                      "label": "Bansuri",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:01:02",
+                      "label": "Nadaswaram",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:01:03",
+                      "label": "Flute",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:01:04",
+                      "label": "Shehnai",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:01:05",
+                      "label": "Clarinet",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    }
+                  ]
+                },
+                {
+                  "id": "interests:03:04:02",
+                  "label": "String instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending",
+                  "children": [
+                    {
+                      "id": "interests:03:04:02:01",
+                      "label": "Veena",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:02:02",
+                      "label": "Sitar",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:02:03",
+                      "label": "Violin",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:02:04",
+                      "label": "Guitar",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:02:05",
+                      "label": "Harp",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:02:06",
+                      "label": "Sarangi",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    }
+                  ]
+                },
+                {
+                  "id": "interests:03:04:03",
+                  "label": "Percussion",
+                  "conceptIds": [],
+                  "mappingStatus": "pending",
+                  "children": [
+                    {
+                      "id": "interests:03:04:03:01",
+                      "label": "Mridangam",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:03:02",
+                      "label": "Tabla",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:03:03",
+                      "label": "Ghatam",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:03:04",
+                      "label": "Cajon",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:03:05",
+                      "label": "Drums",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    }
+                  ]
+                },
+                {
+                  "id": "interests:03:04:04",
+                  "label": "Keyboard instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending",
+                  "children": [
+                    {
+                      "id": "interests:03:04:04:01",
+                      "label": "Piano",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:04:02",
+                      "label": "Harmonium",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:04:03",
+                      "label": "Organ",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:04:04:04",
+                      "label": "Keyboard",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    }
+                  ]
+                },
+                {
+                  "id": "interests:03:04:05",
+                  "label": "Electronic instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:04:06",
+                  "label": "Traditional and Indigenous instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:04:07",
+                  "label": "Unusual instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:04:08",
+                  "label": "Classification",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:04:09",
+                  "label": "Comparison",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:05",
               "label": "Indian traditions",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:05:01",
+                  "label": "Carnatic",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:02",
+                  "label": "Hindustani",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:03",
+                  "label": "Tamil heritage",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:04",
+                  "label": "Folk",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:05",
+                  "label": "Indigenous",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:06",
+                  "label": "Devotional",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:07",
+                  "label": "Film",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:08",
+                  "label": "Contemporary",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:05:09",
+                  "label": "Dance",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:06",
               "label": "World traditions",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:06:01",
+                  "label": "Western classical",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:02",
+                  "label": "African",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:03",
+                  "label": "East Asian",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:04",
+                  "label": "Middle Eastern",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:05",
+                  "label": "Latin American",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:06",
+                  "label": "Indigenous",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:07",
+                  "label": "Jazz and blues",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:08",
+                  "label": "Popular",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:06:09",
+                  "label": "Cultural exchange",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:07",
               "label": "Composition",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:07:01",
+                  "label": "Imagination",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:02",
+                  "label": "Rhythmic composition",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:03",
+                  "label": "Melodic composition",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:04",
+                  "label": "Songwriting",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:05",
+                  "label": "Improvisation",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:06",
+                  "label": "Arrangement",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:07",
+                  "label": "Orchestration",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:08",
+                  "label": "Direction",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:07:09",
+                  "label": "Original projects",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:08",
               "label": "Instrument making",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:08:01",
+                  "label": "Materials",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:02",
+                  "label": "Geometry",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:03",
+                  "label": "Craftsmanship",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:04",
+                  "label": "Tuning",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:05",
+                  "label": "Construction",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:06",
+                  "label": "Repair",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:07",
+                  "label": "Sustainability",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:08",
+                  "label": "Experimental instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:08:09",
+                  "label": "Invention",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:09",
               "label": "Technology",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:09:01",
+                  "label": "Microphones",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:02",
+                  "label": "Speakers",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:03",
+                  "label": "Recording",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:04",
+                  "label": "Digital audio",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:05",
+                  "label": "Engineering",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:06",
+                  "label": "Electronic music",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:07",
+                  "label": "Software",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:08",
+                  "label": "Distribution",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:09",
+                  "label": "AI and rights",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:09:10",
+                  "label": "Accessibility",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:10",
               "label": "History",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:10:01",
+                  "label": "Early instruments",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:02",
+                  "label": "Oral traditions",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:03",
+                  "label": "Ancient knowledge",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:04",
+                  "label": "Notation",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:05",
+                  "label": "Biographies",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:06",
+                  "label": "Movements",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:07",
+                  "label": "Recording",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:08",
+                  "label": "Discoveries",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:10:09",
+                  "label": "Contemporary history",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:11",
               "label": "Industry",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:11:01",
+                  "label": "Professions",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:02",
+                  "label": "Artisans",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:03",
+                  "label": "Production",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:04",
+                  "label": "Business",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:05",
+                  "label": "Live performance",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:06",
+                  "label": "Distribution",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:07",
+                  "label": "Copyright",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:08",
+                  "label": "Royalties",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:09",
+                  "label": "Enterprise",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:10",
+                  "label": "Fair compensation",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:11:11",
+                  "label": "Environment",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             },
             {
               "id": "interests:03:12",
               "label": "Human experience",
               "conceptIds": [],
-              "mappingStatus": "pending"
+              "mappingStatus": "pending",
+              "children": [
+                {
+                  "id": "interests:03:12:01",
+                  "label": "Beauty and aesthetics",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:02",
+                  "label": "Music and emotions",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:03",
+                  "label": "Music and mind",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:04",
+                  "label": "Music silence and inner awareness",
+                  "conceptIds": [],
+                  "mappingStatus": "pending",
+                  "children": [
+                    {
+                      "id": "interests:03:12:04:01",
+                      "label": "Art of listening",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:12:04:02",
+                      "label": "Discovering silence",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:12:04:03",
+                      "label": "Silence within music",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:12:04:04",
+                      "label": "Listening within",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:12:04:05",
+                      "label": "Nature soundscapes",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:12:04:06",
+                      "label": "Attention and presence",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:12:04:07",
+                      "label": "Music and spirituality",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    },
+                    {
+                      "id": "interests:03:12:04:08",
+                      "label": "Expressing the inner world",
+                      "conceptIds": [],
+                      "mappingStatus": "pending"
+                    }
+                  ]
+                },
+                {
+                  "id": "interests:03:12:05",
+                  "label": "Music and connection",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:06",
+                  "label": "Culture and spirituality",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:07",
+                  "label": "Music and wellbeing",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:08",
+                  "label": "Creativity and imagination",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:09",
+                  "label": "Music and society",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                },
+                {
+                  "id": "interests:03:12:10",
+                  "label": "Human flourishing",
+                  "conceptIds": [],
+                  "mappingStatus": "pending"
+                }
+              ]
             }
           ]
         },
