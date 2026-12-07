@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "status": "draft",
+  "source": "LLC-88 Master Knowledge Atlas",
+  "doorways": [
+    {
+      "id": "everyday",
+      "label": "Everyday Life",
+      "children": [
+        {
+          "id": "everyday:01",
+          "label": "Kitchen",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:02",
+          "label": "Home",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:03",
+          "label": "Garden and balcony",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:04",
+          "label": "Sky",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:05",
+          "label": "Neighbourhood",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:06",
+          "label": "Markets",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:07",
+          "label": "Travel",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:08",
+          "label": "Festivals",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:09",
+          "label": "Body and routines",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:10",
+          "label": "Relationships",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:11",
+          "label": "Sounds and stories",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "everyday:12",
+          "label": "Caring for our world",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "domains",
+      "label": "Knowledge Domains",
+      "children": [
+        {
+          "id": "domains:01",
+          "label": "Nature & living systems",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:02",
+          "label": "Physical world & science",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:03",
+          "label": "Mathematics & patterns",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:04",
+          "label": "Language & literature",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:05",
+          "label": "History, geography & culture",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:06",
+          "label": "Arts, music & movement",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:07",
+          "label": "Making & technology",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:08",
+          "label": "Body, health & wellbeing",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:09",
+          "label": "Relationships & Compassionate Communication",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:10",
+          "label": "Practical life & financial literacy",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:11",
+          "label": "Society, ethics & service",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "domains:12",
+          "label": "Self-inquiry & inner awareness",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "interests",
+      "label": "Interests",
+      "children": [
+        {
+          "id": "interests:01",
+          "label": "Animals and dinosaurs",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:02",
+          "label": "Space and astronomy",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:03",
+          "label": "Music and instruments",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:04",
+          "label": "Vehicles and machines",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:05",
+          "label": "Art and design",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:06",
+          "label": "Cooking and baking",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:07",
+          "label": "Buildings and architecture",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:08",
+          "label": "Stories and mythology",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:09",
+          "label": "Sports, dance and movement",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:10",
+          "label": "Nature and gardening",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:11",
+          "label": "Puzzles and mysteries",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "interests:12",
+          "label": "Making and inventing",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "experiences",
+      "label": "Living Experiences",
+      "children": [
+        {
+          "id": "experiences:01",
+          "label": "Observe",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:02",
+          "label": "Experiment",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:03",
+          "label": "Make and build",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:04",
+          "label": "Grow and nurture",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:05",
+          "label": "Cook",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:06",
+          "label": "Create and express",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:07",
+          "label": "Read and reflect",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:08",
+          "label": "Visit and discover",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:09",
+          "label": "Meet and listen",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:10",
+          "label": "Participate and serve",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:11",
+          "label": "Design and invent",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        },
+        {
+          "id": "experiences:12",
+          "label": "Explore enterprise",
+          "conceptIds": [],
+          "mappingStatus": "pending"
+        }
+      ]
+    }
+  ]
+}
