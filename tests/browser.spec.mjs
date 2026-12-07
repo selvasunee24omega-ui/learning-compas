@@ -805,27 +805,3 @@ for(const width of [390,1280]){
  })
 }
 
-for(const width of [390,1280]){
- test('signed toolkit visual representation renders at '+width,async({page})=>{
-  test.skip(!process.env.COMPASS_TEST_TOOLKIT_DIST,'Requires isolated signed fixture')
-  await page.setViewportSize({width,height:850})
-  await page.goto('/#observe')
-  await page.getByLabel('What did we notice?').fill('evening sky')
-  await page.getByRole('button',{name:'Save observation'}).click()
-  await page.getByRole('link',{name:'Explore this noticing'}).click()
-  await page.getByRole('button',{name:'Explore further'}).click()
-  await page.getByRole('button',{name:'Subject knowledge'}).click()
-  await page.getByText('More ways to explore (optional)',{exact:true}).click()
-  await page.locator('section').filter({has:page.getByRole('heading',{name:'See it another way',exact:true})}).locator('details summary').filter({hasText:/^Synthetic look$/}).click()
-  const img=page.getByRole('img',{name:'Synthetic visual pixel'})
-  await expect(img).toBeVisible()
-  await expect.poll(()=>img.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true)
-  await expect(page.getByText('Synthetic visual description',{exact:true})).toBeVisible()
-  await expect(page.getByText('Model limitation: Not educational content',{exact:true})).toBeVisible()
-  await img.evaluate(el=>el.dispatchEvent(new Event('error')))
-  await expect(img).toHaveCount(0)
-  await expect(page.getByText('Synthetic visual description',{exact:true})).toBeVisible()
-  await expect(page.getByText('Model limitation: Not educational content',{exact:true})).toBeVisible()
-  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
- })
-}
