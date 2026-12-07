@@ -28,6 +28,10 @@ function hasRisk(words: string) {
 }
 // Encounter-level routing only; never infer a child's readiness.
 export function reproductiveInquiry(text: string) {
+ // Explicit human or personal context takes priority over non-human biology.
+ const human = /\b(human\w*|people|person|woman|women|man|men|girl\w*|boy\w*|mother|father|mum|mom|dad|my|me|your|puberty|intercourse|uterus|vagina|penis)\b/i
+ const nonHuman = /\b(animals?|insects?|dragonfl(?:y|ies)|plants?|flowers?|birds?|fish|frogs?|butterfl(?:y|ies)|bees?|mammals?|reptiles?|penguins?|seeds?|pollen)\b/i
+ if(nonHuman.test(text) && !human.test(text) && !bodySafetyInquiry(text)) return false
  return /\b(mating|fertili[sz](?:ation|ed|e)|reproduction|reproduce|reproductive|sperm|gametes?|puberty|pregnan\w*|intercourse|uterus|vagina|penis|how (?:are|were) babies made|how (?:does|did) (?:a |the |my )?baby (?:begin|start|grow|get into|come into))\b/i.test(text) || /\b(?:how|why|where)\b.{0,80}\b(?:babies come from|baby got inside|baby in (?:the|my|her|your) (?:tummy|belly)|animals make babies|insects make babies|egg and sperm|dragonflies (?:join|attach|stick) together)\b/i.test(text)
 }
 export function bodySafetyInquiry(text: string) {
