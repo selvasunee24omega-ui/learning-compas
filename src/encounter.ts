@@ -4,7 +4,7 @@ import { selectNoticing } from './noticing.js'
 import type { NoticeLens } from './noticing.js'
 import { practices } from './thinking-practices.js'
 import type { ResourceFeedback } from './thinking-practices.js'
-import { enrich, pilotPack, resourceKinds, sharedResources } from './pedagogy.js'
+import { enrich, pilotPack, resourceKinds, sharedResources, retrieve } from './pedagogy.js'
 import type { Pack, ResourceKind } from './pedagogy.js'
 import type { Intent } from './inquiry.js'
 import { facilitationQuestions, selectFacilitation } from './facilitation.js'
@@ -82,8 +82,17 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack, ex
     const toolkit = (kind:ResourceKind) => blocked || paused || (kind === 'project' && !projectAvailable)
       ? [] : sharedResources(policy.matches,pack,kind).filter(r => r.detail &&
         (r.detail.entry !== 'later-only' || kind === 'project' || sustainedInterest))
+    // Parent-opened catalogue is separate from the focal invitation and its pacing rules.
+    // Preserve safety/pause gates and the reviewed resource eligibility checks.
+    const catalogueMatches = blocked || paused ? [] : retrieve({
+      text:evidence, parentNoticing: input.parentNoticing !== undefined,
+      safetyContext:[input.thinkTogether?.response ?? '', ...moments.map(moment => moment.refinedQuestion ?? '')].join('\n'),
+      ageBand:'6-9', readiness:'concrete', hazard:'unknown', intent,
+    }, pack, 'en', conceptId, {toolkit:true})
+    const parentToolkit = (kind:ResourceKind) => sharedResources(catalogueMatches,pack,kind)
+      .filter(r => r.detail)
     const wrap = (invitation: Invitation | null) => ({
-      invitation, blocked, eveningSky, toolkit, sustainedInterest, matches:policy.matches, contentVersion:policy.contentVersion,
+      invitation, blocked, eveningSky, toolkit, parentToolkit, sustainedInterest, matches:policy.matches, contentVersion:policy.contentVersion,
       engineVersion:policy.engineVersion,
       parentNextStep:blocked ? undefined : 'Follow the detail your child brings up. If they want to look again, compare one thing. If interest passes, keep the moment and pause.',
     })

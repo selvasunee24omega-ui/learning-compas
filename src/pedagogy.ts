@@ -48,11 +48,11 @@ export function classify(text:string):Intent {
  if (/\b(compare|difference|similarity|alike)\b/i.test(text)) return 'compare'
  return 'observe'
 }
-export function retrieve(ctx:InquiryContext,pack:Pack,language='en',conceptId?:string) {
+export function retrieve(ctx:InquiryContext,pack:Pack,language='en',conceptId?:string, options: { toolkit?: boolean } = {}) {
  if(['safety','wait','reflect','toddler'].includes(decide(ctx).invitation.id))return []
- if(ctx.ageBand==='unknown'||ctx.readiness==='unknown'||ctx.ageBand==='0-3')return []
+ if(ctx.ageBand==='unknown'||(!options.toolkit && ctx.readiness==='unknown')||ctx.ageBand==='0-3')return []
  const words=ctx.text.toLowerCase().match(/[a-z]+/g)?.join(' ')??''
- return pack.offerings.filter(o=>o.status==='approved'&&o.band===ctx.ageBand&&(o.conceptId==='gic-001:seasonal-daylight' ? o.conceptId===conceptId : o.terms.some(t=>(' '+words+' ').includes(' '+t.toLowerCase()+' ')))&&(ctx.readiness==='abstract'||['meaning','representation','relationships','procedure'].includes(o.depth))).sort((a,b)=>a.id.localeCompare(b.id)).slice(0,2).map(o=>({offering:o,resource:pack.resources.find(r=>r.id===o.resourceId&&r.status==='approved'&&r.safe===true&&r.rights==='original'&&r.language===language&&r.bands.includes(o.band))}))
+ return pack.offerings.filter(o=>o.status==='approved'&&o.band===ctx.ageBand&&(o.conceptId==='gic-001:seasonal-daylight' ? o.conceptId===conceptId : o.terms.some(t=>(' '+words+' ').includes(' '+t.toLowerCase()+' ')))&&(options.toolkit||ctx.readiness==='abstract'||['meaning','representation','relationships','procedure'].includes(o.depth))).sort((a,b)=>a.id.localeCompare(b.id)).slice(0,options.toolkit ? undefined : 2).map(o=>({offering:o,resource:pack.resources.find(r=>r.id===o.resourceId&&r.status==='approved'&&r.safe===true&&r.rights==='original'&&r.language===language&&r.bands.includes(o.band))}))
 }
 export function enrich(ctx:InquiryContext,pack:Pack=pilotPack,language='en',conceptId?:string){
  const initial=decide(ctx)
