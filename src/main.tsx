@@ -242,7 +242,7 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
   const result=decision.kind==='explain'?decision.knowledge:undefined
-  const allowRecommendations=choice==='explain' && decision.kind==='explain' && result?.kind==='answer'
+  const allowRecommendations=choice==='explain' && (decision.kind==='explain' || decision.kind==='gap')
   return <div>
     <details><summary>Tell us a little more (optional)</summary>
       <label className="field"><span>What did your child say or do?</span><textarea value={observed} onChange={e=>setObserved(e.target.value)} rows={3}/></label>
