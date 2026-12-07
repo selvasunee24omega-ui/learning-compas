@@ -18,6 +18,22 @@ class PreflightTests(unittest.TestCase):
         self.m["runtime"]["dependencyLock"]=None
         for mode in ("exploratory","formal"):
             self.assertIn("Dependency lock required",blockers(self.m,mode))
+    def test_selected_model_ignores_deferred_candidate(self):
+        self.m["models"].append({"id":"deferred","reviewed":False,"license":None,"revision":None})
+        self.assertEqual(blockers(self.m,"exploratory","synthetic"),[])
+        self.assertTrue(blockers(self.m,"exploratory"))
+        self.assertTrue(blockers(self.m,"exploratory","deferred"))
+    def test_unknown_or_duplicate_selection(self):
+        self.assertTrue(blockers(self.m,"exploratory","unknown"))
+        self.m["models"].append(self.m["models"][0].copy())
+        self.assertTrue(blockers(self.m,"exploratory","synthetic"))
+    def test_selection_preserves_formal_and_lock_gates(self):
+        self.assertTrue(blockers(self.m,"formal","synthetic"))
+        self.m["runtime"]["dependencyLock"]=None
+        self.assertIn("Dependency lock required",blockers(self.m,"exploratory","synthetic"))
+    def test_empty_models(self):
+        self.m["models"]=[]
+        self.assertTrue(blockers(self.m,"exploratory"))
     def test_unknown_mode(self):
         with self.assertRaises(ValueError):
             blockers(self.m,"production")
