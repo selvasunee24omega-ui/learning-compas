@@ -1,0 +1,847 @@
+{
+  "version": 1,
+  "status": "draft",
+  "sourcePage": "423ff1fa-bf18-81fa-8da9-dfbfd058af9f",
+  "edges": [
+    {
+      "id": "KM-001",
+      "from": "SCI-WE-001",
+      "to": "SCI-WE-002",
+      "relation": "mechanistic support",
+      "rationale": "Vibration can generate sound",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-002",
+      "from": "SCI-WE-003",
+      "to": "CAND-MUS-005",
+      "relation": "shared concept candidate",
+      "rationale": "Physical and perceived pitch scope review",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-003",
+      "from": "SCI-WE-002",
+      "to": "CAND-MUS-007",
+      "relation": "related",
+      "rationale": "Sound spectra and timbre",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-004",
+      "from": "CAND-MUS-002",
+      "to": "CAND-MOV-004",
+      "relation": "application",
+      "rationale": "Rhythmic movement",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-005",
+      "from": "CAND-MUS-012",
+      "to": "CAND-REL-008",
+      "relation": "application",
+      "rationale": "Ensemble cooperation",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-006",
+      "from": "SCI-FM-005",
+      "to": "CAND-MAK-004",
+      "relation": "mechanistic support",
+      "rationale": "Forces in structures",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-007",
+      "from": "SCI-FM-008",
+      "to": "CAND-MAK-004",
+      "relation": "related",
+      "rationale": "Balance and stability",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-008",
+      "from": "SCI-FM-007",
+      "to": "CAND-MAK-006",
+      "relation": "related",
+      "rationale": "Friction in mechanisms",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-009",
+      "from": "CAND-ART-012",
+      "to": "CAND-MAK-001",
+      "relation": "related",
+      "rationale": "Craft material choices",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-010",
+      "from": "CAND-ART-015",
+      "to": "CAND-MAK-005",
+      "relation": "analogy",
+      "rationale": "Revision and iteration",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-011",
+      "from": "SCI-SI-001",
+      "to": "CAND-ART-008",
+      "relation": "application",
+      "rationale": "Observational drawing",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-012",
+      "from": "SCI-SI-005",
+      "to": "CAND-LAN-011",
+      "relation": "related",
+      "rationale": "Predictions differ by evidence context",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-013",
+      "from": "SCI-SI-015",
+      "to": "CAND-LAN-021",
+      "relation": "supports",
+      "rationale": "Evidence in argument",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-014",
+      "from": "CAND-LAN-017",
+      "to": "SCI-SI-018",
+      "relation": "analogy",
+      "rationale": "Revision of writing and explanations",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-015",
+      "from": "CAND-REL-004",
+      "to": "CAND-LAN-003",
+      "relation": "application",
+      "rationale": "Reflective listening in conversation",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-016",
+      "from": "CAND-REL-005",
+      "to": "CAND-LAN-019",
+      "relation": "related",
+      "rationale": "Perspective in literature",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-017",
+      "from": "CAND-REL-007",
+      "to": "SCI-SI-019",
+      "relation": "ethical question",
+      "rationale": "Consent in research",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-018",
+      "from": "CAND-INR-006",
+      "to": "SCI-SI-018",
+      "relation": "supports",
+      "rationale": "Reflecting on changed explanations",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-019",
+      "from": "CAND-INR-003",
+      "to": "SCI-HB-006",
+      "relation": "related",
+      "rationale": "Attention and nervous system",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-020",
+      "from": "M35",
+      "to": "CAND-LIF-010",
+      "relation": "application",
+      "rationale": "Unit price comparisons",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-021",
+      "from": "X28",
+      "to": "CAND-LIF-012",
+      "relation": "supports",
+      "rationale": "Enterprise scenarios",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-022",
+      "from": "CAND-LIF-006",
+      "to": "SCI-ES-005",
+      "relation": "application context",
+      "rationale": "Water stewardship",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-023",
+      "from": "SCI-EC-009",
+      "to": "CAND-LIF-006",
+      "relation": "ethical question",
+      "rationale": "Biodiversity stewardship",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-024",
+      "from": "CAND-ART-014",
+      "to": "CAND-MUS-015",
+      "relation": "related",
+      "rationale": "Cultural context of arts",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-025",
+      "from": "CAND-MAK-015",
+      "to": "CAND-REL-011",
+      "relation": "ethical question",
+      "rationale": "Fair design",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-026",
+      "from": "D05:Historical inference",
+      "to": "SCI-SI-015",
+      "relation": "related",
+      "rationale": "Evidence supports historical inference; methods differ",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-027",
+      "from": "D05:Corroboration",
+      "to": "SCI-SI-013",
+      "relation": "related",
+      "rationale": "Independent evidence can reduce some uncertainty",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-028",
+      "from": "D05:Oral history",
+      "to": "CAND-LAN-001",
+      "relation": "application",
+      "rationale": "Listening to testimony",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-029",
+      "from": "D05:Oral history",
+      "to": "CAND-REL-007",
+      "relation": "ethical",
+      "rationale": "Consent to recording",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-030",
+      "from": "D05:Historical perspective",
+      "to": "CAND-REL-005",
+      "relation": "related",
+      "rationale": "Contextual perspective without mind reading",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-031",
+      "from": "D05:Material remains",
+      "to": "CAND-ART-012",
+      "relation": "related",
+      "rationale": "Material culture and craft",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-032",
+      "from": "D05:Technological transformation",
+      "to": "CAND-MAK-006",
+      "relation": "related",
+      "rationale": "Mechanisms in technological history",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-033",
+      "from": "D05:Historical trade networks",
+      "to": "D11:International trade",
+      "relation": "related",
+      "rationale": "Historical and economic analysis",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-034",
+      "from": "D05:Historical ethics",
+      "to": "D11:Moral reasoning",
+      "relation": "related",
+      "rationale": "Ethical analysis with historical context",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-035",
+      "from": "D05:Cultural transmission",
+      "to": "CAND-MUS-015",
+      "relation": "application",
+      "rationale": "Musical traditions",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-036",
+      "from": "D05:Domestication",
+      "to": "BO-027",
+      "relation": "related",
+      "rationale": "Crop diversity and domestication distinct",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-037",
+      "from": "BO-027",
+      "to": "CAND-LIF-006",
+      "relation": "ethical",
+      "rationale": "Crop diversity and stewardship",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-038",
+      "from": "BO-028",
+      "to": "SCI-ES-001",
+      "relation": "related",
+      "rationale": "Soil in sustainable agriculture",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-039",
+      "from": "SCI-ES-005",
+      "to": "BO-028",
+      "relation": "related",
+      "rationale": "Water cycle and agriculture",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-040",
+      "from": "SCI-HB-001",
+      "to": "CAND-INR-001",
+      "relation": "related",
+      "rationale": "Senses and noticing",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-041",
+      "from": "SCI-HB-002",
+      "to": "CAND-MOV-001",
+      "relation": "shared candidate",
+      "rationale": "Movement across physiology and arts",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-042",
+      "from": "D03:G03",
+      "to": "CAND-MOV-002",
+      "relation": "application",
+      "rationale": "Orientation in movement",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-043",
+      "from": "D03:G18",
+      "to": "CAND-ART-007",
+      "relation": "application",
+      "rationale": "Symmetry in composition optional",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-044",
+      "from": "D03:G14",
+      "to": "CAND-ART-010",
+      "relation": "related",
+      "rationale": "Solid geometry and sculpture",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-045",
+      "from": "D11:Justice",
+      "to": "CAND-REL-011",
+      "relation": "related",
+      "rationale": "Justice and interpersonal fairness",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-046",
+      "from": "D11:Research ethics",
+      "to": "SCI-SI-019",
+      "relation": "shared candidate",
+      "rationale": "Scope review",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-047",
+      "from": "D11:Externalities",
+      "to": "CAND-MAK-015",
+      "relation": "ethical",
+      "rationale": "Design effects on others",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-048",
+      "from": "D11:Public goods",
+      "to": "CAND-LIF-006",
+      "relation": "related",
+      "rationale": "Stewardship not necessarily public good",
+      "status": "review-required"
+    },
+    {
+      "id": "KM-049",
+      "from": "CAND-INR-009",
+      "to": "D11:Moral reasoning",
+      "relation": "related",
+      "rationale": "Values and ethical reasoning",
+      "status": "review-required"
+    }
+  ],
+  "unresolved": [
+    {
+      "edgeId": "KM-036",
+      "endpoint": "BO-027"
+    },
+    {
+      "edgeId": "KM-037",
+      "endpoint": "BO-027"
+    },
+    {
+      "edgeId": "KM-038",
+      "endpoint": "BO-028"
+    },
+    {
+      "edgeId": "KM-039",
+      "endpoint": "BO-028"
+    }
+  ],
+  "routes": [
+    {
+      "nodeId": "everyday:02:07",
+      "edgeIds": [
+        "KM-006",
+        "KM-007",
+        "KM-009",
+        "KM-010"
+      ]
+    },
+    {
+      "nodeId": "everyday:03",
+      "edgeIds": [
+        "KM-038"
+      ]
+    },
+    {
+      "nodeId": "everyday:03:14",
+      "edgeIds": [
+        "KM-023"
+      ]
+    },
+    {
+      "nodeId": "everyday:04:05",
+      "edgeIds": [
+        "KM-022",
+        "KM-039"
+      ]
+    },
+    {
+      "nodeId": "everyday:05:02",
+      "edgeIds": [
+        "KM-006",
+        "KM-007",
+        "KM-009",
+        "KM-010"
+      ]
+    },
+    {
+      "nodeId": "everyday:05:08",
+      "edgeIds": [
+        "KM-023"
+      ]
+    },
+    {
+      "nodeId": "everyday:06",
+      "edgeIds": [
+        "KM-020"
+      ]
+    },
+    {
+      "nodeId": "everyday:09:01",
+      "edgeIds": [
+        "KM-040"
+      ]
+    },
+    {
+      "nodeId": "everyday:09:04",
+      "edgeIds": [
+        "KM-041"
+      ]
+    },
+    {
+      "nodeId": "everyday:09:08",
+      "edgeIds": [
+        "KM-019"
+      ]
+    },
+    {
+      "nodeId": "everyday:10:11",
+      "edgeIds": [
+        "KM-005"
+      ]
+    },
+    {
+      "nodeId": "everyday:11:01",
+      "edgeIds": [
+        "KM-001",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "everyday:11:07",
+      "edgeIds": [
+        "KM-001",
+        "KM-003",
+        "KM-015",
+        "KM-019",
+        "KM-040"
+      ]
+    },
+    {
+      "nodeId": "domains:02:03",
+      "edgeIds": [
+        "KM-006"
+      ]
+    },
+    {
+      "nodeId": "domains:06:03",
+      "edgeIds": [
+        "KM-043"
+      ]
+    },
+    {
+      "nodeId": "domains:07:04",
+      "edgeIds": [
+        "KM-008",
+        "KM-032"
+      ]
+    },
+    {
+      "nodeId": "domains:08:04",
+      "edgeIds": [
+        "KM-041"
+      ]
+    },
+    {
+      "nodeId": "domains:09:07",
+      "edgeIds": [
+        "KM-017",
+        "KM-029"
+      ]
+    },
+    {
+      "nodeId": "domains:10:04",
+      "edgeIds": [
+        "KM-038"
+      ]
+    },
+    {
+      "nodeId": "domains:12:02",
+      "edgeIds": [
+        "KM-019"
+      ]
+    },
+    {
+      "nodeId": "domains:12:04",
+      "edgeIds": [
+        "KM-018"
+      ]
+    },
+    {
+      "nodeId": "domains:12:07",
+      "edgeIds": [
+        "KM-049"
+      ]
+    },
+    {
+      "nodeId": "interests:03",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:01",
+      "edgeIds": [
+        "KM-001",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:01:01",
+      "edgeIds": [
+        "KM-001"
+      ]
+    },
+    {
+      "nodeId": "interests:03:01:06",
+      "edgeIds": [
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:02:02",
+      "edgeIds": [
+        "KM-004"
+      ]
+    },
+    {
+      "nodeId": "interests:03:04",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:01",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:02",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:04",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:05",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:06",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:07",
+      "edgeIds": [
+        "KM-001",
+        "KM-002",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "interests:03:07",
+      "edgeIds": [
+        "KM-043"
+      ]
+    },
+    {
+      "nodeId": "interests:03:08",
+      "edgeIds": [
+        "KM-006",
+        "KM-007",
+        "KM-009",
+        "KM-010"
+      ]
+    },
+    {
+      "nodeId": "interests:03:08:08",
+      "edgeIds": [
+        "KM-006",
+        "KM-007",
+        "KM-009",
+        "KM-010"
+      ]
+    },
+    {
+      "nodeId": "interests:03:12:04:01",
+      "edgeIds": [
+        "KM-001",
+        "KM-003",
+        "KM-015",
+        "KM-019",
+        "KM-040"
+      ]
+    },
+    {
+      "nodeId": "interests:03:12:04:02",
+      "edgeIds": [
+        "KM-040"
+      ]
+    },
+    {
+      "nodeId": "interests:03:12:04:04",
+      "edgeIds": [
+        "KM-040"
+      ]
+    },
+    {
+      "nodeId": "interests:03:13",
+      "edgeIds": [
+        "KM-004"
+      ]
+    },
+    {
+      "nodeId": "interests:04:15",
+      "edgeIds": [
+        "KM-008",
+        "KM-032"
+      ]
+    },
+    {
+      "nodeId": "interests:05:12",
+      "edgeIds": [
+        "KM-044"
+      ]
+    },
+    {
+      "nodeId": "interests:07",
+      "edgeIds": [
+        "KM-006",
+        "KM-007",
+        "KM-009",
+        "KM-010"
+      ]
+    },
+    {
+      "nodeId": "interests:07:14",
+      "edgeIds": [
+        "KM-006",
+        "KM-007"
+      ]
+    },
+    {
+      "nodeId": "interests:09:11",
+      "edgeIds": [
+        "KM-007"
+      ]
+    },
+    {
+      "nodeId": "interests:10",
+      "edgeIds": [
+        "KM-038"
+      ]
+    },
+    {
+      "nodeId": "interests:10:05",
+      "edgeIds": [
+        "KM-038"
+      ]
+    },
+    {
+      "nodeId": "interests:10:13",
+      "edgeIds": [
+        "KM-038"
+      ]
+    },
+    {
+      "nodeId": "interests:11:07",
+      "edgeIds": [
+        "KM-013",
+        "KM-026"
+      ]
+    },
+    {
+      "nodeId": "interests:12:12",
+      "edgeIds": [
+        "KM-008",
+        "KM-032"
+      ]
+    },
+    {
+      "nodeId": "experiences:01:04",
+      "edgeIds": [
+        "KM-001",
+        "KM-003"
+      ]
+    },
+    {
+      "nodeId": "experiences:02:07",
+      "edgeIds": [
+        "KM-012"
+      ]
+    },
+    {
+      "nodeId": "experiences:03",
+      "edgeIds": [
+        "KM-006",
+        "KM-007",
+        "KM-009",
+        "KM-010"
+      ]
+    },
+    {
+      "nodeId": "experiences:03:05",
+      "edgeIds": [
+        "KM-008",
+        "KM-032"
+      ]
+    },
+    {
+      "nodeId": "experiences:04:04",
+      "edgeIds": [
+        "KM-038"
+      ]
+    },
+    {
+      "nodeId": "experiences:04:07",
+      "edgeIds": [
+        "KM-038"
+      ]
+    },
+    {
+      "nodeId": "experiences:10:05",
+      "edgeIds": [
+        "KM-005"
+      ]
+    },
+    {
+      "nodeId": "experiences:13",
+      "edgeIds": [
+        "KM-001",
+        "KM-003",
+        "KM-015",
+        "KM-019",
+        "KM-040"
+      ]
+    },
+    {
+      "nodeId": "experiences:13:02",
+      "edgeIds": [
+        "KM-001",
+        "KM-003",
+        "KM-015",
+        "KM-019",
+        "KM-040"
+      ]
+    },
+    {
+      "nodeId": "experiences:14:05",
+      "edgeIds": [
+        "KM-041"
+      ]
+    }
+  ],
+  "note": "Existing editorial edges preserved. Incident route references only; no runtime traversal approval. D03 prefix normalized for lookup only."
+}
