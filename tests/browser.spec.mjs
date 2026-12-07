@@ -1,4 +1,15 @@
 import {test,expect} from '@playwright/test'
+const categoryPanel = (page,label) => page.locator('.parent-resource-categories > details').filter({has:page.locator('summary').getByText(label,{exact:true})})
+async function openCategory(page,label) {
+ const panel=categoryPanel(page,label)
+ if(await panel.getAttribute('open')===null) await panel.locator('summary').click()
+ return panel
+}
+async function chooseResource(page,label,title) {
+ const panel=await openCategory(page,label)
+ await (title ? panel.getByRole('button',{name:title,exact:true}) : panel.getByRole('button').first()).click()
+}
+
 test('question save and revisit',async({page})=>{
  await page.goto('/#wonder')
  await page.getByLabel('What are we wondering?').fill('Why do leaves change?')
@@ -49,10 +60,13 @@ for (const width of [390, 1280]) {
   await page.getByLabel('How would your child like to continue?').selectOption('explain')
   await expect(page.getByText(/Follow the detail/)).toHaveCount(0)
   await expect(page.getByText(/Earth’s rotation/)).toBeVisible()
-  await page.getByRole('button',{name:'Listen',exact:true}).click()
-  await expect(page.getByText(/No reviewed resource/)).toHaveCount(0)
-  await page.getByRole('button',{name:'Show a reviewed resource'}).click()
-  await expect(page.getByText(/No reviewed resource/)).toBeVisible()
+  const listen=categoryPanel(page,'Listen')
+  await expect(listen.getByText(/No reviewed resource/)).toBeHidden()
+  await openCategory(page,'Listen')
+  await expect(listen.getByText(/No reviewed resource/)).toBeVisible()
+  const read=await openCategory(page,'Read')
+  await expect(read).toHaveAttribute('open','')
+  await expect(listen).toHaveAttribute('open','')
   await page.getByRole('button',{name:'Express',exact:true}).click()
   await page.getByRole('button',{name:'Try an expression invitation'}).click()
   await expect(page.getByRole('heading',{name:/Welcome a gesture/})).toBeFocused()
@@ -83,10 +97,10 @@ for (const width of [390, 1280]) {
   const explorer = page.getByRole('button',{name:'Explore further'})
   await expect(explorer).toHaveAttribute('aria-expanded','false')
   await explorer.click()
-  await expect(page.getByText('Synthetic experiment',{exact:true})).toHaveCount(0)
-  const experiments = page.getByRole('button',{name:'Small experiments'})
-  await experiments.click()
-  await page.getByRole('button',{name:'Show a reviewed resource'}).click()
+  await expect(categoryPanel(page,'Small experiments').getByRole('button',{name:'Synthetic experiment',exact:true})).toBeHidden()
+  const experiments = await openCategory(page,'Small experiments')
+  await expect(experiments.getByRole('button',{name:'Synthetic second experiment'})).toBeVisible()
+  await chooseResource(page,'Small experiments','Synthetic experiment')
   await expect(page.getByRole('heading',{name:'Synthetic experiment'})).toBeFocused()
   await page.getByRole('button',{name:'For you',exact:true}).click()
   await expect(page.getByText('paper card',{exact:true})).toBeVisible()
@@ -95,12 +109,11 @@ for (const width of [390, 1280]) {
   await page.getByRole('button',{name:'Explore',exact:true}).click()
   await expect(page.getByText(/what the model leaves out/)).toBeVisible()
   await expect(page.getByRole('heading',{name:'Synthetic second experiment'})).toHaveCount(0)
-  await page.getByRole('button',{name:'Another resource'}).click()
+  await chooseResource(page,'Small experiments','Synthetic second experiment')
   await expect(page.getByRole('heading',{name:'Synthetic second experiment'})).toBeFocused()
   await expect(page.getByRole('heading',{name:'Synthetic experiment',exact:true})).toHaveCount(0)
   await page.getByRole('button',{name:'Back to toolkit'}).click()
-  await expect(experiments).toBeFocused()
-  await page.getByRole('button',{name:'Show a reviewed resource'}).click()
+  await chooseResource(page,'Small experiments','Synthetic experiment')
   const asInvitation = page.getByRole('button',{name:'Use as our invitation'})
   await expect(asInvitation).toBeDisabled()
   await page.getByRole('checkbox').check()
@@ -108,9 +121,7 @@ for (const width of [390, 1280]) {
   await expect(page.locator('form h2')).toHaveText('Synthetic experiment')
   await expect(page.locator('form h2')).toBeFocused()
   await explorer.click()
-  await page.getByRole('button',{name:'Optional projects'}).click()
-  await expect(page.getByRole('heading',{name:'Synthetic project'})).toHaveCount(0)
-  await page.getByRole('button',{name:'Ask for a project idea'}).click()
+  await chooseResource(page,'Optional projects','Synthetic project')
   await expect(page.getByRole('heading',{name:'Synthetic project'})).toBeFocused()
   await page.getByRole('button',{name:'For you',exact:true}).click()
   await expect(page.getByText('About 5 minutes per session')).toBeVisible()
@@ -221,8 +232,7 @@ for (const width of [390,1280]) {
   const toolkit = page.getByRole('button',{name:'Explore further'})
   const choose = async label => {
    if (await toolkit.getAttribute('aria-expanded') === 'false') await toolkit.click()
-   await page.getByRole('button',{name:label,exact:true}).click()
-   await page.getByRole('button',{name:'Show a reviewed resource'}).click()
+   await chooseResource(page,label)
   }
   await choose('Look')
   await page.getByRole('button',{name:'Guide me',exact:true}).click()
@@ -299,8 +309,7 @@ async function openShellCase(page, narrative, category) {
  await page.getByRole('button',{name:'Save observation'}).click()
  await page.getByRole('link',{name:'Explore this noticing'}).click()
  await page.getByRole('button',{name:'Explore further',exact:true}).click()
- await page.getByRole('button',{name:category,exact:true}).click()
- await page.getByRole('button',{name:'Show a reviewed resource'}).click()
+ await chooseResource(page,category)
 }
 
 for (const width of [390,1280]) {
