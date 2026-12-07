@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "source": "https://app.notion.com/424ff1fabf18815080f0c49380828fa6",
+  "scope": "Partial source extraction; not runtime canonical registry",
+  "records": [
+    {
+      "sourceId": "SCI-MT-001",
+      "label": "Material properties",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-001 | Material properties | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-002",
+      "label": "States of matter",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-002 | States of matter | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-003",
+      "label": "Particle model",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-003 | Particle model | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-004",
+      "label": "Mixtures",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-004 | Mixtures | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-005",
+      "label": "Separation",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-005 | Separation | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-006",
+      "label": "Solutions",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-006 | Solutions | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-007",
+      "label": "Solubility",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-007 | Solubility | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-008",
+      "label": "Physical change",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-008 | Physical change | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-009",
+      "label": "Chemical change",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-009 | Chemical change | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-010",
+      "label": "Atoms",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-010 | Atoms | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-011",
+      "label": "Elements",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-011 | Elements | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-012",
+      "label": "Compounds",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-012 | Compounds | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-013",
+      "label": "Periodicity",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-013 | Periodicity | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-014",
+      "label": "Bonding",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-014 | Bonding | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-015",
+      "label": "Reactions",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-015 | Reactions | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-016",
+      "label": "Conservation of mass",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-016 | Conservation of mass | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-017",
+      "label": "Acids and bases",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-017 | Acids and bases | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-018",
+      "label": "Reaction rates",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-018 | Reaction rates | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-019",
+      "label": "Equilibrium",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-019 | Equilibrium | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-MT-020",
+      "label": "Organic chemistry",
+      "domain": "D02",
+      "sourceRow": "| SCI-MT-020 | Organic chemistry | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-001",
+      "label": "Position",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-001 | Position | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-002",
+      "label": "Speed",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-002 | Speed | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-003",
+      "label": "Velocity",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-003 | Velocity | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-004",
+      "label": "Acceleration",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-004 | Acceleration | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-005",
+      "label": "Forces",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-005 | Forces | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-006",
+      "label": "Gravity",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-006 | Gravity | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-007",
+      "label": "Friction",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-007 | Friction | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-008",
+      "label": "Balance",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-008 | Balance | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-009",
+      "label": "Newton laws",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-009 | Newton laws | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-010",
+      "label": "Momentum",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-010 | Momentum | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-011",
+      "label": "Pressure",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-011 | Pressure | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-012",
+      "label": "Buoyancy",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-012 | Buoyancy | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-013",
+      "label": "Simple machines",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-013 | Simple machines | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-FM-014",
+      "label": "Circular motion",
+      "domain": "D02",
+      "sourceRow": "| SCI-FM-014 | Circular motion | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-001",
+      "label": "Energy transfer",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-001 | Energy transfer | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-002",
+      "label": "Work",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-002 | Work | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-003",
+      "label": "Power",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-003 | Power | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-004",
+      "label": "Kinetic energy",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-004 | Kinetic energy | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-005",
+      "label": "Potential energy",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-005 | Potential energy | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-006",
+      "label": "Conservation of energy",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-006 | Conservation of energy | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-007",
+      "label": "Temperature",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-007 | Temperature | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-008",
+      "label": "Heat transfer",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-008 | Heat transfer | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-009",
+      "label": "Phase changes",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-009 | Phase changes | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-010",
+      "label": "Efficiency",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-010 | Efficiency | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-EN-011",
+      "label": "Thermodynamics",
+      "domain": "D02",
+      "sourceRow": "| SCI-EN-011 | Thermodynamics | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-001",
+      "label": "Vibration",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-001 | Vibration | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-002",
+      "label": "Sound",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-002 | Sound | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-003",
+      "label": "Pitch",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-003 | Pitch | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-004",
+      "label": "Light",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-004 | Light | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-005",
+      "label": "Reflection",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-005 | Reflection | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-006",
+      "label": "Refraction",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-006 | Refraction | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-007",
+      "label": "Lenses",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-007 | Lenses | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-008",
+      "label": "Wave properties",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-008 | Wave properties | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-009",
+      "label": "Charge",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-009 | Charge | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-010",
+      "label": "Current",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-010 | Current | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-011",
+      "label": "Voltage",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-011 | Voltage | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-012",
+      "label": "Resistance",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-012 | Resistance | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-013",
+      "label": "Circuits",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-013 | Circuits | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-014",
+      "label": "Magnetism",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-014 | Magnetism | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-015",
+      "label": "Induction",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-015 | Induction | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-WE-016",
+      "label": "Electromagnetic spectrum",
+      "domain": "D02",
+      "sourceRow": "| SCI-WE-016 | Electromagnetic spectrum | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-001",
+      "label": "Soil",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-001 | Soil | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-002",
+      "label": "Rocks",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-002 | Rocks | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-003",
+      "label": "Minerals",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-003 | Minerals | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-004",
+      "label": "Rock cycle",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-004 | Rock cycle | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-005",
+      "label": "Water cycle",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-005 | Water cycle | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-006",
+      "label": "Weather",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-006 | Weather | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-007",
+      "label": "Climate",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-007 | Climate | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-008",
+      "label": "Atmosphere",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-008 | Atmosphere | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-009",
+      "label": "Plate tectonics",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-009 | Plate tectonics | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-010",
+      "label": "Geological time",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-010 | Geological time | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-011",
+      "label": "Fossils",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-011 | Fossils | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-012",
+      "label": "Day and night",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-012 | Day and night | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-013",
+      "label": "Seasons",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-013 | Seasons | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-014",
+      "label": "Moon phases",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-014 | Moon phases | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-015",
+      "label": "Solar system",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-015 | Solar system | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-016",
+      "label": "Stars",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-016 | Stars | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-017",
+      "label": "Galaxies",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-017 | Galaxies | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-ES-018",
+      "label": "Cosmology",
+      "domain": "D02",
+      "sourceRow": "| SCI-ES-018 | Cosmology | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-001",
+      "label": "Observation",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-001 | Observation | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-002",
+      "label": "Classification",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-002 | Classification | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-003",
+      "label": "Measurement",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-003 | Measurement | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-004",
+      "label": "Questions",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-004 | Questions | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-005",
+      "label": "Predictions",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-005 | Predictions | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-006",
+      "label": "Hypotheses",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-006 | Hypotheses | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-007",
+      "label": "Variables",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-007 | Variables | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-008",
+      "label": "Comparison",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-008 | Comparison | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-009",
+      "label": "Controls",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-009 | Controls | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-010",
+      "label": "Sampling",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-010 | Sampling | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-011",
+      "label": "Repeatability",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-011 | Repeatability | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-012",
+      "label": "Data representation",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-012 | Data representation | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-013",
+      "label": "Uncertainty",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-013 | Uncertainty | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-014",
+      "label": "Models",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-014 | Models | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-015",
+      "label": "Evidence",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-015 | Evidence | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-016",
+      "label": "Explanation",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-016 | Explanation | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-017",
+      "label": "Argument",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-017 | Argument | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-018",
+      "label": "Revision",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-018 | Revision | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-SI-019",
+      "label": "Scientific ethics",
+      "domain": "D02",
+      "sourceRow": "| SCI-SI-019 | Scientific ethics | D02 | retain; scope review |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-001",
+      "label": "Senses",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-001 | Senses | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-002",
+      "label": "Movement",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-002 | Movement | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-003",
+      "label": "Digestion",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-003 | Digestion | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-004",
+      "label": "Breathing",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-004 | Breathing | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-005",
+      "label": "Circulation",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-005 | Circulation | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-006",
+      "label": "Nervous system",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-006 | Nervous system | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-007",
+      "label": "Immunity",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-007 | Immunity | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-008",
+      "label": "Growth",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-008 | Growth | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-009",
+      "label": "Reproduction",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-009 | Reproduction | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-010",
+      "label": "Homeostasis",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-010 | Homeostasis | D08 (science link retained) |",
+      "status": "draft"
+    },
+    {
+      "sourceId": "SCI-HB-011",
+      "label": "Nutrition",
+      "domain": "D08",
+      "sourceRow": "| SCI-HB-011 | Nutrition | D08 (science link retained) |",
+      "status": "draft"
+    }
+  ]
+}
