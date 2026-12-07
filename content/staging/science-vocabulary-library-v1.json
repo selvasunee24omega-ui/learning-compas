@@ -1,0 +1,3577 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "id": "science-vocab:001",
+      "term": "living",
+      "conceptIds": [
+        "science:SCI-LS-001"
+      ],
+      "status": "draft",
+      "definition": "Showing the processes characteristic of life, even if temporarily inactive.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:002",
+      "term": "organism",
+      "conceptIds": [
+        "science:SCI-LS-001",
+        "science:SCI-EC-004"
+      ],
+      "status": "draft",
+      "definition": "An individual living thing.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:003",
+      "term": "dormant",
+      "conceptIds": [
+        "science:SCI-LS-001"
+      ],
+      "status": "draft",
+      "definition": "Temporarily inactive or growing very slowly.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:004",
+      "term": "resource",
+      "conceptIds": [
+        "science:SCI-LS-002",
+        "science:SCI-EC-001"
+      ],
+      "status": "draft",
+      "definition": "Something available for use to meet a need.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:005",
+      "term": "habitat",
+      "conceptIds": [
+        "science:SCI-LS-002",
+        "science:SCI-EC-001",
+        "science:SCI-EC-012"
+      ],
+      "status": "draft",
+      "definition": "The place and conditions in which an organism lives.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:006",
+      "term": "nutrient",
+      "conceptIds": [
+        "science:SCI-LS-002",
+        "science:SCI-LS-009",
+        "science:SCI-EC-008",
+        "science:SCI-HB-003",
+        "science:SCI-HB-011"
+      ],
+      "status": "draft",
+      "definition": "A substance an organism needs for growth or functioning.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:007",
+      "term": "cell",
+      "conceptIds": [
+        "science:SCI-LS-003",
+        "science:SCI-HB-008"
+      ],
+      "status": "draft",
+      "definition": "A basic structural and functional unit of life.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:008",
+      "term": "membrane",
+      "conceptIds": [
+        "science:SCI-LS-003"
+      ],
+      "status": "draft",
+      "definition": "A thin boundary that separates regions, such as the inside and outside of a cell.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:009",
+      "term": "microscope",
+      "conceptIds": [
+        "science:SCI-LS-003"
+      ],
+      "status": "draft",
+      "definition": "An instrument for viewing objects too small to see clearly unaided.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:010",
+      "term": "tissue",
+      "conceptIds": [
+        "science:SCI-LS-004"
+      ],
+      "status": "draft",
+      "definition": "A group of cells organized to perform functions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:011",
+      "term": "organ",
+      "conceptIds": [
+        "science:SCI-LS-004"
+      ],
+      "status": "draft",
+      "definition": "A body part made of tissues working together.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:012",
+      "term": "function",
+      "conceptIds": [
+        "science:SCI-LS-004"
+      ],
+      "status": "draft",
+      "definition": "The role or activity of a part or process.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:013",
+      "term": "root",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "status": "draft",
+      "definition": "A plant organ usually involved in anchoring and absorbing water and minerals.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:014",
+      "term": "stem",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "status": "draft",
+      "definition": "A plant organ that supports other parts and transports materials.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:015",
+      "term": "leaf",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "status": "draft",
+      "definition": "A plant organ commonly involved in photosynthesis and gas exchange.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:016",
+      "term": "seed",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "status": "draft",
+      "definition": "A structure containing a plant embryo and protective covering.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:017",
+      "term": "germination",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "status": "draft",
+      "definition": "The beginning of growth from a seed.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:018",
+      "term": "seedling",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "status": "draft",
+      "definition": "A young plant that has developed from a seed.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:019",
+      "term": "light",
+      "conceptIds": [
+        "science:SCI-LS-007",
+        "science:SCI-WE-004",
+        "science:SCI-ES-016"
+      ],
+      "status": "draft",
+      "definition": "Visible electromagnetic radiation; in broader physics, electromagnetic radiation may also be called light.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:020",
+      "term": "carbon dioxide",
+      "conceptIds": [
+        "science:SCI-LS-007"
+      ],
+      "status": "draft",
+      "definition": "A gas made of molecules containing one carbon and two oxygen atoms.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:021",
+      "term": "photosynthesis",
+      "conceptIds": [
+        "science:SCI-LS-007"
+      ],
+      "status": "draft",
+      "definition": "A process using light energy to make organic substances from carbon dioxide; plants release oxygen in this process.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:022",
+      "term": "cellular respiration",
+      "conceptIds": [
+        "science:SCI-LS-008"
+      ],
+      "status": "draft",
+      "definition": "Cellular processes that transfer energy from fuel molecules into usable forms such as ATP.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:023",
+      "term": "energy",
+      "conceptIds": [
+        "science:SCI-LS-008",
+        "science:SCI-EN-001",
+        "science:SCI-EN-003",
+        "science:SCI-EN-006",
+        "science:SCI-WE-011"
+      ],
+      "status": "draft",
+      "definition": "A measurable physical quantity transferred or transformed in processes.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:024",
+      "term": "glucose",
+      "conceptIds": [
+        "science:SCI-LS-008"
+      ],
+      "status": "draft",
+      "definition": "A simple sugar used by many cells as a fuel and building material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:025",
+      "term": "transport",
+      "conceptIds": [
+        "science:SCI-LS-009"
+      ],
+      "status": "draft",
+      "definition": "Movement of substances or objects from one place to another.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:026",
+      "term": "water",
+      "conceptIds": [
+        "science:SCI-LS-009"
+      ],
+      "status": "draft",
+      "definition": "A substance whose molecules contain two hydrogen atoms and one oxygen atom.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:027",
+      "term": "reproduction",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-HB-009"
+      ],
+      "status": "draft",
+      "definition": "Processes by which organisms produce new individuals.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:028",
+      "term": "offspring",
+      "conceptIds": [
+        "science:SCI-LS-010"
+      ],
+      "status": "draft",
+      "definition": "New individuals produced by reproduction.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:029",
+      "term": "life cycle",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-HB-009"
+      ],
+      "status": "draft",
+      "definition": "The sequence of developmental stages in an organism's life.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:030",
+      "term": "inheritance",
+      "conceptIds": [
+        "science:SCI-LS-011"
+      ],
+      "status": "draft",
+      "definition": "Transmission of biological information and traits between generations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:031",
+      "term": "gene",
+      "conceptIds": [
+        "science:SCI-LS-011"
+      ],
+      "status": "draft",
+      "definition": "A DNA sequence contributing to a functional product or biological function.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:032",
+      "term": "trait",
+      "conceptIds": [
+        "science:SCI-LS-011",
+        "science:SCI-LS-012",
+        "science:SCI-LS-013"
+      ],
+      "status": "draft",
+      "definition": "A characteristic of an organism.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:033",
+      "term": "variation",
+      "conceptIds": [
+        "science:SCI-LS-012"
+      ],
+      "status": "draft",
+      "definition": "Differences among individuals or observations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:034",
+      "term": "population",
+      "conceptIds": [
+        "science:SCI-LS-012",
+        "science:SCI-EC-002",
+        "science:SCI-SI-010"
+      ],
+      "status": "draft",
+      "definition": "Individuals of the same species living in a defined area at a given time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:035",
+      "term": "adaptation",
+      "conceptIds": [
+        "science:SCI-LS-013"
+      ],
+      "status": "draft",
+      "definition": "An inherited feature that contributes to survival or reproduction in a particular environment; also the evolutionary process producing such features.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:036",
+      "term": "environment",
+      "conceptIds": [
+        "science:SCI-LS-013",
+        "science:SCI-EC-004"
+      ],
+      "status": "draft",
+      "definition": "The surroundings and conditions affecting an organism or system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:037",
+      "term": "generation",
+      "conceptIds": [
+        "science:SCI-LS-014"
+      ],
+      "status": "draft",
+      "definition": "A group of individuals at a similar stage in a sequence of descent.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:038",
+      "term": "selection",
+      "conceptIds": [
+        "science:SCI-LS-014"
+      ],
+      "status": "draft",
+      "definition": "In evolution, differences in reproductive success associated with heritable variation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:039",
+      "term": "evolution",
+      "conceptIds": [
+        "science:SCI-LS-014"
+      ],
+      "status": "draft",
+      "definition": "Change in inherited characteristics of populations across generations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:040",
+      "term": "classification",
+      "conceptIds": [
+        "science:SCI-LS-015",
+        "science:SCI-SI-002"
+      ],
+      "status": "draft",
+      "definition": "Grouping things according to stated characteristics or criteria.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:041",
+      "term": "feature",
+      "conceptIds": [
+        "science:SCI-LS-015",
+        "science:SCI-SI-001"
+      ],
+      "status": "draft",
+      "definition": "An observable or identifiable characteristic.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:042",
+      "term": "criterion",
+      "conceptIds": [
+        "science:SCI-LS-015",
+        "science:SCI-SI-002"
+      ],
+      "status": "draft",
+      "definition": "A rule or standard used to make a judgment or grouping.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:043",
+      "term": "microorganism",
+      "conceptIds": [
+        "science:SCI-LS-016"
+      ],
+      "status": "draft",
+      "definition": "An organism generally too small to see clearly without magnification.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:044",
+      "term": "yeast",
+      "conceptIds": [
+        "science:SCI-LS-016"
+      ],
+      "status": "draft",
+      "definition": "A fungus that typically grows as single cells.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:045",
+      "term": "bacterium",
+      "conceptIds": [
+        "science:SCI-LS-016"
+      ],
+      "status": "draft",
+      "definition": "A single-celled organism belonging to the domain Bacteria.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:046",
+      "term": "shelter",
+      "conceptIds": [
+        "science:SCI-EC-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:047",
+      "term": "species",
+      "conceptIds": [
+        "science:SCI-EC-002",
+        "science:SCI-EC-003",
+        "science:SCI-EC-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:048",
+      "term": "area",
+      "conceptIds": [
+        "science:SCI-EC-002",
+        "science:SCI-FM-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:049",
+      "term": "community",
+      "conceptIds": [
+        "science:SCI-EC-003",
+        "science:SCI-EC-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:050",
+      "term": "interaction",
+      "conceptIds": [
+        "science:SCI-EC-003",
+        "science:SCI-EC-010",
+        "science:SCI-MT-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:051",
+      "term": "ecosystem",
+      "conceptIds": [
+        "science:SCI-EC-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:052",
+      "term": "producer",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:053",
+      "term": "consumer",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:054",
+      "term": "food chain",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:055",
+      "term": "food web",
+      "conceptIds": [
+        "science:SCI-EC-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:056",
+      "term": "predator",
+      "conceptIds": [
+        "science:SCI-EC-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:057",
+      "term": "prey",
+      "conceptIds": [
+        "science:SCI-EC-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:058",
+      "term": "decomposition",
+      "conceptIds": [
+        "science:SCI-EC-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:059",
+      "term": "organic matter",
+      "conceptIds": [
+        "science:SCI-EC-007",
+        "science:SCI-ES-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:060",
+      "term": "decomposer",
+      "conceptIds": [
+        "science:SCI-EC-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:061",
+      "term": "cycle",
+      "conceptIds": [
+        "science:SCI-EC-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:062",
+      "term": "matter",
+      "conceptIds": [
+        "science:SCI-EC-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:063",
+      "term": "biodiversity",
+      "conceptIds": [
+        "science:SCI-EC-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:064",
+      "term": "richness",
+      "conceptIds": [
+        "science:SCI-EC-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:065",
+      "term": "symbiosis",
+      "conceptIds": [
+        "science:SCI-EC-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:066",
+      "term": "host",
+      "conceptIds": [
+        "science:SCI-EC-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:067",
+      "term": "succession",
+      "conceptIds": [
+        "science:SCI-EC-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:068",
+      "term": "disturbance",
+      "conceptIds": [
+        "science:SCI-EC-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:069",
+      "term": "conservation",
+      "conceptIds": [
+        "science:SCI-EC-012",
+        "science:SCI-MT-016",
+        "science:SCI-EN-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:070",
+      "term": "pollution",
+      "conceptIds": [
+        "science:SCI-EC-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:071",
+      "term": "material",
+      "conceptIds": [
+        "science:SCI-MT-001",
+        "science:SCI-WE-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:072",
+      "term": "property",
+      "conceptIds": [
+        "science:SCI-MT-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:073",
+      "term": "absorbency",
+      "conceptIds": [
+        "science:SCI-MT-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:074",
+      "term": "solid",
+      "conceptIds": [
+        "science:SCI-MT-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:075",
+      "term": "liquid",
+      "conceptIds": [
+        "science:SCI-MT-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:076",
+      "term": "gas",
+      "conceptIds": [
+        "science:SCI-MT-002",
+        "science:SCI-ES-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:077",
+      "term": "particle",
+      "conceptIds": [
+        "science:SCI-MT-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:078",
+      "term": "motion",
+      "conceptIds": [
+        "science:SCI-MT-003",
+        "science:SCI-FM-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:079",
+      "term": "spacing",
+      "conceptIds": [
+        "science:SCI-MT-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:080",
+      "term": "mixture",
+      "conceptIds": [
+        "science:SCI-MT-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:081",
+      "term": "component",
+      "conceptIds": [
+        "science:SCI-MT-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:082",
+      "term": "composition",
+      "conceptIds": [
+        "science:SCI-MT-004",
+        "science:SCI-MT-012",
+        "science:SCI-ES-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:083",
+      "term": "separation",
+      "conceptIds": [
+        "science:SCI-MT-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:084",
+      "term": "filter",
+      "conceptIds": [
+        "science:SCI-MT-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:085",
+      "term": "sieve",
+      "conceptIds": [
+        "science:SCI-MT-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:086",
+      "term": "solution",
+      "conceptIds": [
+        "science:SCI-MT-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:087",
+      "term": "solute",
+      "conceptIds": [
+        "science:SCI-MT-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:088",
+      "term": "solvent",
+      "conceptIds": [
+        "science:SCI-MT-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:089",
+      "term": "solubility",
+      "conceptIds": [
+        "science:SCI-MT-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:090",
+      "term": "saturation",
+      "conceptIds": [
+        "science:SCI-MT-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:091",
+      "term": "dissolve",
+      "conceptIds": [
+        "science:SCI-MT-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:092",
+      "term": "physical change",
+      "conceptIds": [
+        "science:SCI-MT-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:093",
+      "term": "shape",
+      "conceptIds": [
+        "science:SCI-MT-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:094",
+      "term": "state",
+      "conceptIds": [
+        "science:SCI-MT-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:095",
+      "term": "chemical change",
+      "conceptIds": [
+        "science:SCI-MT-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:096",
+      "term": "reactant",
+      "conceptIds": [
+        "science:SCI-MT-009",
+        "science:SCI-MT-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:097",
+      "term": "product",
+      "conceptIds": [
+        "science:SCI-MT-009",
+        "science:SCI-MT-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:098",
+      "term": "atom",
+      "conceptIds": [
+        "science:SCI-MT-010",
+        "science:SCI-MT-011",
+        "science:SCI-MT-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:099",
+      "term": "nucleus",
+      "conceptIds": [
+        "science:SCI-MT-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:100",
+      "term": "electron",
+      "conceptIds": [
+        "science:SCI-MT-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:101",
+      "term": "element",
+      "conceptIds": [
+        "science:SCI-MT-011",
+        "science:SCI-MT-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:102",
+      "term": "symbol",
+      "conceptIds": [
+        "science:SCI-MT-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:103",
+      "term": "compound",
+      "conceptIds": [
+        "science:SCI-MT-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:104",
+      "term": "periodic table",
+      "conceptIds": [
+        "science:SCI-MT-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:105",
+      "term": "group",
+      "conceptIds": [
+        "science:SCI-MT-013",
+        "science:SCI-SI-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:106",
+      "term": "pattern",
+      "conceptIds": [
+        "science:SCI-MT-013",
+        "science:SCI-ES-007",
+        "science:SCI-SI-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:107",
+      "term": "bond",
+      "conceptIds": [
+        "science:SCI-MT-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:108",
+      "term": "reaction",
+      "conceptIds": [
+        "science:SCI-MT-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:109",
+      "term": "mass",
+      "conceptIds": [
+        "science:SCI-MT-016",
+        "science:SCI-FM-006",
+        "science:SCI-FM-010",
+        "science:SCI-EN-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:110",
+      "term": "system",
+      "conceptIds": [
+        "science:SCI-MT-016",
+        "science:SCI-EN-001",
+        "science:SCI-EN-005",
+        "science:SCI-EN-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:111",
+      "term": "acid",
+      "conceptIds": [
+        "science:SCI-MT-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:112",
+      "term": "base",
+      "conceptIds": [
+        "science:SCI-MT-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:113",
+      "term": "indicator",
+      "conceptIds": [
+        "science:SCI-MT-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:114",
+      "term": "rate",
+      "conceptIds": [
+        "science:SCI-MT-018"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:115",
+      "term": "collision",
+      "conceptIds": [
+        "science:SCI-MT-018"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:116",
+      "term": "temperature",
+      "conceptIds": [
+        "science:SCI-MT-018",
+        "science:SCI-EN-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:117",
+      "term": "equilibrium",
+      "conceptIds": [
+        "science:SCI-MT-019"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:118",
+      "term": "reversible",
+      "conceptIds": [
+        "science:SCI-MT-019"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:119",
+      "term": "dynamic",
+      "conceptIds": [
+        "science:SCI-MT-019"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:120",
+      "term": "carbon",
+      "conceptIds": [
+        "science:SCI-MT-020"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:121",
+      "term": "molecule",
+      "conceptIds": [
+        "science:SCI-MT-020"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:122",
+      "term": "organic compound",
+      "conceptIds": [
+        "science:SCI-MT-020"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:123",
+      "term": "position",
+      "conceptIds": [
+        "science:SCI-FM-001",
+        "science:SCI-EN-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:124",
+      "term": "reference",
+      "conceptIds": [
+        "science:SCI-FM-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:125",
+      "term": "location",
+      "conceptIds": [
+        "science:SCI-FM-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:126",
+      "term": "speed",
+      "conceptIds": [
+        "science:SCI-FM-002",
+        "science:SCI-EN-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:127",
+      "term": "distance",
+      "conceptIds": [
+        "science:SCI-FM-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:128",
+      "term": "time",
+      "conceptIds": [
+        "science:SCI-FM-002",
+        "science:SCI-FM-004",
+        "science:SCI-EN-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:129",
+      "term": "velocity",
+      "conceptIds": [
+        "science:SCI-FM-003",
+        "science:SCI-FM-004",
+        "science:SCI-FM-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:130",
+      "term": "direction",
+      "conceptIds": [
+        "science:SCI-FM-003",
+        "science:SCI-FM-014",
+        "science:SCI-WE-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:131",
+      "term": "displacement",
+      "conceptIds": [
+        "science:SCI-FM-003",
+        "science:SCI-FM-012",
+        "science:SCI-EN-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:132",
+      "term": "acceleration",
+      "conceptIds": [
+        "science:SCI-FM-004",
+        "science:SCI-FM-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:133",
+      "term": "force",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-009",
+        "science:SCI-FM-011",
+        "science:SCI-EN-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:134",
+      "term": "push",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:135",
+      "term": "pull",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:136",
+      "term": "gravity",
+      "conceptIds": [
+        "science:SCI-FM-006",
+        "science:SCI-ES-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:137",
+      "term": "attraction",
+      "conceptIds": [
+        "science:SCI-FM-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:138",
+      "term": "friction",
+      "conceptIds": [
+        "science:SCI-FM-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:139",
+      "term": "surface",
+      "conceptIds": [
+        "science:SCI-FM-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:140",
+      "term": "balance",
+      "conceptIds": [
+        "science:SCI-FM-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:141",
+      "term": "torque",
+      "conceptIds": [
+        "science:SCI-FM-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:142",
+      "term": "pivot",
+      "conceptIds": [
+        "science:SCI-FM-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:143",
+      "term": "inertia",
+      "conceptIds": [
+        "science:SCI-FM-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:144",
+      "term": "momentum",
+      "conceptIds": [
+        "science:SCI-FM-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:145",
+      "term": "pressure",
+      "conceptIds": [
+        "science:SCI-FM-011",
+        "science:SCI-ES-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:146",
+      "term": "buoyancy",
+      "conceptIds": [
+        "science:SCI-FM-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:147",
+      "term": "fluid",
+      "conceptIds": [
+        "science:SCI-FM-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:148",
+      "term": "lever",
+      "conceptIds": [
+        "science:SCI-FM-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:149",
+      "term": "pulley",
+      "conceptIds": [
+        "science:SCI-FM-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:150",
+      "term": "mechanical advantage",
+      "conceptIds": [
+        "science:SCI-FM-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:151",
+      "term": "circular motion",
+      "conceptIds": [
+        "science:SCI-FM-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:152",
+      "term": "centre",
+      "conceptIds": [
+        "science:SCI-FM-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:153",
+      "term": "transfer",
+      "conceptIds": [
+        "science:SCI-EN-001",
+        "science:SCI-EN-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:154",
+      "term": "work",
+      "conceptIds": [
+        "science:SCI-EN-002",
+        "science:SCI-EN-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:155",
+      "term": "power",
+      "conceptIds": [
+        "science:SCI-EN-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:156",
+      "term": "kinetic energy",
+      "conceptIds": [
+        "science:SCI-EN-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:157",
+      "term": "potential energy",
+      "conceptIds": [
+        "science:SCI-EN-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:158",
+      "term": "thermometer",
+      "conceptIds": [
+        "science:SCI-EN-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:159",
+      "term": "thermal",
+      "conceptIds": [
+        "science:SCI-EN-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:160",
+      "term": "conduction",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:161",
+      "term": "convection",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:162",
+      "term": "radiation",
+      "conceptIds": [
+        "science:SCI-EN-008",
+        "science:SCI-WE-004",
+        "science:SCI-WE-016"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:163",
+      "term": "melting",
+      "conceptIds": [
+        "science:SCI-EN-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:164",
+      "term": "freezing",
+      "conceptIds": [
+        "science:SCI-EN-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:165",
+      "term": "evaporation",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-ES-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:166",
+      "term": "efficiency",
+      "conceptIds": [
+        "science:SCI-EN-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:167",
+      "term": "input",
+      "conceptIds": [
+        "science:SCI-EN-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:168",
+      "term": "output",
+      "conceptIds": [
+        "science:SCI-EN-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:169",
+      "term": "heat",
+      "conceptIds": [
+        "science:SCI-EN-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:170",
+      "term": "vibration",
+      "conceptIds": [
+        "science:SCI-WE-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:171",
+      "term": "oscillation",
+      "conceptIds": [
+        "science:SCI-WE-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:172",
+      "term": "period",
+      "conceptIds": [
+        "science:SCI-WE-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:173",
+      "term": "sound",
+      "conceptIds": [
+        "science:SCI-WE-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:174",
+      "term": "medium",
+      "conceptIds": [
+        "science:SCI-WE-002",
+        "science:SCI-WE-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:175",
+      "term": "wave",
+      "conceptIds": [
+        "science:SCI-WE-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:176",
+      "term": "pitch",
+      "conceptIds": [
+        "science:SCI-WE-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:177",
+      "term": "frequency",
+      "conceptIds": [
+        "science:SCI-WE-003",
+        "science:SCI-WE-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:178",
+      "term": "loudness",
+      "conceptIds": [
+        "science:SCI-WE-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:179",
+      "term": "vision",
+      "conceptIds": [
+        "science:SCI-WE-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:180",
+      "term": "reflection",
+      "conceptIds": [
+        "science:SCI-WE-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:181",
+      "term": "mirror",
+      "conceptIds": [
+        "science:SCI-WE-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:182",
+      "term": "angle",
+      "conceptIds": [
+        "science:SCI-WE-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:183",
+      "term": "refraction",
+      "conceptIds": [
+        "science:SCI-WE-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:184",
+      "term": "lens",
+      "conceptIds": [
+        "science:SCI-WE-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:185",
+      "term": "focus",
+      "conceptIds": [
+        "science:SCI-WE-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:186",
+      "term": "image",
+      "conceptIds": [
+        "science:SCI-WE-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:187",
+      "term": "wavelength",
+      "conceptIds": [
+        "science:SCI-WE-008",
+        "science:SCI-WE-016"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:188",
+      "term": "amplitude",
+      "conceptIds": [
+        "science:SCI-WE-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:189",
+      "term": "charge",
+      "conceptIds": [
+        "science:SCI-WE-009",
+        "science:SCI-WE-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:190",
+      "term": "positive",
+      "conceptIds": [
+        "science:SCI-WE-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:191",
+      "term": "negative",
+      "conceptIds": [
+        "science:SCI-WE-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:192",
+      "term": "current",
+      "conceptIds": [
+        "science:SCI-WE-010",
+        "science:SCI-WE-012",
+        "science:SCI-WE-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:193",
+      "term": "circuit",
+      "conceptIds": [
+        "science:SCI-WE-010",
+        "science:SCI-WE-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:194",
+      "term": "voltage",
+      "conceptIds": [
+        "science:SCI-WE-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:195",
+      "term": "potential difference",
+      "conceptIds": [
+        "science:SCI-WE-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:196",
+      "term": "resistance",
+      "conceptIds": [
+        "science:SCI-WE-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:197",
+      "term": "conductor",
+      "conceptIds": [
+        "science:SCI-WE-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:198",
+      "term": "insulator",
+      "conceptIds": [
+        "science:SCI-WE-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:199",
+      "term": "magnet",
+      "conceptIds": [
+        "science:SCI-WE-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:200",
+      "term": "pole",
+      "conceptIds": [
+        "science:SCI-WE-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:201",
+      "term": "field",
+      "conceptIds": [
+        "science:SCI-WE-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:202",
+      "term": "induction",
+      "conceptIds": [
+        "science:SCI-WE-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:203",
+      "term": "magnetic field",
+      "conceptIds": [
+        "science:SCI-WE-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:204",
+      "term": "spectrum",
+      "conceptIds": [
+        "science:SCI-WE-016"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:205",
+      "term": "soil",
+      "conceptIds": [
+        "science:SCI-ES-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:206",
+      "term": "mineral",
+      "conceptIds": [
+        "science:SCI-ES-001",
+        "science:SCI-ES-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:207",
+      "term": "rock",
+      "conceptIds": [
+        "science:SCI-ES-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:208",
+      "term": "texture",
+      "conceptIds": [
+        "science:SCI-ES-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:209",
+      "term": "grain",
+      "conceptIds": [
+        "science:SCI-ES-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:210",
+      "term": "crystal",
+      "conceptIds": [
+        "science:SCI-ES-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:211",
+      "term": "rock cycle",
+      "conceptIds": [
+        "science:SCI-ES-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:212",
+      "term": "weathering",
+      "conceptIds": [
+        "science:SCI-ES-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:213",
+      "term": "sediment",
+      "conceptIds": [
+        "science:SCI-ES-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:214",
+      "term": "condensation",
+      "conceptIds": [
+        "science:SCI-ES-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:215",
+      "term": "precipitation",
+      "conceptIds": [
+        "science:SCI-ES-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:216",
+      "term": "weather",
+      "conceptIds": [
+        "science:SCI-ES-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:217",
+      "term": "forecast",
+      "conceptIds": [
+        "science:SCI-ES-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:218",
+      "term": "humidity",
+      "conceptIds": [
+        "science:SCI-ES-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:219",
+      "term": "climate",
+      "conceptIds": [
+        "science:SCI-ES-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:220",
+      "term": "average",
+      "conceptIds": [
+        "science:SCI-ES-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:221",
+      "term": "atmosphere",
+      "conceptIds": [
+        "science:SCI-ES-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:222",
+      "term": "tectonic plate",
+      "conceptIds": [
+        "science:SCI-ES-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:223",
+      "term": "crust",
+      "conceptIds": [
+        "science:SCI-ES-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:224",
+      "term": "mantle",
+      "conceptIds": [
+        "science:SCI-ES-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:225",
+      "term": "geological time",
+      "conceptIds": [
+        "science:SCI-ES-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:226",
+      "term": "layer",
+      "conceptIds": [
+        "science:SCI-ES-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:227",
+      "term": "age",
+      "conceptIds": [
+        "science:SCI-ES-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:228",
+      "term": "fossil",
+      "conceptIds": [
+        "science:SCI-ES-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:229",
+      "term": "trace",
+      "conceptIds": [
+        "science:SCI-ES-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:230",
+      "term": "preservation",
+      "conceptIds": [
+        "science:SCI-ES-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:231",
+      "term": "rotation",
+      "conceptIds": [
+        "science:SCI-ES-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:232",
+      "term": "axis",
+      "conceptIds": [
+        "science:SCI-ES-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:233",
+      "term": "daylight",
+      "conceptIds": [
+        "science:SCI-ES-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:234",
+      "term": "season",
+      "conceptIds": [
+        "science:SCI-ES-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:235",
+      "term": "tilt",
+      "conceptIds": [
+        "science:SCI-ES-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:236",
+      "term": "orbit",
+      "conceptIds": [
+        "science:SCI-ES-013",
+        "science:SCI-ES-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:237",
+      "term": "moon",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:238",
+      "term": "phase",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:239",
+      "term": "illumination",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:240",
+      "term": "planet",
+      "conceptIds": [
+        "science:SCI-ES-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:241",
+      "term": "solar system",
+      "conceptIds": [
+        "science:SCI-ES-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:242",
+      "term": "star",
+      "conceptIds": [
+        "science:SCI-ES-016",
+        "science:SCI-ES-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:243",
+      "term": "fusion",
+      "conceptIds": [
+        "science:SCI-ES-016"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:244",
+      "term": "galaxy",
+      "conceptIds": [
+        "science:SCI-ES-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:245",
+      "term": "universe",
+      "conceptIds": [
+        "science:SCI-ES-018"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:246",
+      "term": "expansion",
+      "conceptIds": [
+        "science:SCI-ES-018"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:247",
+      "term": "evidence",
+      "conceptIds": [
+        "science:SCI-ES-018",
+        "science:SCI-SI-004",
+        "science:SCI-SI-015",
+        "science:SCI-SI-017",
+        "science:SCI-SI-018"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:248",
+      "term": "sense",
+      "conceptIds": [
+        "science:SCI-HB-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:249",
+      "term": "receptor",
+      "conceptIds": [
+        "science:SCI-HB-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:250",
+      "term": "perception",
+      "conceptIds": [
+        "science:SCI-HB-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:251",
+      "term": "muscle",
+      "conceptIds": [
+        "science:SCI-HB-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:252",
+      "term": "joint",
+      "conceptIds": [
+        "science:SCI-HB-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:253",
+      "term": "bone",
+      "conceptIds": [
+        "science:SCI-HB-002"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:254",
+      "term": "digestion",
+      "conceptIds": [
+        "science:SCI-HB-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:255",
+      "term": "absorption",
+      "conceptIds": [
+        "science:SCI-HB-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:256",
+      "term": "breathing",
+      "conceptIds": [
+        "science:SCI-HB-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:257",
+      "term": "lung",
+      "conceptIds": [
+        "science:SCI-HB-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:258",
+      "term": "oxygen",
+      "conceptIds": [
+        "science:SCI-HB-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:259",
+      "term": "heart",
+      "conceptIds": [
+        "science:SCI-HB-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:260",
+      "term": "blood",
+      "conceptIds": [
+        "science:SCI-HB-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:261",
+      "term": "circulation",
+      "conceptIds": [
+        "science:SCI-HB-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:262",
+      "term": "nerve",
+      "conceptIds": [
+        "science:SCI-HB-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:263",
+      "term": "brain",
+      "conceptIds": [
+        "science:SCI-HB-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:264",
+      "term": "signal",
+      "conceptIds": [
+        "science:SCI-HB-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:265",
+      "term": "immune system",
+      "conceptIds": [
+        "science:SCI-HB-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:266",
+      "term": "defence",
+      "conceptIds": [
+        "science:SCI-HB-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:267",
+      "term": "pathogen",
+      "conceptIds": [
+        "science:SCI-HB-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:268",
+      "term": "growth",
+      "conceptIds": [
+        "science:SCI-HB-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:269",
+      "term": "development",
+      "conceptIds": [
+        "science:SCI-HB-008",
+        "science:SCI-HB-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:270",
+      "term": "homeostasis",
+      "conceptIds": [
+        "science:SCI-HB-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:271",
+      "term": "regulation",
+      "conceptIds": [
+        "science:SCI-HB-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:272",
+      "term": "feedback",
+      "conceptIds": [
+        "science:SCI-HB-010",
+        "science:SCI-SI-018"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:273",
+      "term": "nutrition",
+      "conceptIds": [
+        "science:SCI-HB-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:274",
+      "term": "variety",
+      "conceptIds": [
+        "science:SCI-HB-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:275",
+      "term": "observation",
+      "conceptIds": [
+        "science:SCI-SI-001",
+        "science:SCI-SI-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:276",
+      "term": "inference",
+      "conceptIds": [
+        "science:SCI-SI-001"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:277",
+      "term": "measurement",
+      "conceptIds": [
+        "science:SCI-SI-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:278",
+      "term": "unit",
+      "conceptIds": [
+        "science:SCI-SI-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:279",
+      "term": "instrument",
+      "conceptIds": [
+        "science:SCI-SI-003"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:280",
+      "term": "question",
+      "conceptIds": [
+        "science:SCI-SI-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:281",
+      "term": "investigation",
+      "conceptIds": [
+        "science:SCI-SI-004"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:282",
+      "term": "prediction",
+      "conceptIds": [
+        "science:SCI-SI-005"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:283",
+      "term": "reason",
+      "conceptIds": [
+        "science:SCI-SI-005",
+        "science:SCI-SI-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:284",
+      "term": "hypothesis",
+      "conceptIds": [
+        "science:SCI-SI-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:285",
+      "term": "explanation",
+      "conceptIds": [
+        "science:SCI-SI-006",
+        "science:SCI-SI-016"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:286",
+      "term": "test",
+      "conceptIds": [
+        "science:SCI-SI-006"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:287",
+      "term": "variable",
+      "conceptIds": [
+        "science:SCI-SI-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:288",
+      "term": "change",
+      "conceptIds": [
+        "science:SCI-SI-007"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:289",
+      "term": "condition",
+      "conceptIds": [
+        "science:SCI-SI-007",
+        "science:SCI-SI-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:290",
+      "term": "comparison",
+      "conceptIds": [
+        "science:SCI-SI-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:291",
+      "term": "similarity",
+      "conceptIds": [
+        "science:SCI-SI-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:292",
+      "term": "difference",
+      "conceptIds": [
+        "science:SCI-SI-008"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:293",
+      "term": "control",
+      "conceptIds": [
+        "science:SCI-SI-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:294",
+      "term": "baseline",
+      "conceptIds": [
+        "science:SCI-SI-009"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:295",
+      "term": "sample",
+      "conceptIds": [
+        "science:SCI-SI-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:296",
+      "term": "representative",
+      "conceptIds": [
+        "science:SCI-SI-010"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:297",
+      "term": "repeatability",
+      "conceptIds": [
+        "science:SCI-SI-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:298",
+      "term": "trial",
+      "conceptIds": [
+        "science:SCI-SI-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:299",
+      "term": "result",
+      "conceptIds": [
+        "science:SCI-SI-011"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:300",
+      "term": "data",
+      "conceptIds": [
+        "science:SCI-SI-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:301",
+      "term": "table",
+      "conceptIds": [
+        "science:SCI-SI-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:302",
+      "term": "graph",
+      "conceptIds": [
+        "science:SCI-SI-012"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:303",
+      "term": "uncertainty",
+      "conceptIds": [
+        "science:SCI-SI-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:304",
+      "term": "estimate",
+      "conceptIds": [
+        "science:SCI-SI-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:305",
+      "term": "limitation",
+      "conceptIds": [
+        "science:SCI-SI-013"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:306",
+      "term": "model",
+      "conceptIds": [
+        "science:SCI-SI-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:307",
+      "term": "representation",
+      "conceptIds": [
+        "science:SCI-SI-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:308",
+      "term": "assumption",
+      "conceptIds": [
+        "science:SCI-SI-014"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:309",
+      "term": "claim",
+      "conceptIds": [
+        "science:SCI-SI-015"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:310",
+      "term": "mechanism",
+      "conceptIds": [
+        "science:SCI-SI-016"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:311",
+      "term": "cause",
+      "conceptIds": [
+        "science:SCI-SI-016"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:312",
+      "term": "argument",
+      "conceptIds": [
+        "science:SCI-SI-017"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:313",
+      "term": "revision",
+      "conceptIds": [
+        "science:SCI-SI-018"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:314",
+      "term": "ethics",
+      "conceptIds": [
+        "science:SCI-SI-019"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:315",
+      "term": "consent",
+      "conceptIds": [
+        "science:SCI-SI-019"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:316",
+      "term": "impact",
+      "conceptIds": [
+        "science:SCI-SI-019"
+      ],
+      "status": "draft",
+      "definition": null,
+      "definitionStatus": "pending",
+      "language": "en"
+    }
+  ],
+  "notes": "String-level index only; split meanings after contextual review. Definitions newly authored, not source-verified."
+}
