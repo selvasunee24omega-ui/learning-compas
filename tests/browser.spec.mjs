@@ -661,7 +661,7 @@ test('failed journal deletion preserves saved records and temporary drafts',asyn
 
 for (const width of [390,1280]) test('LLC-61 private preview and no journal save at '+width,async({page})=>{
  await page.setViewportSize({width,height:850}); await page.goto('/#wonder');
- const q='How are human babies made?';
+ const q='Why are dragonflies mating?';
  await page.getByLabel('Private question').fill(q);
  await page.getByRole('button',{name:'Preview reviewed explanation'}).click();
  await expect(page.getByText('No released explanation is available yet.',{exact:false})).toBeVisible();
@@ -680,7 +680,7 @@ for (const width of [390,1280]) test('LLC-61 private preview and no journal save
 });
 
 test('LLC-61 observation cannot persist recognized sensitive text',async({page})=>{
- await page.goto('/#observe'); const words='How are human babies made?';
+ await page.goto('/#observe'); const words='Why are dragonflies mating?';
  await page.getByLabel('What did we notice?').fill(words);
  await page.getByRole('button',{name:'Save observation'}).click();
  await expect(page.getByRole('alert')).toContainText('Sensitive details are not saved');
@@ -734,6 +734,10 @@ for(const [wonder,expected] of [
  })
 }
 
+for(const width of [390,1280]){
+ test('LLC-63 temporary encounter context and willingness at '+width,async({page})=>{
+  await page.setViewportSize({width,height:850})
+  await page.goto('/#observe')
   await page.getByLabel('What did we notice?').fill('The evening sky changed and the sunset moved.')
   await page.getByRole('button',{name:'Save observation'}).click()
   await page.getByRole('link',{name:'Explore this noticing'}).click()
@@ -779,29 +783,3 @@ for(const width of [390,1280]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
  })
 }
-
-for(const width of [390,1280]){
- test('LLC-63 temporary encounter context and willingness at '+width,async({page})=>{
-  await page.setViewportSize({width,height:850})
-  await page.goto('/#observe')
-  await page.getByLabel('What did we notice?').fill('The evening sky changed and the sunset moved.')
-  await page.getByRole('button',{name:'Save observation'}).click()
-  await page.getByRole('link',{name:'Explore this noticing'}).click()
-  await page.getByRole('button',{name:'Explore further'}).click()
-  await page.getByRole('button',{name:'Subject knowledge'}).click()
-  await page.getByText('Tell us a little more (optional)',{exact:true}).click()
-  const note='Synthetic transient observation LLC63'
-  await page.getByLabel('What did your child say or do?').fill(note)
-  await expect(page.getByLabel('What kind of support would they like?')).toHaveCount(0)
-  await expect(page.getByText(/Earth’s rotation/)).toBeVisible()
-  await page.getByRole('button',{name:'Keep for later',exact:true}).click()
-  await expect(page.getByText(/Earth’s rotation/)).toHaveCount(0)
-  await page.getByRole('button',{name:'Return to this wonder',exact:true}).click()
-  await expect(page.getByText(/Earth’s rotation/)).toBeVisible()
-  expect(await page.evaluate(n=>JSON.stringify([Object.entries(localStorage),Object.entries(sessionStorage)]).includes(n),note)).toBe(false)
-  await page.reload()
-  expect(await page.evaluate(n=>JSON.stringify([Object.entries(localStorage),Object.entries(sessionStorage)]).includes(n),note)).toBe(false)
-  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
- })
-}
-
