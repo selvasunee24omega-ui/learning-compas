@@ -242,6 +242,7 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
   const result=decision.kind==='explain'?decision.knowledge:undefined
+  const allowRecommendations=choice==='explain' && decision.kind==='explain' && result?.kind==='answer'
   return <div>
     <details><summary>Tell us a little more (optional)</summary>
       <label className="field"><span>What did your child say or do?</span><textarea value={observed} onChange={e=>setObserved(e.target.value)} rows={3}/></label>
@@ -257,10 +258,10 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
     </>}
-    {choice==='explain' && decision.kind!=='pause' && <ContextualLibraryOffer key={words??''} question={words??''} willing={willing}/>}
-    {choice==='explain' && decision.kind!=='pause' && <ContextualJoyOffer key={words??''} question={words??''}/>}
-    {choice==='explain' && decision.kind!=='pause' && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing}/>}
-    {choice==='explain' && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
+    {allowRecommendations && <ContextualLibraryOffer key={words??''} question={words??''} willing={willing}/>}
+    {allowRecommendations && <ContextualJoyOffer key={words??''} question={words??''}/>}
+    {allowRecommendations && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing} discoveryAllowed={allowRecommendations}/>}
+    {allowRecommendations && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
       <summary>More ways to explore (optional)</summary>
       {Object.entries(decision.resources).map(([category,ids])=>{
         const labels:Record<string,string>={representation:'See it another way',practical:'Try together',storyAndHumour:'Stories and humour',expression:'Expression Studio',library:'Living Library',parentDepth:'Parent knowledge',vocabulary:'Words',connections:'Learning connections'}
@@ -308,10 +309,10 @@ function ContextualJoyOffer({question}:{question:string}) {
   </details>
 }
 
-function ContextualExpressionOffer({question,willing}:{question:string;willing:boolean}) {
+function ContextualExpressionOffer({question,willing,discoveryAllowed}:{question:string;willing:boolean;discoveryAllowed:boolean}) {
   const [ready,setReady]=useState(false)
   const [selected,setSelected]=useState('')
-  const options=contextualExpressionOptions(question,verifiedToolkit,verifiedExpressions,{willing,safe:true,paused:false})
+  const options=contextualExpressionOptions(question,verifiedToolkit,verifiedExpressions,{willing,safe:discoveryAllowed,paused:false})
   const option=options.find(o=>o.id===selected)
   const [skipped,setSkipped]=useState<string[]>([])
   const spark=ready?contextualExpression(question,verifiedToolkit,option?verifiedExpressions.filter(s=>s.id===option.id):verifiedExpressions,{mode:'discover',availableMaterials:option?.materials??[],chosen:option?.form},{willing,safe:ready,paused:false},skipped):null
