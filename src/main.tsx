@@ -290,8 +290,8 @@ function ContextualLibraryOffer({question,willing}:{question:string;willing:bool
  const resource=ready?contextualLibrary(question,verifiedToolkit,{band:'6-9',language:'en',willing,safe:ready,paused:false,sensitive:false,privateInner:false,requested:true,readinessConfirmed:ready,medium:medium||undefined,skipped,today:new Date().toISOString().slice(0,10)}):null
  const library=resource?.detail?.library
  return <details><summary>Living Library (optional)</summary>
-  <label className="field"><span>What would your child enjoy exploring?</span><select value={medium} onChange={e=>{setMedium(e.target.value as typeof medium);setReady(false);setSkipped([])}}><option value="">Any medium</option>{libraryMedia.map(m=><option key={m} value={m}>{m.replaceAll('-',' ')}</option>)}</select></label>
-  <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> My child wants a resource, is ready to explore, and this is a safe, non-sensitive moment.</label>
+  <label className="field"><span>Filter by medium (optional)</span><select value={medium} onChange={e=>{setMedium(e.target.value as typeof medium);setReady(false);setSkipped([])}}><option value="">Any medium</option>{libraryMedia.map(m=><option key={m} value={m}>{m.replaceAll('-',' ')}</option>)}</select></label>
+  <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show a reviewed resource — my child is interested and this is a safe, suitable moment.</label>
   {ready && (resource&&library?<section><h4>{resource.title}</h4><p>{library.creator} · {library.medium.replaceAll('-',' ')}</p><p>Why this resource: {library.purpose}</p><p>Readiness: {library.readiness}</p><p>Introduce it: {library.introduction}</p><p>Access: {library.accessRoute} (checked {library.availabilityChecked})</p><p>Alternative: {library.accessibleAlternative}</p><p>Permitted use: {library.permittedUse}</p><p>Source: {resource.source}</p>{resource.href&&<a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}<button type="button" onClick={()=>setSkipped(ids=>[...ids,resource.id])}>Another resource</button></section>:<p role="status">No reviewed resource matches these preferences right now.</p>)}
   {ready&&<button type="button" onClick={()=>setReady(false)}>Not now</button>}
  </details>
@@ -301,7 +301,7 @@ function ContextualJoyOffer({question}:{question:string}) {
   const [confirmed,setConfirmed]=useState(false)
   const joy=confirmed&&mode?contextualJoy(question,verifiedToolkit,{inquiry:{text:question,ageBand:'6-9',readiness:'concrete',hazard:'none-reported'},language:'en',paused:false,declined:false,distressed:false,sensitive:false,privateInner:false,directAnswer:false,requestedMode:mode}):null
   return <details><summary>Stories and playful ideas (optional)</summary>
-    <label className="field"><span>What would your child enjoy?</span><select value={mode} onChange={e=>{setMode(e.target.value as JoyMode|'');setConfirmed(false)}}><option value="">Choose only if interested</option><option value="story">Story</option><option value="humour">Humour</option><option value="riddle">Riddle</option><option value="role-play">Role-play</option><option value="play">Play</option><option value="analogy">Analogy</option></select></label>
+    <label className="field"><span>Choose a playful idea (optional)</span><select value={mode} onChange={e=>{setMode(e.target.value as JoyMode|'');setConfirmed(false)}}><option value="">Choose only if interested</option><option value="story">Story</option><option value="humour">Humour</option><option value="riddle">Riddle</option><option value="role-play">Role-play</option><option value="play">Play</option><option value="analogy">Analogy</option></select></label>
     {mode && <label><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> My child wants this, can follow a concrete example, and this is a safe, non-sensitive moment without distress.</label>}
     {confirmed && (joy?<section><h4>{joy.title}</h4><p>{joy.instruction}</p><p>{joy.detail?.joy?.factualNote}</p><p>{joy.detail?.joy?.accessibleAlternative}</p><p className="step-hint">Source: {joy.source}</p><button type="button" onClick={()=>{setConfirmed(false);setMode('')}}>Not now</button></section>:<p>No reviewed playful resource is available for this moment.</p>)}
   </details>
@@ -312,7 +312,7 @@ function ContextualExpressionOffer({question,willing}:{question:string;willing:b
   const [skipped,setSkipped]=useState<string[]>([])
   const spark=ready?contextualExpression(question,verifiedToolkit,verifiedExpressions,{mode:'discover',availableMaterials:[]},{willing,safe:ready,paused:false},skipped):null
   return <details><summary>Expression Studio (optional)</summary>
-    <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> My child wants an expression invitation, is not already creating, and the situation is safe.</label>
+    <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show a creative invitation — my child is interested, not already creating, and this is a safe moment.</label>
     {ready && (spark?<><p>{spark.prompt}</p><p className="step-hint">{spark.reason}</p><button type="button" onClick={()=>setSkipped(ids=>[...ids,spark.id])}>Another invitation</button><button type="button" onClick={()=>setReady(false)}>Not now</button></>:<p>No reviewed no-material invitation is available for this question.</p>)}
   </details>
 }
