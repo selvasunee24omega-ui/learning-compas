@@ -20,7 +20,7 @@ import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import verifiedExpressions from 'virtual:compass-expression'
 import { contextualExpression, contextualExpressionOptions } from './question-led/contextualExpression'
-import { contextualJoy } from './question-led/contextualJoy'
+import { contextualJoy, contextualJoyOptions } from './question-led/contextualJoy'
 import type { JoyMode } from './joy'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
@@ -301,11 +301,14 @@ function ContextualLibraryOffer({question,willing}:{question:string;willing:bool
 function ContextualJoyOffer({question}:{question:string}) {
   const [mode,setMode]=useState<JoyMode|''>('')
   const [confirmed,setConfirmed]=useState(false)
-  const joy=confirmed&&mode?contextualJoy(question,verifiedToolkit,{inquiry:{text:question,ageBand:'6-9',readiness:'concrete',hazard:'none-reported'},language:'en',paused:false,declined:false,distressed:false,sensitive:false,privateInner:false,directAnswer:false,requestedMode:mode}):null
+  const context={inquiry:{text:question,ageBand:'6-9',readiness:'concrete',hazard:'none-reported'},language:'en',paused:false,declined:false,distressed:false,sensitive:false,privateInner:false,directAnswer:false,} as const
+  const options=confirmed?contextualJoyOptions(question,verifiedToolkit,context):[]
+  const joy=confirmed&&mode?contextualJoy(question,verifiedToolkit,{...context,requestedMode:mode}):null
   return <details><summary>Stories and playful ideas (optional)</summary>
-    <label className="field"><span>Choose a playful idea (optional)</span><select value={mode} onChange={e=>{setMode(e.target.value as JoyMode|'');setConfirmed(false)}}><option value="">Choose only if interested</option><option value="story">Story</option><option value="humour">Humour</option><option value="riddle">Riddle</option><option value="role-play">Role-play</option><option value="play">Play</option><option value="analogy">Analogy</option></select></label>
-    {mode && <label><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/> My child wants this, can follow a concrete example, and this is a safe, non-sensitive moment without distress.</label>}
-    {confirmed && (joy?<section><h4>{joy.title}</h4><p>{joy.instruction}</p><p>{joy.detail?.joy?.factualNote}</p><p>{joy.detail?.joy?.accessibleAlternative}</p><p className="step-hint">Source: {joy.source}</p><button type="button" onClick={()=>{setConfirmed(false);setMode('')}}>Not now</button></section>:<p>No reviewed playful resource is available for this moment.</p>)}
+    <label><input type="checkbox" checked={confirmed} onChange={e=>{setConfirmed(e.target.checked);setMode('')}}/> My child is interested, can follow a concrete example, and this is a safe, non-sensitive moment without distress.</label>
+    {confirmed && options.map(o=><button type="button" key={o.id} aria-pressed={mode===o.mode} onClick={()=>setMode(o.mode)}>{o.title} · {o.mode}</button>)}
+    {confirmed && mode && (joy?<section><h4>{joy.title}</h4><p>{joy.instruction}</p><p>{joy.detail?.joy?.factualNote}</p><p>{joy.detail?.joy?.accessibleAlternative}</p><p className="step-hint">Source: {joy.source}</p><button type="button" onClick={()=>{setConfirmed(false);setMode('')}}>Not now</button></section>:<p>No reviewed playful resource is available for this moment.</p>)}
+    {confirmed && !options.length && <p>No reviewed playful resource is available for this moment.</p>}
   </details>
 }
 
