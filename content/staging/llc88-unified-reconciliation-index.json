@@ -1,0 +1,5859 @@
+{
+  "version": 1,
+  "status": "draft",
+  "sources": [
+    {
+      "path": "content/staging/llc88-navigation.json",
+      "blobSha": "77fe8ea88c6187a358a72d2bf3de6d9ed17584aa"
+    },
+    {
+      "path": "content/staging/llc88-math-science-source-crosswalk.json",
+      "blobSha": "9fa334cefa579415957d0cdb3a4395a3882467bd"
+    },
+    {
+      "path": "content/staging/llc88-atlas-source-crosswalk.json",
+      "blobSha": "e51d26f900f4d7e175c8276de28e0b5fef97da2c"
+    },
+    {
+      "path": "content/staging/llc88-social-history-crosswalk.json",
+      "blobSha": "ec1ce2d981e96ade9ae9cb0443c121aa24f452cd"
+    }
+  ],
+  "counts": {
+    "nodes": 812,
+    "matched": 123,
+    "ambiguous": 15,
+    "unmatched": 689
+  },
+  "index": [
+    {
+      "nodeId": "everyday",
+      "label": "Everyday Life",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01",
+      "label": "In the Kitchen",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:01",
+      "label": "Ingredients",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:02",
+      "label": "Preparation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:03",
+      "label": "Cooking",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:04",
+      "label": "Transformations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:05",
+      "label": "Taste and aroma",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:06",
+      "label": "Nutrition",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-011",
+          "label": "Nutrition",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:01:07",
+      "label": "Measurement",
+      "candidates": [
+        {
+          "sourceId": "SCI-SI-003",
+          "label": "Measurement",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:01:08",
+      "label": "Food origins",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:09",
+      "label": "Cultures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:10",
+      "label": "Preservation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:11",
+      "label": "Tools",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:12",
+      "label": "Responsibility",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:13",
+      "label": "Cooking methods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:14",
+      "label": "Food transformations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:15",
+      "label": "Tastes and smells",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:16",
+      "label": "Measurements",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:01:17",
+      "label": "Kitchen tools",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02",
+      "label": "Around Our Home",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:01",
+      "label": "Water",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:02",
+      "label": "Electricity",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:03",
+      "label": "Light",
+      "candidates": [
+        {
+          "sourceId": "SCI-WE-004",
+          "label": "Light",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:02:04",
+      "label": "Air",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:05",
+      "label": "Machines",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:06",
+      "label": "Materials",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:07",
+      "label": "Buildings",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:08",
+      "label": "Fabrics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:09",
+      "label": "Cleaning",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:10",
+      "label": "Time",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:11",
+      "label": "Digital devices",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:12",
+      "label": "Light and shadows",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:02:13",
+      "label": "Temperature",
+      "candidates": [
+        {
+          "sourceId": "SCI-EN-007",
+          "label": "Temperature",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "M31",
+          "label": "Temperature",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "everyday:02:14",
+      "label": "Furniture",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03",
+      "label": "Garden & Outdoors",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:01",
+      "label": "Seeds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:02",
+      "label": "Leaves and flowers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:03",
+      "label": "Insects",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:04",
+      "label": "Birds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:05",
+      "label": "Soil and rocks",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:06",
+      "label": "Water",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:07",
+      "label": "Tiny living worlds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:08",
+      "label": "Ecosystems",
+      "candidates": [
+        {
+          "sourceId": "SCI-EC-004",
+          "label": "Ecosystems",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:03:09",
+      "label": "Growing food",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:10",
+      "label": "Plants",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:11",
+      "label": "Small animals",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:03:12",
+      "label": "Growth",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-008",
+          "label": "Growth",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:03:13",
+      "label": "Habitats",
+      "candidates": [
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:03:14",
+      "label": "Biodiversity",
+      "candidates": [
+        {
+          "sourceId": "SCI-EC-009",
+          "label": "Biodiversity",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:04",
+      "label": "Looking at the Sky",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:01",
+      "label": "Day and night",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-012",
+          "label": "Day and night",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:04:02",
+      "label": "Sun",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:03",
+      "label": "Moon",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:04",
+      "label": "Stars",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-016",
+          "label": "Stars",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:04:05",
+      "label": "Clouds and rain",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:06",
+      "label": "Thunder and lightning",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:07",
+      "label": "Wind",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:08",
+      "label": "Seasons",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-013",
+          "label": "Seasons",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:04:09",
+      "label": "Colours",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:10",
+      "label": "Space",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-006",
+          "label": "space",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        },
+        {
+          "domain": "D05",
+          "group": "Spatial thinking",
+          "label": "Space",
+          "sourceSection": "H1.1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "everyday:04:11",
+      "label": "Planets",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:04:12",
+      "label": "Weather",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-006",
+          "label": "Weather",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:05",
+      "label": "Our Neighbourhood",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:01",
+      "label": "Work",
+      "candidates": [
+        {
+          "sourceId": "SCI-EN-002",
+          "label": "Work",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:05:02",
+      "label": "Buildings",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:03",
+      "label": "Roads",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:04",
+      "label": "Sanitation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:05",
+      "label": "Shared spaces",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:06",
+      "label": "Governance",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Governance",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:05:07",
+      "label": "History",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:08",
+      "label": "Biodiversity",
+      "candidates": [
+        {
+          "sourceId": "SCI-EC-009",
+          "label": "Biodiversity",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:05:09",
+      "label": "Relationships",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:10",
+      "label": "Community workers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:11",
+      "label": "Public services",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Public services",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:05:12",
+      "label": "Schools",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:13",
+      "label": "Healthcare",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:05:14",
+      "label": "Local livelihoods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06",
+      "label": "Markets & Shopping",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:01",
+      "label": "Money",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:02",
+      "label": "Prices",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:03",
+      "label": "Measurement",
+      "candidates": [
+        {
+          "sourceId": "SCI-SI-003",
+          "label": "Measurement",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:06:04",
+      "label": "Materials",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:05",
+      "label": "Supply chains",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:06",
+      "label": "Workers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:07",
+      "label": "Packaging",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:08",
+      "label": "Business",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:09",
+      "label": "Consumption",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:10",
+      "label": "Weights and measures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:11",
+      "label": "Goods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:12",
+      "label": "Production",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:13",
+      "label": "Trade",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:06:14",
+      "label": "Consumer choices",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07",
+      "label": "On the Move",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:01",
+      "label": "Vehicles",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:02",
+      "label": "Routes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:03",
+      "label": "Maps",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:04",
+      "label": "Distance and time",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:05",
+      "label": "Landscapes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:06",
+      "label": "Cultures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:07",
+      "label": "History",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:08",
+      "label": "Environment",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:09",
+      "label": "Journeys",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:07:10",
+      "label": "Speed",
+      "candidates": [
+        {
+          "sourceId": "SCI-FM-002",
+          "label": "Speed",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "M37",
+          "label": "Speed",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "everyday:07:11",
+      "label": "Transport systems",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-009",
+          "label": "Transport systems",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:08",
+      "label": "Festivals & Traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:01",
+      "label": "Reasons",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:02",
+      "label": "Food",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:03",
+      "label": "Patterns",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:04",
+      "label": "Music and dance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:05",
+      "label": "Calendars",
+      "candidates": [
+        {
+          "sourceId": "M29",
+          "label": "Calendars",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:08:06",
+      "label": "Stories",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:07",
+      "label": "Livelihoods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:08",
+      "label": "Cultures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:09",
+      "label": "Celebrations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:10",
+      "label": "Customs",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:11",
+      "label": "Clothing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:12",
+      "label": "Symbols",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:13",
+      "label": "Rituals",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:14",
+      "label": "Beliefs",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:08:15",
+      "label": "Cultural diversity",
+      "candidates": [
+        {
+          "domain": "D05",
+          "group": "Anthropology",
+          "label": "Cultural diversity",
+          "sourceSection": "H1.1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        },
+        {
+          "domain": "D05",
+          "group": "Anthropology reuse",
+          "label": "Cultural diversity",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "everyday:09",
+      "label": "Our Body & Daily Routines",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:09:01",
+      "label": "Senses",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-001",
+          "label": "Senses",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:09:02",
+      "label": "Digestion",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-003",
+          "label": "Digestion",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:09:03",
+      "label": "Breathing",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-004",
+          "label": "Breathing",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:09:04",
+      "label": "Movement",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-002",
+          "label": "Movement",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:09:05",
+      "label": "Sleep",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:09:06",
+      "label": "Growth",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-008",
+          "label": "Growth",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:09:07",
+      "label": "Hygiene",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:09:08",
+      "label": "Attention",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        },
+        {
+          "domain": "D12",
+          "group": "Psychology",
+          "label": "Attention",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "everyday:09:09",
+      "label": "Feelings",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:09:10",
+      "label": "Food",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:09:11",
+      "label": "Bodily functions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:09:12",
+      "label": "Rest",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:09:13",
+      "label": "Personal care",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10",
+      "label": "People & Relationships",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:01",
+      "label": "Feelings",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:02",
+      "label": "Needs",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-003",
+          "label": "needs",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:10:03",
+      "label": "Listening",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:10:04",
+      "label": "Friendship",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:05",
+      "label": "Disagreements",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:06",
+      "label": "Family",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:07",
+      "label": "Choices",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:08",
+      "label": "Helping",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:09",
+      "label": "Differences",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:10",
+      "label": "Compassionate communication",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:10:11",
+      "label": "Cooperation",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-008",
+          "label": "cooperation",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:10:12",
+      "label": "Boundaries",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-006",
+          "label": "boundaries",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:10:13",
+      "label": "Belonging",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-001",
+          "label": "belonging",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:11",
+      "label": "Sounds, Words & Stories",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:01",
+      "label": "Sound",
+      "candidates": [
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "everyday:11:02",
+      "label": "Music",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:03",
+      "label": "Languages",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:04",
+      "label": "Family stories",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:05",
+      "label": "Imagination",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06",
+      "label": "Poetry and wordplay",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01",
+      "label": "Rhymes and sound patterns",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:01",
+      "label": "Rhyming words",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:02",
+      "label": "Syllables",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:03",
+      "label": "Alliteration",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:04",
+      "label": "Assonance and consonance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:05",
+      "label": "Onomatopoeia",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:06",
+      "label": "Repetition and refrains",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:07",
+      "label": "Rhyme schemes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:01:08",
+      "label": "Inventing words",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:02",
+      "label": "Rhythm and musicality",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:03",
+      "label": "Painting with words",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:04",
+      "label": "Playing with words",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:05",
+      "label": "Poetry and feelings",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:06",
+      "label": "Poetry across cultures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:07",
+      "label": "Forms of poetry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:06:08",
+      "label": "Becoming a poet",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:07",
+      "label": "Silence and listening",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:08",
+      "label": "Creating stories",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:09",
+      "label": "Voices",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:10",
+      "label": "Conversations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:11:11",
+      "label": "Humour",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12",
+      "label": "Caring for Our World",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:01",
+      "label": "Water",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:02",
+      "label": "Waste",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:03",
+      "label": "Energy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:04",
+      "label": "Plants",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:05",
+      "label": "Animals",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:06",
+      "label": "Shared spaces",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:07",
+      "label": "Repair and reuse",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:08",
+      "label": "Community",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:09",
+      "label": "Consequences",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:10",
+      "label": "Conservation",
+      "candidates": [
+        {
+          "sourceId": "N08",
+          "label": "conservation",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "M05",
+          "label": "Conservation",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "everyday:12:11",
+      "label": "Environmental responsibility",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "everyday:12:12",
+      "label": "Shared resources",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains",
+      "label": "Knowledge Domains",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01",
+      "label": "Nature & living systems",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01:01",
+      "label": "Cells",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-003",
+          "label": "Cells",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:01:02",
+      "label": "Botany",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01:03",
+      "label": "Zoology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01:04",
+      "label": "Microbiology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01:05",
+      "label": "Fungi",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01:06",
+      "label": "Genetics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01:07",
+      "label": "Evolution",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-014",
+          "label": "Evolution",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:01:08",
+      "label": "Ecology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:01:09",
+      "label": "Biotechnology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02",
+      "label": "Physical world & science",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:01",
+      "label": "Matter",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:02",
+      "label": "Chemistry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:03",
+      "label": "Forces",
+      "candidates": [
+        {
+          "sourceId": "SCI-FM-005",
+          "label": "Forces",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:02:04",
+      "label": "Energy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:05",
+      "label": "Thermal science",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:06",
+      "label": "Waves",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:07",
+      "label": "Electromagnetism",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:08",
+      "label": "Optics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:09",
+      "label": "Earth science",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:10",
+      "label": "Astronomy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:11",
+      "label": "Scientific inquiry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:02:12",
+      "label": "Modern physics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03",
+      "label": "Mathematics & patterns",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:01",
+      "label": "Number",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:02",
+      "label": "Algebra",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:03",
+      "label": "Geometry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:04",
+      "label": "Measurement",
+      "candidates": [
+        {
+          "sourceId": "SCI-SI-003",
+          "label": "Measurement",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:03:05",
+      "label": "Data",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:06",
+      "label": "Probability",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:07",
+      "label": "Proportion",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:08",
+      "label": "Logic",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:09",
+      "label": "Proof",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:03:10",
+      "label": "Modelling",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04",
+      "label": "Language & literature",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:01",
+      "label": "Oral language",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:02",
+      "label": "Literacy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:03",
+      "label": "Grammar",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:04",
+      "label": "Vocabulary",
+      "candidates": [
+        {
+          "sourceId": "CAND-LAN-009",
+          "label": "vocabulary",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:04:05",
+      "label": "Writing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:06",
+      "label": "Poetry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:07",
+      "label": "Literature",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:08",
+      "label": "Rhetoric",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:04:09",
+      "label": "Media literacy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05",
+      "label": "History, geography & culture",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:01",
+      "label": "Human origins",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:02",
+      "label": "Archaeology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:03",
+      "label": "Indian history",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:04",
+      "label": "World history",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:05",
+      "label": "Civilizations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:06",
+      "label": "Geography",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:07",
+      "label": "Anthropology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:05:08",
+      "label": "Cultural and religious traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06",
+      "label": "Arts, music & movement",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:01",
+      "label": "Visual arts",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:02",
+      "label": "Music",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:03",
+      "label": "Composition",
+      "candidates": [
+        {
+          "sourceId": "N13",
+          "label": "composition",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "CAND-ART-007",
+          "label": "composition",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        },
+        {
+          "sourceId": "CAND-MUS-014",
+          "label": "composition",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "domains:06:04",
+      "label": "Dance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:05",
+      "label": "Theatre",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:06",
+      "label": "Craft",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:07",
+      "label": "Design",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:08",
+      "label": "Aesthetics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:06:09",
+      "label": "Art history",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07",
+      "label": "Making & technology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07:01",
+      "label": "Materials",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07:02",
+      "label": "Tools",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07:03",
+      "label": "Engineering",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07:04",
+      "label": "Mechanisms",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:07:05",
+      "label": "Electronics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07:06",
+      "label": "Computing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07:07",
+      "label": "Coding",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-010",
+          "label": "coding",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:07:08",
+      "label": "Robotics",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-013",
+          "label": "robotics",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:07:09",
+      "label": "AI",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:07:10",
+      "label": "Invention",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08",
+      "label": "Body, health & wellbeing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08:01",
+      "label": "Anatomy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08:02",
+      "label": "Physiology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08:03",
+      "label": "Nutrition",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-011",
+          "label": "Nutrition",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:08:04",
+      "label": "Movement",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-002",
+          "label": "Movement",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:08:05",
+      "label": "Sleep",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08:06",
+      "label": "Hygiene",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08:07",
+      "label": "Health literacy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08:08",
+      "label": "Development",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:08:09",
+      "label": "First aid",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:09",
+      "label": "Relationships & Compassionate Communication",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:09:01",
+      "label": "Belonging",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-001",
+          "label": "belonging",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:09:02",
+      "label": "Feelings",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:09:03",
+      "label": "Needs",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-003",
+          "label": "needs",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:09:04",
+      "label": "Empathy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:09:05",
+      "label": "Listening",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:09:06",
+      "label": "Boundaries",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-006",
+          "label": "boundaries",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:09:07",
+      "label": "Consent",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-007",
+          "label": "consent",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:09:08",
+      "label": "Collaboration",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:09:09",
+      "label": "Conflict",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:09:10",
+      "label": "Repair",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10",
+      "label": "Practical life & financial literacy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10:01",
+      "label": "Self-care",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10:02",
+      "label": "Household skills",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10:03",
+      "label": "Food",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10:04",
+      "label": "Gardening",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10:05",
+      "label": "Planning",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10:06",
+      "label": "Money",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:10:07",
+      "label": "Budgeting",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-008",
+          "label": "budgeting",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:10:08",
+      "label": "Saving",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-009",
+          "label": "saving",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:10:09",
+      "label": "Banking",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-011",
+          "label": "banking",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:10:10",
+      "label": "Enterprise",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11",
+      "label": "Society, ethics & service",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11:01",
+      "label": "Community",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11:02",
+      "label": "Civics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11:03",
+      "label": "Governance",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Governance",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:11:04",
+      "label": "Law",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11:05",
+      "label": "Economics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11:06",
+      "label": "Human rights",
+      "candidates": [
+        {
+          "domain": "D11",
+          "group": "Political science",
+          "label": "Human rights",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:11:07",
+      "label": "Ethics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11:08",
+      "label": "Sustainability",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:11:09",
+      "label": "Service",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:12",
+      "label": "Self-inquiry & inner awareness",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:12:01",
+      "label": "Sensory awareness",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:12:02",
+      "label": "Attention",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        },
+        {
+          "domain": "D12",
+          "group": "Psychology",
+          "label": "Attention",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "domains:12:03",
+      "label": "Emotions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:12:04",
+      "label": "Metacognition",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-006",
+          "label": "metacognition",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:12:05",
+      "label": "Psychology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:12:06",
+      "label": "Habits",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-008",
+          "label": "habits",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:12:07",
+      "label": "Values",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-009",
+          "label": "values",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:12:08",
+      "label": "Identity",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-010",
+          "label": "identity",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "domains:12:09",
+      "label": "Philosophy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "domains:12:10",
+      "label": "Purpose",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests",
+      "label": "Interests",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01",
+      "label": "Animals & Dinosaurs",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:01",
+      "label": "Insects",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:02",
+      "label": "Birds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:03",
+      "label": "Mammals",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:04",
+      "label": "Reptiles and amphibians",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:05",
+      "label": "Ocean life",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:06",
+      "label": "Dinosaurs",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:07",
+      "label": "Intelligence",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:08",
+      "label": "Homes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:09",
+      "label": "Adaptation",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-013",
+          "label": "Adaptation",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:01:10",
+      "label": "Ecosystems",
+      "candidates": [
+        {
+          "sourceId": "SCI-EC-004",
+          "label": "Ecosystems",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:01:11",
+      "label": "Fossils",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-011",
+          "label": "Fossils",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:01:12",
+      "label": "Animal behaviour",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:01:13",
+      "label": "Evolution",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-014",
+          "label": "Evolution",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:02",
+      "label": "Space & the Universe",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:01",
+      "label": "Sun",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:02",
+      "label": "Moon",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:03",
+      "label": "Planets",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:04",
+      "label": "Stars",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-016",
+          "label": "Stars",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:02:05",
+      "label": "Galaxies",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-017",
+          "label": "Galaxies",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:02:06",
+      "label": "Universe",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:07",
+      "label": "Gravity",
+      "candidates": [
+        {
+          "sourceId": "SCI-FM-006",
+          "label": "Gravity",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:02:08",
+      "label": "Space travel",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:09",
+      "label": "Life beyond Earth",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:10",
+      "label": "Cultural astronomy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:11",
+      "label": "Solar system",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-015",
+          "label": "Solar system",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:02:12",
+      "label": "Black holes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:13",
+      "label": "Eclipses",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:14",
+      "label": "Telescopes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:02:15",
+      "label": "Origin of the universe",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03",
+      "label": "Music & Instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:01",
+      "label": "Sound",
+      "candidates": [
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:01:01",
+      "label": "Vibration",
+      "candidates": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:01:02",
+      "label": "Propagation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:01:03",
+      "label": "Pitch and frequency",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:01:04",
+      "label": "Loudness",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:01:05",
+      "label": "Resonance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:01:06",
+      "label": "Timbre",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:01:07",
+      "label": "Harmonics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:01:08",
+      "label": "Acoustics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:01:09",
+      "label": "Hearing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:02",
+      "label": "Musical language",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:02:01",
+      "label": "Pulse",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-001",
+          "label": "pulse",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:02:02",
+      "label": "Rhythm",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-002",
+          "label": "rhythm",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:02:03",
+      "label": "Tempo",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-004",
+          "label": "tempo",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:02:04",
+      "label": "Melody",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-008",
+          "label": "melody",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:02:05",
+      "label": "Scales",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:02:06",
+      "label": "Raga",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:02:07",
+      "label": "Tala",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:02:08",
+      "label": "Harmony",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-016",
+          "label": "harmony",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:02:09",
+      "label": "Notation",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-010",
+          "label": "notation",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:02:10",
+      "label": "Musical form",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-017",
+          "label": "musical form",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:03",
+      "label": "Voice",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:03:01",
+      "label": "Vocal mechanism",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:03:02",
+      "label": "Speech and singing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:03:03",
+      "label": "Traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:03:04",
+      "label": "Lyrics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:03:05",
+      "label": "Group singing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:03:06",
+      "label": "Technology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:03:07",
+      "label": "Vocal care",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04",
+      "label": "Instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:01",
+      "label": "Wind instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:01:01",
+      "label": "Bansuri",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:01:02",
+      "label": "Nadaswaram",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:01:03",
+      "label": "Flute",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:01:04",
+      "label": "Shehnai",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:01:05",
+      "label": "Clarinet",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:02",
+      "label": "String instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:02:01",
+      "label": "Veena",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:02:02",
+      "label": "Sitar",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:02:03",
+      "label": "Violin",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:02:04",
+      "label": "Guitar",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:02:05",
+      "label": "Harp",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:02:06",
+      "label": "Sarangi",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:03",
+      "label": "Percussion",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:03:01",
+      "label": "Mridangam",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:03:02",
+      "label": "Tabla",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:03:03",
+      "label": "Ghatam",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:03:04",
+      "label": "Cajon",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:03:05",
+      "label": "Drums",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:04",
+      "label": "Keyboard instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:04:01",
+      "label": "Piano",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:04:02",
+      "label": "Harmonium",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:04:03",
+      "label": "Organ",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:04:04",
+      "label": "Keyboard",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:05",
+      "label": "Electronic instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:06",
+      "label": "Traditional and Indigenous instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:07",
+      "label": "Unusual instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:04:08",
+      "label": "Classification",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-015",
+          "label": "Classification",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "SCI-SI-002",
+          "label": "Classification",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "A01",
+          "label": "Classification",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "D01",
+          "label": "Classification",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "L02",
+          "label": "Classification",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "interests:03:04:09",
+      "label": "Comparison",
+      "candidates": [
+        {
+          "sourceId": "N65",
+          "label": "comparison",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "SCI-SI-008",
+          "label": "Comparison",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "interests:03:05",
+      "label": "Indian traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:01",
+      "label": "Carnatic",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:02",
+      "label": "Hindustani",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:03",
+      "label": "Tamil heritage",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:04",
+      "label": "Folk",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:05",
+      "label": "Indigenous",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:06",
+      "label": "Devotional",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:07",
+      "label": "Film",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:08",
+      "label": "Contemporary",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:05:09",
+      "label": "Dance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06",
+      "label": "World traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:01",
+      "label": "Western classical",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:02",
+      "label": "African",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:03",
+      "label": "East Asian",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:04",
+      "label": "Middle Eastern",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:05",
+      "label": "Latin American",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:06",
+      "label": "Indigenous",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:07",
+      "label": "Jazz and blues",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:08",
+      "label": "Popular",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:06:09",
+      "label": "Cultural exchange",
+      "candidates": [
+        {
+          "domain": "D05",
+          "group": "Anthropology",
+          "label": "Cultural exchange",
+          "sourceSection": "H1.1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        },
+        {
+          "domain": "D05",
+          "group": "Anthropology reuse",
+          "label": "Cultural exchange",
+          "sourceSection": "Social sciences R1",
+          "sourceFile": "llc88-social-history-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "interests:03:07",
+      "label": "Composition",
+      "candidates": [
+        {
+          "sourceId": "N13",
+          "label": "composition",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "CAND-ART-007",
+          "label": "composition",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        },
+        {
+          "sourceId": "CAND-MUS-014",
+          "label": "composition",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "interests:03:07:01",
+      "label": "Imagination",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:07:02",
+      "label": "Rhythmic composition",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:07:03",
+      "label": "Melodic composition",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:07:04",
+      "label": "Songwriting",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:07:05",
+      "label": "Improvisation",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-013",
+          "label": "improvisation",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        },
+        {
+          "sourceId": "CAND-MOV-006",
+          "label": "improvisation",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "interests:03:07:06",
+      "label": "Arrangement",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:07:07",
+      "label": "Orchestration",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:07:08",
+      "label": "Direction",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:07:09",
+      "label": "Original projects",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08",
+      "label": "Instrument making",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:01",
+      "label": "Materials",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:02",
+      "label": "Geometry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:03",
+      "label": "Craftsmanship",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:04",
+      "label": "Tuning",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:05",
+      "label": "Construction",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:06",
+      "label": "Repair",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:07",
+      "label": "Sustainability",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:08",
+      "label": "Experimental instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:08:09",
+      "label": "Invention",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09",
+      "label": "Technology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:01",
+      "label": "Microphones",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:02",
+      "label": "Speakers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:03",
+      "label": "Recording",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:04",
+      "label": "Digital audio",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:05",
+      "label": "Engineering",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:06",
+      "label": "Electronic music",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:07",
+      "label": "Software",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:08",
+      "label": "Distribution",
+      "candidates": [
+        {
+          "sourceId": "D20",
+          "label": "Distribution",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:09:09",
+      "label": "AI and rights",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:09:10",
+      "label": "Accessibility",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10",
+      "label": "History",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:01",
+      "label": "Early instruments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:02",
+      "label": "Oral traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:03",
+      "label": "Ancient knowledge",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:04",
+      "label": "Notation",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-010",
+          "label": "notation",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:10:05",
+      "label": "Biographies",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:06",
+      "label": "Movements",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:07",
+      "label": "Recording",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:08",
+      "label": "Discoveries",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:10:09",
+      "label": "Contemporary history",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11",
+      "label": "Industry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:01",
+      "label": "Professions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:02",
+      "label": "Artisans",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:03",
+      "label": "Production",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:04",
+      "label": "Business",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:05",
+      "label": "Live performance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:06",
+      "label": "Distribution",
+      "candidates": [
+        {
+          "sourceId": "D20",
+          "label": "Distribution",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:11:07",
+      "label": "Copyright",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:08",
+      "label": "Royalties",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:09",
+      "label": "Enterprise",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:10",
+      "label": "Fair compensation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:11:11",
+      "label": "Environment",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12",
+      "label": "Human experience",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:01",
+      "label": "Beauty and aesthetics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:02",
+      "label": "Music and emotions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:03",
+      "label": "Music and mind",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04",
+      "label": "Music silence and inner awareness",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:01",
+      "label": "Art of listening",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:02",
+      "label": "Discovering silence",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:03",
+      "label": "Silence within music",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:04",
+      "label": "Listening within",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:05",
+      "label": "Nature soundscapes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:06",
+      "label": "Attention and presence",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:07",
+      "label": "Music and spirituality",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:04:08",
+      "label": "Expressing the inner world",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:05",
+      "label": "Music and connection",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:06",
+      "label": "Culture and spirituality",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:07",
+      "label": "Music and wellbeing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:08",
+      "label": "Creativity and imagination",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:09",
+      "label": "Music and society",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:12:10",
+      "label": "Human flourishing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:03:13",
+      "label": "Rhythm",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-002",
+          "label": "rhythm",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:14",
+      "label": "Melody",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-008",
+          "label": "melody",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:15",
+      "label": "Listening",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:03:16",
+      "label": "Aesthetics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04",
+      "label": "Vehicles & Machines",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:01",
+      "label": "Road",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:02",
+      "label": "Rail",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:03",
+      "label": "Aviation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:04",
+      "label": "Ships",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:05",
+      "label": "Construction machines",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:06",
+      "label": "Robots",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:07",
+      "label": "Engines",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:08",
+      "label": "Electric vehicles",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:09",
+      "label": "History",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:10",
+      "label": "Future transport",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:11",
+      "label": "Cars",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:12",
+      "label": "Trains",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:13",
+      "label": "Aircraft",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:14",
+      "label": "Bicycles",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:04:15",
+      "label": "Mechanisms",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:05",
+      "label": "Art, Craft & Design",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:01",
+      "label": "Painting",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-009",
+          "label": "painting",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:05:02",
+      "label": "Clay",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:03",
+      "label": "Origami",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:04",
+      "label": "Photography",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:05",
+      "label": "Textiles",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:06",
+      "label": "Folk art",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:07",
+      "label": "Digital art",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:08",
+      "label": "Aesthetics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:09",
+      "label": "Artists",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:10",
+      "label": "Enterprise",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:11",
+      "label": "Drawing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:12",
+      "label": "Sculpture",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-010",
+          "label": "sculpture",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:05:13",
+      "label": "Pottery",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:05:14",
+      "label": "Architecture",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06",
+      "label": "Cooking & Baking",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:01",
+      "label": "Ingredients",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:02",
+      "label": "Chemistry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:03",
+      "label": "Methods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:04",
+      "label": "Taste and texture",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:05",
+      "label": "Measures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:06",
+      "label": "Traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:07",
+      "label": "Nutrition",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-011",
+          "label": "Nutrition",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:06:08",
+      "label": "Tools",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:09",
+      "label": "Businesses",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:10",
+      "label": "Sustainability",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:11",
+      "label": "Recipes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:12",
+      "label": "Baking",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:13",
+      "label": "Fermentation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:14",
+      "label": "Cuisines",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:15",
+      "label": "Food science",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:06:16",
+      "label": "Presentation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07",
+      "label": "Buildings & Structures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:01",
+      "label": "Homes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:02",
+      "label": "Bridges",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:03",
+      "label": "Towers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:04",
+      "label": "Heritage",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:05",
+      "label": "Materials",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:06",
+      "label": "Patterns",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:07",
+      "label": "Cities",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:08",
+      "label": "Sustainability",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:09",
+      "label": "Livelihoods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:10",
+      "label": "Design",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:11",
+      "label": "Monuments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:12",
+      "label": "Architecture",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:13",
+      "label": "Construction",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:07:14",
+      "label": "Structural stability",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:07:15",
+      "label": "Urban design",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08",
+      "label": "Stories, Myths & Legends",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:01",
+      "label": "Folklore",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:02",
+      "label": "Myths",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:03",
+      "label": "Epics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:04",
+      "label": "Fantasy",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:05",
+      "label": "Biographies",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:06",
+      "label": "Poetry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:07",
+      "label": "Storytelling arts",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:08",
+      "label": "Religious narratives",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:09",
+      "label": "Creation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:10",
+      "label": "Publishing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:11",
+      "label": "Fairy tales",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:12",
+      "label": "Characters",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:08:13",
+      "label": "World literature",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09",
+      "label": "Sports, Dance & Movement",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:01",
+      "label": "Running",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:02",
+      "label": "Ball games",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:03",
+      "label": "Swimming",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:04",
+      "label": "Dance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:05",
+      "label": "Bharatanatyam",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:06",
+      "label": "Global dance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:07",
+      "label": "Body",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:08",
+      "label": "Equipment",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:09",
+      "label": "History",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:10",
+      "label": "Livelihoods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:11",
+      "label": "Balance",
+      "candidates": [
+        {
+          "sourceId": "SCI-FM-008",
+          "label": "Balance",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:09:12",
+      "label": "Coordination",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:13",
+      "label": "Biomechanics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:09:14",
+      "label": "Choreography",
+      "candidates": [
+        {
+          "sourceId": "CAND-MOV-007",
+          "label": "choreography",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:09:15",
+      "label": "Teamwork",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10",
+      "label": "Nature & Gardening",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:01",
+      "label": "Seeds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:02",
+      "label": "Flowers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:03",
+      "label": "Trees",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:04",
+      "label": "Food",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:05",
+      "label": "Soil",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-001",
+          "label": "Soil",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:10:06",
+      "label": "Visitors",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:07",
+      "label": "Weather",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-006",
+          "label": "Weather",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:10:08",
+      "label": "Forests",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:09",
+      "label": "Rocks",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-002",
+          "label": "Rocks",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:10:10",
+      "label": "Biomimicry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:11",
+      "label": "Conservation",
+      "candidates": [
+        {
+          "sourceId": "N08",
+          "label": "conservation",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "M05",
+          "label": "Conservation",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "interests:10:12",
+      "label": "Plants",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:13",
+      "label": "Gardens",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:14",
+      "label": "Ecosystems",
+      "candidates": [
+        {
+          "sourceId": "SCI-EC-004",
+          "label": "Ecosystems",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:10:15",
+      "label": "Oceans",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:10:16",
+      "label": "Mountains",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11",
+      "label": "Puzzles & Mysteries",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:01",
+      "label": "Patterns",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:02",
+      "label": "Logic",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:03",
+      "label": "Numbers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:04",
+      "label": "Spatial reasoning",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:05",
+      "label": "Codes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:06",
+      "label": "Mysteries",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:07",
+      "label": "Evidence",
+      "candidates": [
+        {
+          "sourceId": "SCI-SI-015",
+          "label": "Evidence",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:11:08",
+      "label": "Illusions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:09",
+      "label": "Invention",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:10",
+      "label": "Riddles",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:11",
+      "label": "Mathematical puzzles",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:12",
+      "label": "Scientific mysteries",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:11:13",
+      "label": "Problem-solving",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12",
+      "label": "Making & Inventing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:01",
+      "label": "Materials",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:02",
+      "label": "Tools",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:03",
+      "label": "Crafts",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:04",
+      "label": "Safe circuits",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:05",
+      "label": "Robotics",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-013",
+          "label": "robotics",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:12:06",
+      "label": "Design",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:07",
+      "label": "Biomimicry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:08",
+      "label": "Inventors",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:09",
+      "label": "Enterprise",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:10",
+      "label": "Responsible innovation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:11",
+      "label": "Models",
+      "candidates": [
+        {
+          "sourceId": "SCI-SI-014",
+          "label": "Models",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:12:12",
+      "label": "Mechanisms",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:12:13",
+      "label": "Electronics",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:14",
+      "label": "Coding",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-010",
+          "label": "coding",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:12:15",
+      "label": "Engineering",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:12:16",
+      "label": "Prototyping",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13",
+      "label": "Places, People & Civilizations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:01",
+      "label": "Countries",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:02",
+      "label": "Landscapes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:03",
+      "label": "Cultures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:04",
+      "label": "Ancient civilizations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:05",
+      "label": "Historical figures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:06",
+      "label": "Explorers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:07",
+      "label": "Languages",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:13:08",
+      "label": "Heritage",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:14",
+      "label": "Collecting & Discovering",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:14:01",
+      "label": "Rocks",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-002",
+          "label": "Rocks",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:14:02",
+      "label": "Minerals",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-003",
+          "label": "Minerals",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:14:03",
+      "label": "Shells",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:14:04",
+      "label": "Seeds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:14:05",
+      "label": "Stamps",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:14:06",
+      "label": "Coins",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:14:07",
+      "label": "Fossils",
+      "candidates": [
+        {
+          "sourceId": "SCI-ES-011",
+          "label": "Fossils",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "interests:14:08",
+      "label": "Classification",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-015",
+          "label": "Classification",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "SCI-SI-002",
+          "label": "Classification",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "A01",
+          "label": "Classification",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "D01",
+          "label": "Classification",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        },
+        {
+          "sourceId": "L02",
+          "label": "Classification",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "nodeId": "interests:14:09",
+      "label": "Documentation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "interests:14:10",
+      "label": "Collections",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences",
+      "label": "Living Experiences",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01",
+      "label": "Observe & Discover",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:01",
+      "label": "Nature",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:02",
+      "label": "Sky",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:03",
+      "label": "Materials",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:04",
+      "label": "Sound",
+      "candidates": [
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:01:05",
+      "label": "People and work",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:06",
+      "label": "Patterns",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:07",
+      "label": "Change over time",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:08",
+      "label": "Nature walks",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:09",
+      "label": "Birdwatching",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:10",
+      "label": "Sky watching",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:11",
+      "label": "Close observation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:12",
+      "label": "Seasonal changes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:01:13",
+      "label": "Sensory exploration",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02",
+      "label": "Experiment & Investigate",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:01",
+      "label": "Compare",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:02",
+      "label": "Measure",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:03",
+      "label": "Classify",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:04",
+      "label": "Test predictions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:05",
+      "label": "Model",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:06",
+      "label": "Investigate evidence",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:07",
+      "label": "Predictions",
+      "candidates": [
+        {
+          "sourceId": "SCI-SI-005",
+          "label": "Predictions",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:02:08",
+      "label": "Testing ideas",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:02:09",
+      "label": "Recording observations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03",
+      "label": "Make & Build",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:01",
+      "label": "Paper",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:02",
+      "label": "Clay",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:03",
+      "label": "Textiles",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:04",
+      "label": "Structures",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:05",
+      "label": "Mechanisms",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:03:06",
+      "label": "Supervised safe models",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:07",
+      "label": "Models",
+      "candidates": [
+        {
+          "sourceId": "SCI-SI-014",
+          "label": "Models",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:03:08",
+      "label": "Paper crafts",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:09",
+      "label": "Simple machines",
+      "candidates": [
+        {
+          "sourceId": "SCI-FM-013",
+          "label": "Simple machines",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:03:10",
+      "label": "Construction",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:03:11",
+      "label": "Practical making",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04",
+      "label": "Grow & Nurture",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:01",
+      "label": "Seeds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:02",
+      "label": "Plants",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:03",
+      "label": "Habitats",
+      "candidates": [
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:04:04",
+      "label": "Food gardens",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:05",
+      "label": "Care for living things",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:06",
+      "label": "Germination",
+      "candidates": [
+        {
+          "sourceId": "SCI-LS-006",
+          "label": "Germination",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:04:07",
+      "label": "Gardening",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:08",
+      "label": "Plant care",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:09",
+      "label": "Composting",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:04:10",
+      "label": "Habitat creation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05",
+      "label": "Cook & Prepare",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:01",
+      "label": "Preparation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:02",
+      "label": "Mixing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:03",
+      "label": "Transformations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:04",
+      "label": "Measuring",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:05",
+      "label": "Traditions",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:06",
+      "label": "Food safety",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:07",
+      "label": "Family recipes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:08",
+      "label": "Baking",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:09",
+      "label": "Food experiments",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:10",
+      "label": "Meal planning",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:05:11",
+      "label": "Traditional cooking",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06",
+      "label": "Create & Express",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:01",
+      "label": "Drawing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:02",
+      "label": "Painting",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-009",
+          "label": "painting",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:06:03",
+      "label": "Photography",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:04",
+      "label": "Music",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:05",
+      "label": "Dance",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:06",
+      "label": "Drama",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:07",
+      "label": "Poetry",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:08",
+      "label": "Stories",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:09",
+      "label": "Notebooking",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:10",
+      "label": "Clay",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:06:11",
+      "label": "Creative writing",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07",
+      "label": "Read & Reflect",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:01",
+      "label": "Living books",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:02",
+      "label": "Reference",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:03",
+      "label": "Primary sources",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:04",
+      "label": "Discussion",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:05",
+      "label": "Private reflection",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:06",
+      "label": "Reading aloud",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:07",
+      "label": "Narration",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:08",
+      "label": "Notebooking",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:07:09",
+      "label": "Conversations",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08",
+      "label": "Visit & Explore",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:01",
+      "label": "Museums",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:02",
+      "label": "Heritage",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:03",
+      "label": "Nature",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:04",
+      "label": "Libraries",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:05",
+      "label": "Local workplaces",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:06",
+      "label": "Galleries",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:07",
+      "label": "Farms",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:08",
+      "label": "Science centres",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:08:09",
+      "label": "Natural landscapes",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09",
+      "label": "Meet & Learn from People",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:01",
+      "label": "Family stories",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:02",
+      "label": "Artisans",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:03",
+      "label": "Community workers",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:04",
+      "label": "Musicians",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:05",
+      "label": "Scientists",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:06",
+      "label": "Elders",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:07",
+      "label": "Professionals",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:09:08",
+      "label": "Interviews",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10",
+      "label": "Participate & Serve",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10:01",
+      "label": "Household contribution",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10:02",
+      "label": "Shared spaces",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10:03",
+      "label": "Ecology",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10:04",
+      "label": "Community",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10:05",
+      "label": "Cooperation",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-008",
+          "label": "cooperation",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:10:06",
+      "label": "Family responsibilities",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10:07",
+      "label": "Environmental care",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:10:08",
+      "label": "Voluntary service",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11",
+      "label": "Design & Invent",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:01",
+      "label": "Identify needs",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:02",
+      "label": "Imagine",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:03",
+      "label": "Prototype",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:04",
+      "label": "Test",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:05",
+      "label": "Revise",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:06",
+      "label": "Consider consequences",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:07",
+      "label": "Sketching",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:11:08",
+      "label": "Improving",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12",
+      "label": "Enterprise & Initiative",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:01",
+      "label": "Making",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:02",
+      "label": "Costs",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:03",
+      "label": "Value",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:04",
+      "label": "Exchange",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:05",
+      "label": "Livelihoods",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:06",
+      "label": "Fair compensation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:07",
+      "label": "Ecological responsibility",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:08",
+      "label": "Small stalls",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:09",
+      "label": "Handmade products",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:10",
+      "label": "Budgeting",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-008",
+          "label": "budgeting",
+          "sourceFile": "llc88-atlas-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:12:11",
+      "label": "Planning",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:12:12",
+      "label": "Communication",
+      "candidates": [
+        {
+          "sourceId": "X36",
+          "label": "Communication",
+          "namespace": "math",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:12:13",
+      "label": "Responsible enterprise",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:13",
+      "label": "Listen & Be Present",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:13:01",
+      "label": "Nature sounds",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:13:02",
+      "label": "Attentive listening",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:13:03",
+      "label": "Music appreciation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:13:04",
+      "label": "Quiet observation",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:13:05",
+      "label": "Inner awareness",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:14",
+      "label": "Play & Move",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:14:01",
+      "label": "Free play",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:14:02",
+      "label": "Traditional games",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:14:03",
+      "label": "Imaginative play",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:14:04",
+      "label": "Cooperative games",
+      "candidates": [],
+      "status": "unmapped"
+    },
+    {
+      "nodeId": "experiences:14:05",
+      "label": "Movement",
+      "candidates": [
+        {
+          "sourceId": "SCI-HB-002",
+          "label": "Movement",
+          "namespace": "science",
+          "sourceFile": "llc88-math-science-source-crosswalk"
+        }
+      ],
+      "status": "review-required"
+    },
+    {
+      "nodeId": "experiences:14:06",
+      "label": "Outdoor exploration",
+      "candidates": [],
+      "status": "unmapped"
+    }
+  ],
+  "note": "Exact label candidates only. Unmapped navigation headings may be containers, not knowledge gaps. No release mappings."
+}
