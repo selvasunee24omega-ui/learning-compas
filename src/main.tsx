@@ -303,7 +303,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const [resourceIndex, setResourceIndex] = useState<number | null>(() => {
     const kind = resourceKinds.find(item => item === draft?.preview?.kind)
     if (!kind) return null
-    const index = composed.toolkit(kind).findIndex(item => item.id === draft.preview.id)
+    const index = composed.parentToolkit(kind).findIndex(item => item.id === draft.preview.id)
     return index >= 0 ? index : null
   })
   const choosing = details && section === 'approach'
@@ -317,9 +317,9 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const categoryRef = useRef<HTMLButtonElement>(null)
   const detailRef = useRef<HTMLHeadingElement>(null)
   const resourceKind = resourceKinds.find(kind => kind === section)
-  const resources = resourceKind ? composed.toolkit(resourceKind) : []
+  const resources = resourceKind ? composed.parentToolkit(resourceKind) : []
   const resource = resourceIndex === null ? undefined : resources[resourceIndex]
-  const allResources = resourceKinds.flatMap(composed.toolkit)
+  const allResources = resourceKinds.flatMap(composed.parentToolkit)
   const reportedResource = [...moments].reverse().find(moment => moment.resourceFeedback)?.resourceFeedback?.resourceId
   const explainedResource = allResources.find(item => item.id === reportedResource)
   const [requestedExplanation,setRequestedExplanation] = useState<string | undefined>(draft?.requestedExplanation)
@@ -517,7 +517,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     }}
     collections={<details name="experience-exploration" open={returnTo && !item.detail?.nextIds?.includes(returnTo.id) && !allResources.find(candidate => candidate.id === returnTo.id)?.detail?.livingBook ? true : undefined}><summary>Living Library</summary>
       {resourceKinds.map(kind => {
-        const alternatives = composed.toolkit(kind).filter(candidate => candidate.id !== item.id && !trail.some(step => step.id === candidate.id))
+        const alternatives = composed.parentToolkit(kind).filter(candidate => candidate.id !== item.id && !trail.some(step => step.id === candidate.id))
         return alternatives.length ? <div key={kind}><h5>{toolkitLabels[kind]}</h5><ul>{alternatives.map(candidate =>
           <li key={candidate.id}><button type="button" className="text-link" data-experience={candidate.id}
             onClick={() => openExperience(candidate)}>{candidate.title}</button></li>)}</ul></div> : null
@@ -553,7 +553,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       <h2 ref={experienceHeading} tabIndex={-1}>{active.title}</h2>
       {renderExperience(active)}
     </> : <>
-    <p className="eyebrow">Suggested next step</p>
+    <p className="eyebrow">Optional inquiry guidance</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
     {invitation?.id === 'teach' && (explanation?.detail?.knowledge ? <p>{explanation.detail.knowledge}</p> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
@@ -567,11 +567,22 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
         onClick={() => {setDetails(!details);setResourceIndex(null)}}>Explore further</button>
       <div id="inquiry-depth" hidden={!details}>
         <div className="form-actions toolkit-options">
-          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],['think','Think together'],['family-resource','Our own activity'],['new-wonder','Follow a new wonder'],
-            ...resourceKinds.map(kind => [kind,toolkitLabels[kind]] as const)] as const).map(([id,label]) =>
+          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],['think','Think together'],['family-resource','Our own activity'],['new-wonder','Follow a new wonder']] as const).map(([id,label]) =>
             <button key={id} ref={id === 'think' ? thinkRef : section === id ? categoryRef : undefined} className="text-link" type="button" aria-expanded={details && section === id}
               aria-controls="inquiry-toolkit-selection"
               onClick={() => chooseSection(id)}>{label}</button>)}
+        </div>
+        <div className="parent-resource-categories">
+          {resourceKinds.map(kind => {
+            const choices = composed.parentToolkit(kind)
+            return <details key={kind}>
+              <summary>{toolkitLabels[kind]}</summary>
+              {choices.length ? <ul>{choices.map((item,index) =>
+                <li key={item.id}><button type="button" className="text-link"
+                  onClick={() => {setSection(kind);setResourceIndex(index);setReadyResource('');setProjectRequested(kind === 'project')}}>{item.title}</button></li>
+              )}</ul> : <p>No reviewed resource is available for this inquiry yet.</p>}
+            </details>
+          })}
         </div>
         <div id="inquiry-toolkit-selection">
     {section === 'approach' && <fieldset className="approach-picker">
