@@ -1,3 +1,8 @@
+import {contextualLibrary} from './question-led/contextualLibrary'
+import {libraryMedia} from './pedagogy'
+import type {LibraryDetail} from './pedagogy'
+import {VerifiedVisual} from './VerifiedVisual'
+import {reviewedConcept as visualConcept} from './question-led/reviewedConcept'
 import { ExperienceShell } from './experience-shell'
 import { contextualQuestions, reviewedContextualQuestions } from './contextual-questions'
 import { feedbackLabels, practices } from './thinking-practices'
@@ -19,6 +24,9 @@ import verifiedToolkit from 'virtual:compass-toolkit'
 import { reproductiveInquiry, bodySafetyInquiry } from './inquiry'
 import verifiedExpressions from 'virtual:compass-expression'
 import { resourceKnowledge } from './question-led/trustedKnowledge'
+import { contextualExpression, contextualExpressionOptions } from './question-led/contextualExpression'
+import { contextualJoy, contextualJoyOptions } from './question-led/contextualJoy'
+import type { JoyMode } from './joy'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
 import { depths } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
@@ -237,11 +245,13 @@ function ReviewedResourceKnowledge({resource,willing}:{resource:Resource;willing
  return <>{result.claims ? result.claims.map(c=><section key={c.id}><p>{c.text}</p><details><summary>About this knowledge · {c.kind.replaceAll('-',' ')}</summary><p>Scope: {c.scope}</p><p>Basis: {c.basis}</p>{c.limitation && <p>Limitation: {c.limitation}</p>}{c.perspectives?.map(p=><div key={p.position}><p>{p.position} — {p.basis}</p><p>Source: {p.source}</p></div>)}<p>Source: {c.source}</p><p>Version: {c.version}</p>{c.supersedes && <p>Revises claim: {c.supersedes}</p>}</details></section>) : <><p>{result.text}</p><p className="step-hint">Source: {result.source} · Earlier reviewed resource; structured claim metadata not yet available.</p></>}</>
 }
 
-function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
+function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
-  const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>(direct?'explain':'')
+  const [choice,setChoice] = useState<'explain'|'pause'>('explain')
+  const [observed,setObserved]=useState('')
+  const [interpretation,setInterpretation]=useState('')
   const [parentChoice,setParentChoice] = useState<'preview'|'deeper'|'revisit'|undefined>()
-  const decision = adaptiveDecision({parentReproductiveChoice:parentChoice,context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
+  const decision = adaptiveDecision({parentReproductiveChoice:parentChoice,context:{text:words??'',safetyContext:[observed,interpretation].filter(Boolean).join(' '),ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,encounter:{question:words??'',willingness:willing?'unknown':'no',observations:[{kind:'observed-action',text:observed},{kind:'parent-interpretation',text:interpretation}]},explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
   if (decision.kind==='reproductive-preview' || parentChoice==='revisit' && decision.kind==='pause') return <section>
@@ -251,11 +261,15 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
     <button type="button" onClick={()=>setParentChoice('revisit')}>Revisit later</button>
     {decision.kind==='reproductive-preview' && (parentChoice==='preview'||parentChoice==='deeper') && (decision.knowledge?.kind==='answer' ? <><p>{decision.knowledge.text}</p><p>Source: {decision.knowledge.source}</p></> : <p>No released explanation is available yet. You can acknowledge the question and find out together.</p>)}
   </section>
-  const discovery=decision
   const result=decision.kind==='explain'?decision.knowledge:undefined
+  const allowRecommendations=choice==='explain' && (decision.kind==='explain' || decision.kind==='gap')
   return <div>
-    <label className="field"><span>How would your child like to continue?</span><select value={choice} onChange={e=>setChoice(e.target.value as typeof choice)}><option value="">Choose when ready</option><option value="explore">Try to figure it out</option><option value="explain">Share an explanation</option><option value="pause">Keep for later</option></select></label>
-    {choice==='explore' && (discovery.kind==='discover' ? <section><p>{discovery.prerequisite}</p><p>{discovery.representation}</p><p>{discovery.invitation}</p><p className="step-hint">Parent note: {discovery.modelLimit} · Source: {discovery.source}</p></section> : <p>No reviewed representation is available yet. You can find out together or choose an explanation.</p>)}
+    <details><summary>Tell us a little more (optional)</summary>
+      <label className="field"><span>What did your child say or do?</span><textarea value={observed} onChange={e=>setObserved(e.target.value)} rows={3}/></label>
+      <label className="field"><span>What do you think might help? (optional)</span><textarea value={interpretation} onChange={e=>setInterpretation(e.target.value)} rows={2}/></label>
+      <p className="step-hint">These notes are temporary and are not added to the journal.</p>
+    </details>
+    <button type="button" onClick={()=>setChoice(choice==='pause'?'explain':'pause')}>{choice==='pause'?'Return to this wonder':'Keep for later'}</button>
     {choice==='pause' && <p>Keep this wonder open. Nothing needs to be completed now.</p>}
     {choice==='explain' && <>
     {result?.kind === 'answer' ? <>{result.claims ? result.claims.map(c=><section key={c.id}><p>{c.text}</p><details><summary>About this knowledge · {c.kind.replaceAll('-',' ')}</summary><p>Scope: {c.scope}</p><p>Basis: {c.basis}</p>{c.limitation && <p>Limitation: {c.limitation}</p>}{c.perspectives?.map(p=><div key={p.position}><p>{p.position} — {p.basis}</p><p>Source: {p.source}</p></div>)}<p>Source: {c.source}</p><p>Version: {c.version}</p>{c.supersedes && <p>Revises claim: {c.supersedes}</p>}</details></section>) : <><p>{result.text}</p><p className="step-hint">Source: {result.source} · Earlier reviewed resource; structured claim metadata not yet available.</p></>}</> : <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
@@ -264,7 +278,72 @@ function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }:
     <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
     {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
     </>}
+    {allowRecommendations && <ContextualLibraryOffer key={words??''} question={words??''} willing={willing}/>}
+    {allowRecommendations && <ContextualJoyOffer key={words??''} question={words??''}/>}
+    {allowRecommendations && <ContextualExpressionOffer key={words??''} question={words??''} willing={willing} discoveryAllowed={allowRecommendations}/>}
+    {allowRecommendations && 'resources' in decision && decision.resources && Object.keys(decision.resources).length>0 && <details>
+      <summary>More ways to explore (optional)</summary>
+      {Object.entries(decision.resources).map(([category,ids])=>{
+        const labels:Record<string,string>={representation:'See it another way',practical:'Try together',storyAndHumour:'Stories and humour',expression:'Expression Studio',library:'Living Library',parentDepth:'Parent knowledge',vocabulary:'Words',connections:'Learning connections'}
+        if(category==='expression') return null
+        if(category==='library') return null // Library discovery uses the dedicated availability and rights selector.
+        return <section key={category}><h4>{labels[category]}</h4>{ids.map(id=>{
+          const resource=verifiedToolkit?.resources.find(r=>r.id===id)
+          if(!resource) return null
+          return <details key={id}><summary>{resource.title}</summary>
+            {category==='representation'?<VerifiedVisual resourceId={id} conceptId={visualConcept(words??'','6-9',verifiedToolkit)??''} fallback={resource.instruction}/>:<p>{resource.instruction}</p>}
+            {category==='vocabulary' && resource.detail?.guidance?.vocabulary?.map(word=><p key={word.word}><strong>{word.word}</strong>: {word.meaning} {word.example}</p>)}
+            {category==='parentDepth' && !resource.detail?.claims && resource.detail?.knowledge && <p>{resource.detail.knowledge}</p>}
+            {category==='connections' && resource.detail?.connections?.map(connection=><p key={connection}>{connection}</p>)}
+            {resource.detail?.safety && <p className="step-hint">Safety: {resource.detail.safety}</p>}
+            <p className="step-hint">Source: {resource.source}</p>
+            {resource.href && <a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}
+          </details>
+        })}</section>
+      })}
+    </details>}
   </div>
+}
+
+function ContextualLibraryOffer({question,willing}:{question:string;willing:boolean}){
+ const [medium,setMedium]=useState<LibraryDetail['medium']|''>('')
+ const [ready,setReady]=useState(false)
+ const [skipped,setSkipped]=useState<string[]>([])
+ const resource=ready?contextualLibrary(question,verifiedToolkit,{band:'6-9',language:'en',willing,safe:ready,paused:false,sensitive:false,privateInner:false,requested:true,readinessConfirmed:ready,medium:medium||undefined,skipped,today:new Date().toISOString().slice(0,10)}):null
+ const library=resource?.detail?.library
+ return <details><summary>Living Library (optional)</summary>
+  <label className="field"><span>Filter by medium (optional)</span><select value={medium} onChange={e=>{setMedium(e.target.value as typeof medium);setReady(false);setSkipped([])}}><option value="">Any medium</option>{libraryMedia.map(m=><option key={m} value={m}>{m.replaceAll('-',' ')}</option>)}</select></label>
+  <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show a reviewed resource — my child is interested and this is a safe, suitable moment.</label>
+  {ready && (resource&&library?<section><h4>{resource.title}</h4><p>{library.creator} · {library.medium.replaceAll('-',' ')}</p><p>Why this resource: {library.purpose}</p><p>Readiness: {library.readiness}</p><p>Introduce it: {library.introduction}</p><p>Access: {library.accessRoute} (checked {library.availabilityChecked})</p><p>Alternative: {library.accessibleAlternative}</p><p>Permitted use: {library.permittedUse}</p><p>Source: {resource.source}</p>{resource.href&&<a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}<button type="button" onClick={()=>setSkipped(ids=>[...ids,resource.id])}>Another resource</button></section>:<p role="status">No reviewed resource matches these preferences right now.</p>)}
+  {ready&&<button type="button" onClick={()=>setReady(false)}>Not now</button>}
+ </details>
+}
+function ContextualJoyOffer({question}:{question:string}) {
+  const [mode,setMode]=useState<JoyMode|''>('')
+  const [confirmed,setConfirmed]=useState(false)
+  const context={inquiry:{text:question,ageBand:'6-9',readiness:'concrete',hazard:'none-reported'},language:'en',paused:false,declined:false,distressed:false,sensitive:false,privateInner:false,directAnswer:false,} as const
+  const options=confirmed?contextualJoyOptions(question,verifiedToolkit,context):[]
+  const joy=confirmed&&mode?contextualJoy(question,verifiedToolkit,{...context,requestedMode:mode}):null
+  return <details><summary>Stories and playful ideas (optional)</summary>
+    <label><input type="checkbox" checked={confirmed} onChange={e=>{setConfirmed(e.target.checked);setMode('')}}/> My child is interested, can follow a concrete example, and this is a safe, non-sensitive moment without distress.</label>
+    {confirmed && options.map(o=><button type="button" key={o.id} aria-pressed={mode===o.mode} onClick={()=>setMode(o.mode)}>{o.title} · {o.mode}</button>)}
+    {confirmed && mode && (joy?<section><h4>{joy.title}</h4><p>{joy.instruction}</p><p>{joy.detail?.joy?.factualNote}</p><p>{joy.detail?.joy?.accessibleAlternative}</p><p className="step-hint">Source: {joy.source}</p><button type="button" onClick={()=>{setConfirmed(false);setMode('')}}>Not now</button></section>:<p>No reviewed playful resource is available for this moment.</p>)}
+    {confirmed && !options.length && <p>No reviewed playful resource is available for this moment.</p>}
+  </details>
+}
+
+function ContextualExpressionOffer({question,willing,discoveryAllowed}:{question:string;willing:boolean;discoveryAllowed:boolean}) {
+  const [ready,setReady]=useState(false)
+  const [selected,setSelected]=useState('')
+  const options=contextualExpressionOptions(question,verifiedToolkit,verifiedExpressions,{willing,safe:discoveryAllowed,paused:false})
+  const option=options.find(o=>o.id===selected)
+  const [skipped,setSkipped]=useState<string[]>([])
+  const spark=ready?contextualExpression(question,verifiedToolkit,option?verifiedExpressions.filter(s=>s.id===option.id):verifiedExpressions,{mode:'discover',availableMaterials:option?.materials??[],chosen:option?.form},{willing,safe:ready,paused:false},skipped):null
+  return <details><summary>Expression Studio (optional)</summary>
+    {options.length>0?<div>{options.map(o=><button key={o.id} type="button" aria-pressed={selected===o.id} onClick={()=>{setSelected(o.id);setReady(false);setSkipped([])}}>{o.label}{o.materials.length?` · ${o.materials.join(", ")}`:""}</button>)}</div>:<p>No reviewed creative possibilities are available for this question yet.</p>}
+    <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show a creative invitation — my child is interested, required materials are available, they are not already creating, and this is a safe moment.</label>
+    {ready && (spark?<><p>{spark.prompt}</p><p className="step-hint">{spark.reason}</p><button type="button" onClick={()=>{setSkipped(ids=>[...ids,spark.id]);setSelected('');setReady(false)}}>Another invitation</button><button type="button" onClick={()=>setReady(false)}>Not now</button></>:<p>No reviewed no-material invitation is available for this question.</p>)}
+  </details>
 }
 
 function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
