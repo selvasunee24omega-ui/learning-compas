@@ -238,7 +238,7 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
   const [choice,setChoice] = useState<'explain'|'pause'>('explain')
   const [observed,setObserved]=useState('')
   const [interpretation,setInterpretation]=useState('')
-  const decision = adaptiveDecision({context:{text:words??'',safetyContext:[observed,interpretation].filter(Boolean).join(' '),ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
+  const decision = adaptiveDecision({context:{text:words??'',safetyContext:[observed,interpretation].filter(Boolean).join(' '),ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,encounter:{question:words??'',willingness:willing?'unknown':'no',observations:[{kind:'observed-action',text:observed},{kind:'parent-interpretation',text:interpretation}]},explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
   const result=decision.kind==='explain'?decision.knowledge:undefined
