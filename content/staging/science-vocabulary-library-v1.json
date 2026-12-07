@@ -528,8 +528,8 @@
         "science:SCI-EC-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A place or structure providing protection from environmental conditions or danger.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -541,8 +541,8 @@
         "science:SCI-EC-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A group of organisms classified as a distinct biological kind; criteria vary among organisms.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -553,8 +553,8 @@
         "science:SCI-FM-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The extent of a surface, measured in square units.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -565,8 +565,8 @@
         "science:SCI-EC-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Populations of different species living and interacting in an area.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -578,8 +578,8 @@
         "science:SCI-MT-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An effect or influence between entities or processes.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -589,8 +589,8 @@
         "science:SCI-EC-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A community of organisms together with its physical environment and their interactions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -600,8 +600,8 @@
         "science:SCI-EC-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organism that makes organic matter from inorganic materials using light or chemical energy.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -611,8 +611,8 @@
         "science:SCI-EC-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organism obtaining organic matter by feeding on other organisms or their products.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -622,8 +622,8 @@
         "science:SCI-EC-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A sequence showing feeding relationships and energy transfer.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -633,8 +633,8 @@
         "science:SCI-EC-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A network of interconnected feeding relationships.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -644,8 +644,8 @@
         "science:SCI-EC-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organism that hunts and feeds on other organisms.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -655,8 +655,8 @@
         "science:SCI-EC-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organism hunted or eaten by a predator.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -666,8 +666,8 @@
         "science:SCI-EC-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Breakdown of dead organic material into simpler substances.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -678,8 +678,8 @@
         "science:SCI-ES-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Material derived from organisms, including their remains and products.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -689,8 +689,8 @@
         "science:SCI-EC-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organism that breaks down dead organic matter.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -700,8 +700,8 @@
         "science:SCI-EC-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A sequence of processes that repeats or returns material through a system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -711,8 +711,8 @@
         "science:SCI-EC-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Physical substance that has mass and occupies space.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -722,8 +722,8 @@
         "science:SCI-EC-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Variety of life at genetic, species and ecosystem levels.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -733,8 +733,8 @@
         "science:SCI-EC-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The number of distinct kinds present, such as species in an area.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -744,8 +744,8 @@
         "science:SCI-EC-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A close association between organisms of different species.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -755,8 +755,8 @@
         "science:SCI-EC-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organism in or on which another organism lives or obtains resources.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -766,8 +766,8 @@
         "science:SCI-EC-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change in the composition of an ecological community over time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -777,8 +777,8 @@
         "science:SCI-EC-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An event that alters environmental conditions or community structure.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -790,8 +790,8 @@
         "science:SCI-EN-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Protection and responsible management of nature; in physics, constancy of a quantity in an isolated system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -801,8 +801,8 @@
         "science:SCI-EC-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Introduction of substances or energy that cause harmful environmental changes.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -813,8 +813,8 @@
         "science:SCI-WE-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance or combination of substances from which something is made.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -824,8 +824,8 @@
         "science:SCI-MT-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A characteristic of a substance, object or system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -835,8 +835,8 @@
         "science:SCI-MT-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Ability of a material to take up a liquid.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -846,8 +846,8 @@
         "science:SCI-MT-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A state of matter with a relatively fixed shape and volume.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -857,8 +857,8 @@
         "science:SCI-MT-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A state of matter with relatively fixed volume but shape that follows its container.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -869,8 +869,8 @@
         "science:SCI-ES-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A state of matter that expands to fill its available container.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -880,8 +880,8 @@
         "science:SCI-MT-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A small discrete unit used to describe matter or physical systems.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -892,8 +892,8 @@
         "science:SCI-FM-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change of position relative to a reference over time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -903,8 +903,8 @@
         "science:SCI-MT-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Distance or gaps between objects or particles.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -914,8 +914,8 @@
         "science:SCI-MT-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A combination of substances not chemically combined into a single substance.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -925,8 +925,8 @@
         "science:SCI-MT-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A constituent part of a mixture or system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -938,8 +938,8 @@
         "science:SCI-ES-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The kinds and proportions of constituents in a material or system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -949,8 +949,8 @@
         "science:SCI-MT-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A process of isolating components from one another.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -960,8 +960,8 @@
         "science:SCI-MT-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A device or material that selectively allows some components to pass through.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -971,8 +971,8 @@
         "science:SCI-MT-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A tool with openings that separates particles by size.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -982,8 +982,8 @@
         "science:SCI-MT-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A homogeneous mixture of substances.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -993,8 +993,8 @@
         "science:SCI-MT-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance dissolved in a solvent.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1004,8 +1004,8 @@
         "science:SCI-MT-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance in which another substance dissolves.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1015,8 +1015,8 @@
         "science:SCI-MT-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The amount of a substance that can dissolve under specified conditions at equilibrium.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1026,8 +1026,8 @@
         "science:SCI-MT-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A condition in which a solution contains the equilibrium maximum dissolved solute under given conditions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1037,8 +1037,8 @@
         "science:SCI-MT-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "To become dispersed at molecular or ionic scale in a solvent.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1048,8 +1048,8 @@
         "science:SCI-MT-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A change that does not alter the chemical identity of a substance.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1059,8 +1059,8 @@
         "science:SCI-MT-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The form or outline of an object.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1070,8 +1070,8 @@
         "science:SCI-MT-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A condition or form of a system, such as a phase of matter.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1081,8 +1081,8 @@
         "science:SCI-MT-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A change involving formation of chemically different substances.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1093,8 +1093,8 @@
         "science:SCI-MT-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance consumed or transformed in a chemical reaction.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1105,8 +1105,8 @@
         "science:SCI-MT-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance formed in a chemical reaction.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1118,8 +1118,8 @@
         "science:SCI-MT-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The smallest unit of an element retaining its chemical identity.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1129,8 +1129,8 @@
         "science:SCI-MT-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The central region of an atom containing protons and usually neutrons; in cells, a distinct organelle containing genetic material.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1140,8 +1140,8 @@
         "science:SCI-MT-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A negatively charged elementary particle.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1152,8 +1152,8 @@
         "science:SCI-MT-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance whose atoms have the same number of protons.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1163,8 +1163,8 @@
         "science:SCI-MT-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A conventional sign representing an entity or quantity.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1174,8 +1174,8 @@
         "science:SCI-MT-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance containing atoms of different elements chemically combined in characteristic proportions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1185,8 +1185,8 @@
         "science:SCI-MT-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An arrangement of chemical elements by atomic number and recurring properties.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1197,8 +1197,8 @@
         "science:SCI-SI-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A collection sharing a characteristic; in the periodic table, a vertical column.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1210,8 +1210,8 @@
         "science:SCI-SI-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A recognizable regularity or arrangement.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1221,8 +1221,8 @@
         "science:SCI-MT-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An interaction holding atoms or ions together in a chemical structure.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1232,8 +1232,8 @@
         "science:SCI-MT-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A process in which chemical substances are transformed.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1246,8 +1246,8 @@
         "science:SCI-EN-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A physical quantity measuring inertia, expressed in kilograms in SI.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1260,8 +1260,8 @@
         "science:SCI-EN-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A collection of interacting parts or a defined portion of the world under study.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1271,8 +1271,8 @@
         "science:SCI-MT-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance that donates protons in the Brønsted–Lowry model.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1282,8 +1282,8 @@
         "science:SCI-MT-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance that accepts protons in the Brønsted–Lowry model.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1293,8 +1293,8 @@
         "science:SCI-MT-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance or measure that signals a condition, such as acidity.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1304,8 +1304,8 @@
         "science:SCI-MT-018"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change in a quantity per unit of another quantity, often time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1315,8 +1315,8 @@
         "science:SCI-MT-018"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An encounter in which objects or particles interact over a short interval.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1327,8 +1327,8 @@
         "science:SCI-EN-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A physical quantity characterizing thermal state and determining the direction of spontaneous heat transfer.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1338,8 +1338,8 @@
         "science:SCI-MT-019"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A state with no net change in specified macroscopic quantities under given conditions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1349,8 +1349,8 @@
         "science:SCI-MT-019"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Able to proceed in the opposite direction under suitable conditions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1360,8 +1360,8 @@
         "science:SCI-MT-019"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Involving ongoing motion or change.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1371,8 +1371,8 @@
         "science:SCI-MT-020"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The chemical element with atomic number six.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1382,8 +1382,8 @@
         "science:SCI-MT-020"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A discrete electrically neutral group of two or more atoms bonded together.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1393,8 +1393,8 @@
         "science:SCI-MT-020"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A carbon-based compound belonging to organic chemistry, with conventional exceptions such as carbon dioxide and carbonates.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1405,8 +1405,8 @@
         "science:SCI-EN-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Location relative to a chosen coordinate system or reference.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1416,8 +1416,8 @@
         "science:SCI-FM-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A chosen point, object or framework used for comparison.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1427,8 +1427,8 @@
         "science:SCI-FM-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The place where something is situated.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1439,8 +1439,8 @@
         "science:SCI-EN-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Distance travelled per unit time, instantaneously or on average.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1450,8 +1450,8 @@
         "science:SCI-FM-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Length of a path or separation between points, depending on context.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1463,8 +1463,8 @@
         "science:SCI-EN-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A quantity used to describe duration and sequence of events.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1476,8 +1476,8 @@
         "science:SCI-FM-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Rate of change of displacement, including direction.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1489,8 +1489,8 @@
         "science:SCI-WE-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Orientation or sense of movement or a vector.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1502,8 +1502,8 @@
         "science:SCI-EN-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change in position from initial to final point, including direction.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1514,8 +1514,8 @@
         "science:SCI-FM-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Rate of change of velocity with time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1528,8 +1528,8 @@
         "science:SCI-EN-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An interaction capable of changing momentum, measured in newtons.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1539,8 +1539,8 @@
         "science:SCI-FM-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A force directed away from the agent applying it in everyday descriptions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1550,8 +1550,8 @@
         "science:SCI-FM-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A force directed toward the agent applying it in everyday descriptions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1562,8 +1562,8 @@
         "science:SCI-ES-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The interaction associated with mass and energy that produces gravitational effects.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1573,8 +1573,8 @@
         "science:SCI-FM-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An interaction tending to draw objects toward one another.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1584,8 +1584,8 @@
         "science:SCI-FM-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A force opposing relative sliding or tendency to slide between contacting surfaces.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1595,8 +1595,8 @@
         "science:SCI-FM-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The boundary or outer face of an object or material.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1606,8 +1606,8 @@
         "science:SCI-FM-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A condition of stability; in static mechanics, zero net force and torque.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1617,8 +1617,8 @@
         "science:SCI-FM-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The turning effect of a force about an axis or point.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1628,8 +1628,8 @@
         "science:SCI-FM-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A point or axis about which an object turns.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1639,8 +1639,8 @@
         "science:SCI-FM-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The tendency of an object to resist changes in its velocity.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1650,8 +1650,8 @@
         "science:SCI-FM-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A vector quantity equal to mass times velocity in classical mechanics.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1662,8 +1662,8 @@
         "science:SCI-ES-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Normal force per unit area.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
