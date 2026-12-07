@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "kind": "review-only-pedagogy-overlay",
+  "manifestBlob": "54b8f7364bb08927da315d9b48a2745e3e7c259d",
+  "release": "blocked",
+  "notes": "Original candidate wording; not validated question bank or runtime toolkit. Original safety/privacy constraints apply. Private reflection is offline only.",
+  "records": [
+    {
+      "encounterKey": "llc45:place-value",
+      "practice": "LTP-01",
+      "question": "How could we arrange these so counting is easier?",
+      "vocabulary": [
+        {
+          "word": "bundle",
+          "meaning": "a group tied or held together",
+          "example": "A bundle of ten sticks."
+        }
+      ],
+      "expression": "Draw two ways to show 34.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:fractions",
+      "practice": "LTP-07",
+      "question": "How can we check whether the shares are equal?",
+      "vocabulary": [
+        {
+          "word": "equal shares",
+          "meaning": "parts with the same amount",
+          "example": "Two equal shares of one sheet."
+        }
+      ],
+      "expression": "Fold or draw another partition.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:leaves",
+      "practice": "LTP-01",
+      "question": "What do you notice that is alike or different?",
+      "vocabulary": [
+        {
+          "word": "vein",
+          "meaning": "a line-like structure carrying substances in a leaf",
+          "example": "Notice the veins in a fallen leaf."
+        }
+      ],
+      "expression": "Sketch a visible feature.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:ramp",
+      "practice": "LTP-07",
+      "question": "What could we change while keeping other things the same?",
+      "vocabulary": [
+        {
+          "word": "trial",
+          "meaning": "one attempt in a test",
+          "example": "Repeat the ramp trial."
+        }
+      ],
+      "expression": "Draw a ramp design.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:story-prediction",
+      "practice": "LTP-02",
+      "question": "What detail gave you that idea?",
+      "vocabulary": [
+        {
+          "word": "clue",
+          "meaning": "a detail that helps us work something out",
+          "example": "The cloud is a clue."
+        }
+      ],
+      "expression": "Invent a different ending.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:paper-bridge",
+      "practice": "LTP-11",
+      "question": "What might make this paper span stronger?",
+      "vocabulary": [
+        {
+          "word": "span",
+          "meaning": "distance between supports",
+          "example": "The paper spans the gap."
+        }
+      ],
+      "expression": "Build and revise a paper bridge.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:equal-groups",
+      "practice": "LTP-05",
+      "question": "How do the groups help us find the total?",
+      "vocabulary": [
+        {
+          "word": "equal groups",
+          "meaning": "groups containing the same number",
+          "example": "Four groups of three."
+        }
+      ],
+      "expression": "Draw an array.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:kolam",
+      "practice": "LTP-01",
+      "question": "Which small part repeats?",
+      "vocabulary": [
+        {
+          "word": "repeating unit",
+          "meaning": "the smallest part that repeats in a pattern",
+          "example": "Clap clap tap repeats."
+        }
+      ],
+      "expression": "Invent a paper pattern.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:length",
+      "practice": "LTP-07",
+      "question": "How could we compare these lengths?",
+      "vocabulary": [
+        {
+          "word": "interval",
+          "meaning": "space between two marks",
+          "example": "Count ruler intervals."
+        }
+      ],
+      "expression": "Make a measured drawing.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:tally",
+      "practice": "LTP-02",
+      "question": "How can we avoid counting the same leaf twice?",
+      "vocabulary": [
+        {
+          "word": "tally",
+          "meaning": "marks used to keep count",
+          "example": "One mark for each leaf."
+        }
+      ],
+      "expression": "Make a tally chart.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:germination",
+      "practice": "LTP-01",
+      "question": "What has changed since we last looked?",
+      "vocabulary": [
+        {
+          "word": "germination",
+          "meaning": "the beginning of growth from a seed",
+          "example": "The root emerges during germination."
+        }
+      ],
+      "expression": "Sketch changes over days.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:pitch",
+      "practice": "LTP-01",
+      "question": "What changes when the note sounds higher?",
+      "vocabulary": [
+        {
+          "word": "pitch",
+          "meaning": "how high or low a sound seems",
+          "example": "A high note can be quiet."
+        }
+      ],
+      "expression": "Invent a quiet two-note pattern.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:insulation",
+      "practice": "LTP-07",
+      "question": "How could we compare the temperature changes fairly?",
+      "vocabulary": [
+        {
+          "word": "insulation",
+          "meaning": "material or arrangement that slows heat transfer",
+          "example": "Wrapping can provide insulation."
+        }
+      ],
+      "expression": "Sketch a lunch bag design.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:moon",
+      "practice": "LTP-09",
+      "question": "How does today's visible shape compare with your earlier drawing?",
+      "vocabulary": [
+        {
+          "word": "phase",
+          "meaning": "the apparent sunlit shape of the Moon",
+          "example": "A crescent is a phase."
+        }
+      ],
+      "expression": "Make an optional sky sketch.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:story-retell",
+      "practice": "LTP-05",
+      "question": "What would someone need to know to follow this story?",
+      "vocabulary": [
+        {
+          "word": "sequence",
+          "meaning": "the order of events",
+          "example": "Tell the events in sequence."
+        }
+      ],
+      "expression": "Retell with drawing or drama.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:botanical-art",
+      "practice": "LTP-11",
+      "question": "Which feature would you like to show?",
+      "vocabulary": [
+        {
+          "word": "contour",
+          "meaning": "the outline of a shape",
+          "example": "Trace the leaf contour."
+        }
+      ],
+      "expression": "Choose observational or expressive art.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:rhythm",
+      "practice": "LTP-11",
+      "question": "What happens if you leave a silence in your pattern?",
+      "vocabulary": [
+        {
+          "word": "rest",
+          "meaning": "a silence of a chosen duration in music",
+          "example": "Leave a rest between taps."
+        }
+      ],
+      "expression": "Compose a short rhythm.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:recipe-scaling",
+      "practice": "LTP-05",
+      "question": "What happens to each amount if we serve twice as many?",
+      "vocabulary": [
+        {
+          "word": "double",
+          "meaning": "make twice as much",
+          "example": "Double one cup to two."
+        }
+      ],
+      "expression": "Draw a recipe for four.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:shopping",
+      "practice": "LTP-08",
+      "question": "What matters to you in this choice?",
+      "vocabulary": [
+        {
+          "word": "trade-off",
+          "meaning": "giving up one benefit to gain another",
+          "example": "Saving money may mean choosing a simpler notebook."
+        }
+      ],
+      "expression": "Compare fictional choices without buying.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:listening",
+      "practice": "LTP-08",
+      "question": "Did I understand what you wanted to say?",
+      "vocabulary": [
+        {
+          "word": "paraphrase",
+          "meaning": "say a meaning again in your own words",
+          "example": "I can check my paraphrase with you."
+        }
+      ],
+      "expression": "Offer gesture or drawing if welcomed.",
+      "facilitation": "Offer only if welcomed; accept silence or refusal.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:repair",
+      "practice": "LTP-08",
+      "question": "Would anything help now, or would you prefer space?",
+      "vocabulary": [
+        {
+          "word": "repair",
+          "meaning": "an action that helps address harm or a problem",
+          "example": "Replacing a torn page may be a repair."
+        }
+      ],
+      "expression": "Offer a voluntary practical action only when safe.",
+      "facilitation": "Only minor safe willing disagreement; stop harm first; no forced apology or mediation.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:sensory-noticing",
+      "practice": "LTP-01",
+      "question": "Would you like to notice a colour or sound?",
+      "vocabulary": [
+        {
+          "word": "texture",
+          "meaning": "how a surface feels or appears",
+          "example": "A leaf may look rough."
+        }
+      ],
+      "expression": "Optional external observation drawing.",
+      "facilitation": "Offer only if welcomed; accept silence or refusal.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:private-reflection",
+      "practice": "LTP-10",
+      "question": null,
+      "vocabulary": [],
+      "expression": null,
+      "facilitation": "Offline only; no app prompt, capture, participation event or retrieval.",
+      "status": "draft",
+      "release": "blocked"
+    },
+    {
+      "encounterKey": "llc45:biodiversity",
+      "practice": "LTP-01",
+      "question": "What kinds of living things or signs can we see?",
+      "vocabulary": [
+        {
+          "word": "biodiversity",
+          "meaning": "variety of life",
+          "example": "Different kinds of plants are part of biodiversity."
+        }
+      ],
+      "expression": "Sketch detected organisms from safe ground.",
+      "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+      "status": "draft",
+      "release": "blocked"
+    }
+  ]
+}
