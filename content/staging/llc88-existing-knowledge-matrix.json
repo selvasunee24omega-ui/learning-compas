@@ -396,24 +396,7 @@
       "status": "review-required"
     }
   ],
-  "unresolved": [
-    {
-      "edgeId": "KM-036",
-      "endpoint": "BO-027"
-    },
-    {
-      "edgeId": "KM-037",
-      "endpoint": "BO-027"
-    },
-    {
-      "edgeId": "KM-038",
-      "endpoint": "BO-028"
-    },
-    {
-      "edgeId": "KM-039",
-      "endpoint": "BO-028"
-    }
-  ],
+  "unresolved": [],
   "routes": [
     {
       "nodeId": "everyday:02:07",
@@ -843,5 +826,17 @@
       ]
     }
   ],
-  "note": "Existing editorial edges preserved. Incident route references only; no runtime traversal approval. D03 prefix normalized for lookup only."
+  "note": "Existing editorial edges preserved. Incident route references only; no runtime traversal approval. D03 prefix normalized for lookup only.",
+  "resolvedAdditionalSources": [
+    {
+      "sourceId": "BO-027",
+      "label": "Crop diversity",
+      "sourcePage": "424ff1fa-bf18-81f5-8d44-e48dd7d05f5e"
+    },
+    {
+      "sourceId": "BO-028",
+      "label": "Plant uses and sustainable agriculture",
+      "sourcePage": "424ff1fa-bf18-81f5-8d44-e48dd7d05f5e"
+    }
+  ]
 }
