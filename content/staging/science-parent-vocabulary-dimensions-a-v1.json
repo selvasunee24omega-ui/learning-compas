@@ -1,0 +1,900 @@
+{
+  "status": "draft",
+  "stats": {
+    "reviewed": 62,
+    "withAdditions": 54,
+    "entries": 155
+  },
+  "records": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "fragile",
+          "wrinkled"
+        ],
+        "emotional": [
+          "wonder",
+          "curiosity"
+        ],
+        "relational": [
+          "care",
+          "nurture"
+        ],
+        "creative": [
+          "emerging",
+          "unfolding"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "humid",
+          "shaded"
+        ],
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "dependence",
+          "needs"
+        ],
+        "creative": [
+          "sheltered"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "translucent"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "magnified",
+          "patterned"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "layered"
+        ],
+        "relational": [
+          "coordination"
+        ],
+        "creative": [
+          "woven"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "wilted",
+          "firm"
+        ],
+        "emotional": [
+          "concern"
+        ],
+        "relational": [
+          "care",
+          "support"
+        ],
+        "creative": [
+          "branching"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "tender",
+          "swollen"
+        ],
+        "emotional": [
+          "anticipation",
+          "delight"
+        ],
+        "relational": [
+          "nurture"
+        ],
+        "creative": [
+          "unfurling"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "sunlit"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "dependence"
+        ],
+        "creative": [
+          "transforming"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "moist"
+        ],
+        "relational": [
+          "connection"
+        ],
+        "creative": [
+          "network"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "continuity",
+          "care"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "resemblance"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "speckled"
+        ],
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "individuality"
+        ],
+        "creative": [
+          "patterned"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "survival"
+        ],
+        "creative": [
+          "camouflaged"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "curiosity"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "serrated"
+        ],
+        "creative": [
+          "arrange",
+          "pattern"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "airy",
+          "bubbly"
+        ],
+        "emotional": [
+          "delight"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "damp",
+          "shaded"
+        ],
+        "emotional": [
+          "care"
+        ],
+        "relational": [
+          "shelter",
+          "dependence"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "curiosity"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "coexistence",
+          "interaction"
+        ],
+        "creative": [
+          "network"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "interdependence"
+        ],
+        "creative": [
+          "interwoven"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "relational": [
+          "dependence"
+        ],
+        "creative": [
+          "sequence"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "relational": [
+          "interdependence"
+        ],
+        "creative": [
+          "web"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "crumbly"
+        ],
+        "emotional": [
+          "appreciation"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "relational": [
+          "interdependence"
+        ],
+        "creative": [
+          "cycle"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "colourful"
+        ],
+        "emotional": [
+          "wonder",
+          "appreciation"
+        ],
+        "relational": [
+          "respect"
+        ],
+        "creative": [
+          "variety"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "relational": [
+          "mutual benefit",
+          "association"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "bare"
+        ],
+        "emotional": [
+          "hope"
+        ],
+        "relational": [
+          "recovery"
+        ],
+        "creative": [
+          "renewal"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "littered"
+        ],
+        "emotional": [
+          "concern",
+          "compassion"
+        ],
+        "relational": [
+          "responsibility",
+          "stewardship"
+        ],
+        "creative": [
+          "restore"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "porous",
+          "flexible"
+        ],
+        "creative": [
+          "texture"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "rigid",
+          "flowing"
+        ],
+        "creative": [
+          "mould"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "visualize"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "grainy"
+        ],
+        "creative": [
+          "blend"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "coarse",
+          "fine"
+        ],
+        "creative": [
+          "sort"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "clear"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "folded",
+          "softened"
+        ],
+        "creative": [
+          "reshape"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "bubbly"
+        ],
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "model"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "symbolize"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "combine"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "arrange"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "connect"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "curiosity"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "colour-changing"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "structure"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "map"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "swift",
+          "slow"
+        ],
+        "creative": [
+          "rhythm"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "trace"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "gentle",
+          "strong"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "rough",
+          "slippery"
+        ],
+        "creative": [
+          "texture"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "level",
+          "tilted"
+        ],
+        "creative": [
+          "balance",
+          "design"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "distribute"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "floating"
+        ],
+        "emotional": [
+          "delight"
+        ],
+        "creative": [
+          "design"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "creative": [
+          "invent",
+          "construct"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "status": "draft",
+      "audience": "parent",
+      "optional": true,
+      "dimensions": {
+        "sensory": [
+          "curving"
+        ],
+        "creative": [
+          "spiral",
+          "trace"
+        ]
+      }
+    }
+  ],
+  "notes": "Optional candidate language; empty dimensions intentionally omitted, not a deficit. Emotional words describe possible conversation, never infer child's feelings. Sensory language does not authorize tasting or touching unsafe materials. Editorial review pending."
+}
