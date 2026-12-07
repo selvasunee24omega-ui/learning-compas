@@ -1,0 +1,1508 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "conceptId": "science:SCI-EN-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "energy",
+        "transfer",
+        "system"
+      ],
+      "descriptive": [
+        "warm",
+        "moving"
+      ],
+      "reasoning": [
+        "transfer",
+        "trace"
+      ],
+      "conversationExample": "Energy can transfer from one part of a system to another.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "work",
+        "force",
+        "displacement"
+      ],
+      "descriptive": [
+        "lifted",
+        "shifted"
+      ],
+      "reasoning": [
+        "force",
+        "displacement"
+      ],
+      "conversationExample": "When we lift a book, we do mechanical work against gravity.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "power",
+        "energy",
+        "time"
+      ],
+      "descriptive": [
+        "quick",
+        "gradual"
+      ],
+      "reasoning": [
+        "rate",
+        "compare"
+      ],
+      "conversationExample": "Power describes how quickly energy is transferred.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "kinetic energy",
+        "mass",
+        "speed"
+      ],
+      "descriptive": [
+        "rolling",
+        "swift"
+      ],
+      "reasoning": [
+        "mass",
+        "speed"
+      ],
+      "conversationExample": "A moving ball has kinetic energy.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "potential energy",
+        "position",
+        "system"
+      ],
+      "descriptive": [
+        "raised",
+        "stretched"
+      ],
+      "reasoning": [
+        "position",
+        "configuration"
+      ],
+      "conversationExample": "A raised object has gravitational potential energy relative to a lower position.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "conservation",
+        "energy",
+        "transfer"
+      ],
+      "descriptive": [
+        "changing",
+        "transferred"
+      ],
+      "reasoning": [
+        "account",
+        "conserve"
+      ],
+      "conversationExample": "Energy changes form or moves between systems rather than disappearing.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "temperature",
+        "thermometer",
+        "thermal"
+      ],
+      "descriptive": [
+        "warm",
+        "cool"
+      ],
+      "reasoning": [
+        "measure",
+        "compare"
+      ],
+      "conversationExample": "A thermometer measures temperature rather than how warm something feels to us.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "conduction",
+        "convection",
+        "radiation"
+      ],
+      "descriptive": [
+        "warm",
+        "rising"
+      ],
+      "reasoning": [
+        "pathway",
+        "transfer"
+      ],
+      "conversationExample": "Thermal energy can transfer by conduction, convection or radiation.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "melting",
+        "freezing",
+        "evaporation"
+      ],
+      "descriptive": [
+        "melting",
+        "solidifying"
+      ],
+      "reasoning": [
+        "state",
+        "change"
+      ],
+      "conversationExample": "As ice melts, it changes from solid water to liquid water.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "efficiency",
+        "input",
+        "output"
+      ],
+      "descriptive": [
+        "useful",
+        "wasted"
+      ],
+      "reasoning": [
+        "ratio",
+        "design"
+      ],
+      "conversationExample": "Efficiency compares useful energy output with energy input.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EN-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "system",
+        "heat",
+        "work"
+      ],
+      "descriptive": [
+        "warm",
+        "compressed"
+      ],
+      "reasoning": [
+        "boundary",
+        "transfer"
+      ],
+      "conversationExample": "We can describe energy entering a system as heat or work.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "vibration",
+        "oscillation",
+        "period"
+      ],
+      "descriptive": [
+        "trembling",
+        "rhythmic"
+      ],
+      "reasoning": [
+        "repeat",
+        "period"
+      ],
+      "conversationExample": "A vibrating string moves repeatedly about its resting position.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "sound",
+        "medium",
+        "wave"
+      ],
+      "descriptive": [
+        "audible",
+        "muffled"
+      ],
+      "reasoning": [
+        "propagate",
+        "medium"
+      ],
+      "conversationExample": "Sound travels through air as a mechanical wave.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "pitch",
+        "frequency",
+        "loudness"
+      ],
+      "descriptive": [
+        "high",
+        "low",
+        "soft"
+      ],
+      "reasoning": [
+        "compare",
+        "frequency"
+      ],
+      "conversationExample": "A higher frequency usually produces a higher perceived pitch.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "light",
+        "radiation",
+        "vision"
+      ],
+      "descriptive": [
+        "bright",
+        "dim"
+      ],
+      "reasoning": [
+        "source",
+        "detect"
+      ],
+      "conversationExample": "We see objects when light from them reaches our eyes.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reflection",
+        "mirror",
+        "angle"
+      ],
+      "descriptive": [
+        "shiny",
+        "reflected"
+      ],
+      "reasoning": [
+        "angle",
+        "direction"
+      ],
+      "conversationExample": "A mirror reflects light in a predictable direction.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "refraction",
+        "medium",
+        "direction"
+      ],
+      "descriptive": [
+        "bent",
+        "distorted"
+      ],
+      "reasoning": [
+        "boundary",
+        "compare"
+      ],
+      "conversationExample": "Light changes direction when it enters water at an angle.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "lens",
+        "focus",
+        "image"
+      ],
+      "descriptive": [
+        "sharp",
+        "blurred"
+      ],
+      "reasoning": [
+        "focus",
+        "adjust"
+      ],
+      "conversationExample": "A lens can bring light rays together to form a focused image.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "wavelength",
+        "amplitude",
+        "frequency"
+      ],
+      "descriptive": [
+        "closely spaced",
+        "wide"
+      ],
+      "reasoning": [
+        "pattern",
+        "measure"
+      ],
+      "conversationExample": "Wavelength describes the distance between corresponding points on successive waves.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "charge",
+        "positive",
+        "negative"
+      ],
+      "descriptive": [
+        "positive",
+        "negative"
+      ],
+      "reasoning": [
+        "attract",
+        "repel"
+      ],
+      "conversationExample": "Electric charges of opposite signs attract each other.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "current",
+        "charge",
+        "circuit"
+      ],
+      "descriptive": [
+        "flowing",
+        "continuous"
+      ],
+      "reasoning": [
+        "pathway",
+        "rate"
+      ],
+      "conversationExample": "Electric current measures the rate at which charge flows.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "voltage",
+        "potential difference",
+        "energy"
+      ],
+      "descriptive": [
+        "higher",
+        "lower"
+      ],
+      "reasoning": [
+        "difference",
+        "energy"
+      ],
+      "conversationExample": "Voltage describes the difference in electric potential between two points.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "resistance",
+        "current",
+        "material"
+      ],
+      "descriptive": [
+        "resistive",
+        "conductive"
+      ],
+      "reasoning": [
+        "compare",
+        "condition"
+      ],
+      "conversationExample": "Resistance affects the current for a given voltage.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "circuit",
+        "conductor",
+        "insulator"
+      ],
+      "descriptive": [
+        "metallic",
+        "insulating"
+      ],
+      "reasoning": [
+        "connect",
+        "pathway"
+      ],
+      "conversationExample": "A conductor can provide a path for electric charge in a circuit.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "magnet",
+        "pole",
+        "field"
+      ],
+      "descriptive": [
+        "attracted",
+        "repelled"
+      ],
+      "reasoning": [
+        "field",
+        "interaction"
+      ],
+      "conversationExample": "A magnet produces a magnetic field around it.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "induction",
+        "magnetic field",
+        "current"
+      ],
+      "descriptive": [
+        "changing",
+        "induced"
+      ],
+      "reasoning": [
+        "cause",
+        "flux"
+      ],
+      "conversationExample": "Changing magnetic flux can induce a voltage.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-WE-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "spectrum",
+        "wavelength",
+        "radiation"
+      ],
+      "descriptive": [
+        "colourful",
+        "invisible"
+      ],
+      "reasoning": [
+        "range",
+        "compare"
+      ],
+      "conversationExample": "Visible light is only one part of the electromagnetic spectrum.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "soil",
+        "mineral",
+        "organic matter"
+      ],
+      "descriptive": [
+        "crumbly",
+        "moist"
+      ],
+      "reasoning": [
+        "composition",
+        "observe"
+      ],
+      "conversationExample": "Soil contains mineral particles and often organic matter.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rock",
+        "texture",
+        "grain"
+      ],
+      "descriptive": [
+        "grainy",
+        "smooth"
+      ],
+      "reasoning": [
+        "texture",
+        "compare"
+      ],
+      "conversationExample": "We can describe rocks by the size and arrangement of their grains.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "mineral",
+        "crystal",
+        "composition"
+      ],
+      "descriptive": [
+        "sparkling",
+        "angular"
+      ],
+      "reasoning": [
+        "structure",
+        "identify"
+      ],
+      "conversationExample": "Some minerals form crystals with recognizable shapes.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rock cycle",
+        "weathering",
+        "sediment"
+      ],
+      "descriptive": [
+        "weathered",
+        "layered"
+      ],
+      "reasoning": [
+        "transform",
+        "sequence"
+      ],
+      "conversationExample": "Weathering breaks down or alters rock over time.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "evaporation",
+        "condensation",
+        "precipitation"
+      ],
+      "descriptive": [
+        "misty",
+        "dripping"
+      ],
+      "reasoning": [
+        "cycle",
+        "transform"
+      ],
+      "conversationExample": "Water vapour can condense into tiny liquid droplets.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "weather",
+        "forecast",
+        "humidity"
+      ],
+      "descriptive": [
+        "humid",
+        "cloudy"
+      ],
+      "reasoning": [
+        "predict",
+        "observe"
+      ],
+      "conversationExample": "Humidity describes the water vapour in the air.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "climate",
+        "pattern",
+        "average"
+      ],
+      "descriptive": [
+        "seasonal",
+        "variable"
+      ],
+      "reasoning": [
+        "pattern",
+        "average"
+      ],
+      "conversationExample": "Climate describes weather patterns over long periods.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "atmosphere",
+        "gas",
+        "pressure"
+      ],
+      "descriptive": [
+        "invisible",
+        "compressible"
+      ],
+      "reasoning": [
+        "pressure",
+        "layer"
+      ],
+      "conversationExample": "Earth's atmosphere is a mixture of gases surrounding the planet.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "tectonic plate",
+        "crust",
+        "mantle"
+      ],
+      "descriptive": [
+        "rigid",
+        "moving"
+      ],
+      "reasoning": [
+        "boundary",
+        "model"
+      ],
+      "conversationExample": "Earth's tectonic plates move slowly relative to one another.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "geological time",
+        "layer",
+        "age"
+      ],
+      "descriptive": [
+        "ancient",
+        "layered"
+      ],
+      "reasoning": [
+        "sequence",
+        "estimate"
+      ],
+      "conversationExample": "Rock layers can provide clues about geological time.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "fossil",
+        "trace",
+        "preservation"
+      ],
+      "descriptive": [
+        "imprinted",
+        "preserved"
+      ],
+      "reasoning": [
+        "trace",
+        "infer"
+      ],
+      "conversationExample": "A fossil can preserve evidence of an organism that lived long ago.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rotation",
+        "axis",
+        "daylight"
+      ],
+      "descriptive": [
+        "lit",
+        "shadowed"
+      ],
+      "reasoning": [
+        "rotate",
+        "model"
+      ],
+      "conversationExample": "Earth's rotation causes the regular cycle of day and night.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "season",
+        "tilt",
+        "orbit"
+      ],
+      "descriptive": [
+        "tilted",
+        "seasonal"
+      ],
+      "reasoning": [
+        "compare",
+        "orbit"
+      ],
+      "conversationExample": "Earth's tilt helps explain why seasons change as it orbits the Sun.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "Moon",
+        "phase",
+        "illumination"
+      ],
+      "descriptive": [
+        "crescent",
+        "illuminated"
+      ],
+      "reasoning": [
+        "observe",
+        "pattern"
+      ],
+      "conversationExample": "The Moon's phases depend on how much of its sunlit side we see.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "planet",
+        "orbit",
+        "solar system"
+      ],
+      "descriptive": [
+        "orbiting",
+        "distant"
+      ],
+      "reasoning": [
+        "system",
+        "relationship"
+      ],
+      "conversationExample": "The planets orbit the Sun within our solar system.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "star",
+        "fusion",
+        "light"
+      ],
+      "descriptive": [
+        "luminous",
+        "hot"
+      ],
+      "reasoning": [
+        "fusion",
+        "energy"
+      ],
+      "conversationExample": "Nuclear fusion releases energy inside the Sun.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "galaxy",
+        "star",
+        "gravity"
+      ],
+      "descriptive": [
+        "vast",
+        "clustered"
+      ],
+      "reasoning": [
+        "scale",
+        "gravity"
+      ],
+      "conversationExample": "A galaxy contains stars and other matter held together by gravity.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "universe",
+        "expansion",
+        "evidence"
+      ],
+      "descriptive": [
+        "distant",
+        "expanding"
+      ],
+      "reasoning": [
+        "evidence",
+        "infer"
+      ],
+      "conversationExample": "Astronomers use observations of distant galaxies to investigate cosmic expansion.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "sense",
+        "receptor",
+        "perception"
+      ],
+      "descriptive": [
+        "soft",
+        "bright",
+        "fragrant"
+      ],
+      "reasoning": [
+        "detect",
+        "interpret"
+      ],
+      "conversationExample": "Our sensory receptors detect signals that the nervous system interprets.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "muscle",
+        "joint",
+        "bone"
+      ],
+      "descriptive": [
+        "flexed",
+        "extended"
+      ],
+      "reasoning": [
+        "support",
+        "coordinate"
+      ],
+      "conversationExample": "Muscles pull on bones to help move our joints.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "digestion",
+        "nutrient",
+        "absorption"
+      ],
+      "descriptive": [
+        "chewed",
+        "softened"
+      ],
+      "reasoning": [
+        "breakdown",
+        "absorb"
+      ],
+      "conversationExample": "Digestion breaks food into substances the body can absorb.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "breathing",
+        "lung",
+        "oxygen"
+      ],
+      "descriptive": [
+        "rhythmic",
+        "gentle"
+      ],
+      "reasoning": [
+        "exchange",
+        "observe"
+      ],
+      "conversationExample": "Our lungs help exchange oxygen and carbon dioxide with the air.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "heart",
+        "blood",
+        "circulation"
+      ],
+      "descriptive": [
+        "pulsing",
+        "rhythmic"
+      ],
+      "reasoning": [
+        "circulate",
+        "transport"
+      ],
+      "conversationExample": "The heart pumps blood around the body.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "nerve",
+        "brain",
+        "signal"
+      ],
+      "descriptive": [
+        "responsive",
+        "quick"
+      ],
+      "reasoning": [
+        "signal",
+        "coordinate"
+      ],
+      "conversationExample": "Nerves carry signals between the brain and other parts of the body.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "immune system",
+        "defence",
+        "pathogen"
+      ],
+      "descriptive": [
+        "protective",
+        "responsive"
+      ],
+      "reasoning": [
+        "recognize",
+        "defend"
+      ],
+      "conversationExample": "The immune system helps protect the body against pathogens.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "growth",
+        "development",
+        "cell"
+      ],
+      "descriptive": [
+        "gradual",
+        "developing"
+      ],
+      "reasoning": [
+        "compare",
+        "change"
+      ],
+      "conversationExample": "Growth and development involve changes in cells and body functions.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reproduction",
+        "development",
+        "life cycle"
+      ],
+      "descriptive": [
+        "developing",
+        "mature"
+      ],
+      "reasoning": [
+        "sequence",
+        "continuity"
+      ],
+      "conversationExample": "Reproduction and development are parts of human life cycles.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "homeostasis",
+        "regulation",
+        "feedback"
+      ],
+      "descriptive": [
+        "steady",
+        "adjusting"
+      ],
+      "reasoning": [
+        "regulate",
+        "feedback"
+      ],
+      "conversationExample": "The body uses feedback to regulate many internal conditions.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "nutrition",
+        "nutrient",
+        "variety"
+      ],
+      "descriptive": [
+        "varied",
+        "colourful"
+      ],
+      "reasoning": [
+        "nourish",
+        "compare"
+      ],
+      "conversationExample": "Different foods provide different nutrients that support our bodies.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "observation",
+        "feature",
+        "inference"
+      ],
+      "descriptive": [
+        "visible",
+        "distinct"
+      ],
+      "reasoning": [
+        "notice",
+        "infer"
+      ],
+      "conversationExample": "We can separate what we observe from what we infer.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "classification",
+        "criterion",
+        "group"
+      ],
+      "descriptive": [
+        "rounded",
+        "angular"
+      ],
+      "reasoning": [
+        "group",
+        "criterion"
+      ],
+      "conversationExample": "We can choose a criterion to classify these objects.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "measurement",
+        "unit",
+        "instrument"
+      ],
+      "descriptive": [
+        "long",
+        "short"
+      ],
+      "reasoning": [
+        "measure",
+        "unit"
+      ],
+      "conversationExample": "Using the same unit helps us compare measurements.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "question",
+        "investigation",
+        "evidence"
+      ],
+      "descriptive": [
+        "curious",
+        "unclear"
+      ],
+      "reasoning": [
+        "investigate",
+        "evidence"
+      ],
+      "conversationExample": "We can investigate that question and see what evidence we find.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "prediction",
+        "pattern",
+        "reason"
+      ],
+      "descriptive": [
+        "expected",
+        "unexpected"
+      ],
+      "reasoning": [
+        "predict",
+        "reason"
+      ],
+      "conversationExample": "Our prediction can be based on a pattern we have noticed.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "hypothesis",
+        "explanation",
+        "test"
+      ],
+      "descriptive": [
+        "possible",
+        "plausible"
+      ],
+      "reasoning": [
+        "test",
+        "explain"
+      ],
+      "conversationExample": "A hypothesis is a possible explanation we can evaluate with evidence.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "variable",
+        "change",
+        "condition"
+      ],
+      "descriptive": [
+        "constant",
+        "changing"
+      ],
+      "reasoning": [
+        "vary",
+        "compare"
+      ],
+      "conversationExample": "We can change one variable while keeping other relevant conditions similar.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "comparison",
+        "similarity",
+        "difference"
+      ],
+      "descriptive": [
+        "similar",
+        "contrasting"
+      ],
+      "reasoning": [
+        "compare",
+        "distinguish"
+      ],
+      "conversationExample": "What similarities and differences do you notice?",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "control",
+        "baseline",
+        "condition"
+      ],
+      "descriptive": [
+        "unchanged",
+        "matched"
+      ],
+      "reasoning": [
+        "baseline",
+        "control"
+      ],
+      "conversationExample": "A baseline gives us something to compare our results with.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "sample",
+        "population",
+        "representative"
+      ],
+      "descriptive": [
+        "varied",
+        "selected"
+      ],
+      "reasoning": [
+        "sample",
+        "represent"
+      ],
+      "conversationExample": "A sample should reflect the relevant features of the larger group.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "repeatability",
+        "trial",
+        "result"
+      ],
+      "descriptive": [
+        "consistent",
+        "variable"
+      ],
+      "reasoning": [
+        "repeat",
+        "check"
+      ],
+      "conversationExample": "Repeating a trial helps us see whether the results are consistent.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "data",
+        "table",
+        "graph"
+      ],
+      "descriptive": [
+        "ordered",
+        "scattered"
+      ],
+      "reasoning": [
+        "record",
+        "represent"
+      ],
+      "conversationExample": "A graph can help us notice patterns in our recorded data.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "uncertainty",
+        "estimate",
+        "limitation"
+      ],
+      "descriptive": [
+        "approximate",
+        "uncertain"
+      ],
+      "reasoning": [
+        "estimate",
+        "qualify"
+      ],
+      "conversationExample": "Our measurement is an estimate with some uncertainty.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "model",
+        "representation",
+        "assumption"
+      ],
+      "descriptive": [
+        "simplified",
+        "scaled"
+      ],
+      "reasoning": [
+        "represent",
+        "assume"
+      ],
+      "conversationExample": "A model helps us explore an idea without including every detail.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "evidence",
+        "claim",
+        "observation"
+      ],
+      "descriptive": [
+        "visible",
+        "indirect"
+      ],
+      "reasoning": [
+        "claim",
+        "evaluate"
+      ],
+      "conversationExample": "What evidence supports that claim?",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "explanation",
+        "mechanism",
+        "cause"
+      ],
+      "descriptive": [
+        "connected",
+        "gradual"
+      ],
+      "reasoning": [
+        "mechanism",
+        "cause"
+      ],
+      "conversationExample": "An explanation helps us understand how or why something happens.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "argument",
+        "reason",
+        "evidence"
+      ],
+      "descriptive": [
+        "thoughtful",
+        "open"
+      ],
+      "reasoning": [
+        "justify",
+        "listen"
+      ],
+      "conversationExample": "We can share different arguments and consider the evidence together.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "revision",
+        "feedback",
+        "evidence"
+      ],
+      "descriptive": [
+        "revised",
+        "unexpected"
+      ],
+      "reasoning": [
+        "reconsider",
+        "reflect"
+      ],
+      "conversationExample": "New evidence can help us revise our earlier explanation.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "ethics",
+        "consent",
+        "impact"
+      ],
+      "descriptive": [
+        "careful",
+        "respectful"
+      ],
+      "reasoning": [
+        "consent",
+        "consequence"
+      ],
+      "conversationExample": "Before involving someone in an investigation, we should respect their choice and consider its impact.",
+      "optional": true
+    }
+  ],
+  "notes": "Optional parent conversational language; no child assessment. Source review pending."
+}
