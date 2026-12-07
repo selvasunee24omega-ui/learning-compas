@@ -663,6 +663,34 @@ test('failed journal deletion preserves saved records and temporary drafts',asyn
  expect(await page.evaluate(()=>sessionStorage.getItem('learning-compass.draft.v1.q'))).toBe('retain draft')
 })
 
+for (const width of [390,1280]) test('LLC-61 private preview and no journal save at '+width,async({page})=>{
+ await page.setViewportSize({width,height:850}); await page.goto('/#wonder');
+ const q='Why are dragonflies mating?';
+ await page.getByLabel('Private question').fill(q);
+ await page.getByRole('button',{name:'Preview reviewed explanation'}).click();
+ await expect(page.getByText('No released explanation is available yet.',{exact:false})).toBeVisible();
+ await page.getByRole('button',{name:'Revisit later'}).click();
+ await expect(page.getByText('You can return to this question together later.')).toBeVisible();
+ await page.getByLabel('What are we wondering?').fill(q);
+ await page.getByRole('button',{name:'Save question'}).click();
+ await expect(page.getByRole('alert')).toContainText('Sensitive details are not saved');
+ expect(await page.evaluate(()=>JSON.stringify({...localStorage,...sessionStorage}))).not.toContain(q);
+ await page.reload(); await expect(page.getByLabel('Private question')).toHaveValue('');
+ await page.getByLabel('Private question').fill('Someone touched me without consent');
+ await expect(page.getByText(/Listen calmly/)).toBeVisible();
+ await expect(page.getByText(/1098.*Special Juvenile Police Unit/)).toBeVisible();
+ await expect(page.getByText(/This app does not submit a report/)).toBeVisible();
+ await expect(page.getByRole('button',{name:'Revisit later'})).toHaveCount(0);
+});
+
+test('LLC-61 observation cannot persist recognized sensitive text',async({page})=>{
+ await page.goto('/#observe'); const words='Why are dragonflies mating?';
+ await page.getByLabel('What did we notice?').fill(words);
+ await page.getByRole('button',{name:'Save observation'}).click();
+ await expect(page.getByRole('alert')).toContainText('Sensitive details are not saved');
+ expect(await page.evaluate(()=>JSON.stringify({...localStorage,...sessionStorage}))).not.toContain(words);
+});
+
 for(const width of [390,1280]){
  test('contextual dragonfly questions adapt without forcing a sequence at '+width,async({page})=>{
   await page.setViewportSize({width,height:850})

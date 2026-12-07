@@ -16,6 +16,7 @@ import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
+import { reproductiveInquiry, bodySafetyInquiry } from './inquiry'
 import verifiedExpressions from 'virtual:compass-expression'
 import { resourceKnowledge } from './question-led/trustedKnowledge'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
@@ -239,9 +240,17 @@ function ReviewedResourceKnowledge({resource,willing}:{resource:Resource;willing
 function SubjectKnowledge({ eveningSky, words, willing = true, direct = false }: {eveningSky:boolean; words?:string; willing?:boolean; direct?:boolean}) {
   const [depth,setDepth] = useState<Depth | ''>('')
   const [choice,setChoice] = useState<'explore'|'explain'|'pause'|''>(direct?'explain':'')
-  const decision = adaptiveDecision({context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
+  const [parentChoice,setParentChoice] = useState<'preview'|'deeper'|'revisit'|undefined>()
+  const decision = adaptiveDecision({parentReproductiveChoice:parentChoice,context:{text:words??'',ageBand:'6-9',readiness:'unknown',hazard:'unknown',intent:choice==='explain'?'explain':undefined},question:words??'',willing,explorationChoice:choice==='pause'?'unsure':choice||undefined,evidence:[],verified:verifiedToolkit})
   if (!willing) return null
   if (decision.kind==='safety') return <p>{decision.message}</p>
+  if (decision.kind==='reproductive-preview' || parentChoice==='revisit' && decision.kind==='pause') return <section>
+    <p>{decision.message}</p>
+    <button type="button" onClick={()=>setParentChoice('preview')}>Preview reviewed explanation</button>
+    <button type="button" onClick={()=>setParentChoice('deeper')}>Preview deeper explanation</button>
+    <button type="button" onClick={()=>setParentChoice('revisit')}>Revisit later</button>
+    {decision.kind==='reproductive-preview' && (parentChoice==='preview'||parentChoice==='deeper') && (decision.knowledge?.kind==='answer' ? <><p>{decision.knowledge.text}</p><p>Source: {decision.knowledge.source}</p></> : <p>No released explanation is available yet. You can acknowledge the question and find out together.</p>)}
+  </section>
   const discovery=decision
   const result=decision.kind==='explain'?decision.knowledge:undefined
   return <div>
@@ -416,6 +425,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     setProjectRequested(false)
   }
   useEffect(() => {
+    if (composed.blocked || reproductiveInquiry([responseText,refinedQuestion,...Object.values(resourceNotes),...Object.values(wonderNotes)].join(' ')) || bodySafetyInquiry([responseText,refinedQuestion,...Object.values(resourceNotes),...Object.values(wonderNotes)].join(' '))) { try { sessionStorage.removeItem(draftKey) } catch { /* no new draft */ } return }
     if (!resource && !trail.length && !Object.values(wonderNotes).some(Boolean) && !Object.values(resourceNotes).some(Boolean) && !familyTitle && !trying && !draft && !moments.length && !skipped.length && !responseText && !refinedQuestion && !override
         && !['express','teach'].includes(invitation?.id ?? '') && !/^(?:toolkit:|think-)/.test(invitation?.id ?? '')) return
     try { sessionStorage.setItem(draftKey, JSON.stringify({baseline:JSON.stringify(entry ?? null), moments,
@@ -431,6 +441,8 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   }, [trying, thinking, formVersion, active])
 
   async function handle(_data: FormData, photo?: string, intent?: string) {
+    const sensitive = [words,sourceContext,responseText,refinedQuestion,...Object.values(resourceNotes),...Object.values(wonderNotes)].filter(Boolean).join(' ')
+    if (reproductiveInquiry(sensitive) || bodySafetyInquiry(sensitive)) throw new Error('For privacy, use Explore without saving in Wonder. This moment has not been saved.')
     const response = responseText
     const childQuestion = refinedQuestion.trim() ? refinedQuestion : undefined
     const noteInvitation:Invitation = {id:'resource-note',routine:'noticing',prompt:'What happened together',reason:'Optional parent report.'}
@@ -574,6 +586,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     </> : <>
     <p className="eyebrow">Optional inquiry guidance</p>
     <h2 ref={promptRef} tabIndex={-1}>{focalResource?.title ?? invitation?.prompt ?? 'A good place to pause.'}</h2>
+    {invitation?.id === 'reproductive-preview' && <SubjectKnowledge key={words} eveningSky={false} words={words}/>}
     {invitation?.id === 'teach' && (explanation && (explanation.detail?.knowledge || explanation.detail?.claims) ? <ReviewedResourceKnowledge resource={explanation} willing={!composed.blocked}/> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
     {focalResource && !composed.blocked && !resource && (!details || !section) && renderExperience(focalResource)}
@@ -721,6 +734,7 @@ function App() {
   const [{ route, legacy }, setNavigation] = useState(() => readNavigation(getRoute(), journal))
   const [filter, setFilter] = useState<Kind>('All')
   const [message, setMessage] = useState('')
+  const [privateQuestion,setPrivateQuestion] = useState('')
   const [wonderQuery,setWonderQuery] = useState('')
   const [showArchived,setShowArchived] = useState(false)
   const [confirmErase,setConfirmErase] = useState(false)
@@ -751,6 +765,7 @@ function App() {
   useEffect(() => {
     function change() {
       const next = getRoute()
+      setPrivateQuestion('')
       try { setNavigation(readNavigation(next, journalStore.read())) }
       catch { setMessage('Journal storage needs recovery. Your data has been retained.') }
       if (next.startsWith('library/')) setFilter('All')
@@ -770,7 +785,16 @@ function App() {
     if (section === 'library' && selected) document.getElementById('entry-' + selected)?.scrollIntoView({ block: 'nearest' })
   }, [section, selected])
   async function commit(update: (latest: Journal) => Journal, next: string, notice: string) {
-    const updated = await journalStore.update(update)
+    const updated = await journalStore.update(latest => {
+      const candidate = update(latest)
+      // Compare records rather than rejecting unrelated edits to historical entries.
+      const previous = new Set([ ...latest.observations, ...latest.questions, ...latest.explorations, ...(latest.inquiries ?? []), ...(latest.understanding ?? []) ].map(item=>JSON.stringify(item)))
+      for (const item of [...candidate.observations,...candidate.questions,...candidate.explorations,...(candidate.inquiries ?? []),...(candidate.understanding ?? [])]) {
+        const encoded = JSON.stringify(item)
+        if (!previous.has(encoded) && (reproductiveInquiry(encoded) || bodySafetyInquiry(encoded))) throw new Error('Sensitive details are not saved by default. Use Explore without saving in Wonder.')
+      }
+      return candidate
+    })
     setJournal(updated)
     setFilter('All')
     setMessage(notice)
@@ -922,12 +946,14 @@ function App() {
       </>}
       {section === 'wonder' && <>
         <PageHeading label="Wonder" title={question ? 'Edit question' : 'Keep a question'}>Write down a question in your child’s own words. You can come back to it anytime.</PageHeading>
+        {!selected && <section className="collection"><h2>Explore without saving</h2><p>For private or sensitive questions, use this temporary parent preview. Nothing entered here is added to the journal. Clear it before sharing the device.</p><label className="field"><span>Private question</span><textarea value={privateQuestion} onChange={e=>setPrivateQuestion(e.target.value)}/></label>{privateQuestion.trim() && <SubjectKnowledge key={privateQuestion} eveningSky={false} words={privateQuestion}/>}<button type="button" onClick={()=>setPrivateQuestion('')}>Clear private question</button></section>}
         {selected && !question ? <p>That question could not be found. <a className="text-link" href="#library">Open the journal</a></p> :
           <Form key={question?.id ?? 'new'} action={question ? 'Save changes' : 'Save question'} attachments initialPhoto={question?.photo} save={(data, photo) => {
             const title = originalText(data,'title')
             const intention = originalText(data,'intention') || undefined
             const context = originalText(data,'context') || undefined
             if (!title.trim()) throw new Error('Write the question you want to keep.')
+            if (reproductiveInquiry([title,intention,context].filter(Boolean).join(' ')) || bodySafetyInquiry([title,intention,context].filter(Boolean).join(' '))) throw new Error('Use Explore without saving for this question. Sensitive details are not saved by default.')
             if (question) {
               return commit(latest => ({
                 ...latest,

@@ -77,3 +77,32 @@ test('bridge requires released unique target, matching band and confirmed famili
  assert.equal(adaptiveDecision({...ctx,verified:{...verified,resources:[verified.resources[0],verified.resources[0]]}}).bridge,undefined)
  assert.equal(adaptiveDecision({...ctx,context:{...ctx.context,hazard:'present'}}).bridge,undefined)
 })
+
+ test('LLC-61 parent preview does not bypass released content or safety',()=>{
+ for(const q of ['Why are dragonflies mating?','What is fertilization?','How are babies made?','What is puberty?','What is intercourse?']){
+ const ctx={...input,question:q,context:{...input.context,text:q},verified:null};
+ assert.equal(adaptiveDecision(ctx).kind,'reproductive-preview');
+ assert.equal(adaptiveDecision(ctx).knowledge,undefined);
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'preview'}).knowledge.kind,'gap');
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'revisit'}).kind,'pause');
+ }
+ const q='Someone touched me without consent';
+ assert.equal(adaptiveDecision({...input,question:q,context:{...input.context,text:q},willing:false}).kind,'safety');
+ });
+
+test('LLC-61 contextual wording and ordinary inquiry controls',()=>{
+ for(const q of ['Where do babies come from?','Why do dragonflies join together?','How do animals make babies?']) assert.equal(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
+ for(const q of ['My class mate likes leaves','What happens inside an egg?','Why do birds migrate?']) assert.notEqual(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
+});
+
+test('LLC-61 depth selection uses only matching approved offerings',()=>{
+ const q='What is fertilization?'; const r={...resource,detail:{knowledge:'Synthetic concise'}}; const deep={...r,id:'deep',detail:{knowledge:'Synthetic deeper'}};
+ const o={...pack.offerings[0],terms:[q],depth:'meaning'};
+ const verified={...pack,resources:[r,deep],offerings:[o,{...o,depth:'relationships',resourceIds:['deep']}]};
+ const ctx={...input,question:q,context:{...input.context,text:q},verified};
+ assert.equal(adaptiveDecision(ctx).knowledge,undefined);
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'preview'}).knowledge.text,'Synthetic concise');
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'deeper'}).knowledge.text,'Synthetic deeper');
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'deeper',verified:{...verified,resources:[r,{...deep,status:'draft'}]}}).knowledge.kind,'gap');
+ assert.equal(adaptiveDecision({...ctx,parentReproductiveChoice:'preview',context:{...ctx.context,ageBand:'9-12'}}).knowledge.kind,'gap');
+});
