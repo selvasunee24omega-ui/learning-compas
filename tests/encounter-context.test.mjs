@@ -13,3 +13,13 @@ test('separates evidence and interpretation without inferring mastery',()=>{
 test('unknown willingness and refusal override intervention preference',()=>{
  for(const willingness of ['no','unknown']) assert.equal(interpretEncounter({...input,willingness}).intervention,'pause')
 })
+
+test('response-first needs no preference and preserves evidence boundaries',()=>{
+ const {preference,...ordinary}=input
+ const result=interpretEncounter({...ordinary,willingness:'unknown'})
+ assert.equal(result.intervention,'response-first')
+ assert.equal(result.question,input.question)
+ assert.deepEqual(result.evidence,[input.observations[0]])
+ assert.deepEqual(result.interpretations,[input.observations[1]])
+ assert.equal(interpretEncounter({...ordinary,willingness:'no'}).intervention,'pause')
+})
