@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "scope": "Independently authored candidates, not recovered canonical definitions; no runtime import",
+  "records": [
+    {
+      "sourceId": "SCI-EC-001",
+      "proposedLabel": "Habitats",
+      "proposedDefinition": "Environmental settings in which organisms live.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-002",
+      "proposedLabel": "Populations",
+      "proposedDefinition": "Individuals of the same species in a defined area and time.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-003",
+      "proposedLabel": "Communities",
+      "proposedDefinition": "Populations of different species interacting in an area.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-004",
+      "proposedLabel": "Ecosystems",
+      "proposedDefinition": "Organisms and their physical environment interacting as a system.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-005",
+      "proposedLabel": "Food chains",
+      "proposedDefinition": "A simplified sequence of feeding relationships.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-006",
+      "proposedLabel": "Food webs",
+      "proposedDefinition": "Interconnected feeding relationships in a community.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-007",
+      "proposedLabel": "Decomposition",
+      "proposedDefinition": "Breakdown of organic matter by biological and physical processes.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-008",
+      "proposedLabel": "Biogeochemical cycles",
+      "proposedDefinition": "Movement and transformation of chemical elements through living and nonliving reservoirs.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-009",
+      "proposedLabel": "Biodiversity",
+      "proposedDefinition": "Variation of life at genetic, species and ecosystem levels.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-010",
+      "proposedLabel": "Symbiosis",
+      "proposedDefinition": "Close associations between organisms of different species, with effects that vary by association.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-011",
+      "proposedLabel": "Ecological succession",
+      "proposedDefinition": "Change in community composition over time.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-EC-012",
+      "proposedLabel": "Human impacts on ecosystems",
+      "proposedDefinition": "Changes to ecosystems associated with human activities, including conservation.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-001",
+      "proposedLabel": "Living and nonliving",
+      "proposedDefinition": "Distinguishing living organisms from nonliving things using multiple characteristics, with boundary cases.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-002",
+      "proposedLabel": "Water and nutrients in living systems",
+      "proposedDefinition": "Roles of water and nutrients in organism function and growth.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-003",
+      "proposedLabel": "Cells",
+      "proposedDefinition": "Basic structural and functional units of cellular life.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-004",
+      "proposedLabel": "Tissues and organs",
+      "proposedDefinition": "Organized groups of cells and structures performing functions.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-005",
+      "proposedLabel": "Plant structure",
+      "proposedDefinition": "Parts of plants and their functions, with variation across species.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-006",
+      "proposedLabel": "Germination",
+      "proposedDefinition": "Resumption of growth of a seed embryo under suitable conditions.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-007",
+      "proposedLabel": "Photosynthesis",
+      "proposedDefinition": "Conversion of light energy into chemical energy by photosynthetic organisms.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-008",
+      "proposedLabel": "Cellular respiration",
+      "proposedDefinition": "Cellular processes that release usable energy from chemical fuels.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-009",
+      "proposedLabel": "Transport in organisms",
+      "proposedDefinition": "Movement of substances within organisms.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-010",
+      "proposedLabel": "Reproduction",
+      "proposedDefinition": "Processes by which organisms produce offspring.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-011",
+      "proposedLabel": "Inheritance",
+      "proposedDefinition": "Transmission of genetic information across generations.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-012",
+      "proposedLabel": "Variation",
+      "proposedDefinition": "Differences among individuals, influenced by genetic and environmental factors.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-013",
+      "proposedLabel": "Adaptation",
+      "proposedDefinition": "Heritable features that improve fitness in a particular environment; distinguish from acclimation.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-014",
+      "proposedLabel": "Evolution",
+      "proposedDefinition": "Change in heritable characteristics of populations across generations.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-015",
+      "proposedLabel": "Classification and diversity of organisms",
+      "proposedDefinition": "Grouping organisms using shared characteristics and evolutionary relationships.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    },
+    {
+      "sourceId": "SCI-LS-016",
+      "proposedLabel": "Microorganisms",
+      "proposedDefinition": "Organisms generally requiring magnification to observe individually; viruses treated separately as boundary cases.",
+      "status": "draft",
+      "identityStatus": "unresolved",
+      "sourceEvidence": "science-life-ecology-crosswalk-draft.json",
+      "independentReview": false
+    }
+  ]
+}
