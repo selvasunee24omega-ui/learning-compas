@@ -1,5 +1,5 @@
 import type {Pack} from '../pedagogy.js'
-import {selectExpression} from '../expression.js'
+import {selectExpression,expressionRegistry} from '../expression.js'
 import type {ExpressionRequest,ExpressionSpark} from '../expression.js'
 import {reviewedConcept} from './reviewedConcept.js'
 // Both inputs must originate from the authenticated release pipeline.
@@ -15,5 +15,5 @@ export function contextualExpressionOptions(question:string,pack:Pack|null|undef
  if(!policy.willing||!policy.safe||policy.paused||!pack||!question.trim()) return []
  const concept=reviewedConcept(question,'6-9',pack)
  if(!concept)return []
- return sparks.filter(s=>s.review==='approved'&&s.ageBand==='6-9'&&s.tags.includes(concept)).map(s=>({id:s.id,form:s.form,materials:s.materials}))
+ return sparks.filter(s=>s.review==='approved'&&s.ageBand==='6-9'&&s.tags.includes(concept)&&expressionRegistry.some(f=>f.key===s.form)).map(s=>({id:s.id,form:s.form,label:expressionRegistry.find(f=>f.key===s.form)?.label??s.form,materials:s.materials}))
 }
