@@ -22,7 +22,7 @@ export function adaptiveDecision(input:{context:InquiryContext; question:string;
  if(['reflect','toddler'].includes(decision.invitation.id)) return {kind:'existing' as const,message:decision.invitation.prompt}
  if(encounter?.intervention==='listen') return {kind:'existing' as const,message:'Give your child space to express what they notice, without requiring an answer.'}
  if(encounter?.intervention==='clarify') return {kind:'existing' as const,message:'Would your child prefer an explanation, a demonstration, a useful word, or time to think?'}
- const resources=responseResources(input.question,input.context.ageBand,input.verified,input.willing)
+ const resources=responseResources(input.question,input.context.ageBand,input.verified,input.willing,encounter?.evidence.map(o=>o.text)??[])
  const joy=input.joy&&(!encounter||encounter.intervention==='question'||encounter.intervention==='demonstration')?contextualJoy(input.question,input.verified,{...input.joy,inquiry:input.context,directAnswer:input.joy.directAnswer||input.context.intent==='explain'||input.explorationChoice==='explain'}):null
  if(joy) resources.storyAndHumour=[joy.id]
  const evidence=understandingCompass(input.evidence,true)
