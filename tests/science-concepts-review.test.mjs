@@ -12,3 +12,13 @@ test('science registry conforms to existing schema and remains unreleased',()=>{
  assert.deepEqual(release(s).edges,[])
  assert.deepEqual(release(s).offerings,[])
 })
+
+test('matrix reconciliation preserves counts and excludes hard prerequisites',()=>{
+ const s=stage(snapshot)
+ const report=JSON.parse(readFileSync(new URL('../content/staging/science-matrix-reconciliation.json',import.meta.url),'utf8'))
+ assert.equal(s.edges.length,212)
+ assert.equal(report.cross.length,14)
+ assert.equal(report.held.length,36)
+ assert.equal(s.edges.length+report.cross.length+report.held.length,262)
+ assert.ok(s.edges.every(e=>e.status==='draft'&&e.type!=='requires_for'))
+})
