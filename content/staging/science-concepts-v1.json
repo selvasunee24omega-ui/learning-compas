@@ -1101,5 +1101,1490 @@
     }
   ],
   "offerings": [],
-  "edges": []
+  "edges": [
+    {
+      "from": "science:SCI-LS-001",
+      "to": "science:SCI-LS-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 1; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-001",
+      "to": "science:SCI-LS-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 2; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-003",
+      "to": "science:SCI-LS-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 3; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-002",
+      "to": "science:SCI-LS-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 4; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-002",
+      "to": "science:SCI-LS-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 5; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-005",
+      "to": "science:SCI-LS-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 6; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-002",
+      "to": "science:SCI-LS-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 7; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-005",
+      "to": "science:SCI-LS-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 8; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-003",
+      "to": "science:SCI-LS-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 9; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-003",
+      "to": "science:SCI-LS-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 10; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-007",
+      "to": "science:SCI-LS-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 11; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-004",
+      "to": "science:SCI-LS-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 12; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-005",
+      "to": "science:SCI-LS-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 13; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-001",
+      "to": "science:SCI-LS-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 14; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-005",
+      "to": "science:SCI-LS-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 15; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-003",
+      "to": "science:SCI-LS-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 16; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-010",
+      "to": "science:SCI-LS-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 17; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-011",
+      "to": "science:SCI-LS-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 18; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-012",
+      "to": "science:SCI-LS-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 19; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-011",
+      "to": "science:SCI-LS-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 20; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-012",
+      "to": "science:SCI-LS-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 21; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-013",
+      "to": "science:SCI-LS-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 22; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-001",
+      "to": "science:SCI-LS-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 23; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-014",
+      "to": "science:SCI-LS-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 24; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-003",
+      "to": "science:SCI-LS-016",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 25; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-002",
+      "to": "science:SCI-EC-001",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 26; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-001",
+      "to": "science:SCI-EC-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 27; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-015",
+      "to": "science:SCI-EC-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 28; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-002",
+      "to": "science:SCI-EC-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 29; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-003",
+      "to": "science:SCI-EC-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 30; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-002",
+      "to": "science:SCI-EC-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 31; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-004",
+      "to": "science:SCI-EC-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 32; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-007",
+      "to": "science:SCI-EC-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 33; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-005",
+      "to": "science:SCI-EC-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 34; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-016",
+      "to": "science:SCI-EC-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 35; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-004",
+      "to": "science:SCI-EC-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 36; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-005",
+      "to": "science:SCI-EC-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 37; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-007",
+      "to": "science:SCI-EC-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 38; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-012",
+      "to": "science:SCI-EC-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 39; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-015",
+      "to": "science:SCI-EC-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 40; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-003",
+      "to": "science:SCI-EC-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 41; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-003",
+      "to": "science:SCI-EC-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 42; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-004",
+      "to": "science:SCI-EC-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 43; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-009",
+      "to": "science:SCI-EC-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 44; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-004",
+      "to": "science:SCI-EC-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 45; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-006",
+      "to": "science:SCI-EC-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 46; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-009",
+      "to": "science:SCI-EC-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 47; support1; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-007",
+      "to": "science:SCI-MT-015",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 48; cross0; Mechanism"
+    },
+    {
+      "from": "science:SCI-LS-007",
+      "to": "science:SCI-EN-001",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 49; cross0; Energy context"
+    },
+    {
+      "from": "science:SCI-LS-014",
+      "to": "science:SCI-ES-011",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 53; cross0; Evidence"
+    },
+    {
+      "from": "science:SCI-LS-016",
+      "to": "science:SCI-MT-009",
+      "type": "applies_in",
+      "status": "draft",
+      "sourceRow": "matrix row 54; cross0; Application"
+    },
+    {
+      "from": "science:SCI-EC-008",
+      "to": "science:SCI-ES-005",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 56; cross0; Related process"
+    },
+    {
+      "from": "science:SCI-EC-012",
+      "to": "science:SCI-SI-019",
+      "type": "applies_in",
+      "status": "draft",
+      "sourceRow": "matrix row 57; cross0; Ethical application"
+    },
+    {
+      "from": "science:SCI-LS-009",
+      "to": "science:SCI-LS-005",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 59; cross0; Structure/function"
+    },
+    {
+      "from": "science:SCI-MT-001",
+      "to": "science:SCI-MT-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 60; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-002",
+      "to": "science:SCI-MT-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 61; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-001",
+      "to": "science:SCI-MT-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 62; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-004",
+      "to": "science:SCI-MT-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 63; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-004",
+      "to": "science:SCI-MT-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 64; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-003",
+      "to": "science:SCI-MT-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 65; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-006",
+      "to": "science:SCI-MT-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 66; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-002",
+      "to": "science:SCI-MT-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 67; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-003",
+      "to": "science:SCI-MT-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 68; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-008",
+      "to": "science:SCI-MT-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 69; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-003",
+      "to": "science:SCI-MT-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 70; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-010",
+      "to": "science:SCI-MT-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 71; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-010",
+      "to": "science:SCI-MT-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 72; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-011",
+      "to": "science:SCI-MT-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 73; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-011",
+      "to": "science:SCI-MT-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 74; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-010",
+      "to": "science:SCI-MT-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 75; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-012",
+      "to": "science:SCI-MT-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 76; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-009",
+      "to": "science:SCI-MT-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 77; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-012",
+      "to": "science:SCI-MT-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 78; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-015",
+      "to": "science:SCI-MT-016",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 79; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-006",
+      "to": "science:SCI-MT-017",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 80; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-015",
+      "to": "science:SCI-MT-017",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 81; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-015",
+      "to": "science:SCI-MT-018",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 82; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-015",
+      "to": "science:SCI-MT-019",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 83; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-018",
+      "to": "science:SCI-MT-019",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 84; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-012",
+      "to": "science:SCI-MT-020",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 85; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-014",
+      "to": "science:SCI-MT-020",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 86; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-001",
+      "to": "science:SCI-FM-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 87; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-001",
+      "to": "science:SCI-FM-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 88; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-002",
+      "to": "science:SCI-FM-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 89; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-003",
+      "to": "science:SCI-FM-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 90; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-001",
+      "to": "science:SCI-FM-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 91; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-FM-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 92; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-FM-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 93; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-FM-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 94; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-006",
+      "to": "science:SCI-FM-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 95; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-003",
+      "to": "science:SCI-FM-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 96; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-004",
+      "to": "science:SCI-FM-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 97; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-FM-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 98; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-003",
+      "to": "science:SCI-FM-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 99; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-009",
+      "to": "science:SCI-FM-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 100; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-FM-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 101; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-006",
+      "to": "science:SCI-FM-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 102; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-011",
+      "to": "science:SCI-FM-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 103; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-FM-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 104; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-008",
+      "to": "science:SCI-FM-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 105; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-003",
+      "to": "science:SCI-FM-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 106; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-004",
+      "to": "science:SCI-FM-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 107; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-FM-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 108; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-EN-001",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 109; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-EN-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 110; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-001",
+      "to": "science:SCI-EN-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 111; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-002",
+      "to": "science:SCI-EN-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 112; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-002",
+      "to": "science:SCI-EN-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 113; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-001",
+      "to": "science:SCI-EN-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 114; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-006",
+      "to": "science:SCI-EN-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 115; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-001",
+      "to": "science:SCI-EN-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 116; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-001",
+      "to": "science:SCI-EN-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 117; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-004",
+      "to": "science:SCI-EN-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 118; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-005",
+      "to": "science:SCI-EN-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 119; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-003",
+      "to": "science:SCI-EN-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 120; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-007",
+      "to": "science:SCI-EN-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 121; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-007",
+      "to": "science:SCI-EN-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 122; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-002",
+      "to": "science:SCI-EN-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 123; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-003",
+      "to": "science:SCI-EN-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 124; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-003",
+      "to": "science:SCI-EN-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 125; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-006",
+      "to": "science:SCI-EN-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 126; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-006",
+      "to": "science:SCI-EN-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 127; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-007",
+      "to": "science:SCI-EN-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 128; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-008",
+      "to": "science:SCI-EN-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 129; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-009",
+      "to": "science:SCI-EN-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 130; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-005",
+      "to": "science:SCI-WE-001",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 131; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-001",
+      "to": "science:SCI-WE-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 132; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-001",
+      "to": "science:SCI-WE-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 133; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-002",
+      "to": "science:SCI-WE-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 134; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-004",
+      "to": "science:SCI-WE-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 135; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-004",
+      "to": "science:SCI-WE-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 136; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-006",
+      "to": "science:SCI-WE-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 137; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-001",
+      "to": "science:SCI-WE-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 138; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-002",
+      "to": "science:SCI-WE-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 139; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-010",
+      "to": "science:SCI-WE-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 140; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-009",
+      "to": "science:SCI-WE-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 141; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-009",
+      "to": "science:SCI-WE-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 142; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-010",
+      "to": "science:SCI-WE-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 143; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-010",
+      "to": "science:SCI-WE-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 144; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-011",
+      "to": "science:SCI-WE-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 145; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-010",
+      "to": "science:SCI-WE-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 146; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-011",
+      "to": "science:SCI-WE-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 147; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-012",
+      "to": "science:SCI-WE-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 148; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-013",
+      "to": "science:SCI-WE-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 150; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-014",
+      "to": "science:SCI-WE-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 151; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-004",
+      "to": "science:SCI-WE-016",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 152; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-008",
+      "to": "science:SCI-WE-016",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 153; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-014",
+      "to": "science:SCI-WE-016",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 154; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-016",
+      "to": "science:SCI-ES-001",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 155; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EC-007",
+      "to": "science:SCI-ES-001",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 156; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-003",
+      "to": "science:SCI-ES-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 157; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-012",
+      "to": "science:SCI-ES-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 158; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-002",
+      "to": "science:SCI-ES-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 159; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-003",
+      "to": "science:SCI-ES-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 160; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-002",
+      "to": "science:SCI-ES-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 161; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-009",
+      "to": "science:SCI-ES-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 162; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-005",
+      "to": "science:SCI-ES-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 163; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-007",
+      "to": "science:SCI-ES-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 164; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-006",
+      "to": "science:SCI-ES-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 165; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-002",
+      "to": "science:SCI-ES-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 166; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-008",
+      "to": "science:SCI-ES-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 167; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-004",
+      "to": "science:SCI-ES-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 168; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-004",
+      "to": "science:SCI-ES-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 169; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-010",
+      "to": "science:SCI-ES-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 170; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-014",
+      "to": "science:SCI-ES-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 171; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-004",
+      "to": "science:SCI-ES-012",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 172; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-012",
+      "to": "science:SCI-ES-013",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 173; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-012",
+      "to": "science:SCI-ES-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 174; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-004",
+      "to": "science:SCI-ES-014",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 175; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-FM-006",
+      "to": "science:SCI-ES-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 176; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-012",
+      "to": "science:SCI-ES-015",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 177; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-015",
+      "to": "science:SCI-ES-016",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 178; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-001",
+      "to": "science:SCI-ES-016",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 179; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-016",
+      "to": "science:SCI-ES-017",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 180; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-ES-017",
+      "to": "science:SCI-ES-018",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 181; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-WE-016",
+      "to": "science:SCI-ES-018",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 182; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-HB-006",
+      "to": "science:SCI-HB-001",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 183; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-004",
+      "to": "science:SCI-HB-002",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 184; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-004",
+      "to": "science:SCI-HB-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 185; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-MT-009",
+      "to": "science:SCI-HB-003",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 186; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-008",
+      "to": "science:SCI-HB-004",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 187; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-HB-004",
+      "to": "science:SCI-HB-005",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 188; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-004",
+      "to": "science:SCI-HB-006",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 189; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-016",
+      "to": "science:SCI-HB-007",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 190; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-003",
+      "to": "science:SCI-HB-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 191; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-011",
+      "to": "science:SCI-HB-008",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 192; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-LS-010",
+      "to": "science:SCI-HB-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 193; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-HB-008",
+      "to": "science:SCI-HB-009",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 194; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-HB-004",
+      "to": "science:SCI-HB-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 195; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-HB-005",
+      "to": "science:SCI-HB-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 196; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-HB-006",
+      "to": "science:SCI-HB-010",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 197; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-HB-003",
+      "to": "science:SCI-HB-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 198; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-EN-001",
+      "to": "science:SCI-HB-011",
+      "type": "supports",
+      "status": "draft",
+      "sourceRow": "matrix row 199; support2; Helpful background"
+    },
+    {
+      "from": "science:SCI-SI-001",
+      "to": "science:SCI-LS-005",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 200; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-002",
+      "to": "science:SCI-LS-015",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 201; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-003",
+      "to": "science:SCI-FM-002",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 202; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-004",
+      "to": "science:SCI-LS-006",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 203; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-005",
+      "to": "science:SCI-EN-008",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 204; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-006",
+      "to": "science:SCI-LS-006",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 205; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-007",
+      "to": "science:SCI-FM-013",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 206; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-008",
+      "to": "science:SCI-MT-001",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 207; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-009",
+      "to": "science:SCI-EN-008",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 208; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-010",
+      "to": "science:SCI-EC-002",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 209; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-011",
+      "to": "science:SCI-FM-002",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 210; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-012",
+      "to": "science:SCI-EN-007",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 211; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-013",
+      "to": "science:SCI-SI-003",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 212; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-014",
+      "to": "science:SCI-ES-014",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 213; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-015",
+      "to": "science:SCI-LS-007",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 214; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-016",
+      "to": "science:SCI-MT-008",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 215; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-017",
+      "to": "science:SCI-WE-005",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 216; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-018",
+      "to": "science:SCI-SI-005",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 217; support2; Optional inquiry practice"
+    },
+    {
+      "from": "science:SCI-SI-019",
+      "to": "science:SCI-EC-012",
+      "type": "related_to",
+      "status": "draft",
+      "sourceRow": "matrix row 218; support2; Optional inquiry practice"
+    }
+  ]
 }
