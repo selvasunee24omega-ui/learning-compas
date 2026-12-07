@@ -7,7 +7,7 @@ export type ResponseResources = Partial<Record<ResponseCategory, readonly string
 
 // Only consume the authenticated release supplied by the existing release pipeline.
 // Exact, unambiguous concept matching deliberately fails closed.
-export function responseResources(question:string, band:AgeBand, pack:Pack|null|undefined, willing:boolean):ResponseResources {
+export function responseResources(question:string, band:AgeBand, pack:Pack|null|undefined, willing:boolean, observations:readonly string[]=[]):ResponseResources {
  if(!willing || !pack || band==='unknown' || !question.trim()) return {}
  const concept=reviewedConcept(question,band,pack)
  if(!concept) return {}
@@ -32,5 +32,8 @@ export function responseResources(question:string, band:AgeBand, pack:Pack|null|
   if(r.detail.guidance?.vocabulary?.length) add('vocabulary',r)
   if(r.detail.connections?.length) add('connections',r)
  }
+ const words=new Set(observations.join(' ').toLowerCase().match(/[a-z]{4,}/g)??[])
+ const score=(id:string)=>{const r=pack.resources.find(r=>r.id===id);return new Set((r?.title.toLowerCase().match(/[a-z]{4,}/g)??[]).filter(w=>words.has(w))).size}
+ for(const ids of Object.values(result)) ids.sort((a,b)=>score(b)-score(a))
  return result
 }
