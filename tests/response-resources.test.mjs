@@ -5,7 +5,7 @@ import {responseResources} from '../.inquiry-test/question-led/responseResources
 const question='Why does the same batter make different textures?'
 const resource=(id,kind,detail={},overrides={})=>({id,kind,title:id,language:'en',bands:['6-9'],status:'approved',rights:'original',safe:true,source:'Synthetic test only',instruction:'Optional',detail:{entry:'any-suitable-stage',minutes:5,materials:[],facilitation:'Optional',safety:'Adult handles heat',...detail},...overrides})
 const resources=[
- resource('visual','look'),resource('experiment','experiment'),resource('story','read',{joy:{mode:'story'}}),
+ resource('visual','look'),resource('experiment','experiment'),resource('project','project'),resource('story','read',{joy:{mode:'story'}}),
  resource('expression','creative'),resource('book','read',{livingBook:true}),
  resource('depth','read',{knowledge:'Synthetic explanation',guidance:{vocabulary:[{word:'steam'}]},connections:['heat']}),
  resource('draft','creative',{}, {status:'draft'}),resource('unsafe','experiment',{}, {safe:false}),
@@ -17,7 +17,7 @@ const offering={id:'fixture',conceptId:'fixture:food',band:'6-9',status:'approve
 const pack={version:'synthetic',offerings:[offering],resources}
 test('selects relevant reviewed resources across categories without exposing excluded items',()=>{
  const result=responseResources(question,'6-9',pack,true)
- assert.deepEqual(result,{representation:['visual'],practical:['experiment'],library:['book'],parentDepth:['depth'],vocabulary:['depth'],connections:['depth']})
+ assert.deepEqual(result,{representation:['visual'],practical:['experiment','project'],library:['book'],parentDepth:['depth'],vocabulary:['depth'],connections:['depth']})
 })
 test('pause, missing release, unknown band and unmatched question yield no enrichment',()=>{
  for(const args of [[question,'6-9',pack,false],[question,'6-9',null,true],[question,'unknown',pack,true],['Unrelated question','6-9',pack,true]]) assert.deepEqual(responseResources(...args),{})
