@@ -2,7 +2,7 @@
   "status": "draft",
   "stats": {
     "records": 235,
-    "exactLabels": 0,
+    "exactLabels": 235,
     "validAnchors": 235,
     "ownerProposals": 58
   },
@@ -16,7 +16,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -33,7 +33,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Carbohydrates"
@@ -50,7 +50,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Lipids"
@@ -67,7 +67,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Proteins"
@@ -84,7 +84,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Amino acids"
@@ -100,7 +100,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Enzymes"
@@ -116,7 +116,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Nucleotides"
@@ -132,7 +132,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -148,7 +148,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "ATP"
@@ -164,7 +164,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "shared",
         "owner": "FL-005"
@@ -181,7 +181,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -190,7 +190,7 @@
     },
     {
       "id": "BC-012",
-      "label": "Photosynthesis; molecular detail separate offering",
+      "label": "Photosynthesis",
       "anchors": [
         "SCI-LS-007"
       ],
@@ -198,7 +198,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -215,7 +215,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -231,7 +231,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialization",
         "owner": "BC-006"
@@ -247,7 +247,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -263,7 +263,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -279,7 +279,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -295,7 +295,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -311,7 +311,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -327,7 +327,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -343,7 +343,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -359,7 +359,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -375,7 +375,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -391,7 +391,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -407,7 +407,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -423,7 +423,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -432,7 +432,7 @@
     },
     {
       "id": "BO-013",
-      "label": "Vascular transport",
+      "label": "Xylem and phloem",
       "anchors": [
         "SCI-LS-009"
       ],
@@ -440,7 +440,7 @@
       "status": "draft",
       "priorDisposition": "Specialization",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -456,7 +456,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -472,7 +472,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -481,7 +481,7 @@
     },
     {
       "id": "BO-016",
-      "label": "Pollination distinct from fertilization",
+      "label": "Pollination",
       "anchors": [
         "SCI-LS-010"
       ],
@@ -489,7 +489,7 @@
       "status": "draft",
       "priorDisposition": "Specialization",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -505,7 +505,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -521,7 +521,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -537,7 +537,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -553,7 +553,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -562,7 +562,7 @@
     },
     {
       "id": "BO-021",
-      "label": "Dormancy distinct from germination",
+      "label": "Dormancy and germination",
       "anchors": [
         "SCI-LS-006"
       ],
@@ -570,7 +570,7 @@
       "status": "draft",
       "priorDisposition": "Partial overlap",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -586,7 +586,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -603,7 +603,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialization",
         "owner": "FL-009"
@@ -620,7 +620,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Plant hormones"
@@ -636,7 +636,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -652,7 +652,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -668,7 +668,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -684,7 +684,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -700,7 +700,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -716,7 +716,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -733,7 +733,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -750,7 +750,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -767,7 +767,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -784,7 +784,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "cross-domain",
         "owner": "bioprocess engineering"
@@ -800,7 +800,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -817,7 +817,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -833,7 +833,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -849,7 +849,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Recombinant DNA concepts"
@@ -865,7 +865,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -881,7 +881,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Genetically modified organisms"
@@ -897,7 +897,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -913,7 +913,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -929,7 +929,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Gene editing and CRISPR"
@@ -945,7 +945,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -961,7 +961,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -978,7 +978,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Bioinformatics"
@@ -995,7 +995,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -1012,7 +1012,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Synthetic biology foundations"
@@ -1028,7 +1028,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "split",
         "owner": "biosafety; biosecurity"
@@ -1044,7 +1044,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "cross-domain",
         "owner": "bioethics"
@@ -1060,7 +1060,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1076,7 +1076,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -1092,7 +1092,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1108,7 +1108,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1124,7 +1124,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1140,7 +1140,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1156,7 +1156,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1172,7 +1172,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1188,7 +1188,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1204,7 +1204,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1220,7 +1220,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1236,7 +1236,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1252,7 +1252,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1268,7 +1268,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1284,7 +1284,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1300,7 +1300,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1316,7 +1316,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1332,7 +1332,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1349,7 +1349,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Diffusion"
@@ -1366,7 +1366,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-specialization",
         "owner": "CB-019"
@@ -1383,7 +1383,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Active transport"
@@ -1399,7 +1399,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Cell cycle"
@@ -1408,7 +1408,7 @@
     },
     {
       "id": "CB-023",
-      "label": "Cell division not defined by existing cell record",
+      "label": "Mitosis",
       "anchors": [
         "SCI-LS-003"
       ],
@@ -1416,7 +1416,7 @@
       "status": "draft",
       "priorDisposition": "Related/new owner candidate",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Mitosis"
@@ -1433,7 +1433,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-specialization",
         "owner": "CB-022"
@@ -1450,7 +1450,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Cell differentiation"
@@ -1467,7 +1467,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-specialization",
         "owner": "CB-025"
@@ -1483,7 +1483,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1499,7 +1499,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Cell signaling"
@@ -1516,7 +1516,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1533,7 +1533,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Ecological niches"
@@ -1549,7 +1549,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1565,7 +1565,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1582,7 +1582,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1598,7 +1598,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1614,7 +1614,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1630,7 +1630,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1647,7 +1647,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1664,7 +1664,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1681,7 +1681,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1697,7 +1697,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1713,7 +1713,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1730,7 +1730,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -1747,7 +1747,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Competition"
@@ -1764,7 +1764,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -1780,7 +1780,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1796,7 +1796,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1812,7 +1812,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1829,7 +1829,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1845,7 +1845,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Population dynamics"
@@ -1861,7 +1861,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-specialization",
         "owner": "EC-021"
@@ -1877,7 +1877,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -1893,7 +1893,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "cross-domain",
         "owner": "ecosystem services"
@@ -1909,7 +1909,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Invasive species"
@@ -1925,7 +1925,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1941,7 +1941,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1957,7 +1957,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1966,7 +1966,7 @@
     },
     {
       "id": "EC-029",
-      "label": "Conservation within combined record",
+      "label": "Conservation",
       "anchors": [
         "SCI-EC-012"
       ],
@@ -1974,7 +1974,7 @@
       "status": "draft",
       "priorDisposition": "Specialization",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -1990,7 +1990,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "offering",
         "owner": "ecological restoration"
@@ -1999,7 +1999,7 @@
     },
     {
       "id": "EC-031",
-      "label": "Human impacts; separate owner review",
+      "label": "Human impacts",
       "anchors": [
         "SCI-EC-012"
       ],
@@ -2007,7 +2007,7 @@
       "status": "draft",
       "priorDisposition": "Specialization",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2023,7 +2023,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -2039,7 +2039,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -2048,7 +2048,7 @@
     },
     {
       "id": "EV-003",
-      "label": "Natural selection is one evolutionary mechanism",
+      "label": "Natural selection",
       "anchors": [
         "SCI-LS-014"
       ],
@@ -2056,7 +2056,7 @@
       "status": "draft",
       "priorDisposition": "Specialization",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2072,7 +2072,7 @@
       "triage": "E",
       "status": "draft",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -2088,7 +2088,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2104,7 +2104,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2120,7 +2120,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2136,7 +2136,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2152,7 +2152,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2168,7 +2168,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -2184,7 +2184,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2200,7 +2200,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2217,7 +2217,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2233,7 +2233,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -2249,7 +2249,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2266,7 +2266,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -2275,7 +2275,7 @@
     },
     {
       "id": "FL-001",
-      "label": "Living/nonliving distinction",
+      "label": "Living and nonliving",
       "anchors": [
         "SCI-LS-001"
       ],
@@ -2283,7 +2283,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -2299,7 +2299,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2316,7 +2316,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2332,7 +2332,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2348,7 +2348,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Metabolism"
@@ -2357,7 +2357,7 @@
     },
     {
       "id": "FL-006",
-      "label": "Gas exchange distinct from respiration",
+      "label": "Gas exchange",
       "anchors": [
         "SCI-LS-008"
       ],
@@ -2365,7 +2365,7 @@
       "status": "draft",
       "priorDisposition": "Related, not equivalent",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -2381,7 +2381,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2397,7 +2397,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Excretion"
@@ -2414,7 +2414,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Response to stimuli"
@@ -2430,7 +2430,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -2447,7 +2447,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Growth and development"
@@ -2463,7 +2463,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2480,7 +2480,7 @@
       "status": "draft",
       "priorDisposition": "Equivalent scope",
       "nextAction": "Compare exact scope before alias approval",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "alias-candidate",
         "owner": null
@@ -2496,7 +2496,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2512,7 +2512,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2528,7 +2528,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2544,7 +2544,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2560,7 +2560,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2576,7 +2576,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2592,7 +2592,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2608,7 +2608,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2624,7 +2624,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2640,7 +2640,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2656,7 +2656,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2672,7 +2672,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2688,7 +2688,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2704,7 +2704,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2720,7 +2720,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -2736,7 +2736,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2752,7 +2752,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2768,7 +2768,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2784,7 +2784,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -2801,7 +2801,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2818,7 +2818,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Epigenetics"
@@ -2835,7 +2835,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Population genetics"
@@ -2852,7 +2852,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "split",
         "owner": "genetic conditions; ethics"
@@ -2868,7 +2868,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2884,7 +2884,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2900,7 +2900,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2916,7 +2916,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2932,7 +2932,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2948,7 +2948,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2964,7 +2964,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Viruses and hosts"
@@ -2981,7 +2981,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -2998,7 +2998,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialization",
         "owner": "FL-005"
@@ -3015,7 +3015,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Microbiomes"
@@ -3032,7 +3032,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3048,7 +3048,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3065,7 +3065,7 @@
       "status": "draft",
       "priorDisposition": "Application",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -3082,7 +3082,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "split",
         "owner": "pathogens; transmission"
@@ -3099,7 +3099,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -3116,7 +3116,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Antimicrobial resistance"
@@ -3133,7 +3133,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3150,7 +3150,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3167,7 +3167,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3176,7 +3176,7 @@
     },
     {
       "id": "MY-004",
-      "label": "Mushrooms not necessarily microscopic",
+      "label": "Mushrooms",
       "anchors": [
         "SCI-LS-015"
       ],
@@ -3184,7 +3184,7 @@
       "status": "draft",
       "priorDisposition": "Classification context",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3201,7 +3201,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3217,7 +3217,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialization",
         "owner": "SCI-LS-002"
@@ -3233,7 +3233,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3249,7 +3249,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3265,7 +3265,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3282,7 +3282,7 @@
       "triage": "A",
       "status": "draft",
       "nextAction": "Resolve contextual offering or method owner",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "contextual-application",
         "owner": null
@@ -3299,7 +3299,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "split",
         "owner": "fungal disease; safety"
@@ -3315,7 +3315,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3331,7 +3331,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3347,7 +3347,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3363,7 +3363,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3379,7 +3379,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3395,7 +3395,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3411,7 +3411,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3427,7 +3427,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3443,7 +3443,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3459,7 +3459,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3475,7 +3475,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3491,7 +3491,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3507,7 +3507,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3523,7 +3523,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3539,7 +3539,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3555,7 +3555,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3571,7 +3571,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3587,7 +3587,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3603,7 +3603,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "offering",
         "owner": "SCI-HB-003 contextual only"
@@ -3620,7 +3620,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3637,7 +3637,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3653,7 +3653,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "split",
         "owner": "FL-008; osmoregulation"
@@ -3669,7 +3669,7 @@
       "triage": "R",
       "status": "draft",
       "nextAction": "Resolve typed relationship; do not alias",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "related-topic",
         "owner": null
@@ -3685,7 +3685,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Animal communication"
@@ -3701,7 +3701,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Innate and learned behaviour"
@@ -3717,7 +3717,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-specialization",
         "owner": "animal behaviour"
@@ -3733,7 +3733,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Migration"
@@ -3749,7 +3749,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3765,7 +3765,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-owner-candidate",
         "owner": "Dormancy"
@@ -3781,7 +3781,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3797,7 +3797,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "distinct-specialization",
         "owner": "animal behaviour"
@@ -3813,7 +3813,7 @@
       "triage": "S",
       "status": "draft",
       "nextAction": "Resolve owner and preserve distinct offering",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "specialized-topic",
         "owner": null
@@ -3830,7 +3830,7 @@
       "triage": "N",
       "status": "draft",
       "nextAction": "Resolve candidate owner against Atlas and advanced inventory",
-      "exactLabelRecovered": false,
+      "exactLabelRecovered": true,
       "ownerProposal": {
         "disposition": "cross-domain",
         "owner": "animal welfare"
@@ -3838,5 +3838,5 @@
       "anchorValidation": true
     }
   ],
-  "notes": "Exact inventory labels recovered where parseable; anchors are not ownership. All rows have proposed treatment, semantic and editorial confirmation pending."
+  "notes": "All source labels recovered and all baseline anchors validated. Proposed treatment is not final ownership; semantic and editorial confirmation pending."
 }
