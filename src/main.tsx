@@ -264,7 +264,8 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
       <summary>More ways to explore (optional)</summary>
       {Object.entries(decision.resources).map(([category,ids])=>{
         const labels:Record<string,string>={representation:'See it another way',practical:'Try together',storyAndHumour:'Stories and humour',expression:'Expression Studio',library:'Living Library',parentDepth:'Parent knowledge',vocabulary:'Words',connections:'Learning connections'}
-        if(category==='expression'||category==='library') return null
+        if(category==='expression') return null
+        if(category==='library') return <section key={category}><h4>{labels[category]}</h4>{ids.map(id=>{const resource=verifiedToolkit?.resources.find(r=>r.id===id);return resource?<p key={id}>{resource.title}</p>:null})}<p className="step-hint">Open Living Library above to choose a suitable resource.</p></section>
         return <section key={category}><h4>{labels[category]}</h4>{ids.map(id=>{
           const resource=verifiedToolkit?.resources.find(r=>r.id===id)
           if(!resource) return null
