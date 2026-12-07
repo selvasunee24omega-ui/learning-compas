@@ -31,8 +31,9 @@
       "verifiedDraftOffering": null,
       "originalCandidate": "SCI-LS-005",
       "relatedCandidates": [],
-      "status": "unresolved-in-inspected-registry",
-      "note": null
+      "status": "unresolved-definition-candidate",
+      "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
+      "scienceSourceMatch": "SCI-LS-005"
     },
     {
       "encounterKey": "llc45:ramp",
@@ -40,8 +41,9 @@
       "verifiedDraftOffering": null,
       "originalCandidate": "SCI-FM-005",
       "relatedCandidates": [],
-      "status": "unresolved-in-inspected-registry",
-      "note": null
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-FM-005"
     },
     {
       "encounterKey": "llc45:story-prediction",
@@ -103,8 +105,9 @@
       "verifiedDraftOffering": null,
       "originalCandidate": "SCI-LS-006",
       "relatedCandidates": [],
-      "status": "unresolved-in-inspected-registry",
-      "note": null
+      "status": "unresolved-definition-candidate",
+      "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
+      "scienceSourceMatch": "SCI-LS-006"
     },
     {
       "encounterKey": "llc45:pitch",
@@ -112,8 +115,9 @@
       "verifiedDraftOffering": null,
       "originalCandidate": "SCI-WE-003",
       "relatedCandidates": [],
-      "status": "unresolved-in-inspected-registry",
-      "note": null
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-WE-003"
     },
     {
       "encounterKey": "llc45:insulation",
@@ -121,8 +125,9 @@
       "verifiedDraftOffering": null,
       "originalCandidate": "SCI-EN-008",
       "relatedCandidates": [],
-      "status": "unresolved-in-inspected-registry",
-      "note": null
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-EN-008"
     },
     {
       "encounterKey": "llc45:moon",
@@ -130,8 +135,9 @@
       "verifiedDraftOffering": null,
       "originalCandidate": "SCI-ES-014",
       "relatedCandidates": [],
-      "status": "unresolved-in-inspected-registry",
-      "note": null
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-ES-014"
     },
     {
       "encounterKey": "llc45:story-retell",
@@ -220,8 +226,15 @@
       "verifiedDraftOffering": null,
       "originalCandidate": "SCI-EC-009",
       "relatedCandidates": [],
-      "status": "supporting-only-unverified",
-      "note": null
+      "status": "supporting-definition-candidate",
+      "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
+      "scienceSourceMatch": "SCI-EC-009"
     }
-  ]
+  ],
+  "scienceEvidence": {
+    "commit": "be0e1c7731f02671ba0797a2c7c309701b967a39",
+    "atlasBlob": "88841dc7eaf651378a6b9fc91c1fd5a21c2908f2",
+    "crosswalkBlob": "df193c1ecd72b94c2a527f9920e5976d71b99e5b",
+    "definitionsBlob": "1b1be926c4a1b4500626883102377d4f2fcd2599"
+  }
 }
