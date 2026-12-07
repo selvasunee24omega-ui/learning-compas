@@ -1673,8 +1673,8 @@
         "science:SCI-FM-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Upward force exerted by a fluid on an immersed object.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1684,8 +1684,8 @@
         "science:SCI-FM-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A substance that flows, including liquids and gases.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1695,8 +1695,8 @@
         "science:SCI-FM-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A rigid bar turning about a pivot to transmit force.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1706,8 +1706,8 @@
         "science:SCI-FM-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A wheel over which a rope or belt passes to transmit force.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1717,8 +1717,8 @@
         "science:SCI-FM-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Ratio of output force to input force in a machine.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1728,8 +1728,8 @@
         "science:SCI-FM-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Movement along a circular path.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1739,8 +1739,8 @@
         "science:SCI-FM-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The point around which a circle is defined.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1751,8 +1751,8 @@
         "science:SCI-EN-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Movement of matter, energy or information between places or systems.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1763,8 +1763,8 @@
         "science:SCI-EN-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Energy transferred by a force acting through a displacement.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1774,8 +1774,8 @@
         "science:SCI-EN-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Rate of energy transfer or work done.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1785,8 +1785,8 @@
         "science:SCI-EN-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Energy associated with motion.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1796,8 +1796,8 @@
         "science:SCI-EN-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Energy associated with the configuration of a system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1807,8 +1807,8 @@
         "science:SCI-EN-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An instrument for measuring temperature.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1818,8 +1818,8 @@
         "science:SCI-EN-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Relating to temperature or thermal energy.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1829,8 +1829,8 @@
         "science:SCI-EN-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Transfer of thermal energy through interactions within matter without bulk movement.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1840,8 +1840,8 @@
         "science:SCI-EN-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Transfer of thermal energy by bulk movement of a fluid.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1853,8 +1853,8 @@
         "science:SCI-WE-016"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Energy emitted or transmitted as waves or particles.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1864,8 +1864,8 @@
         "science:SCI-EN-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change from solid to liquid.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1875,8 +1875,8 @@
         "science:SCI-EN-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change from liquid to solid.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1887,8 +1887,8 @@
         "science:SCI-ES-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Escape of molecules from a liquid surface into the gas phase.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1898,8 +1898,8 @@
         "science:SCI-EN-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Ratio of useful output to total input of the same quantity, often energy.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1909,8 +1909,8 @@
         "science:SCI-EN-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Something supplied to a system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1920,8 +1920,8 @@
         "science:SCI-EN-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Something produced or delivered by a system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1931,8 +1931,8 @@
         "science:SCI-EN-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Energy transferred because of a temperature difference.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1942,8 +1942,8 @@
         "science:SCI-WE-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Repeated movement about a position.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1953,8 +1953,8 @@
         "science:SCI-WE-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Repeated variation about a reference value or position.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1964,8 +1964,8 @@
         "science:SCI-WE-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Time taken for one complete cycle.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1975,8 +1975,8 @@
         "science:SCI-WE-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Mechanical waves that can travel through matter and may be heard.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1987,8 +1987,8 @@
         "science:SCI-WE-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Material through which a wave travels.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -1998,8 +1998,8 @@
         "science:SCI-WE-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A propagating disturbance that transfers energy.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2009,8 +2009,8 @@
         "science:SCI-WE-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Perceived highness or lowness of a sound, strongly related to frequency.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2021,8 +2021,8 @@
         "science:SCI-WE-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Number of cycles per unit time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2032,8 +2032,8 @@
         "science:SCI-WE-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Perceived strength of a sound.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2043,8 +2043,8 @@
         "science:SCI-WE-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The ability to perceive visual information.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2054,8 +2054,8 @@
         "science:SCI-WE-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Return of a wave from a boundary.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2065,8 +2065,8 @@
         "science:SCI-WE-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A surface designed to reflect light to form an image.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2076,8 +2076,8 @@
         "science:SCI-WE-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Measure of separation between directions or lines.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2087,8 +2087,8 @@
         "science:SCI-WE-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change in wave direction associated with a change in propagation speed at a boundary.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2098,8 +2098,8 @@
         "science:SCI-WE-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An optical element that refracts light to alter its convergence or divergence.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2109,8 +2109,8 @@
         "science:SCI-WE-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A point or region where rays converge or appear to diverge.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2120,8 +2120,8 @@
         "science:SCI-WE-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An optical representation of an object formed by light.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2132,8 +2132,8 @@
         "science:SCI-WE-016"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Distance between successive corresponding points of a periodic wave.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2143,8 +2143,8 @@
         "science:SCI-WE-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Maximum displacement or variation from equilibrium in an oscillation.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2155,8 +2155,8 @@
         "science:SCI-WE-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A property of matter associated with electromagnetic interactions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2166,8 +2166,8 @@
         "science:SCI-WE-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "One of two conventional signs of electric charge.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2177,8 +2177,8 @@
         "science:SCI-WE-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The electric charge sign carried by electrons.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2190,8 +2190,8 @@
         "science:SCI-WE-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Rate of flow of electric charge.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2202,8 +2202,8 @@
         "science:SCI-WE-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An arrangement of components providing paths for electric current.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2213,8 +2213,8 @@
         "science:SCI-WE-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Electric potential difference between two points.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2224,8 +2224,8 @@
         "science:SCI-WE-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Difference in electric potential energy per unit charge between points.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2235,8 +2235,8 @@
         "science:SCI-WE-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Ratio of voltage to current for a component at a specified operating condition.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2246,8 +2246,8 @@
         "science:SCI-WE-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Material through which electric charge or thermal energy can move relatively readily.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2257,8 +2257,8 @@
         "science:SCI-WE-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Material that strongly impedes electric charge flow or thermal energy transfer.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2268,8 +2268,8 @@
         "science:SCI-WE-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An object producing a magnetic field with persistent magnetic properties.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2279,8 +2279,8 @@
         "science:SCI-WE-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A region of a magnet associated with north or south polarity; also an endpoint of an axis.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2290,8 +2290,8 @@
         "science:SCI-WE-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A quantity defined throughout a region of space, such as magnetic field.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2301,8 +2301,8 @@
         "science:SCI-WE-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Production of an electromotive force by changing magnetic flux.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2312,8 +2312,8 @@
         "science:SCI-WE-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A vector field describing magnetic influences on moving charges and magnetic materials.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2323,8 +2323,8 @@
         "science:SCI-WE-016"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A range of values, such as electromagnetic wavelengths or frequencies.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2334,8 +2334,8 @@
         "science:SCI-ES-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Natural surface material containing mineral particles, organic matter, water, air and organisms in varying proportions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2346,8 +2346,8 @@
         "science:SCI-ES-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A naturally occurring solid with characteristic chemical composition and ordered structure, subject to conventional exceptions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2357,8 +2357,8 @@
         "science:SCI-ES-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A natural aggregate of minerals or other geological material.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2368,8 +2368,8 @@
         "science:SCI-ES-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The arrangement, size or feel of constituent features of a material.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2379,8 +2379,8 @@
         "science:SCI-ES-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An individual particle or crystal within a material.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2390,8 +2390,8 @@
         "science:SCI-ES-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A solid whose constituents have an ordered repeating arrangement.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2401,8 +2401,8 @@
         "science:SCI-ES-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Processes transforming rocks and their constituent materials over geological time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2412,8 +2412,8 @@
         "science:SCI-ES-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Breakdown or alteration of rock at or near Earth's surface.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2423,8 +2423,8 @@
         "science:SCI-ES-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Particles or material deposited after transport or precipitation.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2434,8 +2434,8 @@
         "science:SCI-ES-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Change from gas to liquid.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2445,8 +2445,8 @@
         "science:SCI-ES-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Water falling from the atmosphere as rain, snow or other forms; also formation of a solid from solution in chemistry.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2456,8 +2456,8 @@
         "science:SCI-ES-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Atmospheric conditions at a particular place and time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2467,8 +2467,8 @@
         "science:SCI-ES-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An estimate of future conditions based on available information.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2478,8 +2478,8 @@
         "science:SCI-ES-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Amount of water vapour in air, expressed using measures such as relative humidity.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2489,8 +2489,8 @@
         "science:SCI-ES-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Long-term statistical patterns of weather in a region.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2500,8 +2500,8 @@
         "science:SCI-ES-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A summary value such as the arithmetic mean.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2511,8 +2511,8 @@
         "science:SCI-ES-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The envelope of gases surrounding a celestial body.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2522,8 +2522,8 @@
         "science:SCI-ES-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A moving segment of Earth's rigid outer lithosphere.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2533,8 +2533,8 @@
         "science:SCI-ES-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Earth's outermost compositional layer.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2544,8 +2544,8 @@
         "science:SCI-ES-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Earth's rocky layer between crust and core.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2555,8 +2555,8 @@
         "science:SCI-ES-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The timescale of Earth's history and geological events.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2566,8 +2566,8 @@
         "science:SCI-ES-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A distinguishable sheet or region of material.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2577,8 +2577,8 @@
         "science:SCI-ES-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Elapsed time since formation, birth or another specified event.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2588,8 +2588,8 @@
         "science:SCI-ES-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Preserved remains or traces of past life.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2599,8 +2599,8 @@
         "science:SCI-ES-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A mark or other evidence left by an event or organism.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2610,8 +2610,8 @@
         "science:SCI-ES-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Processes that retain material or evidence over time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2621,8 +2621,8 @@
         "science:SCI-ES-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Turning about an axis.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2632,8 +2632,8 @@
         "science:SCI-ES-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A line about which rotation occurs or relative to which position is described.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2643,8 +2643,8 @@
         "science:SCI-ES-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Natural illumination from the Sun during daytime.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2654,8 +2654,8 @@
         "science:SCI-ES-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A recurring part of the year associated with characteristic environmental patterns.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2665,8 +2665,8 @@
         "science:SCI-ES-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Inclination relative to a reference direction or plane.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2677,8 +2677,8 @@
         "science:SCI-ES-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The path of an object moving under gravitational influence around another object or shared centre of mass.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2688,8 +2688,8 @@
         "science:SCI-ES-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Earth's natural satellite, or more generally a natural satellite of a celestial body.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2699,8 +2699,8 @@
         "science:SCI-ES-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A distinguishable state or stage, such as the visible illuminated fraction of the Moon.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2710,8 +2710,8 @@
         "science:SCI-ES-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Lighting of an object or surface.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2721,8 +2721,8 @@
         "science:SCI-ES-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A celestial body classified as a planet under applicable astronomical criteria; Solar System planets orbit the Sun and meet additional criteria.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2732,8 +2732,8 @@
         "science:SCI-ES-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The Sun and the objects gravitationally bound to it.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2744,8 +2744,8 @@
         "science:SCI-ES-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A luminous celestial body powered for much of its life by nuclear fusion.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2755,8 +2755,8 @@
         "science:SCI-ES-016"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Combination of light atomic nuclei into heavier nuclei, with energy changes.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2766,8 +2766,8 @@
         "science:SCI-ES-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A gravitationally bound system of stars, gas, dust and other matter.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2777,8 +2777,8 @@
         "science:SCI-ES-018"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "The totality of space-time and its physical contents.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2788,8 +2788,8 @@
         "science:SCI-ES-018"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Increase in size or extent; in cosmology, increase in large-scale distances between comoving locations.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2803,8 +2803,8 @@
         "science:SCI-SI-018"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Information or observations relevant to assessing a claim.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2814,8 +2814,8 @@
         "science:SCI-HB-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A capacity to detect and respond to a kind of stimulus.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2825,8 +2825,8 @@
         "science:SCI-HB-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A cell, structure or molecule that detects a stimulus or signal.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2836,8 +2836,8 @@
         "science:SCI-HB-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Interpretation of sensory information by the nervous system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2847,8 +2847,8 @@
         "science:SCI-HB-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Tissue specialized to generate force through contraction.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2858,8 +2858,8 @@
         "science:SCI-HB-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A connection between bones or skeletal structures.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2869,8 +2869,8 @@
         "science:SCI-HB-002"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A rigid living connective tissue forming much of the vertebrate skeleton.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2880,8 +2880,8 @@
         "science:SCI-HB-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Breakdown of food into components that can be absorbed.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2891,8 +2891,8 @@
         "science:SCI-HB-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Uptake of substances across a boundary, such as nutrients through the intestinal wall.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2902,8 +2902,8 @@
         "science:SCI-HB-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Movement of air or another respiratory medium into and out of respiratory structures.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2913,8 +2913,8 @@
         "science:SCI-HB-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organ involved in gas exchange with air.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2924,8 +2924,8 @@
         "science:SCI-HB-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A chemical element with atomic number eight; molecular oxygen is used in aerobic respiration.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2935,8 +2935,8 @@
         "science:SCI-HB-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A muscular organ that pumps blood in humans and many other animals.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2946,8 +2946,8 @@
         "science:SCI-HB-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Fluid connective tissue transporting substances and cells through blood vessels.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2957,8 +2957,8 @@
         "science:SCI-HB-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Movement of blood through the cardiovascular system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2968,8 +2968,8 @@
         "science:SCI-HB-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A bundle of nerve fibres carrying signals in the peripheral nervous system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2979,8 +2979,8 @@
         "science:SCI-HB-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An organ of the nervous system involved in processing information and coordinating functions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -2990,8 +2990,8 @@
         "science:SCI-HB-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A detectable change or message carrying information.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3001,8 +3001,8 @@
         "science:SCI-HB-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Cells, tissues and processes involved in defending the body and regulating immune responses.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3012,8 +3012,8 @@
         "science:SCI-HB-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A process or structure that helps protect against harm.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3023,8 +3023,8 @@
         "science:SCI-HB-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An agent capable of causing disease in a susceptible host.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3034,8 +3034,8 @@
         "science:SCI-HB-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Increase in size, mass or number of cells in an organism or part.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3046,8 +3046,8 @@
         "science:SCI-HB-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Changes in structure, function or abilities over time.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3057,8 +3057,8 @@
         "science:SCI-HB-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Regulation of internal conditions within ranges compatible with functioning.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3068,8 +3068,8 @@
         "science:SCI-HB-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Processes that adjust or maintain the behaviour of a system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3080,8 +3080,8 @@
         "science:SCI-SI-018"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Influence of a system's output on its subsequent behaviour.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3091,8 +3091,8 @@
         "science:SCI-HB-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Obtaining and using nutrients to support life and functioning.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3102,8 +3102,8 @@
         "science:SCI-HB-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Presence of different kinds or forms.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3114,8 +3114,8 @@
         "science:SCI-SI-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Noticing or recording information using senses or instruments.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3125,8 +3125,8 @@
         "science:SCI-SI-001"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An interpretation or conclusion drawn from observations or other evidence.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3136,8 +3136,8 @@
         "science:SCI-SI-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Determination of a quantity by comparison with a reference or unit.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3147,8 +3147,8 @@
         "science:SCI-SI-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A defined reference quantity used to express measurements.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3158,8 +3158,8 @@
         "science:SCI-SI-003"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A tool or device used to observe or measure.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3169,8 +3169,8 @@
         "science:SCI-SI-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An expression of something one wants to understand or find out.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3180,8 +3180,8 @@
         "science:SCI-SI-004"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A systematic process of seeking information or evidence.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3191,8 +3191,8 @@
         "science:SCI-SI-005"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A statement about an expected outcome or observation.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3203,8 +3203,8 @@
         "science:SCI-SI-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A consideration offered in support of a conclusion or action.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3214,8 +3214,8 @@
         "science:SCI-SI-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A proposed explanation that can be evaluated against evidence.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3226,8 +3226,8 @@
         "science:SCI-SI-016"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An account of how or why something happens.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3237,8 +3237,8 @@
         "science:SCI-SI-006"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A procedure used to evaluate a prediction, claim or property.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3248,8 +3248,8 @@
         "science:SCI-SI-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A quantity or characteristic that can take different values.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3259,8 +3259,8 @@
         "science:SCI-SI-007"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A difference in state or value over time or between situations.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3271,8 +3271,8 @@
         "science:SCI-SI-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A circumstance or state relevant to an observation or process.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3282,8 +3282,8 @@
         "science:SCI-SI-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Examination of similarities and differences between things.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3293,8 +3293,8 @@
         "science:SCI-SI-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A shared feature or degree of resemblance.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3304,8 +3304,8 @@
         "science:SCI-SI-008"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A feature or value that is not the same between things.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3315,8 +3315,8 @@
         "science:SCI-SI-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A reference condition or procedure used to help distinguish the effect under investigation.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3326,8 +3326,8 @@
         "science:SCI-SI-009"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A reference measurement or condition for comparison.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3337,8 +3337,8 @@
         "science:SCI-SI-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A subset of a larger population or material selected for study.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3348,8 +3348,8 @@
         "science:SCI-SI-010"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Reflecting relevant characteristics of the population or material being studied.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3359,8 +3359,8 @@
         "science:SCI-SI-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Closeness of results under specified repeated measurement conditions.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3370,8 +3370,8 @@
         "science:SCI-SI-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "One instance of carrying out a procedure or observation.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3381,8 +3381,8 @@
         "science:SCI-SI-011"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An outcome obtained from an observation, measurement or investigation.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3392,8 +3392,8 @@
         "science:SCI-SI-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Recorded observations, measurements or other information.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3403,8 +3403,8 @@
         "science:SCI-SI-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An arrangement of information in rows and columns.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3414,8 +3414,8 @@
         "science:SCI-SI-012"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A visual representation of relationships or data, often using axes.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3425,8 +3425,8 @@
         "science:SCI-SI-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A lack of exact knowledge; in measurement, a quantified dispersion associated with a result.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3436,8 +3436,8 @@
         "science:SCI-SI-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An approximate value or judgment based on available information.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3447,8 +3447,8 @@
         "science:SCI-SI-013"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A constraint on what a method, model or conclusion can establish.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3458,8 +3458,8 @@
         "science:SCI-SI-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A representation used to describe, explain or predict aspects of a system.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3469,8 +3469,8 @@
         "science:SCI-SI-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A way of expressing or depicting information or an object.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3480,8 +3480,8 @@
         "science:SCI-SI-014"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A premise accepted for the purposes of reasoning or modelling.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3491,8 +3491,8 @@
         "science:SCI-SI-015"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A statement presented as true or supported by evidence.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3502,8 +3502,8 @@
         "science:SCI-SI-016"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A process or set of interactions explaining how an outcome occurs.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3513,8 +3513,8 @@
         "science:SCI-SI-016"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "A factor or process contributing to an outcome.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3524,8 +3524,8 @@
         "science:SCI-SI-017"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Reasoning offered to support or challenge a conclusion.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3535,8 +3535,8 @@
         "science:SCI-SI-018"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Modification of an idea or record in response to evidence or reflection.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3546,8 +3546,8 @@
         "science:SCI-SI-019"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Principles and reasoning concerning responsible conduct and consequences.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3557,8 +3557,8 @@
         "science:SCI-SI-019"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "Voluntary, informed agreement to a proposed action or participation.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     },
     {
@@ -3568,8 +3568,8 @@
         "science:SCI-SI-019"
       ],
       "status": "draft",
-      "definition": null,
-      "definitionStatus": "pending",
+      "definition": "An effect or consequence of an action or event.",
+      "definitionStatus": "authored-unreviewed",
       "language": "en"
     }
   ],
