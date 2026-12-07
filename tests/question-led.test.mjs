@@ -79,7 +79,7 @@ test('bridge requires released unique target, matching band and confirmed famili
 })
 
  test('LLC-61 parent preview does not bypass released content or safety',()=>{
- for(const q of ['Why are dragonflies mating?','What is fertilization?','How are babies made?','What is puberty?','What is intercourse?']){
+ for(const q of ['What is fertilization?','How are babies made?','What is puberty?','What is intercourse?']){
  const ctx={...input,question:q,context:{...input.context,text:q},verified:null};
  assert.equal(adaptiveDecision(ctx).kind,'reproductive-preview');
  assert.equal(adaptiveDecision(ctx).knowledge,undefined);
@@ -91,8 +91,8 @@ test('bridge requires released unique target, matching band and confirmed famili
  });
 
 test('LLC-61 contextual wording and ordinary inquiry controls',()=>{
- for(const q of ['Where do babies come from?','Why do dragonflies join together?','How do animals make babies?']) assert.equal(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
- for(const q of ['My class mate likes leaves','What happens inside an egg?','Why do birds migrate?']) assert.notEqual(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
+ for(const q of ['Where do babies come from?']) assert.equal(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
+ for(const q of ['My class mate likes leaves','What happens inside an egg?','Why do birds migrate?','Why are dragonflies mating?','Why do dragonflies join together?','How do animals make babies?','How do plants reproduce?','How are flowers fertilized?']) assert.notEqual(adaptiveDecision({...input,question:q,context:{...input.context,text:q}}).kind,'reproductive-preview');
 });
 
 test('LLC-61 depth selection uses only matching approved offerings',()=>{
