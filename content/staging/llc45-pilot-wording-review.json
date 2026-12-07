@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "kind": "draft-wording-review-overlay",
+  "manifestBlob": "54b8f7364bb08927da315d9b48a2745e3e7c259d",
+  "evidenceIndexBlob": "eb58a0688726eb0efa20795468cbc0ac1a9132f5",
+  "status": "draft",
+  "release": "blocked",
+  "notes": "Proposed corrections only; retain all original safety and privacy constraints. Not a runtime pack. Independent review and concept reconciliation required.",
+  "records": [
+    {
+      "encounterKey": "llc45:fractions",
+      "invitation": "Fold identical paper rectangles into equal-area shares; compare halves and quarters of the same-sized whole. Equal shares need not have identical shapes.",
+      "evidence": "Optional observation: child identifies the whole and equal shares; for the same whole, dividing into more equal shares makes each share smaller."
+    },
+    {
+      "encounterKey": "llc45:equal-groups",
+      "evidence": "Optional observation: child builds an equal-group arrangement and explains its total. Unequal groups can still be added, but are not represented by one repeated equal addend."
+    },
+    {
+      "encounterKey": "llc45:germination",
+      "invitation": "Observe mung seeds beginning to germinate. An adult prepares moist, not waterlogged seeds; do not eat experiment materials. Water, oxygen and suitable temperature support germination; light requirements vary by species. Seed reserves support early growth.",
+      "evidence": "Optional observation: distinguish the first emergence of the root from later seedling growth; seeds need not germinate simultaneously."
+    },
+    {
+      "encounterKey": "llc45:insulation",
+      "knowledge": "Passive insulation slows heat transfer; it does not generate heat. Heat can transfer by conduction, convection and radiation. Compare temperature changes under similar conditions."
+    },
+    {
+      "encounterKey": "llc45:story-retell",
+      "invitation": "How would you tell this story to someone who has never heard it? Offer drawing, oral storytelling, gesture or drama. The app uses English only; offline family expression may use any language. Model beginning, event and outcome only if helpful."
+    },
+    {
+      "encounterKey": "llc45:botanical-art",
+      "knowledge": "Scientific botanical illustration aims to communicate observed plant features accurately. Expressive art may intentionally change features; neither mode is a measure of creative worth."
+    },
+    {
+      "encounterKey": "llc45:shopping",
+      "invitation": "Imagine two same-size notebooks costing ₹30 and ₹45 with a fictional ₹60 budget. Compare suitability, durability, saving or not buying. If requested, distinguish remaining budget from change returned when paying with a specified amount."
+    },
+    {
+      "encounterKey": "llc45:biodiversity",
+      "mappingStatus": "supporting-only",
+      "primaryConcept": null,
+      "knowledge": "A short observation records only organisms or signs detected; it cannot establish total biodiversity or absence."
+    }
+  ]
+}
