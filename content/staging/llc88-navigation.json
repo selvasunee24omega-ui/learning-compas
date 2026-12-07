@@ -9,7 +9,7 @@
       "children": [
         {
           "id": "everyday:01",
-          "label": "Kitchen",
+          "label": "In the Kitchen",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -84,12 +84,42 @@
               "label": "Responsibility",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:01:13",
+              "label": "Cooking methods",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:01:14",
+              "label": "Food transformations",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:01:15",
+              "label": "Tastes and smells",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:01:16",
+              "label": "Measurements",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:01:17",
+              "label": "Kitchen tools",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:02",
-          "label": "Home",
+          "label": "Around Our Home",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -158,12 +188,30 @@
               "label": "Digital devices",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:02:12",
+              "label": "Light and shadows",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:02:13",
+              "label": "Temperature",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:02:14",
+              "label": "Furniture",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:03",
-          "label": "Garden and balcony",
+          "label": "Garden & Outdoors",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -220,12 +268,42 @@
               "label": "Growing food",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:03:10",
+              "label": "Plants",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:03:11",
+              "label": "Small animals",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:03:12",
+              "label": "Growth",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:03:13",
+              "label": "Habitats",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:03:14",
+              "label": "Biodiversity",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:04",
-          "label": "Sky",
+          "label": "Looking at the Sky",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -288,12 +366,24 @@
               "label": "Space",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:04:11",
+              "label": "Planets",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:04:12",
+              "label": "Weather",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:05",
-          "label": "Neighbourhood",
+          "label": "Our Neighbourhood",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -350,12 +440,42 @@
               "label": "Relationships",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:05:10",
+              "label": "Community workers",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:05:11",
+              "label": "Public services",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:05:12",
+              "label": "Schools",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:05:13",
+              "label": "Healthcare",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:05:14",
+              "label": "Local livelihoods",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:06",
-          "label": "Markets",
+          "label": "Markets & Shopping",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -412,12 +532,42 @@
               "label": "Consumption",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:06:10",
+              "label": "Weights and measures",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:06:11",
+              "label": "Goods",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:06:12",
+              "label": "Production",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:06:13",
+              "label": "Trade",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:06:14",
+              "label": "Consumer choices",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:07",
-          "label": "Travel",
+          "label": "On the Move",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -468,12 +618,30 @@
               "label": "Environment",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:07:09",
+              "label": "Journeys",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:07:10",
+              "label": "Speed",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:07:11",
+              "label": "Transport systems",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:08",
-          "label": "Festivals",
+          "label": "Festivals & Traditions",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -524,12 +692,54 @@
               "label": "Cultures",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:08:09",
+              "label": "Celebrations",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:08:10",
+              "label": "Customs",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:08:11",
+              "label": "Clothing",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:08:12",
+              "label": "Symbols",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:08:13",
+              "label": "Rituals",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:08:14",
+              "label": "Beliefs",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:08:15",
+              "label": "Cultural diversity",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:09",
-          "label": "Body and routines",
+          "label": "Our Body & Daily Routines",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -586,12 +796,36 @@
               "label": "Feelings",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:09:10",
+              "label": "Food",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:09:11",
+              "label": "Bodily functions",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:09:12",
+              "label": "Rest",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:09:13",
+              "label": "Personal care",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:10",
-          "label": "Relationships",
+          "label": "People & Relationships",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -648,12 +882,36 @@
               "label": "Differences",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:10:10",
+              "label": "Compassionate communication",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:10:11",
+              "label": "Cooperation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:10:12",
+              "label": "Boundaries",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:10:13",
+              "label": "Belonging",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:11",
-          "label": "Sounds and stories",
+          "label": "Sounds, Words & Stories",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -804,12 +1062,30 @@
               "label": "Creating stories",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:11:09",
+              "label": "Voices",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:11:10",
+              "label": "Conversations",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:11:11",
+              "label": "Humour",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "everyday:12",
-          "label": "Caring for our world",
+          "label": "Caring for Our World",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -864,6 +1140,24 @@
             {
               "id": "everyday:12:09",
               "label": "Consequences",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:12:10",
+              "label": "Conservation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:12:11",
+              "label": "Environmental responsibility",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "everyday:12:12",
+              "label": "Shared resources",
               "conceptIds": [],
               "mappingStatus": "pending"
             }
@@ -1669,7 +1963,7 @@
       "children": [
         {
           "id": "interests:01",
-          "label": "Animals and dinosaurs",
+          "label": "Animals & Dinosaurs",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -1732,12 +2026,30 @@
               "label": "Ecosystems",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:01:11",
+              "label": "Fossils",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:01:12",
+              "label": "Animal behaviour",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:01:13",
+              "label": "Evolution",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:02",
-          "label": "Space and astronomy",
+          "label": "Space & the Universe",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -1800,12 +2112,42 @@
               "label": "Cultural astronomy",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:02:11",
+              "label": "Solar system",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:02:12",
+              "label": "Black holes",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:02:13",
+              "label": "Eclipses",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:02:14",
+              "label": "Telescopes",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:02:15",
+              "label": "Origin of the universe",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:03",
-          "label": "Music and instruments",
+          "label": "Music & Instruments",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -2748,12 +3090,36 @@
                   "mappingStatus": "pending"
                 }
               ]
+            },
+            {
+              "id": "interests:03:13",
+              "label": "Rhythm",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:03:14",
+              "label": "Melody",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:03:15",
+              "label": "Listening",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:03:16",
+              "label": "Aesthetics",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:04",
-          "label": "Vehicles and machines",
+          "label": "Vehicles & Machines",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -2816,12 +3182,42 @@
               "label": "Future transport",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:04:11",
+              "label": "Cars",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:04:12",
+              "label": "Trains",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:04:13",
+              "label": "Aircraft",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:04:14",
+              "label": "Bicycles",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:04:15",
+              "label": "Mechanisms",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:05",
-          "label": "Art and design",
+          "label": "Art, Craft & Design",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -2884,12 +3280,36 @@
               "label": "Enterprise",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:05:11",
+              "label": "Drawing",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:05:12",
+              "label": "Sculpture",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:05:13",
+              "label": "Pottery",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:05:14",
+              "label": "Architecture",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:06",
-          "label": "Cooking and baking",
+          "label": "Cooking & Baking",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -2952,12 +3372,48 @@
               "label": "Sustainability",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:06:11",
+              "label": "Recipes",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:06:12",
+              "label": "Baking",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:06:13",
+              "label": "Fermentation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:06:14",
+              "label": "Cuisines",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:06:15",
+              "label": "Food science",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:06:16",
+              "label": "Presentation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:07",
-          "label": "Buildings and architecture",
+          "label": "Buildings & Structures",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3020,12 +3476,42 @@
               "label": "Design",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:07:11",
+              "label": "Monuments",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:07:12",
+              "label": "Architecture",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:07:13",
+              "label": "Construction",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:07:14",
+              "label": "Structural stability",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:07:15",
+              "label": "Urban design",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:08",
-          "label": "Stories and mythology",
+          "label": "Stories, Myths & Legends",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3088,12 +3574,30 @@
               "label": "Publishing",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:08:11",
+              "label": "Fairy tales",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:08:12",
+              "label": "Characters",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:08:13",
+              "label": "World literature",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:09",
-          "label": "Sports, dance and movement",
+          "label": "Sports, Dance & Movement",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3156,12 +3660,42 @@
               "label": "Livelihoods",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:09:11",
+              "label": "Balance",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:09:12",
+              "label": "Coordination",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:09:13",
+              "label": "Biomechanics",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:09:14",
+              "label": "Choreography",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:09:15",
+              "label": "Teamwork",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:10",
-          "label": "Nature and gardening",
+          "label": "Nature & Gardening",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3230,12 +3764,42 @@
               "label": "Conservation",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:10:12",
+              "label": "Plants",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:10:13",
+              "label": "Gardens",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:10:14",
+              "label": "Ecosystems",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:10:15",
+              "label": "Oceans",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:10:16",
+              "label": "Mountains",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:11",
-          "label": "Puzzles and mysteries",
+          "label": "Puzzles & Mysteries",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3292,12 +3856,36 @@
               "label": "Invention",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:11:10",
+              "label": "Riddles",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:11:11",
+              "label": "Mathematical puzzles",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:11:12",
+              "label": "Scientific mysteries",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:11:13",
+              "label": "Problem-solving",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "interests:12",
-          "label": "Making and inventing",
+          "label": "Making & Inventing",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3360,6 +3948,166 @@
               "label": "Responsible innovation",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:12:11",
+              "label": "Models",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:12:12",
+              "label": "Mechanisms",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:12:13",
+              "label": "Electronics",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:12:14",
+              "label": "Coding",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:12:15",
+              "label": "Engineering",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:12:16",
+              "label": "Prototyping",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            }
+          ]
+        },
+        {
+          "id": "interests:13",
+          "label": "Places, People & Civilizations",
+          "conceptIds": [],
+          "mappingStatus": "pending",
+          "children": [
+            {
+              "id": "interests:13:01",
+              "label": "Countries",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:13:02",
+              "label": "Landscapes",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:13:03",
+              "label": "Cultures",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:13:04",
+              "label": "Ancient civilizations",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:13:05",
+              "label": "Historical figures",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:13:06",
+              "label": "Explorers",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:13:07",
+              "label": "Languages",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:13:08",
+              "label": "Heritage",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            }
+          ]
+        },
+        {
+          "id": "interests:14",
+          "label": "Collecting & Discovering",
+          "conceptIds": [],
+          "mappingStatus": "pending",
+          "children": [
+            {
+              "id": "interests:14:01",
+              "label": "Rocks",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:02",
+              "label": "Minerals",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:03",
+              "label": "Shells",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:04",
+              "label": "Seeds",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:05",
+              "label": "Stamps",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:06",
+              "label": "Coins",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:07",
+              "label": "Fossils",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:08",
+              "label": "Classification",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:09",
+              "label": "Documentation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "interests:14:10",
+              "label": "Collections",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         }
@@ -3371,7 +4119,7 @@
       "children": [
         {
           "id": "experiences:01",
-          "label": "Observe",
+          "label": "Observe & Discover",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3416,12 +4164,48 @@
               "label": "Change over time",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:01:08",
+              "label": "Nature walks",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:01:09",
+              "label": "Birdwatching",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:01:10",
+              "label": "Sky watching",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:01:11",
+              "label": "Close observation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:01:12",
+              "label": "Seasonal changes",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:01:13",
+              "label": "Sensory exploration",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:02",
-          "label": "Experiment",
+          "label": "Experiment & Investigate",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3460,12 +4244,30 @@
               "label": "Investigate evidence",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:02:07",
+              "label": "Predictions",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:02:08",
+              "label": "Testing ideas",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:02:09",
+              "label": "Recording observations",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:03",
-          "label": "Make and build",
+          "label": "Make & Build",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3504,12 +4306,42 @@
               "label": "Supervised safe models",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:03:07",
+              "label": "Models",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:03:08",
+              "label": "Paper crafts",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:03:09",
+              "label": "Simple machines",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:03:10",
+              "label": "Construction",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:03:11",
+              "label": "Practical making",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:04",
-          "label": "Grow and nurture",
+          "label": "Grow & Nurture",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3542,12 +4374,42 @@
               "label": "Care for living things",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:04:06",
+              "label": "Germination",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:04:07",
+              "label": "Gardening",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:04:08",
+              "label": "Plant care",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:04:09",
+              "label": "Composting",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:04:10",
+              "label": "Habitat creation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:05",
-          "label": "Cook",
+          "label": "Cook & Prepare",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3586,12 +4448,42 @@
               "label": "Food safety",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:05:07",
+              "label": "Family recipes",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:05:08",
+              "label": "Baking",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:05:09",
+              "label": "Food experiments",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:05:10",
+              "label": "Meal planning",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:05:11",
+              "label": "Traditional cooking",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:06",
-          "label": "Create and express",
+          "label": "Create & Express",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3648,12 +4540,24 @@
               "label": "Notebooking",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:06:10",
+              "label": "Clay",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:06:11",
+              "label": "Creative writing",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:07",
-          "label": "Read and reflect",
+          "label": "Read & Reflect",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3686,12 +4590,36 @@
               "label": "Private reflection",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:07:06",
+              "label": "Reading aloud",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:07:07",
+              "label": "Narration",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:07:08",
+              "label": "Notebooking",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:07:09",
+              "label": "Conversations",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:08",
-          "label": "Visit and discover",
+          "label": "Visit & Explore",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3724,12 +4652,36 @@
               "label": "Local workplaces",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:08:06",
+              "label": "Galleries",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:08:07",
+              "label": "Farms",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:08:08",
+              "label": "Science centres",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:08:09",
+              "label": "Natural landscapes",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:09",
-          "label": "Meet and listen",
+          "label": "Meet & Learn from People",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3762,12 +4714,30 @@
               "label": "Scientists",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:09:06",
+              "label": "Elders",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:09:07",
+              "label": "Professionals",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:09:08",
+              "label": "Interviews",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:10",
-          "label": "Participate and serve",
+          "label": "Participate & Serve",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3800,12 +4770,30 @@
               "label": "Cooperation",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:10:06",
+              "label": "Family responsibilities",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:10:07",
+              "label": "Environmental care",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:10:08",
+              "label": "Voluntary service",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:11",
-          "label": "Design and invent",
+          "label": "Design & Invent",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3844,12 +4832,24 @@
               "label": "Consider consequences",
               "conceptIds": [],
               "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:11:07",
+              "label": "Sketching",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:11:08",
+              "label": "Improving",
+              "conceptIds": [],
+              "mappingStatus": "pending"
             }
           ]
         },
         {
           "id": "experiences:12",
-          "label": "Explore enterprise",
+          "label": "Enterprise & Initiative",
           "conceptIds": [],
           "mappingStatus": "pending",
           "children": [
@@ -3892,6 +4892,124 @@
             {
               "id": "experiences:12:07",
               "label": "Ecological responsibility",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:12:08",
+              "label": "Small stalls",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:12:09",
+              "label": "Handmade products",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:12:10",
+              "label": "Budgeting",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:12:11",
+              "label": "Planning",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:12:12",
+              "label": "Communication",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:12:13",
+              "label": "Responsible enterprise",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            }
+          ]
+        },
+        {
+          "id": "experiences:13",
+          "label": "Listen & Be Present",
+          "conceptIds": [],
+          "mappingStatus": "pending",
+          "children": [
+            {
+              "id": "experiences:13:01",
+              "label": "Nature sounds",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:13:02",
+              "label": "Attentive listening",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:13:03",
+              "label": "Music appreciation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:13:04",
+              "label": "Quiet observation",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:13:05",
+              "label": "Inner awareness",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            }
+          ]
+        },
+        {
+          "id": "experiences:14",
+          "label": "Play & Move",
+          "conceptIds": [],
+          "mappingStatus": "pending",
+          "children": [
+            {
+              "id": "experiences:14:01",
+              "label": "Free play",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:14:02",
+              "label": "Traditional games",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:14:03",
+              "label": "Imaginative play",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:14:04",
+              "label": "Cooperative games",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:14:05",
+              "label": "Movement",
+              "conceptIds": [],
+              "mappingStatus": "pending"
+            },
+            {
+              "id": "experiences:14:06",
+              "label": "Outdoor exploration",
               "conceptIds": [],
               "mappingStatus": "pending"
             }
