@@ -1,0 +1,409 @@
+{
+  "status": "draft",
+  "source": "https://app.notion.com/p/424ff1fabf1881a8a3cdebc87ce0384d",
+  "stats": {
+    "clusters": 33,
+    "nonBiologyAndHuman": 29
+  },
+  "records": [
+    {
+      "id": "retrofit-science:01",
+      "cluster": "Atomic and periodic",
+      "scope": "Isotopes, electron configurations, orbitals, periodic trends, bonding and intermolecular forces",
+      "anchors": [
+        "SCI-MT-010",
+        "SCI-MT-013",
+        "SCI-MT-014"
+      ],
+      "status": "draft",
+      "sourceSection": 2
+    },
+    {
+      "id": "retrofit-science:02",
+      "cluster": "Quantitative",
+      "scope": "Moles, molar mass, stoichiometry, limiting reagents, concentration",
+      "anchors": [
+        "SCI-MT-015",
+        "SCI-MT-016",
+        "R36"
+      ],
+      "status": "draft",
+      "sourceSection": 2
+    },
+    {
+      "id": "retrofit-science:03",
+      "cluster": "Reactivity",
+      "scope": "Redox, electrolysis, cells, corrosion, kinetics, catalysis, equilibrium, acids, bases, buffers",
+      "anchors": [
+        "SCI-MT-015",
+        "SCI-MT-017",
+        "SCI-MT-018",
+        "SCI-MT-019"
+      ],
+      "status": "draft",
+      "sourceSection": 2
+    },
+    {
+      "id": "retrofit-science:04",
+      "cluster": "Energetics",
+      "scope": "Enthalpy, Hess law, entropy, Gibbs energy",
+      "anchors": [
+        "SCI-EN-011",
+        "SCI-MT-015"
+      ],
+      "status": "draft",
+      "sourceSection": 2
+    },
+    {
+      "id": "retrofit-science:05",
+      "cluster": "Organic and inorganic",
+      "scope": "Functional groups, nomenclature, isomerism, mechanisms, metals, coordination compounds",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-MT-014"
+      ],
+      "status": "draft",
+      "sourceSection": 2
+    },
+    {
+      "id": "retrofit-science:06",
+      "cluster": "Analysis and applications",
+      "scope": "Purity, chromatography, titration, spectroscopy, polymers, alloys, green and industrial chemistry",
+      "anchors": [
+        "SCI-MT-005",
+        "SCI-SI-015"
+      ],
+      "status": "draft",
+      "sourceSection": 2
+    },
+    {
+      "id": "retrofit-science:07",
+      "cluster": "Kinematics",
+      "scope": "Units, dimensions, vectors, motion graphs, equations, relative motion",
+      "anchors": [
+        "SCI-FM-001",
+        "SCI-FM-002",
+        "SCI-FM-003",
+        "SCI-FM-004",
+        "M46",
+        "G40"
+      ],
+      "status": "draft",
+      "sourceSection": 3
+    },
+    {
+      "id": "retrofit-science:08",
+      "cluster": "Dynamics",
+      "scope": "Free body diagrams, Newton laws, impulse, collisions",
+      "anchors": [
+        "SCI-FM-005",
+        "SCI-FM-009",
+        "SCI-FM-010"
+      ],
+      "status": "draft",
+      "sourceSection": 3
+    },
+    {
+      "id": "retrofit-science:09",
+      "cluster": "Rotation and gravity",
+      "scope": "Torque, centre of mass, moment of inertia, angular motion, gravitation, orbits",
+      "anchors": [
+        "SCI-FM-008",
+        "SCI-FM-014",
+        "SCI-FM-006"
+      ],
+      "status": "draft",
+      "sourceSection": 3
+    },
+    {
+      "id": "retrofit-science:10",
+      "cluster": "Materials and fluids",
+      "scope": "Stress, strain, elasticity, viscosity, buoyancy, Bernoulli principle",
+      "anchors": [
+        "SCI-FM-011",
+        "SCI-FM-012",
+        "M38"
+      ],
+      "status": "draft",
+      "sourceSection": 3
+    },
+    {
+      "id": "retrofit-science:11",
+      "cluster": "Oscillations",
+      "scope": "SHM, pendulums, resonance",
+      "anchors": [
+        "SCI-WE-001",
+        "SCI-WE-008"
+      ],
+      "status": "draft",
+      "sourceSection": 3
+    },
+    {
+      "id": "retrofit-science:12",
+      "cluster": "Thermal properties",
+      "scope": "Heat capacity, latent heat, expansion, heating curves",
+      "anchors": [
+        "SCI-EN-007",
+        "SCI-EN-008",
+        "SCI-EN-009"
+      ],
+      "status": "draft",
+      "sourceSection": 4
+    },
+    {
+      "id": "retrofit-science:13",
+      "cluster": "Gas models",
+      "scope": "Gas laws, kinetic theory, pressure and temperature",
+      "anchors": [
+        "SCI-MT-003",
+        "SCI-FM-011",
+        "SCI-EN-007"
+      ],
+      "status": "draft",
+      "sourceSection": 4
+    },
+    {
+      "id": "retrofit-science:14",
+      "cluster": "Thermodynamics",
+      "scope": "Internal energy, first and second laws, entropy, engines, refrigeration",
+      "anchors": [
+        "SCI-EN-011",
+        "SCI-EN-006"
+      ],
+      "status": "draft",
+      "sourceSection": 4
+    },
+    {
+      "id": "retrofit-science:15",
+      "cluster": "Energy resources",
+      "scope": "Generation, storage, efficiency, environmental tradeoffs",
+      "anchors": [
+        "SCI-EN-001",
+        "SCI-EN-010"
+      ],
+      "status": "draft",
+      "sourceSection": 4
+    },
+    {
+      "id": "retrofit-science:16",
+      "cluster": "Waves",
+      "scope": "Phase, superposition, interference, diffraction, standing waves, harmonics, Doppler",
+      "anchors": [
+        "SCI-WE-008",
+        "SCI-WE-003"
+      ],
+      "status": "draft",
+      "sourceSection": 5
+    },
+    {
+      "id": "retrofit-science:17",
+      "cluster": "Optics",
+      "scope": "Mirrors, lenses, ray diagrams, instruments, polarization",
+      "anchors": [
+        "SCI-WE-005",
+        "SCI-WE-006",
+        "SCI-WE-007"
+      ],
+      "status": "draft",
+      "sourceSection": 5
+    },
+    {
+      "id": "retrofit-science:18",
+      "cluster": "Electric fields and circuits",
+      "scope": "Coulomb law, potential, capacitance, circuit laws, internal resistance",
+      "anchors": [
+        "SCI-WE-009",
+        "SCI-WE-010",
+        "SCI-WE-011",
+        "SCI-WE-012",
+        "SCI-WE-013"
+      ],
+      "status": "draft",
+      "sourceSection": 5
+    },
+    {
+      "id": "retrofit-science:19",
+      "cluster": "Magnetism and AC",
+      "scope": "Magnetic force, induction, Faraday/Lenz, AC, transformers, transmission",
+      "anchors": [
+        "SCI-WE-014",
+        "SCI-WE-015"
+      ],
+      "status": "draft",
+      "sourceSection": 5
+    },
+    {
+      "id": "retrofit-science:20",
+      "cluster": "Modern physics",
+      "scope": "Atomic spectra, nuclear structure, decay, half-life, fission, fusion, photons, photoelectric effect, duality, semiconductors, relativity extensions",
+      "anchors": [
+        "SCI-MT-010",
+        "SCI-WE-016",
+        "SCI-EN-001"
+      ],
+      "status": "draft",
+      "sourceSection": 5
+    },
+    {
+      "id": "retrofit-science:21",
+      "cluster": "Earth systems",
+      "scope": "Interior, weathering, erosion, ores, petroleum, groundwater, aquifers, watersheds",
+      "anchors": [
+        "SCI-ES-002",
+        "SCI-ES-004",
+        "SCI-ES-005",
+        "SCI-ES-009"
+      ],
+      "status": "draft",
+      "sourceSection": 6
+    },
+    {
+      "id": "retrofit-science:22",
+      "cluster": "Ocean and atmosphere",
+      "scope": "Currents, tides, pressure, winds, monsoons, forecasts",
+      "anchors": [
+        "SCI-ES-006",
+        "SCI-ES-008",
+        "SCI-ES-005"
+      ],
+      "status": "draft",
+      "sourceSection": 6
+    },
+    {
+      "id": "retrofit-science:23",
+      "cluster": "Climate and environment",
+      "scope": "Greenhouse effect, feedbacks, carbon budgets, pollution, waste, lifecycle analysis",
+      "anchors": [
+        "SCI-ES-007",
+        "SCI-EC-012"
+      ],
+      "status": "draft",
+      "sourceSection": 6
+    },
+    {
+      "id": "retrofit-science:24",
+      "cluster": "Astronomy",
+      "scope": "Telescopes, spectroscopy, eclipses, orbital mechanics, stellar evolution, redshift",
+      "anchors": [
+        "SCI-ES-014",
+        "SCI-ES-015",
+        "SCI-ES-016",
+        "SCI-ES-017"
+      ],
+      "status": "draft",
+      "sourceSection": 6
+    },
+    {
+      "id": "retrofit-science:25",
+      "cluster": "Regulation and transport",
+      "scope": "Endocrine signaling, kidneys, excretion, osmoregulation, neural coordination",
+      "anchors": [
+        "SCI-HB-010",
+        "SCI-HB-006",
+        "SCI-HB-005"
+      ],
+      "status": "draft",
+      "sourceSection": 7
+    },
+    {
+      "id": "retrofit-science:26",
+      "cluster": "Health literacy",
+      "scope": "Antibodies, immune memory, infectious disease, vaccination, reproductive health",
+      "anchors": [
+        "SCI-HB-007",
+        "SCI-HB-009"
+      ],
+      "status": "draft",
+      "sourceSection": 7
+    },
+    {
+      "id": "retrofit-science:27",
+      "cluster": "Measurement",
+      "scope": "Calibration, resolution, precision, accuracy, uncertainty",
+      "anchors": [
+        "SCI-SI-003",
+        "SCI-SI-013",
+        "M41",
+        "M42",
+        "M43",
+        "M44"
+      ],
+      "status": "draft",
+      "sourceSection": 8
+    },
+    {
+      "id": "retrofit-science:28",
+      "cluster": "Practical methods",
+      "scope": "Microscopy, ecological sampling, separation, chromatography, circuit and thermal measurements, titration and spectroscopy literacy",
+      "anchors": [
+        "SCI-SI-009",
+        "SCI-SI-010",
+        "SCI-SI-014"
+      ],
+      "status": "draft",
+      "sourceSection": 8
+    },
+    {
+      "id": "retrofit-science:29",
+      "cluster": "Research integrity",
+      "scope": "Reporting, reproducibility, source appraisal, consent and risk assessment",
+      "anchors": [
+        "SCI-SI-011",
+        "SCI-SI-015",
+        "SCI-SI-018",
+        "SCI-SI-019"
+      ],
+      "status": "draft",
+      "sourceSection": 8
+    },
+    {
+      "id": "retrofit-science:30",
+      "cluster": "Botany and zoology",
+      "scope": "Mineral nutrition, double fertilization, plant development, comparative anatomy and tissues",
+      "anchors": [
+        "SCI-LS-005",
+        "SCI-LS-010",
+        "SCI-LS-004"
+      ],
+      "status": "draft",
+      "sourceSection": 9
+    },
+    {
+      "id": "retrofit-science:31",
+      "cluster": "Cells and genetics",
+      "scope": "Cell-cycle regulation, membrane mechanisms, linkage, pedigrees, metabolic pathways",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-011",
+        "SCI-LS-008"
+      ],
+      "status": "draft",
+      "sourceSection": 9
+    },
+    {
+      "id": "retrofit-science:32",
+      "cluster": "Ecology and evolution",
+      "scope": "Productivity, quantitative population ecology, population genetics, conservation",
+      "anchors": [
+        "SCI-EC-002",
+        "SCI-EC-005",
+        "SCI-LS-014"
+      ],
+      "status": "draft",
+      "sourceSection": 9
+    },
+    {
+      "id": "retrofit-science:33",
+      "cluster": "Biotechnology",
+      "scope": "Bioprocess fundamentals, molecular techniques and ethics",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-LS-011",
+        "SCI-SI-019"
+      ],
+      "status": "draft",
+      "sourceSection": 9
+    }
+  ],
+  "notes": "33 named science clusters in authoritative retrofit page, separate from 29 recovered teaching-page clusters and historical 36 count; overlapping, not additive. Anchors contextual, not approved ownership. Freeze broad enrichment until scope reconciliation."
+}
