@@ -1,0 +1,16 @@
+{
+  "status": "draft",
+  "founderClarification": "Vocabulary is for parents to include naturally in their conversations with children.",
+  "audience": "parent",
+  "presentation": "optional collapsed vocabulary section",
+  "purpose": "Equip parents with accurate contextual language for natural conversation.",
+  "requirements": [
+    "Provide contextual words, concise meanings and natural conversational examples where useful.",
+    "Include disciplinary, sensory, descriptive, emotional, relational, reasoning and creative language where relevant.",
+    "Parent chooses whether, when and how to use words.",
+    "Do not require memorization, quizzes, vocabulary lessons, repetition or mastery tracking.",
+    "Do not require every vocabulary dimension in every encounter.",
+    "English-only MVP."
+  ],
+  "implementationStatus": "documented-not-runtime-verified"
+}
