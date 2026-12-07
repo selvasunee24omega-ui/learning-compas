@@ -19,7 +19,7 @@ import { pilotPack, resourceKinds } from './pedagogy'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import verifiedExpressions from 'virtual:compass-expression'
-import { contextualExpression } from './question-led/contextualExpression'
+import { contextualExpression, contextualExpressionOptions } from './question-led/contextualExpression'
 import { contextualJoy } from './question-led/contextualJoy'
 import type { JoyMode } from './joy'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
@@ -310,11 +310,15 @@ function ContextualJoyOffer({question}:{question:string}) {
 
 function ContextualExpressionOffer({question,willing}:{question:string;willing:boolean}) {
   const [ready,setReady]=useState(false)
+  const [selected,setSelected]=useState('')
+  const options=contextualExpressionOptions(question,verifiedToolkit,verifiedExpressions,{willing,safe:true,paused:false})
+  const option=options.find(o=>o.id===selected)
   const [skipped,setSkipped]=useState<string[]>([])
-  const spark=ready?contextualExpression(question,verifiedToolkit,verifiedExpressions,{mode:'discover',availableMaterials:[]},{willing,safe:ready,paused:false},skipped):null
+  const spark=ready?contextualExpression(question,verifiedToolkit,option?verifiedExpressions.filter(s=>s.id===option.id):verifiedExpressions,{mode:'discover',availableMaterials:option?.materials??[],chosen:option?.form},{willing,safe:ready,paused:false},skipped):null
   return <details><summary>Expression Studio (optional)</summary>
-    <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show a creative invitation — my child is interested, not already creating, and this is a safe moment.</label>
-    {ready && (spark?<><p>{spark.prompt}</p><p className="step-hint">{spark.reason}</p><button type="button" onClick={()=>setSkipped(ids=>[...ids,spark.id])}>Another invitation</button><button type="button" onClick={()=>setReady(false)}>Not now</button></>:<p>No reviewed no-material invitation is available for this question.</p>)}
+    {options.length>0?<div>{options.map(o=><button key={o.id} type="button" aria-pressed={selected===o.id} onClick={()=>{setSelected(o.id);setReady(false);setSkipped([])}}>{o.label}{o.materials.length?` · ${o.materials.join(", ")}`:""}</button>)}</div>:<p>No reviewed creative possibilities are available for this question yet.</p>}
+    <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show a creative invitation — my child is interested, required materials are available, they are not already creating, and this is a safe moment.</label>
+    {ready && (spark?<><p>{spark.prompt}</p><p className="step-hint">{spark.reason}</p><button type="button" onClick={()=>{setSkipped(ids=>[...ids,spark.id]);setSelected('');setReady(false)}}>Another invitation</button><button type="button" onClick={()=>setReady(false)}>Not now</button></>:<p>No reviewed no-material invitation is available for this question.</p>)}
   </details>
 }
 
