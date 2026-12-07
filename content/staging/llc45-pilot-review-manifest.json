@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "kind": "review-manifest-not-runtime-pack",
+  "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+  "status": "draft",
+  "release": "blocked",
+  "language": "en",
+  "notes": "Verbatim draft records; historical blockers preserved. Evidence register records 55/55 coverage, not editorial approval. Not eligible for runtime import or signing.",
+  "encounters": [
+    {
+      "encounterKey": "llc45:place-value",
+      "title": "Place value bundles",
+      "canonicalCandidate": "N18",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:place-value:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "N16–N22, especially N18",
+      "invitation": "Arrange 34 blunt sticks for easy counting; model exchange of ten ones for a ten if needed.",
+      "evidence": "Child represents 34 as 3 tens and 4 ones or 2 tens and 14 ones; digit 3 means 30 here; transfer to money.",
+      "privacy": "optional-record",
+      "blockers": [
+        "external source verification pending",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:fractions",
+      "title": "Fraction folding",
+      "canonicalCandidate": "N58",
+      "existingOffering": "pilot:fractions:6-9",
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "N57–N63, especially N58–N59",
+      "invitation": "Fold identical paper rectangles to share equally; compare halves and quarters. Explain equal area, not necessarily identical shape.",
+      "evidence": "Child identifies the whole and equal parts; more pieces do not mean larger pieces; transfer to sharing food.",
+      "privacy": "optional-record",
+      "blockers": [
+        "external source verification pending",
+        "existing N64 offering differs from N58 target; reconcile",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:leaves",
+      "title": "Leaf observation",
+      "canonicalCandidate": "SCI-LS-005",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:leaves:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-SI-001, plant structure link pending",
+      "invitation": "Compare two fallen leaves; ask what is alike or different. Offer drawing or describing; avoid tasting unknown plants.",
+      "evidence": "Child distinguishes observation from guess; leaves need not all look alike; revisit a tree across days.",
+      "privacy": "optional-record",
+      "blockers": [
+        "external source verification pending",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:ramp",
+      "title": "Toy ramp",
+      "canonicalCandidate": "SCI-FM-005",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:ramp:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-SI-007, SCI-SI-008, SCI-SI-003; motion link pending",
+      "invitation": "Which ramp setup makes the same toy roll farther? Change one feature, keep release point and surface consistent where applicable; repeat.",
+      "evidence": "Child records distances and notices variability; one trial is not proof; transfer to designing a ramp.",
+      "privacy": "optional-record",
+      "blockers": [
+        "external source verification pending",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:story-prediction",
+      "title": "Story prediction",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "Language concept ID unresolved",
+      "invitation": "Pause during a familiar story and ask what might happen next; invite a clue, accept multiple plausible predictions.",
+      "evidence": "Child connects a prediction to a detail and revises after reading; prediction is not guessing the correct answer; transfer to another story.",
+      "privacy": "optional-record",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "external source verification pending",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:paper-bridge",
+      "title": "Paper bridge",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "Engineering/design concept ID unresolved",
+      "invitation": "Can a sheet of paper span two supports and hold a light object? Let child fold, test and revise.",
+      "evidence": "Child compares designs under similar conditions; strongest design depends on constraints; transfer to structures nearby.",
+      "privacy": "optional-record",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "external source verification pending",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:equal-groups",
+      "title": "Equal groups",
+      "canonicalCandidate": "N41",
+      "existingOffering": "pilot:equal-groups:6-9",
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "N41, N42, N43; R01 related, not merged",
+      "invitation": "Arrange four plates with three objects each. How could you find the total? Connect 3+3+3+3 to 4×3=12 and an array.",
+      "evidence": "Child builds a new equal-group arrangement and explains total; unequal groups cannot be represented by this repeated-addition model. Transfer to idli trays.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:kolam",
+      "title": "Kolam patterns",
+      "canonicalCandidate": "A04",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:kolam:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "A04, A05; G18 optional",
+      "invitation": "Draw a repeating kolam-inspired motif on paper. What part repeats? Model the smallest repeating unit; invite translation into claps or shapes.",
+      "evidence": "Child extends and identifies repeating unit; not all kolams repeat or have symmetry. Transfer to rhythms.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:length",
+      "title": "Measuring lengths",
+      "canonicalCandidate": "M11",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:length:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "M11, M07, M08",
+      "invitation": "Which ribbon is longer and how much longer? Compare directly then align ruler zero, count intervals, record cm.",
+      "evidence": "Child measures a new item with unit and compares; ruler edge is not necessarily zero. Transfer to craft.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:tally",
+      "title": "Simple data tally",
+      "canonicalCandidate": "D07",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:tally:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "D06, D07",
+      "invitation": "What kinds of leaves can we find in a fixed observation area? Choose nonoverlapping categories, count each once, model tally groups of five.",
+      "evidence": "Child totals and compares counts, explains category choices; tally strokes are not categories. Transfer to family survey with consent.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:germination",
+      "title": "Seed germination",
+      "canonicalCandidate": "SCI-LS-006",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:germination:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-LS-006, SCI-SI-001",
+      "invitation": "What changes first when a mung seed begins growing? Adult prepares moist, not waterlogged seeds; observe daily. Explain water, oxygen and suitable temperature; seed reserves support early growth, light needs vary.",
+      "evidence": "Child sequences root/shoot observations and distinguishes seed germination from later growth; not all seeds germinate simultaneously. Transfer to gardening.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:pitch",
+      "title": "Sound and pitch",
+      "canonicalCandidate": "SCI-WE-003",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:pitch:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-WE-002, SCI-WE-003",
+      "invitation": "Listen to two quiet notes on a familiar instrument. What changes? Demonstrate higher/lower pitch and soft/loud independently; faster vibration frequency generally means higher pitch for periodic sounds.",
+      "evidence": "Child distinguishes pitch from loudness using examples; louder is not necessarily higher. Transfer to singing or keyboard.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:insulation",
+      "title": "Thermal insulation",
+      "canonicalCandidate": "SCI-EN-008",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:insulation:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-EN-007/008, SCI-SI-003/007/008, M31",
+      "invitation": "Which wrapping might keep lukewarm water warm longer? Adult prepares identical stable cups with equal amounts of safely lukewarm water, same starting temperature and lids; wrap one, leave other bare; measure at same intervals with non-glass thermometer. Explain insulation slows energy transfer; it does not produce heat.",
+      "evidence": "Child compares temperature change rather than just final reading, notices uncertainty; repeat or transfer to a lunch bag.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:moon",
+      "title": "Moon observation",
+      "canonicalCandidate": "SCI-ES-014",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:moon:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-ES-014, SCI-SI-001",
+      "invitation": "What do you notice about the Moon today? Sketch visible shape and optional date/time over several days; missing/cloudy days fine. Parent explanation: sunlight illuminates Moon; orbit changes visible illuminated fraction; ordinary phases are not Earth's shadow.",
+      "evidence": "Child describes actual observations separately from model, compares dates; Moon is sometimes visible in daytime. Transfer to family sky calendar.",
+      "privacy": "optional-record",
+      "blockers": [
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:story-retell",
+      "title": "Story retelling",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "Domain 04; narrative sequencing and comprehension IDs unresolved",
+      "invitation": "How would you tell this story to someone who has never heard it? Child chooses drawing, oral Tamil/English, gesture or drama. Model beginning, event, outcome only if helpful.",
+      "evidence": "Child conveys key events and relationships in own words; distinguish retell from imagined alternative ending; not a verbatim memory test. Transfer to family storytelling.",
+      "privacy": "optional-record",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:botanical-art",
+      "title": "Botanical art",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-LS-005, SCI-SI-001; visual-art ID unresolved (domain 06)",
+      "invitation": "What detail in this leaf would you like to capture? Observe a familiar plant, sketch contour/veins and choose colour or expressive interpretation. Separate observational record from invented features without judging creative worth.",
+      "evidence": "Child notices a specific feature or makes an intentional expressive choice; realistic depiction is not the only valuable art. Transfer to seasonal sketchbook.",
+      "privacy": "optional-record",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "additional disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:rhythm",
+      "title": "Original rhythm",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "A04 optional for repetition; music-specific ID unresolved (domain 06)",
+      "invitation": "Can you invent a short rhythm with a silence? Offer steady pulse, then child chooses taps/rests and repeats or varies the pattern; distinguish pulse from rhythms and tempo from loudness.",
+      "evidence": "Child intentionally repeats or changes a pattern, possibly shares through movement or marks; no performance requirement. Transfer to kolam or a family music exchange.",
+      "privacy": "optional-record",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:recipe-scaling",
+      "title": "Recipe scaling",
+      "canonicalCandidate": "R02",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:recipe-scaling:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "R02, R04, N41; R08/R27 optional extension",
+      "invitation": "A cold recipe serves two using one cup curd and two spoons water. What changes for four? Double both ingredients with adult measuring support; preserve relative quantities.",
+      "evidence": "Child doubles each quantity, checks result and explains why adding the same amount to both is different; taste adjustments need not scale mechanically. Transfer to other uncooked recipes.",
+      "privacy": "optional-record",
+      "blockers": [
+        "additional disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:shopping",
+      "title": "Thoughtful shopping",
+      "canonicalCandidate": "M34",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:shopping:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "M33 money units, M34 cost/change, M35 unit price optional; practical-life primary ID unresolved",
+      "invitation": "Imagine two same-size notebooks costing ₹30 and ₹45 with a fictional ₹60 budget. Which would you choose and why? Compare cost, suitability, durability, saving or not buying. Adult models change if requested.",
+      "evidence": "Child explains a trade-off or calculates change; cheapest is not always best, wants are not bad. Transfer to grocery choices. No actual financial information, purchase or advertising links.",
+      "privacy": "optional-record",
+      "blockers": [
+        "additional disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:listening",
+      "title": "Listening and turn-taking",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "Atlas domain 09; language domain 04; specific IDs unresolved",
+      "invitation": "Would you like to tell me something while I listen, or listen first? Adult listens, paraphrases tentatively and asks if understood; alternate if welcomed. Offer gesture, AAC, drawing or silence; no eye contact requirement.",
+      "evidence": "Optional observable action: speaker corrects paraphrase or requests a turn. No inference of empathy from compliance or silence. Transfer to family discussion.",
+      "privacy": "optional-record",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:repair",
+      "title": "Collaborative repair",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "Domain 09; specific IDs unresolved",
+      "invitation": "After a minor disagreement and only when safe and willing: What might help now? Adult describes observable event without blame, tentatively checks feelings/needs, models responsibility and offers a concrete repair or space. Each may decline contact or conversation.",
+      "evidence": "Optional agreed practical action; no mandatory apology, hug, forgiveness or reconciliation. Adult stops harm first; abuse, bullying or coercion require protection, not mediation. No conflict transcript or attribution stored.",
+      "privacy": "no-conflict-transcript",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:sensory-noticing",
+      "title": "Noticing surroundings",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "Domain 12; SCI-SI-001 supporting external observation only",
+      "invitation": "Would you like to notice one sound, colour or texture? Adult models one observation without evaluation; child chooses sense, movement, stillness or stop. No tasting unknown material, forced touch, closed eyes or breath control.",
+      "evidence": "Optional description/drawing of external observation; no attention or calmness score. Transfer to everyday walk. Offer sensory alternatives and quiet exit.",
+      "privacy": "optional-record",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:private-reflection",
+      "title": "A private moment with myself",
+      "canonicalCandidate": null,
+      "existingOffering": null,
+      "offeringCandidate": null,
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "Domain 12; specific self-inquiry IDs unresolved",
+      "invitation": "Optional offline question: Is there anything you would like to notice about yourself right now? Child may think, draw privately, move, or decline. Adult does not ask for content, inspect drawing, interpret emotion or request proof; offer support if child independently seeks it.",
+      "evidence": "No evidence requirement, no completion scoring, no journaling prompt to app, no upload, no AI inference, no analytics event specific to reflection content or participation. Privacy is not secrecy about harm: respond supportively to safety disclosures. Not therapy or spiritual attainment assessment.",
+      "privacy": "offline-no-capture",
+      "blockers": [
+        "primary disciplinary ID unresolved",
+        "independent review",
+        "runtime integration"
+      ]
+    },
+    {
+      "encounterKey": "llc45:biodiversity",
+      "title": "Balcony biodiversity",
+      "canonicalCandidate": "SCI-EC-009",
+      "existingOffering": null,
+      "offeringCandidate": "llc45:biodiversity:6-9",
+      "band": "6-9",
+      "status": "draft",
+      "release": "blocked",
+      "sourceRow": "SCI-EC-001 habitats, SCI-EC-009 biodiversity, SCI-SI-001/002; SCI-EC-004 optional, interdisciplinary primary ID unresolved",
+      "invitation": "Who else lives or visits near our plants? Observe from safe ground with adult, sketch different visible organisms or signs, revisit same area optionally. Adult explains variety of life and uncertainty; distinguish individuals from kinds, unidentified observations welcome.",
+      "evidence": "Child compares observed kinds or describes habitat feature; a short survey cannot establish total biodiversity or absence. Transfer to safe courtyard/window observation. No handling insects, unknown plants, climbing, leaning over railing, pesticides or standing water. No geolocation/photo required; no public posting.",
+      "privacy": "optional-record",
+      "blockers": [
+        "additional disciplinary ID unresolved",
+        "ecology source verification pending",
+        "independent review",
+        "runtime integration"
+      ]
+    }
+  ]
+}
