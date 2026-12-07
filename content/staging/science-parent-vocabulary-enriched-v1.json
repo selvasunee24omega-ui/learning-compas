@@ -1,0 +1,3912 @@
+{
+  "status": "draft",
+  "stats": {
+    "reviewed": 137,
+    "withAdditions": 117,
+    "entries": 282
+  },
+  "records": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "living",
+        "organism",
+        "dormant"
+      ],
+      "descriptive": [
+        "inactive",
+        "wrinkled",
+        "viable"
+      ],
+      "reasoning": [
+        "notice",
+        "distinguish"
+      ],
+      "conversationExample": "This seed looks inactive, but it may still be alive and dormant.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "fragile",
+          "wrinkled"
+        ],
+        "emotional": [
+          "wonder",
+          "curiosity"
+        ],
+        "relational": [
+          "care",
+          "nurture"
+        ],
+        "creative": [
+          "emerging",
+          "unfolding"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "resource",
+        "habitat",
+        "nutrient"
+      ],
+      "descriptive": [
+        "shaded",
+        "moist",
+        "arid"
+      ],
+      "reasoning": [
+        "needs",
+        "conditions"
+      ],
+      "conversationExample": "A fern and a cactus thrive in different conditions because their needs differ.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "humid",
+          "shaded"
+        ],
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "dependence",
+          "needs"
+        ],
+        "creative": [
+          "sheltered"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "cell",
+        "membrane",
+        "microscope"
+      ],
+      "descriptive": [
+        "microscopic",
+        "transparent",
+        "boundary"
+      ],
+      "reasoning": [
+        "magnify",
+        "observe"
+      ],
+      "conversationExample": "A microscope helps us see structures that are too small for our eyes alone.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "translucent"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "magnified",
+          "patterned"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "tissue",
+        "organ",
+        "function"
+      ],
+      "descriptive": [
+        "layered",
+        "connected",
+        "specialized"
+      ],
+      "reasoning": [
+        "structure",
+        "function"
+      ],
+      "conversationExample": "Different tissues in a leaf work together, each with a particular function.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "layered"
+        ],
+        "relational": [
+          "coordination"
+        ],
+        "creative": [
+          "woven"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "root",
+        "stem",
+        "leaf"
+      ],
+      "descriptive": [
+        "branching",
+        "firm",
+        "wilted"
+      ],
+      "reasoning": [
+        "support",
+        "absorb"
+      ],
+      "conversationExample": "The roots absorb water, and the stem helps transport it to the leaves.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "wilted",
+          "firm"
+        ],
+        "emotional": [
+          "concern"
+        ],
+        "relational": [
+          "care",
+          "support"
+        ],
+        "creative": [
+          "branching"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "seed",
+        "germination",
+        "seedling"
+      ],
+      "descriptive": [
+        "swollen",
+        "tender",
+        "emerging"
+      ],
+      "reasoning": [
+        "sequence",
+        "gradual"
+      ],
+      "conversationExample": "Look at the tiny root emerging as the seed germinates.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "tender",
+          "swollen"
+        ],
+        "emotional": [
+          "anticipation",
+          "delight"
+        ],
+        "relational": [
+          "nurture"
+        ],
+        "creative": [
+          "unfurling"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "light",
+        "carbon dioxide",
+        "photosynthesis"
+      ],
+      "descriptive": [
+        "green",
+        "sunlit",
+        "shaded"
+      ],
+      "reasoning": [
+        "transform",
+        "source"
+      ],
+      "conversationExample": "During photosynthesis, the plant uses light energy to make sugars.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "sunlit"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "dependence"
+        ],
+        "creative": [
+          "transforming"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "cellular respiration",
+        "energy",
+        "glucose"
+      ],
+      "descriptive": [
+        "active",
+        "continuous"
+      ],
+      "reasoning": [
+        "release",
+        "transfer"
+      ],
+      "conversationExample": "Cells transfer energy from glucose into forms they can use.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "transport",
+        "water",
+        "nutrient"
+      ],
+      "descriptive": [
+        "veined",
+        "moist",
+        "upright"
+      ],
+      "reasoning": [
+        "pathway",
+        "transport"
+      ],
+      "conversationExample": "Water travels through specialized tissues from the roots towards the leaves.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "moist"
+        ],
+        "relational": [
+          "connection"
+        ],
+        "creative": [
+          "network"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reproduction",
+        "offspring",
+        "life cycle"
+      ],
+      "descriptive": [
+        "young",
+        "mature",
+        "developing"
+      ],
+      "reasoning": [
+        "cycle",
+        "continuity"
+      ],
+      "conversationExample": "Different organisms have different life cycles and ways of producing offspring.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "continuity",
+          "care"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "inheritance",
+        "gene",
+        "trait"
+      ],
+      "descriptive": [
+        "similar",
+        "distinct",
+        "inherited"
+      ],
+      "reasoning": [
+        "influence",
+        "variation"
+      ],
+      "conversationExample": "Some traits are influenced by genes inherited from parent organisms.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "resemblance"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "variation",
+        "trait",
+        "population"
+      ],
+      "descriptive": [
+        "curved",
+        "speckled",
+        "uneven"
+      ],
+      "reasoning": [
+        "compare",
+        "variation"
+      ],
+      "conversationExample": "These leaves belong to the same kind of plant, yet we can notice variation.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "speckled"
+        ],
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "individuality"
+        ],
+        "creative": [
+          "patterned"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "adaptation",
+        "environment",
+        "trait"
+      ],
+      "descriptive": [
+        "camouflaged",
+        "streamlined",
+        "insulated"
+      ],
+      "reasoning": [
+        "survival",
+        "environment"
+      ],
+      "conversationExample": "Camouflage can make an animal less noticeable in its surroundings.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "survival"
+        ],
+        "creative": [
+          "camouflaged"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "generation",
+        "selection",
+        "evolution"
+      ],
+      "descriptive": [
+        "inherited",
+        "gradual"
+      ],
+      "reasoning": [
+        "generation",
+        "frequency"
+      ],
+      "conversationExample": "Over many generations, some inherited traits may become more common in a population.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "classification",
+        "feature",
+        "criterion"
+      ],
+      "descriptive": [
+        "serrated",
+        "smooth",
+        "rounded"
+      ],
+      "reasoning": [
+        "group",
+        "criterion"
+      ],
+      "conversationExample": "We can classify these leaves by their edges or choose a different criterion.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "serrated"
+        ],
+        "creative": [
+          "arrange",
+          "pattern"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "microorganism",
+        "yeast",
+        "bacterium"
+      ],
+      "descriptive": [
+        "bubbly",
+        "airy",
+        "expanded"
+      ],
+      "reasoning": [
+        "evidence",
+        "fermentation"
+      ],
+      "conversationExample": "Yeast can produce carbon dioxide during fermentation, making dough rise.",
+      "optional": true,
+      "sourceBatch": "science-living-systems-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "airy",
+          "bubbly"
+        ],
+        "emotional": [
+          "delight"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "habitat",
+        "shelter",
+        "resource"
+      ],
+      "descriptive": [
+        "shaded",
+        "damp",
+        "sheltered"
+      ],
+      "reasoning": [
+        "suitable",
+        "needs"
+      ],
+      "conversationExample": "This sheltered corner provides a habitat for small organisms.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "damp",
+          "shaded"
+        ],
+        "emotional": [
+          "care"
+        ],
+        "relational": [
+          "shelter",
+          "dependence"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "population",
+        "species",
+        "area"
+      ],
+      "descriptive": [
+        "abundant",
+        "sparse"
+      ],
+      "reasoning": [
+        "count",
+        "estimate"
+      ],
+      "conversationExample": "We can estimate the population of this species in a small area.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "community",
+        "species",
+        "interaction"
+      ],
+      "descriptive": [
+        "diverse",
+        "interconnected"
+      ],
+      "reasoning": [
+        "interact",
+        "depend"
+      ],
+      "conversationExample": "Different species in this community interact in many ways.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "coexistence",
+          "interaction"
+        ],
+        "creative": [
+          "network"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "ecosystem",
+        "organism",
+        "environment"
+      ],
+      "descriptive": [
+        "living",
+        "nonliving",
+        "interconnected"
+      ],
+      "reasoning": [
+        "system",
+        "relationship"
+      ],
+      "conversationExample": "The pond ecosystem includes water, sunlight and living organisms.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "relational": [
+          "interdependence"
+        ],
+        "creative": [
+          "interwoven"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "producer",
+        "consumer",
+        "food chain"
+      ],
+      "descriptive": [
+        "leafy",
+        "hungry"
+      ],
+      "reasoning": [
+        "transfer",
+        "sequence"
+      ],
+      "conversationExample": "A food chain shows how energy passes from producers to consumers.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "dependence"
+        ],
+        "creative": [
+          "sequence"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "food web",
+        "predator",
+        "prey"
+      ],
+      "descriptive": [
+        "hidden",
+        "alert"
+      ],
+      "reasoning": [
+        "network",
+        "depend"
+      ],
+      "conversationExample": "A food web shows that predators and prey can have several feeding relationships.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "relational": [
+          "interdependence"
+        ],
+        "creative": [
+          "web"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "decomposition",
+        "organic matter",
+        "decomposer"
+      ],
+      "descriptive": [
+        "crumbly",
+        "decaying"
+      ],
+      "reasoning": [
+        "breakdown",
+        "transform"
+      ],
+      "conversationExample": "Decomposers help break down fallen leaves.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "crumbly"
+        ],
+        "emotional": [
+          "appreciation"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "nutrient",
+        "cycle",
+        "matter"
+      ],
+      "descriptive": [
+        "renewed",
+        "recycled"
+      ],
+      "reasoning": [
+        "circulate",
+        "return"
+      ],
+      "conversationExample": "Nutrients cycle through soil, water and living organisms.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "interdependence"
+        ],
+        "creative": [
+          "cycle"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "biodiversity",
+        "species",
+        "richness"
+      ],
+      "descriptive": [
+        "varied",
+        "abundant"
+      ],
+      "reasoning": [
+        "compare",
+        "diversity"
+      ],
+      "conversationExample": "We can appreciate the biodiversity here without disturbing it.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "colourful"
+        ],
+        "emotional": [
+          "wonder",
+          "appreciation"
+        ],
+        "relational": [
+          "respect"
+        ],
+        "creative": [
+          "variety"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "symbiosis",
+        "host",
+        "interaction"
+      ],
+      "descriptive": [
+        "attached",
+        "interdependent"
+      ],
+      "reasoning": [
+        "benefit",
+        "relationship"
+      ],
+      "conversationExample": "In some forms of symbiosis both organisms benefit.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "relational": [
+          "mutual benefit",
+          "association"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "succession",
+        "disturbance",
+        "community"
+      ],
+      "descriptive": [
+        "bare",
+        "gradual"
+      ],
+      "reasoning": [
+        "sequence",
+        "recover"
+      ],
+      "conversationExample": "After a disturbance, the community may gradually change through succession.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "bare"
+        ],
+        "emotional": [
+          "hope"
+        ],
+        "relational": [
+          "recovery"
+        ],
+        "creative": [
+          "renewal"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "conservation",
+        "pollution",
+        "habitat"
+      ],
+      "descriptive": [
+        "littered",
+        "fragile"
+      ],
+      "reasoning": [
+        "protect",
+        "consequence"
+      ],
+      "conversationExample": "Conservation can help protect habitats from pollution.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "littered"
+        ],
+        "emotional": [
+          "concern",
+          "compassion"
+        ],
+        "relational": [
+          "responsibility",
+          "stewardship"
+        ],
+        "creative": [
+          "restore"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "material",
+        "property",
+        "absorbency"
+      ],
+      "descriptive": [
+        "porous",
+        "flexible",
+        "absorbent"
+      ],
+      "reasoning": [
+        "compare",
+        "property"
+      ],
+      "conversationExample": "This cloth has greater absorbency than the plastic sheet.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "porous",
+          "flexible"
+        ],
+        "creative": [
+          "texture"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "solid",
+        "liquid",
+        "gas"
+      ],
+      "descriptive": [
+        "rigid",
+        "flowing"
+      ],
+      "reasoning": [
+        "classify",
+        "compare"
+      ],
+      "conversationExample": "A liquid flows to fit its container, while a solid usually keeps its shape.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "rigid",
+          "flowing"
+        ],
+        "creative": [
+          "mould"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "particle",
+        "motion",
+        "spacing"
+      ],
+      "descriptive": [
+        "closely spaced",
+        "scattered"
+      ],
+      "reasoning": [
+        "model",
+        "motion"
+      ],
+      "conversationExample": "A particle model helps us imagine how matter behaves.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "visualize"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "mixture",
+        "component",
+        "composition"
+      ],
+      "descriptive": [
+        "grainy",
+        "blended"
+      ],
+      "reasoning": [
+        "component",
+        "combine"
+      ],
+      "conversationExample": "This mixture contains several components that we can still distinguish.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "grainy"
+        ],
+        "creative": [
+          "blend"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "separation",
+        "filter",
+        "sieve"
+      ],
+      "descriptive": [
+        "coarse",
+        "fine"
+      ],
+      "reasoning": [
+        "separate",
+        "select"
+      ],
+      "conversationExample": "A sieve separates particles according to their size.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "coarse",
+          "fine"
+        ],
+        "creative": [
+          "sort"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "solution",
+        "solute",
+        "solvent"
+      ],
+      "descriptive": [
+        "clear",
+        "uniform"
+      ],
+      "reasoning": [
+        "dissolve",
+        "combine"
+      ],
+      "conversationExample": "When sugar dissolves in water, it forms a solution.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "clear"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "solubility",
+        "saturation",
+        "dissolve"
+      ],
+      "descriptive": [
+        "undissolved",
+        "concentrated"
+      ],
+      "reasoning": [
+        "limit",
+        "condition"
+      ],
+      "conversationExample": "At a given temperature, a saturated solution cannot dissolve more solute at equilibrium.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "physical change",
+        "shape",
+        "state"
+      ],
+      "descriptive": [
+        "folded",
+        "melted"
+      ],
+      "reasoning": [
+        "identity",
+        "change"
+      ],
+      "conversationExample": "Melting ice is a physical change because it remains water.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "folded",
+          "softened"
+        ],
+        "creative": [
+          "reshape"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "chemical change",
+        "reactant",
+        "product"
+      ],
+      "descriptive": [
+        "bubbly",
+        "changed"
+      ],
+      "reasoning": [
+        "evidence",
+        "transform"
+      ],
+      "conversationExample": "A chemical change forms different substances; bubbles alone do not prove one occurred.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "bubbly"
+        ],
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "atom",
+        "nucleus",
+        "electron"
+      ],
+      "descriptive": [
+        "tiny",
+        "central"
+      ],
+      "reasoning": [
+        "model",
+        "structure"
+      ],
+      "conversationExample": "An atom has a nucleus surrounded by electrons.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "model"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "element",
+        "atom",
+        "symbol"
+      ],
+      "descriptive": [
+        "distinct",
+        "pure"
+      ],
+      "reasoning": [
+        "identify",
+        "classify"
+      ],
+      "conversationExample": "Each chemical element has its own symbol and proton number.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "symbolize"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "compound",
+        "element",
+        "composition"
+      ],
+      "descriptive": [
+        "combined",
+        "distinct"
+      ],
+      "reasoning": [
+        "composition",
+        "ratio"
+      ],
+      "conversationExample": "Water is a compound containing hydrogen and oxygen in a fixed ratio.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "combine"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "periodic table",
+        "group",
+        "pattern"
+      ],
+      "descriptive": [
+        "ordered",
+        "repeating"
+      ],
+      "reasoning": [
+        "pattern",
+        "compare"
+      ],
+      "conversationExample": "The periodic table reveals patterns in the properties of elements.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "arrange"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "bond",
+        "atom",
+        "interaction"
+      ],
+      "descriptive": [
+        "linked",
+        "stable"
+      ],
+      "reasoning": [
+        "interaction",
+        "structure"
+      ],
+      "conversationExample": "Chemical bonds hold atoms together in molecules such as water.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "connect"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reaction",
+        "reactant",
+        "product"
+      ],
+      "descriptive": [
+        "changing",
+        "formed"
+      ],
+      "reasoning": [
+        "transform",
+        "account"
+      ],
+      "conversationExample": "Reactants are transformed into products during a chemical reaction.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "mass",
+        "conservation",
+        "system"
+      ],
+      "descriptive": [
+        "unchanged",
+        "contained"
+      ],
+      "reasoning": [
+        "measure",
+        "account"
+      ],
+      "conversationExample": "In an ordinary chemical reaction, total mass is conserved when we account for all substances.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "acid",
+        "base",
+        "indicator"
+      ],
+      "descriptive": [
+        "sour",
+        "colourful"
+      ],
+      "reasoning": [
+        "indicator",
+        "compare"
+      ],
+      "conversationExample": "An indicator can change colour depending on acidity; we need not taste substances to identify them.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "colour-changing"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rate",
+        "collision",
+        "temperature"
+      ],
+      "descriptive": [
+        "rapid",
+        "gradual"
+      ],
+      "reasoning": [
+        "rate",
+        "compare"
+      ],
+      "conversationExample": "Temperature can influence how quickly a reaction proceeds.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "equilibrium",
+        "reversible",
+        "dynamic"
+      ],
+      "descriptive": [
+        "ongoing",
+        "steady"
+      ],
+      "reasoning": [
+        "balance",
+        "reverse"
+      ],
+      "conversationExample": "At dynamic equilibrium, opposing processes continue at equal rates.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "carbon",
+        "molecule",
+        "organic compound"
+      ],
+      "descriptive": [
+        "carbon-based",
+        "complex"
+      ],
+      "reasoning": [
+        "structure",
+        "composition"
+      ],
+      "conversationExample": "Many molecules in living things are organic compounds containing carbon.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "structure"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "position",
+        "reference",
+        "location"
+      ],
+      "descriptive": [
+        "near",
+        "far"
+      ],
+      "reasoning": [
+        "reference",
+        "locate"
+      ],
+      "conversationExample": "We can describe the ball's position relative to the doorway.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "map"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "speed",
+        "distance",
+        "time"
+      ],
+      "descriptive": [
+        "swift",
+        "slow"
+      ],
+      "reasoning": [
+        "measure",
+        "compare"
+      ],
+      "conversationExample": "Speed tells us how much distance is travelled per unit time.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "swift",
+          "slow"
+        ],
+        "creative": [
+          "rhythm"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "velocity",
+        "direction",
+        "displacement"
+      ],
+      "descriptive": [
+        "eastward",
+        "straight"
+      ],
+      "reasoning": [
+        "direction",
+        "displacement"
+      ],
+      "conversationExample": "Velocity describes how quickly position changes and in which direction.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "trace"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "acceleration",
+        "velocity",
+        "time"
+      ],
+      "descriptive": [
+        "speeding",
+        "slowing"
+      ],
+      "reasoning": [
+        "change",
+        "rate"
+      ],
+      "conversationExample": "Acceleration describes a change in velocity, including a change of direction.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "force",
+        "push",
+        "pull"
+      ],
+      "descriptive": [
+        "gentle",
+        "strong"
+      ],
+      "reasoning": [
+        "interaction",
+        "predict"
+      ],
+      "conversationExample": "A push or pull can change an object's motion.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "gentle",
+          "strong"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "gravity",
+        "mass",
+        "attraction"
+      ],
+      "descriptive": [
+        "falling",
+        "downward"
+      ],
+      "reasoning": [
+        "attraction",
+        "explain"
+      ],
+      "conversationExample": "Earth's gravity attracts the falling ball.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "friction",
+        "surface",
+        "motion"
+      ],
+      "descriptive": [
+        "rough",
+        "smooth",
+        "slippery"
+      ],
+      "reasoning": [
+        "resist",
+        "compare"
+      ],
+      "conversationExample": "Friction resists sliding between these surfaces.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "rough",
+          "slippery"
+        ],
+        "creative": [
+          "texture"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "balance",
+        "torque",
+        "pivot"
+      ],
+      "descriptive": [
+        "level",
+        "tilted"
+      ],
+      "reasoning": [
+        "pivot",
+        "turn"
+      ],
+      "conversationExample": "Moving a weight farther from the pivot changes its turning effect.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "level",
+          "tilted"
+        ],
+        "creative": [
+          "balance",
+          "design"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "inertia",
+        "force",
+        "acceleration"
+      ],
+      "descriptive": [
+        "stationary",
+        "moving"
+      ],
+      "reasoning": [
+        "resist",
+        "change"
+      ],
+      "conversationExample": "Inertia is why an object resists a change in its motion.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "momentum",
+        "mass",
+        "velocity"
+      ],
+      "descriptive": [
+        "heavy",
+        "swift"
+      ],
+      "reasoning": [
+        "mass",
+        "compare"
+      ],
+      "conversationExample": "Momentum depends on both mass and velocity.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "pressure",
+        "force",
+        "area"
+      ],
+      "descriptive": [
+        "broad",
+        "narrow"
+      ],
+      "reasoning": [
+        "distribute",
+        "area"
+      ],
+      "conversationExample": "The same force spread over a larger area produces less average pressure.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "distribute"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "buoyancy",
+        "fluid",
+        "displacement"
+      ],
+      "descriptive": [
+        "floating",
+        "submerged"
+      ],
+      "reasoning": [
+        "displace",
+        "compare"
+      ],
+      "conversationExample": "Water exerts an upward buoyant force on a submerged object.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "floating"
+        ],
+        "emotional": [
+          "delight"
+        ],
+        "creative": [
+          "design"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "lever",
+        "pulley",
+        "mechanical advantage"
+      ],
+      "descriptive": [
+        "raised",
+        "lowered"
+      ],
+      "reasoning": [
+        "advantage",
+        "design"
+      ],
+      "conversationExample": "A lever can help us lift a load using a smaller force over a greater distance.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "invent",
+          "construct"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "circular motion",
+        "centre",
+        "direction"
+      ],
+      "descriptive": [
+        "curved",
+        "rotating"
+      ],
+      "reasoning": [
+        "centre",
+        "direction"
+      ],
+      "conversationExample": "Even at constant speed, an object moving in a circle keeps changing direction.",
+      "optional": true,
+      "sourceBatch": "science-ec-mt-fm-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "curving"
+        ],
+        "creative": [
+          "spiral",
+          "trace"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "energy",
+        "transfer",
+        "system"
+      ],
+      "descriptive": [
+        "warm",
+        "moving"
+      ],
+      "reasoning": [
+        "transfer",
+        "trace"
+      ],
+      "conversationExample": "Energy can transfer from one part of a system to another.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "warm"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "work",
+        "force",
+        "displacement"
+      ],
+      "descriptive": [
+        "lifted",
+        "shifted"
+      ],
+      "reasoning": [
+        "force",
+        "displacement"
+      ],
+      "conversationExample": "When we lift a book, we do mechanical work against gravity.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "lift"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "power",
+        "energy",
+        "time"
+      ],
+      "descriptive": [
+        "quick",
+        "gradual"
+      ],
+      "reasoning": [
+        "rate",
+        "compare"
+      ],
+      "conversationExample": "Power describes how quickly energy is transferred.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-EN-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "kinetic energy",
+        "mass",
+        "speed"
+      ],
+      "descriptive": [
+        "rolling",
+        "swift"
+      ],
+      "reasoning": [
+        "mass",
+        "speed"
+      ],
+      "conversationExample": "A moving ball has kinetic energy.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "rolling"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "potential energy",
+        "position",
+        "system"
+      ],
+      "descriptive": [
+        "raised",
+        "stretched"
+      ],
+      "reasoning": [
+        "position",
+        "configuration"
+      ],
+      "conversationExample": "A raised object has gravitational potential energy relative to a lower position.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "stretched"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "conservation",
+        "energy",
+        "transfer"
+      ],
+      "descriptive": [
+        "changing",
+        "transferred"
+      ],
+      "reasoning": [
+        "account",
+        "conserve"
+      ],
+      "conversationExample": "Energy changes form or moves between systems rather than disappearing.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "temperature",
+        "thermometer",
+        "thermal"
+      ],
+      "descriptive": [
+        "warm",
+        "cool"
+      ],
+      "reasoning": [
+        "measure",
+        "compare"
+      ],
+      "conversationExample": "A thermometer measures temperature rather than how warm something feels to us.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "cool",
+          "warm"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "conduction",
+        "convection",
+        "radiation"
+      ],
+      "descriptive": [
+        "warm",
+        "rising"
+      ],
+      "reasoning": [
+        "pathway",
+        "transfer"
+      ],
+      "conversationExample": "Thermal energy can transfer by conduction, convection or radiation.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "radiant"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "melting",
+        "freezing",
+        "evaporation"
+      ],
+      "descriptive": [
+        "melting",
+        "solidifying"
+      ],
+      "reasoning": [
+        "state",
+        "change"
+      ],
+      "conversationExample": "As ice melts, it changes from solid water to liquid water.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "dripping",
+          "icy"
+        ],
+        "emotional": [
+          "delight"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "efficiency",
+        "input",
+        "output"
+      ],
+      "descriptive": [
+        "useful",
+        "wasted"
+      ],
+      "reasoning": [
+        "ratio",
+        "design"
+      ],
+      "conversationExample": "Efficiency compares useful energy output with energy input.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "resourcefulness"
+        ],
+        "creative": [
+          "redesign"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "system",
+        "heat",
+        "work"
+      ],
+      "descriptive": [
+        "warm",
+        "compressed"
+      ],
+      "reasoning": [
+        "boundary",
+        "transfer"
+      ],
+      "conversationExample": "We can describe energy entering a system as heat or work.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-WE-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "vibration",
+        "oscillation",
+        "period"
+      ],
+      "descriptive": [
+        "trembling",
+        "rhythmic"
+      ],
+      "reasoning": [
+        "repeat",
+        "period"
+      ],
+      "conversationExample": "A vibrating string moves repeatedly about its resting position.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "trembling"
+        ],
+        "creative": [
+          "rhythm"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "sound",
+        "medium",
+        "wave"
+      ],
+      "descriptive": [
+        "audible",
+        "muffled"
+      ],
+      "reasoning": [
+        "propagate",
+        "medium"
+      ],
+      "conversationExample": "Sound travels through air as a mechanical wave.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "muffled",
+          "resonant"
+        ],
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "pitch",
+        "frequency",
+        "loudness"
+      ],
+      "descriptive": [
+        "high",
+        "low",
+        "soft"
+      ],
+      "reasoning": [
+        "compare",
+        "frequency"
+      ],
+      "conversationExample": "A higher frequency usually produces a higher perceived pitch.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "shrill",
+          "melodious"
+        ],
+        "emotional": [
+          "delight"
+        ],
+        "creative": [
+          "compose"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "light",
+        "radiation",
+        "vision"
+      ],
+      "descriptive": [
+        "bright",
+        "dim"
+      ],
+      "reasoning": [
+        "source",
+        "detect"
+      ],
+      "conversationExample": "We see objects when light from them reaches our eyes.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "bright",
+          "dim"
+        ],
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reflection",
+        "mirror",
+        "angle"
+      ],
+      "descriptive": [
+        "shiny",
+        "reflected"
+      ],
+      "reasoning": [
+        "angle",
+        "direction"
+      ],
+      "conversationExample": "A mirror reflects light in a predictable direction.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "gleaming"
+        ],
+        "creative": [
+          "mirror pattern"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "refraction",
+        "medium",
+        "direction"
+      ],
+      "descriptive": [
+        "bent",
+        "distorted"
+      ],
+      "reasoning": [
+        "boundary",
+        "compare"
+      ],
+      "conversationExample": "Light changes direction when it enters water at an angle.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "distorted"
+        ],
+        "emotional": [
+          "surprise"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "lens",
+        "focus",
+        "image"
+      ],
+      "descriptive": [
+        "sharp",
+        "blurred"
+      ],
+      "reasoning": [
+        "focus",
+        "adjust"
+      ],
+      "conversationExample": "A lens can bring light rays together to form a focused image.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "blurred",
+          "sharp"
+        ],
+        "creative": [
+          "focus"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "wavelength",
+        "amplitude",
+        "frequency"
+      ],
+      "descriptive": [
+        "closely spaced",
+        "wide"
+      ],
+      "reasoning": [
+        "pattern",
+        "measure"
+      ],
+      "conversationExample": "Wavelength describes the distance between corresponding points on successive waves.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "wave pattern"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "charge",
+        "positive",
+        "negative"
+      ],
+      "descriptive": [
+        "positive",
+        "negative"
+      ],
+      "reasoning": [
+        "attract",
+        "repel"
+      ],
+      "conversationExample": "Electric charges of opposite signs attract each other.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-WE-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "current",
+        "charge",
+        "circuit"
+      ],
+      "descriptive": [
+        "flowing",
+        "continuous"
+      ],
+      "reasoning": [
+        "pathway",
+        "rate"
+      ],
+      "conversationExample": "Electric current measures the rate at which charge flows.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-WE-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "voltage",
+        "potential difference",
+        "energy"
+      ],
+      "descriptive": [
+        "higher",
+        "lower"
+      ],
+      "reasoning": [
+        "difference",
+        "energy"
+      ],
+      "conversationExample": "Voltage describes the difference in electric potential between two points.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-WE-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "resistance",
+        "current",
+        "material"
+      ],
+      "descriptive": [
+        "resistive",
+        "conductive"
+      ],
+      "reasoning": [
+        "compare",
+        "condition"
+      ],
+      "conversationExample": "Resistance affects the current for a given voltage.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "circuit",
+        "conductor",
+        "insulator"
+      ],
+      "descriptive": [
+        "metallic",
+        "insulating"
+      ],
+      "reasoning": [
+        "connect",
+        "pathway"
+      ],
+      "conversationExample": "A conductor can provide a path for electric charge in a circuit.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "cooperation"
+        ],
+        "creative": [
+          "construct"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "magnet",
+        "pole",
+        "field"
+      ],
+      "descriptive": [
+        "attracted",
+        "repelled"
+      ],
+      "reasoning": [
+        "field",
+        "interaction"
+      ],
+      "conversationExample": "A magnet produces a magnetic field around it.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "induction",
+        "magnetic field",
+        "current"
+      ],
+      "descriptive": [
+        "changing",
+        "induced"
+      ],
+      "reasoning": [
+        "cause",
+        "flux"
+      ],
+      "conversationExample": "Changing magnetic flux can induce a voltage.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-WE-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "spectrum",
+        "wavelength",
+        "radiation"
+      ],
+      "descriptive": [
+        "colourful",
+        "invisible"
+      ],
+      "reasoning": [
+        "range",
+        "compare"
+      ],
+      "conversationExample": "Visible light is only one part of the electromagnetic spectrum.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "colourful"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "palette"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "soil",
+        "mineral",
+        "organic matter"
+      ],
+      "descriptive": [
+        "crumbly",
+        "moist"
+      ],
+      "reasoning": [
+        "composition",
+        "observe"
+      ],
+      "conversationExample": "Soil contains mineral particles and often organic matter.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "crumbly",
+          "gritty"
+        ],
+        "relational": [
+          "care"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rock",
+        "texture",
+        "grain"
+      ],
+      "descriptive": [
+        "grainy",
+        "smooth"
+      ],
+      "reasoning": [
+        "texture",
+        "compare"
+      ],
+      "conversationExample": "We can describe rocks by the size and arrangement of their grains.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "grainy",
+          "rough"
+        ],
+        "emotional": [
+          "appreciation"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "mineral",
+        "crystal",
+        "composition"
+      ],
+      "descriptive": [
+        "sparkling",
+        "angular"
+      ],
+      "reasoning": [
+        "structure",
+        "identify"
+      ],
+      "conversationExample": "Some minerals form crystals with recognizable shapes.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "sparkling"
+        ],
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rock cycle",
+        "weathering",
+        "sediment"
+      ],
+      "descriptive": [
+        "weathered",
+        "layered"
+      ],
+      "reasoning": [
+        "transform",
+        "sequence"
+      ],
+      "conversationExample": "Weathering breaks down or alters rock over time.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "layered"
+        ],
+        "creative": [
+          "transform"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "evaporation",
+        "condensation",
+        "precipitation"
+      ],
+      "descriptive": [
+        "misty",
+        "dripping"
+      ],
+      "reasoning": [
+        "cycle",
+        "transform"
+      ],
+      "conversationExample": "Water vapour can condense into tiny liquid droplets.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "misty",
+          "dripping"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "cycle"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "weather",
+        "forecast",
+        "humidity"
+      ],
+      "descriptive": [
+        "humid",
+        "cloudy"
+      ],
+      "reasoning": [
+        "predict",
+        "observe"
+      ],
+      "conversationExample": "Humidity describes the water vapour in the air.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "humid",
+          "breezy"
+        ],
+        "emotional": [
+          "anticipation"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "climate",
+        "pattern",
+        "average"
+      ],
+      "descriptive": [
+        "seasonal",
+        "variable"
+      ],
+      "reasoning": [
+        "pattern",
+        "average"
+      ],
+      "conversationExample": "Climate describes weather patterns over long periods.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "stewardship"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "atmosphere",
+        "gas",
+        "pressure"
+      ],
+      "descriptive": [
+        "invisible",
+        "compressible"
+      ],
+      "reasoning": [
+        "pressure",
+        "layer"
+      ],
+      "conversationExample": "Earth's atmosphere is a mixture of gases surrounding the planet.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "tectonic plate",
+        "crust",
+        "mantle"
+      ],
+      "descriptive": [
+        "rigid",
+        "moving"
+      ],
+      "reasoning": [
+        "boundary",
+        "model"
+      ],
+      "conversationExample": "Earth's tectonic plates move slowly relative to one another.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "geological time",
+        "layer",
+        "age"
+      ],
+      "descriptive": [
+        "ancient",
+        "layered"
+      ],
+      "reasoning": [
+        "sequence",
+        "estimate"
+      ],
+      "conversationExample": "Rock layers can provide clues about geological time.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "awe"
+        ],
+        "creative": [
+          "timeline"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "fossil",
+        "trace",
+        "preservation"
+      ],
+      "descriptive": [
+        "imprinted",
+        "preserved"
+      ],
+      "reasoning": [
+        "trace",
+        "infer"
+      ],
+      "conversationExample": "A fossil can preserve evidence of an organism that lived long ago.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "imprinted"
+        ],
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "reconstruct"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rotation",
+        "axis",
+        "daylight"
+      ],
+      "descriptive": [
+        "lit",
+        "shadowed"
+      ],
+      "reasoning": [
+        "rotate",
+        "model"
+      ],
+      "conversationExample": "Earth's rotation causes the regular cycle of day and night.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "sunlit"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "season",
+        "tilt",
+        "orbit"
+      ],
+      "descriptive": [
+        "tilted",
+        "seasonal"
+      ],
+      "reasoning": [
+        "compare",
+        "orbit"
+      ],
+      "conversationExample": "Earth's tilt helps explain why seasons change as it orbits the Sun.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "anticipation"
+        ],
+        "creative": [
+          "seasonal rhythm"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "Moon",
+        "phase",
+        "illumination"
+      ],
+      "descriptive": [
+        "crescent",
+        "illuminated"
+      ],
+      "reasoning": [
+        "observe",
+        "pattern"
+      ],
+      "conversationExample": "The Moon's phases depend on how much of its sunlit side we see.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "crescent"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "sketch"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "planet",
+        "orbit",
+        "solar system"
+      ],
+      "descriptive": [
+        "orbiting",
+        "distant"
+      ],
+      "reasoning": [
+        "system",
+        "relationship"
+      ],
+      "conversationExample": "The planets orbit the Sun within our solar system.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "awe"
+        ],
+        "creative": [
+          "model"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "star",
+        "fusion",
+        "light"
+      ],
+      "descriptive": [
+        "luminous",
+        "hot"
+      ],
+      "reasoning": [
+        "fusion",
+        "energy"
+      ],
+      "conversationExample": "Nuclear fusion releases energy inside the Sun.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "luminous"
+        ],
+        "emotional": [
+          "wonder"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "galaxy",
+        "star",
+        "gravity"
+      ],
+      "descriptive": [
+        "vast",
+        "clustered"
+      ],
+      "reasoning": [
+        "scale",
+        "gravity"
+      ],
+      "conversationExample": "A galaxy contains stars and other matter held together by gravity.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "awe"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "universe",
+        "expansion",
+        "evidence"
+      ],
+      "descriptive": [
+        "distant",
+        "expanding"
+      ],
+      "reasoning": [
+        "evidence",
+        "infer"
+      ],
+      "conversationExample": "Astronomers use observations of distant galaxies to investigate cosmic expansion.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "imagine"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "sense",
+        "receptor",
+        "perception"
+      ],
+      "descriptive": [
+        "soft",
+        "bright",
+        "fragrant"
+      ],
+      "reasoning": [
+        "detect",
+        "interpret"
+      ],
+      "conversationExample": "Our sensory receptors detect signals that the nervous system interprets.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "fragrant",
+          "soft"
+        ],
+        "emotional": [
+          "delight"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "muscle",
+        "joint",
+        "bone"
+      ],
+      "descriptive": [
+        "flexed",
+        "extended"
+      ],
+      "reasoning": [
+        "support",
+        "coordinate"
+      ],
+      "conversationExample": "Muscles pull on bones to help move our joints.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "flexed"
+        ],
+        "relational": [
+          "coordination"
+        ],
+        "creative": [
+          "movement"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "digestion",
+        "nutrient",
+        "absorption"
+      ],
+      "descriptive": [
+        "chewed",
+        "softened"
+      ],
+      "reasoning": [
+        "breakdown",
+        "absorb"
+      ],
+      "conversationExample": "Digestion breaks food into substances the body can absorb.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "care"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "breathing",
+        "lung",
+        "oxygen"
+      ],
+      "descriptive": [
+        "rhythmic",
+        "gentle"
+      ],
+      "reasoning": [
+        "exchange",
+        "observe"
+      ],
+      "conversationExample": "Our lungs help exchange oxygen and carbon dioxide with the air.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "rhythmic"
+        ],
+        "relational": [
+          "care"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "heart",
+        "blood",
+        "circulation"
+      ],
+      "descriptive": [
+        "pulsing",
+        "rhythmic"
+      ],
+      "reasoning": [
+        "circulate",
+        "transport"
+      ],
+      "conversationExample": "The heart pumps blood around the body.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "pulsing"
+        ],
+        "emotional": [
+          "wonder"
+        ],
+        "creative": [
+          "rhythm"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "nerve",
+        "brain",
+        "signal"
+      ],
+      "descriptive": [
+        "responsive",
+        "quick"
+      ],
+      "reasoning": [
+        "signal",
+        "coordinate"
+      ],
+      "conversationExample": "Nerves carry signals between the brain and other parts of the body.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "coordination"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "immune system",
+        "defence",
+        "pathogen"
+      ],
+      "descriptive": [
+        "protective",
+        "responsive"
+      ],
+      "reasoning": [
+        "recognize",
+        "defend"
+      ],
+      "conversationExample": "The immune system helps protect the body against pathogens.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "concern"
+        ],
+        "relational": [
+          "care"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "growth",
+        "development",
+        "cell"
+      ],
+      "descriptive": [
+        "gradual",
+        "developing"
+      ],
+      "reasoning": [
+        "compare",
+        "change"
+      ],
+      "conversationExample": "Growth and development involve changes in cells and body functions.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "appreciation"
+        ],
+        "relational": [
+          "individuality"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reproduction",
+        "development",
+        "life cycle"
+      ],
+      "descriptive": [
+        "developing",
+        "mature"
+      ],
+      "reasoning": [
+        "sequence",
+        "continuity"
+      ],
+      "conversationExample": "Reproduction and development are parts of human life cycles.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "respect",
+          "privacy"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "homeostasis",
+        "regulation",
+        "feedback"
+      ],
+      "descriptive": [
+        "steady",
+        "adjusting"
+      ],
+      "reasoning": [
+        "regulate",
+        "feedback"
+      ],
+      "conversationExample": "The body uses feedback to regulate many internal conditions.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "care"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "nutrition",
+        "nutrient",
+        "variety"
+      ],
+      "descriptive": [
+        "varied",
+        "colourful"
+      ],
+      "reasoning": [
+        "nourish",
+        "compare"
+      ],
+      "conversationExample": "Different foods provide different nutrients that support our bodies.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "sensory": [
+          "crunchy",
+          "aromatic"
+        ],
+        "emotional": [
+          "enjoyment"
+        ],
+        "relational": [
+          "nourishment"
+        ],
+        "creative": [
+          "combine"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "observation",
+        "feature",
+        "inference"
+      ],
+      "descriptive": [
+        "visible",
+        "distinct"
+      ],
+      "reasoning": [
+        "notice",
+        "infer"
+      ],
+      "conversationExample": "We can separate what we observe from what we infer.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "sketch"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "classification",
+        "criterion",
+        "group"
+      ],
+      "descriptive": [
+        "rounded",
+        "angular"
+      ],
+      "reasoning": [
+        "group",
+        "criterion"
+      ],
+      "conversationExample": "We can choose a criterion to classify these objects.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "arrange"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "measurement",
+        "unit",
+        "instrument"
+      ],
+      "descriptive": [
+        "long",
+        "short"
+      ],
+      "reasoning": [
+        "measure",
+        "unit"
+      ],
+      "conversationExample": "Using the same unit helps us compare measurements.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "question",
+        "investigation",
+        "evidence"
+      ],
+      "descriptive": [
+        "curious",
+        "unclear"
+      ],
+      "reasoning": [
+        "investigate",
+        "evidence"
+      ],
+      "conversationExample": "We can investigate that question and see what evidence we find.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "explore"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "prediction",
+        "pattern",
+        "reason"
+      ],
+      "descriptive": [
+        "expected",
+        "unexpected"
+      ],
+      "reasoning": [
+        "predict",
+        "reason"
+      ],
+      "conversationExample": "Our prediction can be based on a pattern we have noticed.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "anticipation"
+        ],
+        "creative": [
+          "imagine"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "hypothesis",
+        "explanation",
+        "test"
+      ],
+      "descriptive": [
+        "possible",
+        "plausible"
+      ],
+      "reasoning": [
+        "test",
+        "explain"
+      ],
+      "conversationExample": "A hypothesis is a possible explanation we can evaluate with evidence.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "curiosity"
+        ],
+        "creative": [
+          "propose"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "variable",
+        "change",
+        "condition"
+      ],
+      "descriptive": [
+        "constant",
+        "changing"
+      ],
+      "reasoning": [
+        "vary",
+        "compare"
+      ],
+      "conversationExample": "We can change one variable while keeping other relevant conditions similar.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "comparison",
+        "similarity",
+        "difference"
+      ],
+      "descriptive": [
+        "similar",
+        "contrasting"
+      ],
+      "reasoning": [
+        "compare",
+        "distinguish"
+      ],
+      "conversationExample": "What similarities and differences do you notice?",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "respect for differences"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "control",
+        "baseline",
+        "condition"
+      ],
+      "descriptive": [
+        "unchanged",
+        "matched"
+      ],
+      "reasoning": [
+        "baseline",
+        "control"
+      ],
+      "conversationExample": "A baseline gives us something to compare our results with.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "sample",
+        "population",
+        "representative"
+      ],
+      "descriptive": [
+        "varied",
+        "selected"
+      ],
+      "reasoning": [
+        "sample",
+        "represent"
+      ],
+      "conversationExample": "A sample should reflect the relevant features of the larger group.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "fairness"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "repeatability",
+        "trial",
+        "result"
+      ],
+      "descriptive": [
+        "consistent",
+        "variable"
+      ],
+      "reasoning": [
+        "repeat",
+        "check"
+      ],
+      "conversationExample": "Repeating a trial helps us see whether the results are consistent.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "patience"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "data",
+        "table",
+        "graph"
+      ],
+      "descriptive": [
+        "ordered",
+        "scattered"
+      ],
+      "reasoning": [
+        "record",
+        "represent"
+      ],
+      "conversationExample": "A graph can help us notice patterns in our recorded data.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "visualize"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "uncertainty",
+        "estimate",
+        "limitation"
+      ],
+      "descriptive": [
+        "approximate",
+        "uncertain"
+      ],
+      "reasoning": [
+        "estimate",
+        "qualify"
+      ],
+      "conversationExample": "Our measurement is an estimate with some uncertainty.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "uncertainty"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "model",
+        "representation",
+        "assumption"
+      ],
+      "descriptive": [
+        "simplified",
+        "scaled"
+      ],
+      "reasoning": [
+        "represent",
+        "assume"
+      ],
+      "conversationExample": "A model helps us explore an idea without including every detail.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "creative": [
+          "construct"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "evidence",
+        "claim",
+        "observation"
+      ],
+      "descriptive": [
+        "visible",
+        "indirect"
+      ],
+      "reasoning": [
+        "claim",
+        "evaluate"
+      ],
+      "conversationExample": "What evidence supports that claim?",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "intellectual honesty"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "explanation",
+        "mechanism",
+        "cause"
+      ],
+      "descriptive": [
+        "connected",
+        "gradual"
+      ],
+      "reasoning": [
+        "mechanism",
+        "cause"
+      ],
+      "conversationExample": "An explanation helps us understand how or why something happens.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {}
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "argument",
+        "reason",
+        "evidence"
+      ],
+      "descriptive": [
+        "thoughtful",
+        "open"
+      ],
+      "reasoning": [
+        "justify",
+        "listen"
+      ],
+      "conversationExample": "We can share different arguments and consider the evidence together.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "relational": [
+          "listen",
+          "respect"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "revision",
+        "feedback",
+        "evidence"
+      ],
+      "descriptive": [
+        "revised",
+        "unexpected"
+      ],
+      "reasoning": [
+        "reconsider",
+        "reflect"
+      ],
+      "conversationExample": "New evidence can help us revise our earlier explanation.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "surprise",
+          "openness"
+        ],
+        "creative": [
+          "revise"
+        ]
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "ethics",
+        "consent",
+        "impact"
+      ],
+      "descriptive": [
+        "careful",
+        "respectful"
+      ],
+      "reasoning": [
+        "consent",
+        "consequence"
+      ],
+      "conversationExample": "Before involving someone in an investigation, we should respect their choice and consider its impact.",
+      "optional": true,
+      "sourceBatch": "science-en-we-es-hb-si-parent-vocabulary-v1.json",
+      "additionalDimensions": {
+        "emotional": [
+          "compassion"
+        ],
+        "relational": [
+          "consent",
+          "responsibility"
+        ],
+        "creative": [
+          "design responsibly"
+        ]
+      }
+    }
+  ],
+  "notes": "All 137 canonical concepts examined. Optional parent conversational language, no mandatory dimensions, no inference of child feelings or unsafe sensory contact. Editorial review pending."
+}
