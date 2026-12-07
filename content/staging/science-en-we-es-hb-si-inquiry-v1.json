@@ -1,0 +1,1505 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "conceptId": "science:SCI-EN-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "energy",
+        "transfer",
+        "system"
+      ],
+      "questions": [
+        {
+          "text": "Where does the energy of a rolling toy go when it stops?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "work",
+        "force",
+        "displacement"
+      ],
+      "questions": [
+        {
+          "text": "How is pushing a moving box different from holding it still?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "power",
+        "energy",
+        "time"
+      ],
+      "questions": [
+        {
+          "text": "How could two machines transfer the same energy at different rates?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "kinetic energy",
+        "mass",
+        "speed"
+      ],
+      "questions": [
+        {
+          "text": "What changes the energy of a moving toy?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "potential energy",
+        "position",
+        "system"
+      ],
+      "questions": [
+        {
+          "text": "How might raising a ball change its gravitational potential energy?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "conservation",
+        "energy",
+        "transfer"
+      ],
+      "questions": [
+        {
+          "text": "How could we trace energy changes as a swing slows?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "temperature",
+        "thermometer",
+        "thermal"
+      ],
+      "questions": [
+        {
+          "text": "How could we compare temperatures without relying on touch?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "conduction",
+        "convection",
+        "radiation"
+      ],
+      "questions": [
+        {
+          "text": "Why might a metal spoon warm up in warm water?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "melting",
+        "freezing",
+        "evaporation"
+      ],
+      "questions": [
+        {
+          "text": "What changes and what stays the same when ice melts?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "efficiency",
+        "input",
+        "output"
+      ],
+      "questions": [
+        {
+          "text": "Why might two devices need different amounts of energy for the same task?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EN-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "system",
+        "heat",
+        "work"
+      ],
+      "questions": [
+        {
+          "text": "How could a refrigerator move energy from a cooler place to a warmer one?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "vibration",
+        "oscillation",
+        "period"
+      ],
+      "questions": [
+        {
+          "text": "What moves when a plucked string makes a sound?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "sound",
+        "medium",
+        "wave"
+      ],
+      "questions": [
+        {
+          "text": "How does a drum's sound reach our ears?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "pitch",
+        "frequency",
+        "loudness"
+      ],
+      "questions": [
+        {
+          "text": "Can a quiet sound have a higher pitch than a loud one?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "light",
+        "radiation",
+        "vision"
+      ],
+      "questions": [
+        {
+          "text": "Why is it difficult to see objects in a dark room?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "reflection",
+        "mirror",
+        "angle"
+      ],
+      "questions": [
+        {
+          "text": "How does changing a mirror's angle change what we see?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "refraction",
+        "medium",
+        "direction"
+      ],
+      "questions": [
+        {
+          "text": "Why might a pencil look bent in a glass of water?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "lens",
+        "focus",
+        "image"
+      ],
+      "questions": [
+        {
+          "text": "How can a lens change the appearance of printed letters?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "wavelength",
+        "amplitude",
+        "frequency"
+      ],
+      "questions": [
+        {
+          "text": "How could we describe differences between two drawn waves?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "charge",
+        "positive",
+        "negative"
+      ],
+      "questions": [
+        {
+          "text": "How could evidence distinguish electrical attraction from other forces?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "current",
+        "charge",
+        "circuit"
+      ],
+      "questions": [
+        {
+          "text": "What does electric current describe in a circuit model?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "voltage",
+        "potential difference",
+        "energy"
+      ],
+      "questions": [
+        {
+          "text": "What does voltage tell us about energy transferred per unit charge?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-012",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "resistance",
+        "current",
+        "material"
+      ],
+      "questions": [
+        {
+          "text": "How might changing resistance affect current in a simulated circuit?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "circuit",
+        "conductor",
+        "insulator"
+      ],
+      "questions": [
+        {
+          "text": "Why does a lamp in a circuit simulation need a complete path?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-014",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "magnet",
+        "pole",
+        "field"
+      ],
+      "questions": [
+        {
+          "text": "How could we compare the effects of a magnet without touching it to an object?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-015",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "induction",
+        "magnetic field",
+        "current"
+      ],
+      "questions": [
+        {
+          "text": "How might changing a magnetic field produce a voltage?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-WE-016",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "spectrum",
+        "wavelength",
+        "radiation"
+      ],
+      "questions": [
+        {
+          "text": "How are visible light and radio waves related?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "soil",
+        "mineral",
+        "organic matter"
+      ],
+      "questions": [
+        {
+          "text": "Why might soil from two places hold different amounts of water?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "rock",
+        "texture",
+        "grain"
+      ],
+      "questions": [
+        {
+          "text": "What clues might a rock's texture give us about its history?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "mineral",
+        "crystal",
+        "composition"
+      ],
+      "questions": [
+        {
+          "text": "How is a mineral different from a rock?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "rock cycle",
+        "weathering",
+        "sediment"
+      ],
+      "questions": [
+        {
+          "text": "How might material from a mountain eventually become part of another rock?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "evaporation",
+        "condensation",
+        "precipitation"
+      ],
+      "questions": [
+        {
+          "text": "Where might water from a drying puddle go?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "weather",
+        "forecast",
+        "humidity"
+      ],
+      "questions": [
+        {
+          "text": "What observations could help us describe today's weather?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "climate",
+        "pattern",
+        "average"
+      ],
+      "questions": [
+        {
+          "text": "Why does one rainy day not tell us a place's climate?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "atmosphere",
+        "gas",
+        "pressure"
+      ],
+      "questions": [
+        {
+          "text": "What evidence tells us air surrounds Earth?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "tectonic plate",
+        "crust",
+        "mantle"
+      ],
+      "questions": [
+        {
+          "text": "How could movements of Earth's plates help explain mountains?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "geological time",
+        "layer",
+        "age"
+      ],
+      "questions": [
+        {
+          "text": "How might rock layers provide clues about events long ago?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "fossil",
+        "trace",
+        "preservation"
+      ],
+      "questions": [
+        {
+          "text": "What might a fossil footprint tell us that a fossil bone cannot?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "rotation",
+        "axis",
+        "daylight"
+      ],
+      "questions": [
+        {
+          "text": "How could a globe model explain day and night?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "season",
+        "tilt",
+        "orbit"
+      ],
+      "questions": [
+        {
+          "text": "Why might daylight last longer in some months than others?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "Moon",
+        "phase",
+        "illumination"
+      ],
+      "questions": [
+        {
+          "text": "Why does the Moon appear to change shape?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "planet",
+        "orbit",
+        "solar system"
+      ],
+      "questions": [
+        {
+          "text": "What makes a planet's path different from a star's apparent movement across our sky?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "star",
+        "fusion",
+        "light"
+      ],
+      "questions": [
+        {
+          "text": "Where does the Sun's energy come from?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "galaxy",
+        "star",
+        "gravity"
+      ],
+      "questions": [
+        {
+          "text": "How is a galaxy different from a solar system?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "universe",
+        "expansion",
+        "evidence"
+      ],
+      "questions": [
+        {
+          "text": "What observations help scientists investigate the history of the universe?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "sense",
+        "receptor",
+        "perception"
+      ],
+      "questions": [
+        {
+          "text": "Why might two people describe the same sound differently?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "muscle",
+        "joint",
+        "bone"
+      ],
+      "questions": [
+        {
+          "text": "How do joints and muscles work together during a comfortable movement?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "digestion",
+        "nutrient",
+        "absorption"
+      ],
+      "questions": [
+        {
+          "text": "What happens to food after we swallow it?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "breathing",
+        "lung",
+        "oxygen"
+      ],
+      "questions": [
+        {
+          "text": "How does oxygen from air reach the body?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "heart",
+        "blood",
+        "circulation"
+      ],
+      "questions": [
+        {
+          "text": "How does blood carry materials around the body?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "nerve",
+        "brain",
+        "signal"
+      ],
+      "questions": [
+        {
+          "text": "How does the body respond when we notice a sound?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "immune system",
+        "defence",
+        "pathogen"
+      ],
+      "questions": [
+        {
+          "text": "How does the body recognise and respond to some germs?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "growth",
+        "development",
+        "cell"
+      ],
+      "questions": [
+        {
+          "text": "How is growing bigger different from developing new abilities?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "reproduction",
+        "development",
+        "life cycle"
+      ],
+      "questions": [
+        {
+          "text": "How do humans develop before birth?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "homeostasis",
+        "regulation",
+        "feedback"
+      ],
+      "questions": [
+        {
+          "text": "How does the body help maintain a suitable temperature?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "nutrition",
+        "nutrient",
+        "variety"
+      ],
+      "questions": [
+        {
+          "text": "Why do different foods provide different things the body needs?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "observation",
+        "feature",
+        "inference"
+      ],
+      "questions": [
+        {
+          "text": "What did we actually notice, and what are we guessing?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "classification",
+        "criterion",
+        "group"
+      ],
+      "questions": [
+        {
+          "text": "Could we group these objects using a different rule?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "measurement",
+        "unit",
+        "instrument"
+      ],
+      "questions": [
+        {
+          "text": "How could we measure the same leaf so someone else understands our result?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "question",
+        "investigation",
+        "evidence"
+      ],
+      "questions": [
+        {
+          "text": "Which part of our question could we investigate with observations?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "prediction",
+        "pattern",
+        "reason"
+      ],
+      "questions": [
+        {
+          "text": "What do we expect to happen, and what makes us think so?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "hypothesis",
+        "explanation",
+        "test"
+      ],
+      "questions": [
+        {
+          "text": "What possible explanation could we compare with evidence?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "variable",
+        "change",
+        "condition"
+      ],
+      "questions": [
+        {
+          "text": "What might we change while keeping other conditions similar?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "comparison",
+        "similarity",
+        "difference"
+      ],
+      "questions": [
+        {
+          "text": "What makes these two observations comparable?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "control",
+        "baseline",
+        "condition"
+      ],
+      "questions": [
+        {
+          "text": "What could we compare our result with to understand the effect of a change?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "sample",
+        "population",
+        "representative"
+      ],
+      "questions": [
+        {
+          "text": "How could we choose observations that do not come from just one corner of a garden?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "repeatability",
+        "trial",
+        "result"
+      ],
+      "questions": [
+        {
+          "text": "What might we learn by repeating a measurement?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "data",
+        "table",
+        "graph"
+      ],
+      "questions": [
+        {
+          "text": "Which way of showing our observations makes a pattern easiest to notice?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "uncertainty",
+        "estimate",
+        "limitation"
+      ],
+      "questions": [
+        {
+          "text": "What are we unsure about in our result?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "model",
+        "representation",
+        "assumption"
+      ],
+      "questions": [
+        {
+          "text": "What does our model show well, and what does it leave out?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "evidence",
+        "claim",
+        "observation"
+      ],
+      "questions": [
+        {
+          "text": "What evidence supports this explanation?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "explanation",
+        "mechanism",
+        "cause"
+      ],
+      "questions": [
+        {
+          "text": "How could we explain why the observed change happened?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "argument",
+        "reason",
+        "evidence"
+      ],
+      "questions": [
+        {
+          "text": "How could we compare two explanations without judging the people offering them?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "revision",
+        "feedback",
+        "evidence"
+      ],
+      "questions": [
+        {
+          "text": "What new evidence might make us change our explanation?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "ethics",
+        "consent",
+        "impact"
+      ],
+      "questions": [
+        {
+          "text": "How could we investigate a question without harming living things or invading someone's privacy?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "provenance": "New independently authored draft; review pending"
+    }
+  ]
+}
