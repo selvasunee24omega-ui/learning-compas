@@ -26,3 +26,16 @@ for(const width of [360,1280]){
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
  })
 }
+
+test('optional fictional recall clears on child switch',async({page})=>{
+ await page.goto('/tests/fixtures/family-profile.html');
+ await page.getByLabel('Choose child').selectOption('fixture-b');
+ await expect(page.getByText('Why does the Sun shine?')).toBeHidden();
+ await page.getByText('Revisit an earlier wonder',{exact:true}).click();
+ await page.getByRole('button',{name:'Revisit together'}).click();
+ await expect(page.getByText('Earlier wonder selected for this preview.')).toBeVisible();
+ await page.getByLabel('Choose child').selectOption('fixture-a');
+ await expect(page.getByText('Why does the Sun shine?')).toHaveCount(0);
+ await page.getByLabel('Choose child').selectOption('fixture-b');
+ await expect(page.getByText('Why does the Sun shine?')).toBeHidden();
+});

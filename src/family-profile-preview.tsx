@@ -4,9 +4,15 @@ import type {AgeBand} from './inquiry'
 type Profile={id:string;name:string;band:AgeBand}
 const initial:Profile[]=[{id:'fixture-a',name:'Child A',band:'3-6'},{id:'fixture-b',name:'Child B',band:'6-9'},{id:'fixture-c',name:'Child C',band:'9-12'}]
 const bands:AgeBand[]=['unknown','0-3','3-6','6-9','9-12','12-15','15-18']
+// Synthetic presentation only; no private journal retrieval.
+function RecallPreview({profile}:{profile:Profile}){
+ const [selected,setSelected]=useState(false)
+ if(profile.band!=='6-9')return null
+ return <details onToggle={e=>{if(!e.currentTarget.open)setSelected(false)}}><summary>Revisit an earlier wonder</summary><p>Fictional example</p><p>Why does the Sun shine?</p><button type="button" onClick={()=>setSelected(true)}>Revisit together</button>{selected&&<p role="status">Earlier wonder selected for this preview.</p>}</details>
+}
 function ChildWorkspace({profile}:{profile:Profile}){
  const [draft,setDraft]=useState('')
- return <section aria-label="Selected child workspace"><h3>{profile.name}</h3><p>Developmental band: {profile.band}</p><p>{profile.band==='6-9'?'MVP educational coverage':'Educational coverage not yet validated for this band'}</p><label>Fictional inquiry draft <input value={draft} onChange={e=>setDraft(e.target.value)}/></label></section>
+ return <section aria-label="Selected child workspace"><h3>{profile.name}</h3><p>Developmental band: {profile.band}</p><p>{profile.band==='6-9'?'MVP educational coverage':'Educational coverage not yet validated for this band'}</p><label>Fictional inquiry draft <input value={draft} onChange={e=>setDraft(e.target.value)}/></label><RecallPreview profile={profile}/></section>
 }
 // Synthetic only: no authentication, storage, real child records or production mounting.
 export function FamilyProfilePreview(){
