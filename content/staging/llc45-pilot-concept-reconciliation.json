@@ -33,7 +33,13 @@
       "relatedCandidates": [],
       "status": "unresolved-definition-candidate",
       "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
-      "scienceSourceMatch": "SCI-LS-005"
+      "scienceSourceMatch": "SCI-LS-005",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-LS-005",
+        "label": "Plant structure",
+        "status": "draft",
+        "runtimeEligible": false
+      }
     },
     {
       "encounterKey": "llc45:ramp",
@@ -43,7 +49,13 @@
       "relatedCandidates": [],
       "status": "verified-draft-atlas-source-match",
       "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
-      "scienceSourceMatch": "SCI-FM-005"
+      "scienceSourceMatch": "SCI-FM-005",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-FM-005",
+        "label": "Forces",
+        "status": "draft",
+        "runtimeEligible": false
+      }
     },
     {
       "encounterKey": "llc45:story-prediction",
@@ -112,7 +124,13 @@
       "relatedCandidates": [],
       "status": "unresolved-definition-candidate",
       "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
-      "scienceSourceMatch": "SCI-LS-006"
+      "scienceSourceMatch": "SCI-LS-006",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-LS-006",
+        "label": "Germination",
+        "status": "draft",
+        "runtimeEligible": false
+      }
     },
     {
       "encounterKey": "llc45:pitch",
@@ -122,7 +140,13 @@
       "relatedCandidates": [],
       "status": "verified-draft-atlas-source-match",
       "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
-      "scienceSourceMatch": "SCI-WE-003"
+      "scienceSourceMatch": "SCI-WE-003",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-WE-003",
+        "label": "Pitch",
+        "status": "draft",
+        "runtimeEligible": false
+      }
     },
     {
       "encounterKey": "llc45:insulation",
@@ -132,7 +156,13 @@
       "relatedCandidates": [],
       "status": "verified-draft-atlas-source-match",
       "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
-      "scienceSourceMatch": "SCI-EN-008"
+      "scienceSourceMatch": "SCI-EN-008",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-EN-008",
+        "label": "Heat transfer",
+        "status": "draft",
+        "runtimeEligible": false
+      }
     },
     {
       "encounterKey": "llc45:moon",
@@ -142,7 +172,13 @@
       "relatedCandidates": [],
       "status": "verified-draft-atlas-source-match",
       "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
-      "scienceSourceMatch": "SCI-ES-014"
+      "scienceSourceMatch": "SCI-ES-014",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-ES-014",
+        "label": "Moon phases",
+        "status": "draft",
+        "runtimeEligible": false
+      }
     },
     {
       "encounterKey": "llc45:story-retell",
@@ -244,7 +280,13 @@
       "relatedCandidates": [],
       "status": "supporting-definition-candidate",
       "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
-      "scienceSourceMatch": "SCI-EC-009"
+      "scienceSourceMatch": "SCI-EC-009",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-EC-009",
+        "label": "Biodiversity",
+        "status": "draft",
+        "runtimeEligible": false
+      }
     }
   ],
   "scienceEvidence": {
@@ -253,5 +295,10 @@
     "crosswalkBlob": "df193c1ecd72b94c2a527f9920e5976d71b99e5b",
     "definitionsBlob": "1b1be926c4a1b4500626883102377d4f2fcd2599"
   },
-  "interdisciplinaryEvidence": "https://app.notion.com/424ff1fabf18815080f0c49380828fa6"
+  "interdisciplinaryEvidence": "https://app.notion.com/424ff1fabf18815080f0c49380828fa6",
+  "scienceRegistryReconciliation": {
+    "sourceCommit": "597c038fac0b8b0aa06cf496da73aa3497350802",
+    "matched": 7,
+    "notes": "Draft registry matches only. Existing unresolved definition status, primaryCandidate and verifiedDraftOffering unchanged. No runtime activation."
+  }
 }
