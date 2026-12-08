@@ -36,6 +36,39 @@
       ],
       "rightsEvidence": "Secondary edition credits identify Pratham Books 2017, Deepanjana Pal and Rajiv Eipe, CC BY 4.0 story and illustrations. Original publisher page not directly verified; narration excluded.",
       "runtimeEligible": false
+    },
+    {
+      "work": "The Great Wave",
+      "source": "https://www.metmuseum.org/art/collection/search/36491",
+      "identity": "JP10, ca. 1830–32",
+      "rightsEvidence": "Museum labels image Public Domain; open access commercial and noncommercial use policy stated at https://www.metmuseum.org/art/collection/search/56353. Exact downloaded file not acquired.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "Raga Yaman (Alap (Flute))",
+      "candidateFor": "gic-001:R05",
+      "source": "https://www.youtube.com/watch?v=5QTGBsiCJdA",
+      "identity": "Hariprasad Chaurasia, Sans - Breath; provider metadata Navras Records, phonogram 2006 Sony Music Entertainment India / Navras Records",
+      "rightsEvidence": "External link candidate only; no copying, embedding or playback clearance. Parent preview and platform terms pending.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "The Champa Flower",
+      "source": "https://www.gutenberg.org/cache/epub/6520/pg6520-images.html",
+      "editionEvidence": "https://books.google.com/books?id=RrBLAAAAMAAJ",
+      "manuscriptEvidence": "https://bichitra.jdvu.ac.in/manuscript/manuscript_viewer.php?manid=702&mname=HRVD_015",
+      "identity": "Author's English translation, The Crescent Moon, Macmillan 1913, starts p. 29 in Google Books catalogue",
+      "rightsEvidence": "Gutenberg US reuse terms subject to local law; exact edition transcription match, Indian rights and separate illustration rights pending.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "Paper Boats",
+      "source": "https://www.gutenberg.org/cache/epub/6520/pg6520-images.html",
+      "editionEvidence": "https://books.google.com/books?id=RrBLAAAAMAAJ",
+      "manuscriptEvidence": "https://bichitra.jdvu.ac.in/manuscript/manuscript_viewer.php?manid=702&mname=HRVD_015",
+      "identity": "Author's English translation, The Crescent Moon, Macmillan 1913, starts p. 38 in Google Books catalogue",
+      "rightsEvidence": "Gutenberg US reuse terms subject to local law; exact edition transcription match, Indian rights and separate illustration rights pending.",
+      "runtimeEligible": false
     }
   ],
   "notes": [
