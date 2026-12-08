@@ -1,0 +1,325 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "living",
+        "organism",
+        "dormant"
+      ],
+      "questions": [
+        {
+          "text": "How could we tell whether a dry seed is alive?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "resource",
+        "habitat",
+        "nutrient"
+      ],
+      "questions": [
+        {
+          "text": "Why might a fern and a cactus need different conditions?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "cell",
+        "membrane",
+        "microscope"
+      ],
+      "questions": [
+        {
+          "text": "How could we find out whether a leaf is made of tiny units?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "tissue",
+        "organ",
+        "function"
+      ],
+      "questions": [
+        {
+          "text": "How do different parts of a leaf work together?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf"
+      ],
+      "questions": [
+        {
+          "text": "What might happen if a plant could not take up water through its roots?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "seed",
+        "germination",
+        "seedling"
+      ],
+      "questions": [
+        {
+          "text": "What changes can we notice as a seed begins to grow?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "light",
+        "carbon dioxide",
+        "photosynthesis"
+      ],
+      "questions": [
+        {
+          "text": "Where does a plant get the material it uses to grow?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "cellular respiration",
+        "energy",
+        "glucose"
+      ],
+      "questions": [
+        {
+          "text": "How do living cells obtain usable energy from food?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "transport",
+        "water",
+        "nutrient"
+      ],
+      "questions": [
+        {
+          "text": "How does water reach leaves high above the ground?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "reproduction",
+        "offspring",
+        "life cycle"
+      ],
+      "questions": [
+        {
+          "text": "How do different living things produce new individuals?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "inheritance",
+        "gene",
+        "trait"
+      ],
+      "questions": [
+        {
+          "text": "Why might seedlings from the same plant differ?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "variation",
+        "trait",
+        "population"
+      ],
+      "questions": [
+        {
+          "text": "What differences can we notice among leaves of the same kind?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "adaptation",
+        "environment",
+        "trait"
+      ],
+      "questions": [
+        {
+          "text": "How might a feature help an animal survive in its habitat?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "generation",
+        "selection",
+        "evolution"
+      ],
+      "questions": [
+        {
+          "text": "How might inherited features become more common over many generations?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "classification",
+        "feature",
+        "criterion"
+      ],
+      "questions": [
+        {
+          "text": "Could we sort the same collection of leaves in two different ways?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "microorganism",
+        "yeast",
+        "bacterium"
+      ],
+      "questions": [
+        {
+          "text": "What evidence might help explain why dough rises?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "provenance": "New independently authored draft; scientific and pedagogical review pending"
+    }
+  ]
+}

@@ -1,0 +1,983 @@
+{
+  "status": "draft",
+  "stats": {
+    "distinct-owner-candidate": 36,
+    "shared": 1,
+    "specialization": 4,
+    "cross-domain": 4,
+    "split": 5,
+    "distinct-specialization": 6,
+    "offering": 2
+  },
+  "records": [
+    {
+      "id": "BC-002",
+      "label": "Carbohydrates",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Carbohydrates",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| BC-002 | Carbohydrates | G | — |",
+        "Review-only disciplinary draft. Actual Atlas inspection confirms D08 health/nutrition, digestion/metabolism/microbiome/life-stage nutrition, HB11 baseline and SCI-HB-003 comparative digestion reuse reference; D01 metabolism, D02 chemistry, D10 cooking. Bioavailability, nutritional epidemiology and responsive feeding returned no exact matches before write; not absence proof. Fifteen foundational strands: carbohydrates, proteins, fats, vitamins, minerals, water, fibre, phytochemicals, digestion, a"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-003",
+      "label": "Lipids",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Lipids",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| BC-003 | Lipids | G | — |",
+        "22 review-local depth records under ART-SUB-009-01–09, no new IDs. Egg tempera (5): egg yolk binder/emulsion contains proteins and lipids; film formation involves water loss and subsequent chemical changes; hatching/cross-hatching builds tonal transitions; thin layering develops form; rigid prepared supports suit relatively inflexible films. Distinguish egg tempera from broader tempera terminology. Fresco (6): buon fresco pigment on fresh lime plaster; secco on dry plaster generally with suitabl"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-004",
+      "label": "Proteins",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Proteins",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| BC-004 | Proteins | G | — |",
+        "Review-only draft. Atlas inspection verified applied food technology scope, SCI-LS-016 and provisional BC-013/BT-001/002/005/006 fermentation links, D08 food safety, B6 cold-chain/logistics and B4 refrigeration. Exact pasteurisation, water activity and adulteration keywords absent in targeted inspection; not proof of missing concepts. Twelve strands: composition, chemistry, microbiology, physics, engineering, processing, preservation, packaging, quality, safety, biotechnology and food systems. C",
+        "Review-only disciplinary draft. Actual Atlas inspection confirms D08 health/nutrition, digestion/metabolism/microbiome/life-stage nutrition, HB11 baseline and SCI-HB-003 comparative digestion reuse reference; D01 metabolism, D02 chemistry, D10 cooking. Bioavailability, nutritional epidemiology and responsive feeding returned no exact matches before write; not absence proof. Fifteen foundational strands: carbohydrates, proteins, fats, vitamins, minerals, water, fibre, phytochemicals, digestion, a"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-005",
+      "label": "Amino acids",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Amino acids",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| BC-005 | Amino acids | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-006",
+      "label": "Enzymes",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Enzymes",
+      "anchors": [
+        "SCI-MT-018"
+      ],
+      "atlasLexicalEvidence": [
+        "| BC-006 | Enzymes | G | — |",
+        "Review-only disciplinary draft. Verified Atlas references CAND-LIF-003 food preparation, CAND-LIF-004 recipe adaptation (R02 recipe scaling), SCI-EN-008 heat transfer, SCI-LS-016 and provisional BC-013/BT-001/002/005/006 fermentation links. Exact gelatinisation and Maillard keywords absent in targeted check, not absence proof. Chemistry candidates: starch gelatinisation/retrogradation, protein denaturation/coagulation, gluten, caramelisation, Maillard, emulsification, acidity, enzymatic browning",
+        "Review-only draft. Atlas inspection verifies CAND-LIF-002 household participation, -005 planning/sequencing, -006 stewardship; B5 textiles, B6 inventory/administration, B7A–E and prior energy/water audits reuse. Exact micelle, water hardness, composting, waste segregation and pest prevention matches absent in targeted inspection; not absence proof. Cleaning science adhesion/cohesion, solubility, surfactants/micelles, emulsification, pH, abrasion, hardness, chelation, enzymes, microbiology, disin"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-007",
+      "label": "Nucleotides",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Nucleotides",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| BC-007 | Nucleotides | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-009",
+      "label": "ATP",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "ATP",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "atlasLexicalEvidence": [],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-010",
+      "label": "Metabolism",
+      "disposition": "shared",
+      "proposedOwner": "FL-005",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "atlasLexicalEvidence": [
+        "| Health and nutrition | D08 with D01/02/10: anatomy, physiology, nutrients, digestion, metabolism, microbiome, food chemistry, fermentation, food safety, life-stage nutrition, sleep, movement, immunity, vaccination, preventive care, mental wellbeing, puberty, first aid, medicine, epidemiology, public health, healthcare systems, body image. Cultural dietary practices including halal, kosher, Jain, vegetarian and fasting belong to cultural context, not nutritional equivalence. Qualified review; n",
+        "| D08 | HB 11 extracted; Essential Foundations health/body | Partial: nutrition, metabolism, microbiome, food safety, public health, first aid, health systems, neuroscience; qualified review; reuse biology and chemistry |",
+        "Agronomy D01 biological principles / D07 technology / D10 practical gardening / D11 economics; nutrition D08 human health / D01 metabolism / D02 chemistry / D10 cooking; finance D10 household and enterprise / D11 economic systems / D03 quantitative methods; flight D02 physical principles / D07 design and control / D05 history; crafts D06 expressive practice / D07 fabrication / D05 heritage; neuroscience D08 anatomy / D01 cellular biology / D12 cognition / D09 relationships; religious literacy D0"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BC-014",
+      "label": "Enzyme activity",
+      "disposition": "specialization",
+      "proposedOwner": "BC-006",
+      "anchors": [
+        "SCI-MT-018"
+      ],
+      "atlasLexicalEvidence": [
+        "| BC-014 | Enzyme activity | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BO-023",
+      "label": "Tropisms",
+      "disposition": "specialization",
+      "proposedOwner": "FL-009",
+      "anchors": [
+        "SCI-LS-005",
+        "SCI-LS-013"
+      ],
+      "atlasLexicalEvidence": [
+        "| BO-023 | Tropisms | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BO-024",
+      "label": "Plant hormones",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Plant hormones",
+      "anchors": [
+        "SCI-LS-005",
+        "SCI-LS-013"
+      ],
+      "atlasLexicalEvidence": [
+        "| BO-024 | Plant hormones | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-006",
+      "label": "Bioreactors",
+      "disposition": "cross-domain",
+      "proposedOwner": "bioprocess engineering",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-MT-018"
+      ],
+      "atlasLexicalEvidence": [
+        "| BT-006 | Bioreactors | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-010",
+      "label": "Recombinant DNA concepts",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Recombinant DNA concepts",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| BT-010 | Recombinant DNA concepts | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-012",
+      "label": "Genetically modified organisms",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Genetically modified organisms",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| BT-012 | Genetically modified organisms | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-015",
+      "label": "Gene editing and CRISPR",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Gene editing and CRISPR",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "atlasLexicalEvidence": [
+        "Retrieved ICAR Sixth Deans Committee report p22 [https://icar.gov.in/sites/default/files/2026-10/SIXTH%20DEANS%20COMMITTEE%20VOL%201%20FINAL%2028-9-2026.pdf](https://icar.gov.in/sites/default/files/2026-10/SIXTH%20DEANS%20COMMITTEE%20VOL%201%20FINAL%2028-9-2026.pdf) and June version p128 [https://icar.gov.in/sites/default/files/2026-06/SIXTH%20DEANS%20COMMITTEE%20VOL%201%20FINAL%207-3-2026.pdf](https://icar.gov.in/sites/default/files/2026-06/SIXTH%20DEANS%20COMMITTEE%20VOL%201%20FINAL%207-3-2026",
+        "| BT-015 | Gene editing and CRISPR | G | — |",
+        "| Gene editing | BT-015,016 | Reuse | Sequence editing distinct from epigenetic regulation |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-018",
+      "label": "Bioinformatics",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Bioinformatics",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-SI-012"
+      ],
+      "atlasLexicalEvidence": [
+        "| BT-018 | Bioinformatics | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-020",
+      "label": "Synthetic biology foundations",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Synthetic biology foundations",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-LS-003"
+      ],
+      "atlasLexicalEvidence": [
+        "| BT-020 | Synthetic biology foundations | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-021",
+      "label": "Biosafety and biosecurity",
+      "disposition": "split",
+      "proposedOwner": "biosafety; biosecurity",
+      "anchors": [
+        "SCI-SI-019"
+      ],
+      "atlasLexicalEvidence": [
+        "| Agricultural biotechnology | BT-003/004/012/015/019/021/022 provisional; GE-017/021 | Reuse candidate; validate breeding, tissue culture, genetic engineering, biosafety; no child manipulation |",
+        "| BT-021 | Biosafety and biosecurity | G | — |",
+        "Review-only draft. Targeted Atlas inspection verifies BO-016 pollination linked SCI-LS-010, BO-021 dormancy/germination linked SCI-LS-006, BT-004 plant tissue culture and provisional agricultural biotechnology BT-003/004/012/015/019/021/022 and GE-017/021 reuse candidates. Existing horticulture scope and ICAR references retained. Exact seed bank and grafting matches absent; plant breeding scope exists; not proof of missing concepts. Fifteen strands pomology, olericulture, floriculture, landscape"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "BT-022",
+      "label": "Bioethics and responsible innovation",
+      "disposition": "cross-domain",
+      "proposedOwner": "bioethics",
+      "anchors": [
+        "SCI-SI-019"
+      ],
+      "atlasLexicalEvidence": [
+        "Read existing cellular/genetics/biotech inventory 424ff1fa-bf18-8115-a6f4-de7155ac71d4: 88 provisional topics CB28 BC14 GE24 BT22; human body teaching records 424ff1fa-bf18-81e3-a9cd-ccb30beabbdc SCI-HB-001–011 editorial drafts, not release. WHO retrieved [https://www.who.int/health-topics/medical-devices](https://www.who.int/health-topics/medical-devices) (prevention, diagnosis, monitoring, treatment, rehabilitation, quality/access/regulation), [https://www.who.int/health-topics/antimicrobial-r",
+        "| BT-022 | Bioethics and responsible innovation | G | — |",
+        "101. Sustainable and responsible design — Responsible innovation: anticipate reflect engage and respond to impacts. Example: fictional design review."
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-019",
+      "label": "Diffusion",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Diffusion",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-009"
+      ],
+      "atlasLexicalEvidence": [
+        "28 Nov 2026. Retrieved Sadzali 2019 Paradigma 9(1) pp61–82 abstract [https://scholarhub.ui.ac.id/paradigma/vol9/iss1/5/](https://scholarhub.ui.ac.id/paradigma/vol9/iss1/5/) DOI 10.17510/PARADIGMA.V9I1.276: boat archaeological finds along Musi and Batanghari; proposed upstream collection/downstream port distribution of pepper, camphor, resin and gold. Network reconstruction is scholarly inference, not directly observed historical flows. Kedukan Bukit dated 682 in this study, 683 in Met Lost Kingd",
+        "28 Nov 2026. Retrieved UNESCO [https://whc.unesco.org/en/list/1442/](https://whc.unesco.org/en/list/1442/) brief synthesis: Chang'an–Tianshan corridor designated section approximately 5000 km, formed 2c BCE–1c CE, in use until 16c; 33 components include settlements, passes, posthouses and religious sites. Not entire Silk Roads. UNESCO [https://www.unesco.org/en/silk-roads/about-silk-roads](https://www.unesco.org/en/silk-roads/about-silk-roads) sections Beyond Silk and Routes of Dialogue: multipl",
+        "Three workstreams: (1) applied sciences and engineering — agriculture/food/soil/irrigation, aviation and control, space and propulsion, robotics, computing/AI, materials/manufacturing, civil infrastructure, marine engineering, biotechnology/medical engineering, energy/environment; (2) history of human innovation — needs, observations, attempts, evidence, invention, diffusion, contributors including teams, farmers and artisans, social/environmental consequences; (3) Living Frontiers — contextual,"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-020",
+      "label": "Osmosis",
+      "disposition": "distinct-specialization",
+      "proposedOwner": "CB-019",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-009"
+      ],
+      "atlasLexicalEvidence": [
+        "| CB-020 | Osmosis | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-021",
+      "label": "Active transport",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Active transport",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-009"
+      ],
+      "atlasLexicalEvidence": [
+        "| CB-021 | Active transport | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-022",
+      "label": "Cell cycle",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Cell cycle",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "atlasLexicalEvidence": [
+        "| CB-022 | Cell cycle | G | — |",
+        "| 15 | Developmental biology | Cell cycle and division | CB-022,023 | reuse |",
+        "| B.4/15 | Cell cycle and division | I | I | O | O | E | O |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-023",
+      "label": "Mitosis",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Mitosis",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "atlasLexicalEvidence": [
+        "Actual web retrieval this turn: Cambridge Biology 9700 2025–27 PDF p23 section 5 [https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf](https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf) ; Physics overview [https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-physics-9702/](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-physics-9702/",
+        "| CB-023 | Mitosis | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-024",
+      "label": "Meiosis",
+      "disposition": "distinct-specialization",
+      "proposedOwner": "CB-022",
+      "anchors": [
+        "SCI-LS-010",
+        "SCI-LS-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| CB-024 | Meiosis | G | — |",
+        "| Recombination | GE-019; CB-024 | Reuse | Meiosis and variation |",
+        "| 16 | Developmental biology | Meiosis and gametes | CB-024; SCI-HB-009 | reuse |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-025",
+      "label": "Cell differentiation",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Cell differentiation",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-004"
+      ],
+      "atlasLexicalEvidence": [
+        "| CB-025 | Cell differentiation | G | — |",
+        "| Cell differentiation | CB-025; SCI-HB-008 | Reuse | Specialization with largely shared genome |",
+        "| 19 | Developmental biology | Cell differentiation | CB-025; B.1 | reuse |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-026",
+      "label": "Stem cells",
+      "disposition": "distinct-specialization",
+      "proposedOwner": "CB-025",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-004"
+      ],
+      "atlasLexicalEvidence": [
+        "Actual web retrieval this turn: Cambridge Biology 9700 2025–27 PDF p23 section 5 [https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf](https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf) ; Physics overview [https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-physics-9702/](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-physics-9702/",
+        "| CB-026 | Stem cells | G | — |",
+        "| 20 | Developmental biology | Stem cells | CB-026; BT-017 | reuse |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "CB-028",
+      "label": "Cell signaling",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Cell signaling",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "atlasLexicalEvidence": [
+        "| CB-028 | Cell signaling | G | — |",
+        "34. Biological computing — Biological information processing: information-related mechanisms in living systems. Example: cell signaling map.",
+        "| 22 | Developmental biology | Cell signaling in development | CB-028 | depth |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "EC-002",
+      "label": "Ecological niches",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Ecological niches",
+      "anchors": [
+        "SCI-EC-001",
+        "SCI-EC-004"
+      ],
+      "atlasLexicalEvidence": [
+        "| EC-002 | Ecological niches | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "EC-015",
+      "label": "Competition",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Competition",
+      "anchors": [
+        "SCI-EC-003",
+        "SCI-EC-006"
+      ],
+      "atlasLexicalEvidence": [
+        "D05 West/Central Asia object records: Met [https://www.metmuseum.org/art/collection/search/327384](https://www.metmuseum.org/art/collection/search/327384) Object Information and curatorial overview, accession 1988.433.2; [https://www.metmuseum.org/art/collection/search/327385](https://www.metmuseum.org/art/collection/search/327385) accession 1988.433.3. Both clay, Jemdet Nasr, museum dates approx 3100–2900 BCE, likely Uruk. First interpreted as cereal distribution record; second possibly temple ",
+        "- D11 \\| Economics \\| Scarcity;Opportunity cost;Factors of production;Resource allocation;Production possibility frontier;Demand;Supply;Market equilibrium;Elasticity;Market failure;Public goods;Externalities;Economic systems;Money functions;Labour markets;Firm costs and revenue;Competition;Fiscal policy;Monetary policy;Economic growth;Unemployment;Inflation;Living standards;Poverty;Economic inequality;Specialization;International trade;Trade barriers;Exchange rates;Balance of payments",
+        "| 11 | Economics | Competition | - | - | - | E | E | E |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "EC-021",
+      "label": "Population dynamics",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Population dynamics",
+      "anchors": [
+        "SCI-EC-002"
+      ],
+      "atlasLexicalEvidence": [
+        "Fresh official Cambridge 0460 2027–29 syllabus [https://www.cambridgeinternational.org/Images/718150-2027-2029-syllabus.pdf](https://www.cambridgeinternational.org/Images/718150-2027-2029-syllabus.pdf) p15 §§2.1–2.3. Compare existing Coastal geography, Landform geography, Geographical hazards, Disaster vulnerability, Biogeography, Environmental interaction and Geographical sustainability. Explicit depth targets: coastal sediment movement and wave action; formation of coastal features; comparativ",
+        "| EC-021 | Population dynamics | P | SCI-EC-002 |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "EC-022",
+      "label": "Carrying capacity",
+      "disposition": "distinct-specialization",
+      "proposedOwner": "EC-021",
+      "anchors": [
+        "SCI-EC-002"
+      ],
+      "atlasLexicalEvidence": [
+        "| EC-022 | Carrying capacity | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "EC-024",
+      "label": "Ecosystem services",
+      "disposition": "cross-domain",
+      "proposedOwner": "ecosystem services",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "atlasLexicalEvidence": [
+        "| EC-024 | Ecosystem services | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "EC-025",
+      "label": "Invasive species",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Invasive species",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "atlasLexicalEvidence": [
+        "| EC-025 | Invasive species | G | — |",
+        "Review-only draft. Atlas inspection confirms EC-025 invasive species provisional gap, EC-026 pollution and EC-027 habitat loss linked SCI-EC-012, biogeography linked SCI-EC-004, forestry scope and mangrove geography references. Exact restoration ecology, habitat fragmentation, wildlife corridor, ecological succession and citizen science absent in targeted check; not absence proof. Sixteen strands conservation/restoration/forestry/landscape/population/community ecology/biogeography/invasion/conse"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "EC-030",
+      "label": "Restoration",
+      "disposition": "offering",
+      "proposedOwner": "ecological restoration",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "atlasLexicalEvidence": [
+        "Manifest above is human-readable, not executable runtime export. Existing candidate suffix + band resolves L2 source row; extension ID + heading + exact row; resource row ordinal + heading + revision, source locator and evidence level; explicit per-concept intersection, readiness predicate, support alternatives, instruction/inquiry/practice/transfer/evidence, misconceptions, language and script, resource rights per use, sensitivity, accessibility, editorial status, revision lineage. No runtime I",
+        "28 Nov 2026. Actual retrieved sources: British Museum contributed catalogue [https://artsandculture.google.com/asset/cyrus-cylinder/4wHjbQnYhZgzVQ?hl=en](https://artsandculture.google.com/asset/cyrus-cylinder/4wHjbQnYhZgzVQ?hl=en) registration 1880,0617.1941; Met exhibition [https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder](https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder) and works-on-view BM90920, clay 539–538 BCE excavated Babylon 1879 foundation deposit, B",
+        "Source evidence retrieved this turn: IPCC AR6 synthesis 2023 section C.3.2 [https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/) energy efficiency, electrification, system integration and fossil reduction; IEA Electricity Mid-Year Update 2026 [https://www.iea.org/reports/electricity-mid-year-update-2026/executive-summary](https://www.iea.org/reports/electricity-mid-year-update-2026/executive-summary) grid flexibility and vari"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "FL-005",
+      "label": "Metabolism",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Metabolism",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "atlasLexicalEvidence": [
+        "| Health and nutrition | D08 with D01/02/10: anatomy, physiology, nutrients, digestion, metabolism, microbiome, food chemistry, fermentation, food safety, life-stage nutrition, sleep, movement, immunity, vaccination, preventive care, mental wellbeing, puberty, first aid, medicine, epidemiology, public health, healthcare systems, body image. Cultural dietary practices including halal, kosher, Jain, vegetarian and fasting belong to cultural context, not nutritional equivalence. Qualified review; n",
+        "| D08 | HB 11 extracted; Essential Foundations health/body | Partial: nutrition, metabolism, microbiome, food safety, public health, first aid, health systems, neuroscience; qualified review; reuse biology and chemistry |",
+        "Agronomy D01 biological principles / D07 technology / D10 practical gardening / D11 economics; nutrition D08 human health / D01 metabolism / D02 chemistry / D10 cooking; finance D10 household and enterprise / D11 economic systems / D03 quantitative methods; flight D02 physical principles / D07 design and control / D05 history; crafts D06 expressive practice / D07 fabrication / D05 heritage; neuroscience D08 anatomy / D01 cellular biology / D12 cognition / D09 relationships; religious literacy D0"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "FL-008",
+      "label": "Excretion",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Excretion",
+      "anchors": [
+        "SCI-HB-010"
+      ],
+      "atlasLexicalEvidence": [
+        "| FL-008 | Excretion | G | — |",
+        "| ZO-022 | Excretion and osmoregulation | G | — |"
+      ],
+      "retrofitMatches": [
+        "retrofit-science:25"
+      ],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "FL-009",
+      "label": "Response to stimuli",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Response to stimuli",
+      "anchors": [
+        "SCI-HB-001",
+        "SCI-HB-006"
+      ],
+      "atlasLexicalEvidence": [
+        "| FL-009 | Response to stimuli | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "FL-011",
+      "label": "Growth and development",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Growth and development",
+      "anchors": [
+        "SCI-HB-008",
+        "SCI-LS-010"
+      ],
+      "atlasLexicalEvidence": [
+        "<ancestor-2-page url=\"https://app.notion.com/p/412ff1fabf1881429779e3ce3368e694\" title=\"My Growth & Creation Studio\"/>",
+        "## Domain inventory and development gaps",
+        "## Developmental progression (suggested access, never ceilings)"
+      ],
+      "retrofitMatches": [
+        "retrofit-science:30"
+      ],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "GE-022",
+      "label": "Epigenetics",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Epigenetics",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-LS-012"
+      ],
+      "atlasLexicalEvidence": [
+        "| GE-022 | Epigenetics | G | — |",
+        "Disposition: EDITORIAL DRAFT COMPLETE / RELEASE BLOCKED. 64 review concepts, 384 developmental cells, 64 ownership dispositions (2 exact candidate reuse, 11 review-local reuse, 19 specialist depth, 17 related distinct, 15 provisional gaps), 15 specialist claim records and child EF/procrastination research. No new canonical IDs. Carry forward release gates: G1 locate approved production registry/export and reconcile all 64 identities including 15 provisional gaps; G2 independent specialist/editor",
+        "| Epigenetics | GE-011,021,022 | Existing explicit topic; extend regulation mechanisms, distinguish environmental response from epigenetic evidence |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "GE-023",
+      "label": "Population genetics",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Population genetics",
+      "anchors": [
+        "SCI-LS-014",
+        "SCI-LS-011"
+      ],
+      "atlasLexicalEvidence": [
+        "| GE-023 | Population genetics | G | — |",
+        "| Population genetics | GE-023; EV-005,006 | Reuse | Population variation over generations |",
+        "| B.1/23 | Population genetics | I | I | I | I | O | A |"
+      ],
+      "retrofitMatches": [
+        "retrofit-science:32"
+      ],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "GE-024",
+      "label": "Genetic conditions and ethical literacy",
+      "disposition": "split",
+      "proposedOwner": "genetic conditions; ethics",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-SI-019"
+      ],
+      "atlasLexicalEvidence": [
+        "| GE-024 | Genetic conditions and ethical literacy | G | — |",
+        "| Genetic conditions and privacy | GE-024; BT-022 | Reuse | No testing or sensitive family disclosure |",
+        "| B.1/24 | Genetic conditions and privacy | I | I | O | O | E | O |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "MI-007",
+      "label": "Viruses and hosts",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Viruses and hosts",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "atlasLexicalEvidence": [
+        "| MI-007 | Viruses and hosts | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "MI-009",
+      "label": "Microbial metabolism",
+      "disposition": "specialization",
+      "proposedOwner": "FL-005",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-LS-008"
+      ],
+      "atlasLexicalEvidence": [
+        "| MI-009 | Microbial metabolism | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "MI-010",
+      "label": "Microbiomes",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Microbiomes",
+      "anchors": [
+        "SCI-EC-010",
+        "SCI-LS-016"
+      ],
+      "atlasLexicalEvidence": [
+        "| MI-010 | Microbiomes | G | — |",
+        "Review-only draft. Targeted Atlas inspection confirms ZO-033 animal welfare provisional gap, ZO-001/002/003 linked SCI-LS-015, BO-016 pollination linked SCI-LS-010, existing livestock/veterinary/fisheries/aquaculture scope and One Health mention; apiculture, sericulture and ruminant exact matches absent, not proof of absence. Sixteen strands animal science, ethology, domestication, nutrition, livestock, dairy, poultry, veterinary, genetics, welfare, apiculture, sericulture, fisheries, aquacultur",
+        "| 12 | Microbiome | Microbiomes | MI-010 | reuse |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "MI-014",
+      "label": "Pathogens and transmission",
+      "disposition": "split",
+      "proposedOwner": "pathogens; transmission",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-HB-007"
+      ],
+      "atlasLexicalEvidence": [
+        "Recovered official CBSE 2026–27 index [https://cbseacademic.nic.in/curriculum\\_2027.html](https://cbseacademic.nic.in/curriculum_2027.html) and IX mathematics introduction [https://cbseacademic.nic.in/web\\_material/CurriculumMain27/SecPart1/Maths\\_SecP1IX\\_2026-27.pdf](https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1IX_2026-27.pdf); IB MYP framework [https://www.ibo.org/programmes/middle-years-programme/curriculum/](https://www.ibo.org/programmes/middle-years-progra",
+        "| C22 | 029/040/044 | 15–18 | CICT manuscript catalogue Silappatikaram TD.974 incomplete, UVSa 109 complete; compare metadata with edition lists | Explain transmission and uncertainty; manuscript date not composition date |",
+        "| Historical sources | Source provenance | trace origin and transmission |"
+      ],
+      "retrofitMatches": [
+        "retrofit-science:19"
+      ],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "MI-016",
+      "label": "Antimicrobial resistance",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Antimicrobial resistance",
+      "anchors": [
+        "SCI-LS-014",
+        "SCI-HB-007"
+      ],
+      "atlasLexicalEvidence": [
+        "| MI-016 | Antimicrobial resistance | G | — |",
+        "| 30 | Immunology | Antimicrobial resistance | MI-016; BT-008 | reuse |",
+        "| Six-band progression: responsive care; food variety and hygiene; familiar food transformations and body defenses; microbes, nutrients and transmission; mechanisms and environmental exposure; evidence appraisal and public health ethics. India-first encounters: ordinary idli batter and curd preparation under adult supervision, meal journey, illustrated handwashing transmission model, fictional water supply and heat preparedness scenarios. No culturing unknown organisms, tasting spoiled food, res"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "MY-006",
+      "label": "Fungal nutrition",
+      "disposition": "specialization",
+      "proposedOwner": "SCI-LS-002",
+      "anchors": [
+        "SCI-LS-002"
+      ],
+      "atlasLexicalEvidence": [
+        "| MY-006 | Fungal nutrition | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "MY-011",
+      "label": "Fungal disease and safety",
+      "disposition": "split",
+      "proposedOwner": "fungal disease; safety",
+      "anchors": [
+        "SCI-HB-007",
+        "SCI-LS-016"
+      ],
+      "atlasLexicalEvidence": [
+        "Sources actually retrieved: England mathematics (updated 2021) [https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) ; England science [https://www.gov.uk/government/publications/national-curriculum-in-england-sci",
+        "Internal review of ES 18, EC 12 and SI 19 existing records and retrofit clusters. Groundwater, aquifers, petroleum, ores, weathering, erosion, currents, tides, monsoons, climate feedbacks, carbon budgets, spectroscopy, eclipses and orbital mechanics already in ES expansion. No new IDs. External candidate crosswalk: NGSS [https://www.nextgenscience.org/search-standards?keys=earth+and+space&page=0](https://www.nextgenscience.org/search-standards?keys=earth+and+space&page=0) MS-ESS1-3 solar system ",
+        "| CAND-MAK-002 | tool safety |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-019",
+      "label": "Comparative digestion",
+      "disposition": "offering",
+      "proposedOwner": "SCI-HB-003 contextual only",
+      "anchors": [
+        "SCI-HB-003"
+      ],
+      "atlasLexicalEvidence": [
+        "| ZO-019 | Comparative digestion | P | SCI-HB-003 |",
+        "Review-only disciplinary draft. Actual Atlas inspection confirms D08 health/nutrition, digestion/metabolism/microbiome/life-stage nutrition, HB11 baseline and SCI-HB-003 comparative digestion reuse reference; D01 metabolism, D02 chemistry, D10 cooking. Bioavailability, nutritional epidemiology and responsive feeding returned no exact matches before write; not absence proof. Fifteen foundational strands: carbohydrates, proteins, fats, vitamins, minerals, water, fibre, phytochemicals, digestion, a"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-022",
+      "label": "Excretion and osmoregulation",
+      "disposition": "split",
+      "proposedOwner": "FL-008; osmoregulation",
+      "anchors": [
+        "SCI-HB-010"
+      ],
+      "atlasLexicalEvidence": [
+        "| FL-008 | Excretion | G | — |",
+        "| ZO-022 | Excretion and osmoregulation | G | — |"
+      ],
+      "retrofitMatches": [
+        "retrofit-science:25"
+      ],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-024",
+      "label": "Animal communication",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Animal communication",
+      "anchors": [
+        "SCI-HB-006"
+      ],
+      "atlasLexicalEvidence": [
+        "| ZO-024 | Animal communication | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-025",
+      "label": "Innate and learned behaviour",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Innate and learned behaviour",
+      "anchors": [
+        "SCI-HB-006"
+      ],
+      "atlasLexicalEvidence": [
+        "| ZO-025 | Innate and learned behaviour | G | — |",
+        "Review-only draft. Targeted Atlas inspection confirms SCI-HB-001–011 editorial drafts, SCI-LS-008, provisional BC-002–011, BT-008/009/013/016/017, D08 health scope including vaccination/sleep/puberty/first aid and CAND-LIF-001 self care. Exact oral health, sleep science, pharmaceutical and sensory processing matches absent; not proof of conceptual absence. Seventeen strands anatomy/physiology/development/immunology/microbiology/prevention/nutrition/sleep/movement/hygiene/sensory/mental/reproduct",
+        "| Immunology | SCI-HB-007; MI-014–016 | Reuse; innate/adaptive defenses and immune memory |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-026",
+      "label": "Social behaviour",
+      "disposition": "distinct-specialization",
+      "proposedOwner": "animal behaviour",
+      "anchors": [
+        "SCI-HB-006"
+      ],
+      "atlasLexicalEvidence": [
+        "| ZO-026 | Social behaviour | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-027",
+      "label": "Migration",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Migration",
+      "anchors": [
+        "SCI-LS-013"
+      ],
+      "atlasLexicalEvidence": [
+        "| Human origins and archaeology | human evolution; migration; material remains; stratigraphy; dating methods; archaeological interpretation | biology evolution and Earth science retained as owners of mechanisms; archaeological evidence distinct |",
+        "| Human geography | settlement; population; migration; livelihoods; transport; resources; urbanization; land use; human-environment relationships | economics/civics domain 11, ecology domain 01; avoid duplicate concepts |",
+        "| 12–15 | compare causal explanations, migration data, historical perspectives and map projections; contextualize contested narratives | distinguish evidence and interpretation, source provenance, opt-out sensitive material |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-029",
+      "label": "Dormancy",
+      "disposition": "distinct-owner-candidate",
+      "proposedOwner": "Dormancy",
+      "anchors": [
+        "SCI-LS-013"
+      ],
+      "atlasLexicalEvidence": [
+        "| BO-021 | Dormancy and germination | P | SCI-LS-006 |",
+        "| ZO-029 | Dormancy | G | — |",
+        "Review-only draft. Targeted Atlas inspection verifies BO-016 pollination linked SCI-LS-010, BO-021 dormancy/germination linked SCI-LS-006, BT-004 plant tissue culture and provisional agricultural biotechnology BT-003/004/012/015/019/021/022 and GE-017/021 reuse candidates. Existing horticulture scope and ICAR references retained. Exact seed bank and grafting matches absent; plant breeding scope exists; not proof of missing concepts. Fifteen strands pomology, olericulture, floriculture, landscape"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-031",
+      "label": "Parental care",
+      "disposition": "distinct-specialization",
+      "proposedOwner": "animal behaviour",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "atlasLexicalEvidence": [
+        "| ZO-031 | Parental care | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    },
+    {
+      "id": "ZO-033",
+      "label": "Animal welfare",
+      "disposition": "cross-domain",
+      "proposedOwner": "animal welfare",
+      "anchors": [
+        "SCI-SI-019",
+        "SCI-EC-012"
+      ],
+      "atlasLexicalEvidence": [
+        "| 08 Agriculture, forestry, fisheries and veterinary | D01 D07 D08 D10 | 081 crop/livestock/horticulture; 082 forestry; 083 fisheries; 084 veterinary; animal welfare |",
+        "User clarified earlier Malawi transcription meant history of writing and novels; supersede Malawi-specific founder intent, retain country only as ordinary global geography/history candidate. Reuse D04 L7 and E15 rights gates; D05/D06/D07/D01/D02/D08/D10/D11 links. Writing history: oral traditions and visual symbolism (not equivalent to writing), independently emerging scripts, cuneiform, Egyptian, Chinese, Mesoamerican, Brahmi/Tamil-Brahmi, Tamil script development, undeciphered Indus signs, mat",
+        "| ZO-033 | Animal welfare | G | — |"
+      ],
+      "retrofitMatches": [],
+      "status": "draft",
+      "review": "Semantic owner confirmation pending; lexical matches are leads only."
+    }
+  ],
+  "notes": "All 58 ownership candidates dispositioned provisionally. Atlas lexical inspection is not exhaustive semantic reconciliation. No new canonical IDs or merges."
+}

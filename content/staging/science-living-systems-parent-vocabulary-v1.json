@@ -1,0 +1,340 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "living",
+        "organism",
+        "dormant"
+      ],
+      "descriptive": [
+        "inactive",
+        "wrinkled",
+        "viable"
+      ],
+      "reasoning": [
+        "notice",
+        "distinguish"
+      ],
+      "conversationExample": "This seed looks inactive, but it may still be alive and dormant.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "resource",
+        "habitat",
+        "nutrient"
+      ],
+      "descriptive": [
+        "shaded",
+        "moist",
+        "arid"
+      ],
+      "reasoning": [
+        "needs",
+        "conditions"
+      ],
+      "conversationExample": "A fern and a cactus thrive in different conditions because their needs differ.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "cell",
+        "membrane",
+        "microscope"
+      ],
+      "descriptive": [
+        "microscopic",
+        "transparent",
+        "boundary"
+      ],
+      "reasoning": [
+        "magnify",
+        "observe"
+      ],
+      "conversationExample": "A microscope helps us see structures that are too small for our eyes alone.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "tissue",
+        "organ",
+        "function"
+      ],
+      "descriptive": [
+        "layered",
+        "connected",
+        "specialized"
+      ],
+      "reasoning": [
+        "structure",
+        "function"
+      ],
+      "conversationExample": "Different tissues in a leaf work together, each with a particular function.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "root",
+        "stem",
+        "leaf"
+      ],
+      "descriptive": [
+        "branching",
+        "firm",
+        "wilted"
+      ],
+      "reasoning": [
+        "support",
+        "absorb"
+      ],
+      "conversationExample": "The roots absorb water, and the stem helps transport it to the leaves.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "seed",
+        "germination",
+        "seedling"
+      ],
+      "descriptive": [
+        "swollen",
+        "tender",
+        "emerging"
+      ],
+      "reasoning": [
+        "sequence",
+        "gradual"
+      ],
+      "conversationExample": "Look at the tiny root emerging as the seed germinates.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "light",
+        "carbon dioxide",
+        "photosynthesis"
+      ],
+      "descriptive": [
+        "green",
+        "sunlit",
+        "shaded"
+      ],
+      "reasoning": [
+        "transform",
+        "source"
+      ],
+      "conversationExample": "During photosynthesis, the plant uses light energy to make sugars.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "cellular respiration",
+        "energy",
+        "glucose"
+      ],
+      "descriptive": [
+        "active",
+        "continuous"
+      ],
+      "reasoning": [
+        "release",
+        "transfer"
+      ],
+      "conversationExample": "Cells transfer energy from glucose into forms they can use.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "transport",
+        "water",
+        "nutrient"
+      ],
+      "descriptive": [
+        "veined",
+        "moist",
+        "upright"
+      ],
+      "reasoning": [
+        "pathway",
+        "transport"
+      ],
+      "conversationExample": "Water travels through specialized tissues from the roots towards the leaves.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reproduction",
+        "offspring",
+        "life cycle"
+      ],
+      "descriptive": [
+        "young",
+        "mature",
+        "developing"
+      ],
+      "reasoning": [
+        "cycle",
+        "continuity"
+      ],
+      "conversationExample": "Different organisms have different life cycles and ways of producing offspring.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "inheritance",
+        "gene",
+        "trait"
+      ],
+      "descriptive": [
+        "similar",
+        "distinct",
+        "inherited"
+      ],
+      "reasoning": [
+        "influence",
+        "variation"
+      ],
+      "conversationExample": "Some traits are influenced by genes inherited from parent organisms.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "variation",
+        "trait",
+        "population"
+      ],
+      "descriptive": [
+        "curved",
+        "speckled",
+        "uneven"
+      ],
+      "reasoning": [
+        "compare",
+        "variation"
+      ],
+      "conversationExample": "These leaves belong to the same kind of plant, yet we can notice variation.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "adaptation",
+        "environment",
+        "trait"
+      ],
+      "descriptive": [
+        "camouflaged",
+        "streamlined",
+        "insulated"
+      ],
+      "reasoning": [
+        "survival",
+        "environment"
+      ],
+      "conversationExample": "Camouflage can make an animal less noticeable in its surroundings.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "generation",
+        "selection",
+        "evolution"
+      ],
+      "descriptive": [
+        "inherited",
+        "gradual"
+      ],
+      "reasoning": [
+        "generation",
+        "frequency"
+      ],
+      "conversationExample": "Over many generations, some inherited traits may become more common in a population.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "classification",
+        "feature",
+        "criterion"
+      ],
+      "descriptive": [
+        "serrated",
+        "smooth",
+        "rounded"
+      ],
+      "reasoning": [
+        "group",
+        "criterion"
+      ],
+      "conversationExample": "We can classify these leaves by their edges or choose a different criterion.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "microorganism",
+        "yeast",
+        "bacterium"
+      ],
+      "descriptive": [
+        "bubbly",
+        "airy",
+        "expanded"
+      ],
+      "reasoning": [
+        "evidence",
+        "fermentation"
+      ],
+      "conversationExample": "Yeast can produce carbon dioxide during fermentation, making dough rise.",
+      "optional": true
+    }
+  ],
+  "notes": "Optional parent conversational language; no child assessment. Additional dimensions only where meaningful. Source review pending."
+}

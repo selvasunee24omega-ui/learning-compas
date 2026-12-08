@@ -1,0 +1,925 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "conceptId": "science:SCI-EC-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "habitat",
+        "shelter",
+        "resource"
+      ],
+      "questions": [
+        {
+          "text": "Why might different creatures live under a stone and on a tree?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "population",
+        "species",
+        "area"
+      ],
+      "questions": [
+        {
+          "text": "How could we count plants of one kind without counting the same plant twice?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "community",
+        "species",
+        "interaction"
+      ],
+      "questions": [
+        {
+          "text": "How might the plants and insects in a garden affect one another?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "ecosystem",
+        "organism",
+        "environment"
+      ],
+      "questions": [
+        {
+          "text": "What changes might follow if a pond dried up?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "producer",
+        "consumer",
+        "food chain"
+      ],
+      "questions": [
+        {
+          "text": "Where does the energy in a caterpillar's food come from?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "food web",
+        "predator",
+        "prey"
+      ],
+      "questions": [
+        {
+          "text": "What might change if one food source became scarce?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "decomposition",
+        "organic matter",
+        "decomposer"
+      ],
+      "questions": [
+        {
+          "text": "What happens to fallen leaves over time?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "nutrient",
+        "cycle",
+        "matter"
+      ],
+      "questions": [
+        {
+          "text": "How might material from a fallen leaf become part of another plant?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "biodiversity",
+        "species",
+        "richness"
+      ],
+      "questions": [
+        {
+          "text": "How could we compare the variety of living things in two places fairly?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "symbiosis",
+        "host",
+        "interaction"
+      ],
+      "questions": [
+        {
+          "text": "What evidence would help us tell whether two organisms benefit from living together?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "succession",
+        "disturbance",
+        "community"
+      ],
+      "questions": [
+        {
+          "text": "How might an abandoned garden change over several years?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "conservation",
+        "pollution",
+        "habitat"
+      ],
+      "questions": [
+        {
+          "text": "How could we reduce litter without causing another problem?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "material",
+        "property",
+        "absorbency"
+      ],
+      "questions": [
+        {
+          "text": "Which material would work best for wiping spilled water, and why?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "solid",
+        "liquid",
+        "gas"
+      ],
+      "questions": [
+        {
+          "text": "How can air take up space even though we cannot see it?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "particle",
+        "motion",
+        "spacing"
+      ],
+      "questions": [
+        {
+          "text": "How might a particle model explain a smell spreading?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "mixture",
+        "component",
+        "composition"
+      ],
+      "questions": [
+        {
+          "text": "How could we tell whether a bowl contains a mixture?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "separation",
+        "filter",
+        "sieve"
+      ],
+      "questions": [
+        {
+          "text": "How could we separate dry rice and larger beans?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "solution",
+        "solute",
+        "solvent"
+      ],
+      "questions": [
+        {
+          "text": "Where does sugar go when it dissolves in water?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "solubility",
+        "saturation",
+        "dissolve"
+      ],
+      "questions": [
+        {
+          "text": "Why might some sugar remain at the bottom of a cup?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "physical change",
+        "shape",
+        "state"
+      ],
+      "questions": [
+        {
+          "text": "What stays the same when paper is folded?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "chemical change",
+        "reactant",
+        "product"
+      ],
+      "questions": [
+        {
+          "text": "What evidence might suggest a new substance has formed?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "atom",
+        "nucleus",
+        "electron"
+      ],
+      "questions": [
+        {
+          "text": "How do scientists know atoms have smaller parts?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "element",
+        "atom",
+        "symbol"
+      ],
+      "questions": [
+        {
+          "text": "What makes oxygen and carbon different elements?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "compound",
+        "element",
+        "composition"
+      ],
+      "questions": [
+        {
+          "text": "How can water have properties different from its constituent elements?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "periodic table",
+        "group",
+        "pattern"
+      ],
+      "questions": [
+        {
+          "text": "What patterns might we notice in a periodic table?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "bond",
+        "atom",
+        "interaction"
+      ],
+      "questions": [
+        {
+          "text": "Why do some atoms stay together in groups?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "reaction",
+        "reactant",
+        "product"
+      ],
+      "questions": [
+        {
+          "text": "How could a model show atoms rearranging during a reaction?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "mass",
+        "conservation",
+        "system"
+      ],
+      "questions": [
+        {
+          "text": "Why might a container appear to lose mass when gas escapes?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "acid",
+        "base",
+        "indicator"
+      ],
+      "questions": [
+        {
+          "text": "How could published indicator results help compare substances?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "rate",
+        "collision",
+        "temperature"
+      ],
+      "questions": [
+        {
+          "text": "Why might the same reaction proceed at different speeds?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "equilibrium",
+        "reversible",
+        "dynamic"
+      ],
+      "questions": [
+        {
+          "text": "How can two opposing processes continue while overall amounts stay steady?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "carbon",
+        "molecule",
+        "organic compound"
+      ],
+      "questions": [
+        {
+          "text": "Why can carbon be part of so many different molecules?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "position",
+        "reference",
+        "location"
+      ],
+      "questions": [
+        {
+          "text": "How could you describe a toy's location to someone who cannot see it?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "speed",
+        "distance",
+        "time"
+      ],
+      "questions": [
+        {
+          "text": "How could we compare two toy cars travelling different distances?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "velocity",
+        "direction",
+        "displacement"
+      ],
+      "questions": [
+        {
+          "text": "Can two objects have equal speed but different velocity?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "acceleration",
+        "velocity",
+        "time"
+      ],
+      "questions": [
+        {
+          "text": "How could we tell whether a moving toy is speeding up?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "force",
+        "push",
+        "pull"
+      ],
+      "questions": [
+        {
+          "text": "What might change when we push a toy from different directions?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "gravity",
+        "mass",
+        "attraction"
+      ],
+      "questions": [
+        {
+          "text": "Why does a dropped ball move toward the ground?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "friction",
+        "surface",
+        "motion"
+      ],
+      "questions": [
+        {
+          "text": "Why might a toy slide farther on one surface than another?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "balance",
+        "torque",
+        "pivot"
+      ],
+      "questions": [
+        {
+          "text": "How could a ruler balance with unequal objects on either side?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "inertia",
+        "force",
+        "acceleration"
+      ],
+      "questions": [
+        {
+          "text": "Why does a toy cart change motion when pushed?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "momentum",
+        "mass",
+        "velocity"
+      ],
+      "questions": [
+        {
+          "text": "How might mass and speed affect a toy cart collision?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "pressure",
+        "force",
+        "area"
+      ],
+      "questions": [
+        {
+          "text": "Why might a wide strap feel different from a narrow one?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "buoyancy",
+        "fluid",
+        "displacement"
+      ],
+      "questions": [
+        {
+          "text": "Why might a hollow object float while a solid one sinks?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "lever",
+        "pulley",
+        "mechanical advantage"
+      ],
+      "questions": [
+        {
+          "text": "How can a tool make lifting easier without creating energy?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "status": "draft",
+      "language": "en",
+      "vocabulary": [
+        "circular motion",
+        "centre",
+        "direction"
+      ],
+      "questions": [
+        {
+          "text": "Why does the direction of a moving object change as it travels around a circle?",
+          "purpose": "Explore conceptual understanding",
+          "useWhen": "Child expresses interest in this concept",
+          "avoidWhen": "Child declines, needs a direct answer, or context is unsuitable"
+        }
+      ],
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "provenance": "New independently authored draft; review pending"
+    }
+  ]
+}

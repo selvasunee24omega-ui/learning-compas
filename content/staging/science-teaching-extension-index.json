@@ -1,0 +1,2032 @@
+{
+  "status": "draft",
+  "stats": {
+    "concepts": 137,
+    "withExplicitExtensions": 89,
+    "rows": 89,
+    "unmatched": []
+  },
+  "records": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-001",
+            "Classify seed, stone and dormant seed; justify criteria and uncertainty",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-002",
+            "Compare plant needs using existing observations; distinguish need from preference",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-003",
+            "Compare cell diagrams and micrographs; explain model limits",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-004",
+            "Trace how tissues cooperate in a leaf or organ using diagrams",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-005",
+            "Design a plant observation map; relate structures to functions",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-006",
+            "Compare germination under one safe variable; count and graph",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-007",
+            "Interpret light and growth data; distinguish growth from direct photosynthesis measurement",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-008",
+            "Use supplied respiration data to compare conditions; distinguish breathing from cellular respiration",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-009",
+            "Compare transport diagrams; explain how water reaches leaves",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-010",
+            "Compare life cycles from reliable illustrations; identify similarities",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-011",
+            "Use fictional inheritance models; distinguish genes from deterministic predictions",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-012",
+            "Graph variation in fictional populations; avoid ranking people",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-013",
+            "Compare traits in different habitats; explain fit without intentional adaptation",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-014",
+            "Interpret a simulated selection dataset across generations",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-015",
+            "Create and revise a classification key using observable traits",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+          "section": "Individual-record retrofit — LS (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-LS-016",
+            "Compare published microbial roles in food and ecosystems; no culturing unknown microbes",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-001",
+            "Map habitat resources without disturbing organisms",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-002",
+            "Compare counts in equal observation areas; distinguish estimates",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-003",
+            "Map observed and inferred community interactions",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-004",
+            "Predict effects of reduced water in a model ecosystem",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-005",
+            "Build evidence-supported food chains",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-006",
+            "Compare possible indirect effects in a food web",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-007",
+            "Interpret published decomposition data; no unknown cultures",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-008",
+            "Trace nutrient pathways and distinguish matter from energy",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-009",
+            "Compare species richness from equal-effort observations",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-010",
+            "Evaluate evidence for a proposed symbiotic relationship",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-011",
+            "Compare historical habitat images and alternative explanations",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+          "section": "Individual-record retrofit — EC (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EC-012",
+            "Design a litter-prevention proposal; compare safe observational counts and unintended effects",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-001",
+            "Design a spill-catching mat; compare absorbency fairly",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-002",
+            "Compare shape and volume of ice, water and air",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-003",
+            "Use particle diagrams to explain diffusion and model limitations",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-004",
+            "Classify familiar dry mixtures; justify criteria",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-005",
+            "Design a sieve separation for dry grains; test recovery",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-006",
+            "Compare dissolved salt and undissolved material; no tasting",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-007",
+            "Interpret solubility data at different temperatures",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-008",
+            "Compare reversible and irreversible physical changes",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-009",
+            "Evaluate evidence of chemical change using published examples",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-010",
+            "Compare atomic models and their limitations",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-011",
+            "Classify elements using a reference periodic table",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-012",
+            "Distinguish compounds and mixtures using particle diagrams",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-013",
+            "Investigate periodic trends using published data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-014",
+            "Compare bonding models and explain limitations",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-015",
+            "Balance reaction models with counters",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-016",
+            "Check mass conservation using supplied closed-system data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-017",
+            "Interpret pH data for familiar substances; no mixing or tasting",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-018",
+            "Compare supplied reaction-rate datasets with controlled variables",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-019",
+            "Predict equilibrium shifts from supplied models",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+          "section": "Individual-record retrofit — MT (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-MT-020",
+            "Compare structures and properties of familiar organic compounds using references",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-001",
+            "Describe toy locations from different reference points",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-002",
+            "Compare toy travel times over equal distances",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-003",
+            "Explain equal speeds in opposite directions using arrows",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-004",
+            "Compare changes in speed from supplied time data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-005",
+            "Predict motion with balanced and unbalanced forces",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-006",
+            "Compare falling objects using safe low-height demonstrations or data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-007",
+            "Test toy movement on different surfaces; control slope",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-008",
+            "Design a stable block structure and test light loads",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-009",
+            "Explain toy-cart motion using force diagrams and supplied data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-010",
+            "Compare momentum in fictional cart collisions; no impact experiments",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-011",
+            "Compare pressure of equal loads over different areas using models",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-012",
+            "Design a floating foil model; test with small safe loads",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-013",
+            "Compare lever arrangements with light objects",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+          "section": "Individual-record retrofit — FM (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-FM-014",
+            "Explain circular motion using diagrams and supplied data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-001",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-001",
+            "Trace energy transfers in a toy system",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-002",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-002",
+            "Compare work in supplied force-displacement scenarios",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-003",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-003",
+            "Compare power for equal work at different times",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-004",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-004",
+            "Predict kinetic energy changes from supplied mass and speed data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-005",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-005",
+            "Compare gravitational energy for different reference heights",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-006",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-006",
+            "Account for energy transfers in a ramp model",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-007",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-007",
+            "Compare thermometer readings under safe room-temperature conditions",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-008",
+            "Design insulation for cool water; compare temperature changes",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-009",
+            "Track melting ice and explain energy transfer",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-010",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-010",
+            "Compare useful output and input in supplied device data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EN-011",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+          "section": "Individual-record retrofit — EN (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-EN-011",
+            "Evaluate a fictional heat-engine claim against thermodynamic constraints",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-001",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-001",
+            "Compare visible vibrations of safe elastic objects",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-002",
+            "Design a quiet reading corner model; compare sound qualitatively",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-003",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-003",
+            "Compare pitch using gentle sounds and different string lengths",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-004",
+            "Investigate shadows using a torch; never look at sun",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-005",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-005",
+            "Design a paper mirror-path diagram; test with safe mirrors",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-006",
+            "Compare apparent position of a pencil in water",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-007",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-007",
+            "Compare lens diagrams or safe magnifier observations away from sunlight",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-008",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-008",
+            "Compare wave diagrams and predict changes in frequency and wavelength",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-009",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-009",
+            "Interpret static charge demonstrations; avoid sensitive electronics",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-010",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-010",
+            "Compare current in supplied circuit data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-011",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-011",
+            "Explain potential difference using circuit models",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-012",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-012",
+            "Compare resistance using supplied low-voltage data",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-013",
+            "Design a simple supervised battery circuit with approved components",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-014",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-014",
+            "Map attraction and repulsion using large safe magnets away from toddlers",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-015",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-015",
+            "Interpret induction diagrams or supplied data; no mains",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-WE-016",
+      "status": "draft",
+      "extensions": [
+        {
+          "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+          "section": "Individual-record retrofit — WE (26 November 2026)",
+          "header": [
+            "Concept",
+            "Problem or investigation",
+            "Evidence to notice"
+          ],
+          "cells": [
+            "SCI-WE-016",
+            "Compare spectrum applications and limitations using reliable sources",
+            "Explains the reasoning or comparison using relevant observations, representations or supplied evidence; identifies limits where relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "conceptId": "science:SCI-ES-001",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "status": "draft",
+      "extensions": []
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "status": "draft",
+      "extensions": []
+    }
+  ],
+  "notes": "Explicit full-ID table rows only; branch-level and cluster text retained in source extensions. Headers are contextual, not approved offering schema."
+}

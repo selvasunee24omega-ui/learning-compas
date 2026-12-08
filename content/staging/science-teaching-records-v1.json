@@ -1,0 +1,2004 @@
+{
+  "version": "science-teaching-records-v1",
+  "status": "draft",
+  "records": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "label": "Living and nonliving",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Living organisms maintain organized processes; dormant organisms may show little visible activity.",
+        "Supporting knowledge": "None. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Compare a stone, a plant and a dry bean; revisit the bean after germination.",
+        "Guidance and practice": "Compare multiple characteristics, not movement alone.",
+        "Observable evidence": "Distinguishes living, once-living and never-living with reasons.",
+        "Misconception": "Anything moving is alive.",
+        "Transfer": "Classification; philosophy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "label": "Organism needs",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Organisms require resources and suitable conditions; needs differ by species.",
+        "Supporting knowledge": "001. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Compare plants in different familiar habitats.",
+        "Guidance and practice": "Distinguish energy sources, water, nutrients and environmental conditions.",
+        "Observable evidence": "Explains why a cactus and fern have different needs.",
+        "Misconception": "All organisms eat the same way.",
+        "Transfer": "Ecology; matter"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "label": "Cells",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Cells are basic structural and functional units of organisms.",
+        "Supporting knowledge": "001. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Observe prepared onion epidermis slides or verified micrographs.",
+        "Guidance and practice": "Compare plant and animal cells; introduce membrane, cytoplasm and genetic material at appropriate depth.",
+        "Observable evidence": "Uses a model to explain that organisms consist of cells.",
+        "Misconception": "All cells look alike.",
+        "Transfer": "Scale; microscopy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "label": "Tissues and organs",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Specialized cells cooperate in tissues and organs; organization varies among organisms.",
+        "Supporting knowledge": "003. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Compare leaf and root functions.",
+        "Guidance and practice": "Build a nested cell–tissue–organ model for a multicellular organism.",
+        "Observable evidence": "Connects a structure to a function at two scales.",
+        "Misconception": "Every organism has organs.",
+        "Transfer": "Systems; body"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "label": "Plant structure",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Roots, stems and leaves commonly perform distinct functions; plant structures vary.",
+        "Supporting knowledge": "002. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Draw a familiar plant from observation.",
+        "Guidance and practice": "Compare structures and functions; introduce reproductive structures when relevant.",
+        "Observable evidence": "Identifies structures and explains one function.",
+        "Misconception": "Roots are food; all plants flower.",
+        "Transfer": "Art; geometry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "label": "Germination",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "A viable seed may germinate under suitable conditions; water, oxygen and temperature matter.",
+        "Supporting knowledge": "002,005. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Observe beans on damp paper with adult supervision.",
+        "Guidance and practice": "Compare moist and dry conditions; record daily; discuss seed reserves.",
+        "Observable evidence": "Uses observations to explain a change and distinguish germination from later growth.",
+        "Misconception": "All seeds require light to germinate.",
+        "Transfer": "Time; data"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "label": "Photosynthesis",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Plants and other photosynthetic organisms use light energy to make organic molecules from carbon dioxide and water; oxygen is released in oxygenic photosynthesis.",
+        "Supporting knowledge": "002,005;003 for deeper work. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Compare leaf locations and light exposure.",
+        "Guidance and practice": "Use a matter-and-energy model; distinguish inputs from energy; later introduce chemical equation.",
+        "Observable evidence": "Explains where much of plant dry mass comes from.",
+        "Misconception": "Plants get their food from soil.",
+        "Transfer": "Chemistry; energy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "label": "Cellular respiration",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Cells transfer energy from nutrients into usable forms; aerobic respiration uses oxygen.",
+        "Supporting knowledge": "003;007 for comparison. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Compare breathing and energy use during ordinary movement.",
+        "Guidance and practice": "Distinguish breathing from cellular respiration; plants respire too.",
+        "Observable evidence": "Explains why plants need respiration even in daylight.",
+        "Misconception": "Plants only photosynthesize.",
+        "Transfer": "Energy; body"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "label": "Transport systems",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Materials move within organisms; vascular plants use xylem and phloem.",
+        "Supporting knowledge": "004,005. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Observe coloured water moving in a cut celery stalk with adult help.",
+        "Guidance and practice": "Model water movement and sugar transport; discuss limits of demonstration.",
+        "Observable evidence": "Distinguishes water transport from sugar transport.",
+        "Misconception": "All transport travels upward.",
+        "Transfer": "Fluids; systems"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "label": "Reproduction",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Organisms produce offspring through diverse sexual and asexual processes.",
+        "Supporting knowledge": "001,005. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Observe flowers and fruit or propagation from a cutting.",
+        "Guidance and practice": "Compare pollination, fertilization, seed formation and vegetative reproduction.",
+        "Observable evidence": "Distinguishes pollination from seed dispersal.",
+        "Misconception": "All plants reproduce only by seeds.",
+        "Transfer": "Life cycles; ecology"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "label": "Heredity",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Genetic information is transmitted across generations; traits also depend on environment.",
+        "Supporting knowledge": "003,010. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Compare leaf traits among related plants.",
+        "Guidance and practice": "Use fictional or plant examples; introduce genes and inheritance models later.",
+        "Observable evidence": "Distinguishes inherited variation from environmental effects.",
+        "Misconception": "Every trait is determined by one gene.",
+        "Transfer": "Probability; ethics"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "label": "Variation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Individuals differ through genetic and environmental influences.",
+        "Supporting knowledge": "011 helpful. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Measure leaves from one species.",
+        "Guidance and practice": "Record distributions and compare conditions.",
+        "Observable evidence": "Recognizes within-species variation without ranking individuals.",
+        "Misconception": "All members of a species are identical.",
+        "Transfer": "Statistics; art"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "label": "Adaptation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Inherited features can improve reproductive success in particular environments over generations.",
+        "Supporting knowledge": "012. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Compare cactus and other plant structures.",
+        "Guidance and practice": "Distinguish adaptation from individual acclimation; discuss trade-offs.",
+        "Observable evidence": "Connects a feature to environment without claiming purposeful evolution.",
+        "Misconception": "Organisms choose inherited adaptations.",
+        "Transfer": "Ecology; design"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "label": "Evolution",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Populations change genetically across generations through selection and other processes; life shares ancestry.",
+        "Supporting knowledge": "011,012,013. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Model variation and differential survival with paper shapes.",
+        "Guidance and practice": "Explain selection, drift and evidence from fossils and genetics at appropriate depth.",
+        "Observable evidence": "Explains population change rather than individual transformation.",
+        "Misconception": "Individuals evolve because they need to.",
+        "Transfer": "History; probability"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "label": "Classification",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Organisms can be grouped by traits and evolutionary relationships; classifications may change with evidence.",
+        "Supporting knowledge": "001;014 for phylogeny. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Sort leaves using different criteria.",
+        "Guidance and practice": "Compare descriptive groupings with biological classification and branching trees.",
+        "Observable evidence": "Explains grouping criteria and revises them with evidence.",
+        "Misconception": "All similar-looking organisms are closely related.",
+        "Transfer": "Sets; logic"
+      }
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "label": "Microorganisms",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "fields": {
+        "Understanding": "Microscopic organisms are diverse and may be beneficial, harmful or neutral; viruses have distinct noncellular biology.",
+        "Supporting knowledge": "003. Numeric references are SCI-LS IDs; supports are not gates.",
+        "Encounter": "Observe idli batter rising; use verified micrographs.",
+        "Guidance and practice": "Explain microbial fermentation without culturing unknown organisms.",
+        "Observable evidence": "Distinguishes microbial activity from the claim that all microbes cause disease.",
+        "Misconception": "All microbes are harmful.",
+        "Transfer": "Food; chemistry; health"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "label": "Habitats",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "A habitat provides conditions and resources used by an organism.",
+        "Supporting knowledge": "LS-002 (supports, not gates).",
+        "Encounter": "Compare a shaded garden corner and sunny balcony.",
+        "Guidance and practice": "Observe without disturbing; map shelter, water and food.",
+        "Observable evidence": "Explains why different organisms occupy different places.",
+        "Misconception": "Habitat is only an animal's house.",
+        "Transfer": "Geography; plant needs"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "label": "Populations",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "A population consists of individuals of one species in a defined area and time.",
+        "Supporting knowledge": "EC-001,LS-015 (supports, not gates).",
+        "Encounter": "Count visible plants of one recognizable kind in a small plot.",
+        "Guidance and practice": "Define boundaries; distinguish count from estimate; repeat sampling.",
+        "Observable evidence": "Explains why counts depend on area and time.",
+        "Misconception": "All animals in a park form one population.",
+        "Transfer": "Sampling; statistics"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "label": "Communities",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Populations of different species interact within a place.",
+        "Supporting knowledge": "EC-002 (supports, not gates).",
+        "Encounter": "Observe a garden and record different organisms.",
+        "Guidance and practice": "Construct a relationship map; distinguish observed from inferred interactions.",
+        "Observable evidence": "Identifies multiple populations and a plausible interaction.",
+        "Misconception": "A community includes only animals.",
+        "Transfer": "Classification; systems"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "label": "Ecosystems",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Living communities interact with nonliving surroundings through matter and energy.",
+        "Supporting knowledge": "EC-003,LS-002 (supports, not gates).",
+        "Encounter": "Observe a pond from a safe distance or a garden.",
+        "Guidance and practice": "Model sunlight, water, soil and organisms; trace interactions.",
+        "Observable evidence": "Explains how a change in water availability may affect organisms.",
+        "Misconception": "Ecosystems contain only living things.",
+        "Transfer": "Earth science; energy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "label": "Food chains",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Feeding relationships transfer matter and energy; arrows conventionally point from resource to consumer.",
+        "Supporting knowledge": "EC-004,LS-007 (supports, not gates).",
+        "Encounter": "Use familiar plant, caterpillar and bird illustrations.",
+        "Guidance and practice": "Build evidence-supported chains; distinguish producers and consumers.",
+        "Observable evidence": "Constructs and explains a plausible chain.",
+        "Misconception": "Arrows point toward what an animal eats.",
+        "Transfer": "Energy; diagrams"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "label": "Food webs",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Multiple feeding relationships form networks; effects of changes can be indirect and uncertain.",
+        "Supporting knowledge": "EC-005 (supports, not gates).",
+        "Encounter": "Connect illustrated local organisms with verified feeding links.",
+        "Guidance and practice": "Compare alternative pathways and discuss limits of predictions.",
+        "Observable evidence": "Explains a possible indirect effect of a population change.",
+        "Misconception": "Every species has one food source.",
+        "Transfer": "Networks; causal reasoning"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "label": "Decomposition",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Decomposers and detritivores help break down dead organic matter and return nutrients to ecosystems.",
+        "Supporting knowledge": "LS-016,EC-004 (supports, not gates).",
+        "Encounter": "Observe fallen leaves outdoors over time without handling mold.",
+        "Guidance and practice": "Compare leaf changes; distinguish decomposition from disappearance.",
+        "Observable evidence": "Explains where some matter goes as leaves decay.",
+        "Misconception": "Dead matter simply vanishes.",
+        "Transfer": "Chemistry; compost"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "label": "Nutrient cycles",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Matter cycles through organisms and surroundings; energy flows through ecosystems.",
+        "Supporting knowledge": "EC-005,EC-007 (supports, not gates).",
+        "Encounter": "Trace water and carbon through a garden model.",
+        "Guidance and practice": "Introduce carbon and nitrogen cycles at suitable depth; distinguish matter from energy.",
+        "Observable evidence": "Traces a material through living and nonliving components.",
+        "Misconception": "Energy cycles in the same way as matter.",
+        "Transfer": "Chemistry; climate"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "label": "Biodiversity",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Biological diversity includes genetic, species and ecosystem diversity.",
+        "Supporting knowledge": "LS-012,LS-015,EC-003 (supports, not gates).",
+        "Encounter": "Make a non-destructive local species observation journal.",
+        "Guidance and practice": "Compare richness and abundance; discuss sampling limitations.",
+        "Observable evidence": "Explains why equal species counts may hide different diversity patterns.",
+        "Misconception": "Biodiversity means only number of animals.",
+        "Transfer": "Statistics; art"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "label": "Symbiosis",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Close interspecies associations may benefit both, one without clear effect on the other, or one at the other's expense.",
+        "Supporting knowledge": "EC-003 (supports, not gates).",
+        "Encounter": "Study verified examples such as lichens and parasitic plants.",
+        "Guidance and practice": "Compare mutualism, commensalism and parasitism; context can change outcomes.",
+        "Observable evidence": "Classifies an example with evidence and uncertainty.",
+        "Misconception": "All close associations benefit both organisms.",
+        "Transfer": "Relationships; evolution"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "label": "Succession",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Community composition can change over time following disturbance or new habitat formation; pathways vary.",
+        "Supporting knowledge": "EC-004,EC-009 (supports, not gates).",
+        "Encounter": "Revisit a patch of ground or compare dated photographs.",
+        "Guidance and practice": "Record changes; distinguish observations from predictions; avoid assuming fixed climax.",
+        "Observable evidence": "Explains possible community changes and alternative pathways.",
+        "Misconception": "Every ecosystem follows one fixed sequence.",
+        "Transfer": "Time; history; data"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "label": "Conservation and human impacts",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "fields": {
+        "Understanding": "Human activities can alter ecosystems; conservation choices involve evidence, trade-offs and multiple perspectives.",
+        "Supporting knowledge": "EC-004,EC-006,EC-009 (supports, not gates).",
+        "Encounter": "Observe litter or habitat changes safely from a distance.",
+        "Guidance and practice": "Compare prevention, restoration and protection; evaluate a small action with evidence.",
+        "Observable evidence": "Proposes a feasible action and explains its limits.",
+        "Misconception": "One individual action solves an entire environmental problem.",
+        "Transfer": "Ethics; civic life; design"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "label": "Material properties",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Materials have measurable properties that influence uses.",
+        "Supporting knowledge": "None.",
+        "Encounter": "Compare cloth, paper, wood and metal.",
+        "Guidance and practice": "Sort by absorbency, flexibility and other observable properties; compare fairly.",
+        "Observable evidence": "Selects material for a purpose with reasons.",
+        "Misconception": "All shiny materials are metals.",
+        "Transfer": "Design; measurement"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "label": "States of matter",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Solids, liquids and gases differ in macroscopic behavior; other states exist.",
+        "Supporting knowledge": "001.",
+        "Encounter": "Observe ice, water and air in a syringe without needle.",
+        "Guidance and practice": "Compare shape, volume and compressibility; avoid heating.",
+        "Observable evidence": "Distinguishes liquid from solid and recognizes air as matter.",
+        "Misconception": "Gases are not matter.",
+        "Transfer": "Weather; physics"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "label": "Particle model",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Matter can be modeled as particles in motion with interactions and spacing.",
+        "Supporting knowledge": "002.",
+        "Encounter": "Model particles with drawings and counters.",
+        "Guidance and practice": "Explain diffusion and state changes; discuss model limits.",
+        "Observable evidence": "Uses particle model to explain a familiar change.",
+        "Misconception": "Particles themselves expand when heated.",
+        "Transfer": "Energy; models"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "label": "Mixtures",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Mixtures contain multiple substances in variable proportions.",
+        "Supporting knowledge": "001.",
+        "Encounter": "Combine dry rice and lentils.",
+        "Guidance and practice": "Compare uniform and nonuniform mixtures.",
+        "Observable evidence": "Identifies components and distinguishes mixture from pure substance.",
+        "Misconception": "All mixtures are visibly heterogeneous.",
+        "Transfer": "Cooking; classification"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "label": "Separation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Mixtures can be separated using differences in physical properties.",
+        "Supporting knowledge": "004.",
+        "Encounter": "Sieve rice and flour with adult help.",
+        "Guidance and practice": "Compare sieving, filtration, settling and evaporation conceptually.",
+        "Observable evidence": "Chooses a separation method and explains why.",
+        "Misconception": "Filtration removes dissolved salt.",
+        "Transfer": "Engineering; water"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "label": "Solutions",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Solutions are homogeneous mixtures at the relevant scale.",
+        "Supporting knowledge": "004,003 helpful.",
+        "Encounter": "Dissolve salt in water.",
+        "Guidance and practice": "Distinguish solute, solvent and solution; recover salt by adult-supervised passive evaporation.",
+        "Observable evidence": "Explains that dissolved salt remains present.",
+        "Misconception": "Dissolved substances disappear.",
+        "Transfer": "Cooking; conservation"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "label": "Solubility",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Solubility is the equilibrium amount dissolvable under specified conditions.",
+        "Supporting knowledge": "006.",
+        "Encounter": "Add small measured amounts of salt to room-temperature water.",
+        "Guidance and practice": "Distinguish rate from capacity; compare quantities and conditions.",
+        "Observable evidence": "Recognizes saturation and distinguishes stirring from solubility.",
+        "Misconception": "Stirring always increases equilibrium solubility.",
+        "Transfer": "Graphs; measurement"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "label": "Physical change",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Physical changes alter form or state without changing chemical identity.",
+        "Supporting knowledge": "002,003.",
+        "Encounter": "Observe ice melting and paper folding.",
+        "Guidance and practice": "Compare reversible and irreversible physical changes.",
+        "Observable evidence": "Explains why melting is not a chemical reaction.",
+        "Misconception": "All irreversible changes are chemical.",
+        "Transfer": "Energy; art"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "label": "Chemical change",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Chemical reactions transform substances into different substances.",
+        "Supporting knowledge": "008.",
+        "Encounter": "Observe browning of cut apple or rust on a photograph sequence.",
+        "Guidance and practice": "Discuss evidence and its limitations; distinguish reaction from physical change.",
+        "Observable evidence": "Uses multiple observations to support a reaction explanation.",
+        "Misconception": "Every color change proves a reaction.",
+        "Transfer": "Food; biology"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "label": "Atoms",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Atoms are units of elements with internal structure.",
+        "Supporting knowledge": "003.",
+        "Encounter": "Use labeled atom models.",
+        "Guidance and practice": "Distinguish atoms, molecules and ions; introduce nucleus and electrons.",
+        "Observable evidence": "Interprets a simple atom model and its limits.",
+        "Misconception": "Atoms are solid miniature balls.",
+        "Transfer": "Scale; history"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "label": "Elements",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Elements are defined by proton number.",
+        "Supporting knowledge": "010.",
+        "Encounter": "Compare verified element cards for oxygen, carbon and iron.",
+        "Guidance and practice": "Distinguish element from elemental substance and compound.",
+        "Observable evidence": "Identifies element by atomic number.",
+        "Misconception": "All elements are metals.",
+        "Transfer": "Earth; periodicity"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "label": "Compounds",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Compounds contain elements chemically combined in characteristic proportions.",
+        "Supporting knowledge": "010,011.",
+        "Encounter": "Build water and carbon dioxide models.",
+        "Guidance and practice": "Contrast compounds with mixtures; distinguish molecular and ionic examples.",
+        "Observable evidence": "Explains why water differs from its constituent elements.",
+        "Misconception": "Compounds retain all properties of their elements.",
+        "Transfer": "Biology; ratios"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "label": "Periodicity",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Element properties show recurring patterns with atomic number and electronic structure.",
+        "Supporting knowledge": "011.",
+        "Encounter": "Explore a simplified periodic table.",
+        "Guidance and practice": "Compare groups and periods; connect patterns to electron structure at deeper depth.",
+        "Observable evidence": "Uses a pattern to make a qualified prediction.",
+        "Misconception": "Periodic table is ordered by atomic mass alone.",
+        "Transfer": "Patterns; history"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "label": "Bonding",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Chemical bonding involves interactions that stabilize arrangements of atoms or ions.",
+        "Supporting knowledge": "010,012.",
+        "Encounter": "Compare diagrams of water and sodium chloride.",
+        "Guidance and practice": "Introduce covalent, ionic and metallic models and limitations.",
+        "Observable evidence": "Relates bonding and structure to a property.",
+        "Misconception": "All bonds involve equal electron sharing.",
+        "Transfer": "Materials; electricity"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "label": "Reactions",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Chemical equations represent rearrangements of atoms and charge.",
+        "Supporting knowledge": "009,012.",
+        "Encounter": "Use paper atom tokens to model a reaction.",
+        "Guidance and practice": "Balance simple equations without changing formulas; discuss energy.",
+        "Observable evidence": "Conserves atom counts in a model.",
+        "Misconception": "Atoms are destroyed in reactions.",
+        "Transfer": "Algebra; energy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "label": "Conservation of mass",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Mass is conserved in ordinary chemical reactions in a closed system to everyday measurement precision.",
+        "Supporting knowledge": "015.",
+        "Encounter": "Compare mass of sealed bag of dry materials before and after mixing.",
+        "Guidance and practice": "Explain open-system exchanges; use data for gas-producing reactions rather than sealing reactive mixtures.",
+        "Observable evidence": "Explains apparent mass loss in an open system.",
+        "Misconception": "Gas has no mass.",
+        "Transfer": "Measurement; systems"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "label": "Acids and bases",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Acid-base behavior depends on chemical context; pH describes aqueous acidity.",
+        "Supporting knowledge": "006,015 helpful.",
+        "Encounter": "Use adult-prepared red cabbage indicator with small food-grade samples.",
+        "Guidance and practice": "Compare qualitative acidity; introduce proton transfer and pH later.",
+        "Observable evidence": "Interprets indicator evidence without tasting.",
+        "Misconception": "All acids are dangerous and all bases safe.",
+        "Transfer": "Food; logarithms"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "label": "Reaction rates",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Reaction speed depends on mechanism and conditions such as temperature, concentration and catalysts.",
+        "Supporting knowledge": "015.",
+        "Encounter": "Analyze provided time-series data or observe apple browning.",
+        "Guidance and practice": "Compare variables; distinguish rate from final amount.",
+        "Observable evidence": "Explains a rate comparison with evidence.",
+        "Misconception": "Catalysts are always consumed.",
+        "Transfer": "Graphs; enzymes"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "label": "Equilibrium",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Dynamic equilibrium occurs when opposing processes have equal rates under appropriate conditions.",
+        "Supporting knowledge": "015,018.",
+        "Encounter": "Use counters to model opposing processes.",
+        "Guidance and practice": "Distinguish equal rates from equal quantities; introduce equilibrium shifts.",
+        "Observable evidence": "Explains ongoing microscopic change at equilibrium.",
+        "Misconception": "Equilibrium means reactions stop.",
+        "Transfer": "Systems; probability"
+      }
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "label": "Organic chemistry",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "fields": {
+        "Understanding": "Carbon-based compounds have diverse structures and functions; not every carbon compound is classified as organic.",
+        "Supporting knowledge": "012,014.",
+        "Encounter": "Build carbon-chain models and examine food labels.",
+        "Guidance and practice": "Introduce functional groups, isomers and structure-property relationships.",
+        "Observable evidence": "Connects a structural difference to a property.",
+        "Misconception": "Organic chemistry means pesticide-free food.",
+        "Transfer": "Nutrition; polymers"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "label": "Position",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Position describes location relative to a reference frame.",
+        "Supporting knowledge": "None.",
+        "Encounter": "Describe a toy's location relative to a table.",
+        "Guidance and practice": "Use maps, coordinates and reference points; distinguish distance and displacement.",
+        "Observable evidence": "Describes location with a stated reference.",
+        "Misconception": "Position is absolute.",
+        "Transfer": "Geometry; geography"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "label": "Speed",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Average speed is distance divided by elapsed time.",
+        "Supporting knowledge": "001.",
+        "Encounter": "Time a toy moving along a measured path.",
+        "Guidance and practice": "Compare repeated trials and calculate average speed.",
+        "Observable evidence": "Compares speeds using distance and time.",
+        "Misconception": "Farther always means faster.",
+        "Transfer": "Ratios; measurement"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "label": "Velocity",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Velocity describes rate of change of position with direction.",
+        "Supporting knowledge": "001,002.",
+        "Encounter": "Compare two toy cars moving in opposite directions.",
+        "Guidance and practice": "Represent displacement and velocity with arrows; distinguish average and instantaneous quantities.",
+        "Observable evidence": "Distinguishes equal speeds from equal velocities.",
+        "Misconception": "Speed and velocity are identical.",
+        "Transfer": "Vectors; graphs"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "label": "Acceleration",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Acceleration is rate of change of velocity.",
+        "Supporting knowledge": "003.",
+        "Encounter": "Observe a toy rolling down a gentle ramp.",
+        "Guidance and practice": "Compare position at equal time intervals; interpret velocity-time graphs.",
+        "Observable evidence": "Recognizes acceleration during a change of direction.",
+        "Misconception": "Acceleration only means speeding up.",
+        "Transfer": "Graphs; calculus"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "label": "Forces",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Forces are interactions that can change motion or deform objects.",
+        "Supporting knowledge": "001.",
+        "Encounter": "Push a toy or gently stretch a large elastic material with adult help.",
+        "Guidance and practice": "Draw force arrows; distinguish net force from individual forces.",
+        "Observable evidence": "Explains a change using an interaction.",
+        "Misconception": "Moving objects always need a forward net force.",
+        "Transfer": "Design; materials"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "label": "Gravity",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Gravity is an attractive interaction between masses; near Earth it gives objects weight.",
+        "Supporting knowledge": "005.",
+        "Encounter": "Drop two safe soft objects from a low height.",
+        "Guidance and practice": "Compare air resistance and gravitational effects; distinguish mass and weight.",
+        "Observable evidence": "Explains why air resistance affects falling.",
+        "Misconception": "Heavier objects always fall faster.",
+        "Transfer": "Astronomy; measurement"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "label": "Friction",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Friction opposes relative sliding or tendency to slide at contacting surfaces; static friction can enable motion.",
+        "Supporting knowledge": "005.",
+        "Encounter": "Roll or slide a toy on different surfaces.",
+        "Guidance and practice": "Compare surfaces with controlled conditions; distinguish rolling resistance from sliding friction.",
+        "Observable evidence": "Explains how friction helps walking and can resist sliding.",
+        "Misconception": "Friction is always undesirable.",
+        "Transfer": "Materials; transport"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "label": "Balance",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Static equilibrium requires zero net force and zero net torque.",
+        "Supporting knowledge": "005,006.",
+        "Encounter": "Balance a ruler on a broad low support using large objects.",
+        "Guidance and practice": "Compare load and distance; introduce center of mass and torque.",
+        "Observable evidence": "Predicts how moving a load changes balance.",
+        "Misconception": "Equal masses always balance regardless of position.",
+        "Transfer": "Ratios; geometry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "label": "Newton laws",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "In inertial frames, motion follows inertia, net force and acceleration, and paired interactions.",
+        "Supporting knowledge": "003,004,005.",
+        "Encounter": "Compare toy carts with different loads and gentle pushes.",
+        "Guidance and practice": "Model net force, mass and acceleration; distinguish action-reaction pairs on different bodies.",
+        "Observable evidence": "Explains motion with appropriate force diagrams.",
+        "Misconception": "Action-reaction forces cancel on one object.",
+        "Transfer": "Algebra; engineering"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "label": "Momentum",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Momentum is mass times velocity; total momentum is conserved in an isolated system.",
+        "Supporting knowledge": "003,009.",
+        "Encounter": "Observe low-speed collisions of soft toy carts.",
+        "Guidance and practice": "Use provided data or models; distinguish momentum from kinetic energy.",
+        "Observable evidence": "Explains momentum transfer and system boundaries.",
+        "Misconception": "Momentum and energy are the same.",
+        "Transfer": "Vectors; conservation"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "label": "Pressure",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Pressure is normal force per unit area; fluids exert pressure.",
+        "Supporting knowledge": "005.",
+        "Encounter": "Compare broad and narrow supports pressing into soft dough.",
+        "Guidance and practice": "Relate force and area; explore fluid pressure with safe demonstrations.",
+        "Observable evidence": "Explains why a broad support reduces pressure for equal force.",
+        "Misconception": "Pressure depends only on force.",
+        "Transfer": "Ratios; fluids"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "label": "Buoyancy",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "A fluid exerts an upward buoyant force equal to the weight of displaced fluid.",
+        "Supporting knowledge": "006,011.",
+        "Encounter": "Compare a clay ball and clay boat in a shallow bowl.",
+        "Guidance and practice": "Compare displacement, average density and weight; use adult supervision.",
+        "Observable evidence": "Explains why changing shape can allow floating.",
+        "Misconception": "Heavy objects always sink.",
+        "Transfer": "Density; ship design"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "label": "Simple machines",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Machines can trade force for distance or change force direction; ideal machines conserve work.",
+        "Supporting knowledge": "005,008.",
+        "Encounter": "Use a low ramp or simple lever with light loads.",
+        "Guidance and practice": "Compare input force and distance; introduce mechanical advantage and losses.",
+        "Observable evidence": "Explains a force-distance trade-off.",
+        "Misconception": "Machines create energy.",
+        "Transfer": "Engineering; ratios"
+      }
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "label": "Circular motion",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "fields": {
+        "Understanding": "Circular motion requires inward acceleration and net inward force even at constant speed.",
+        "Supporting knowledge": "003,004,005.",
+        "Encounter": "Trace a toy moving along a curved path or use animation.",
+        "Guidance and practice": "Draw tangential velocity and inward acceleration; avoid spinning tethered objects.",
+        "Observable evidence": "Distinguishes direction of velocity from acceleration.",
+        "Misconception": "Constant speed means zero acceleration.",
+        "Transfer": "Geometry; astronomy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-001",
+      "label": "Energy transfer",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Energy is a conserved physical quantity transferred between systems through processes including work, heating and radiation.",
+        "Supporting knowledge": "FM-005 helpful.",
+        "Encounter": "Observe a rolling toy slowing down.",
+        "Guidance and practice": "Define system boundaries; trace transfers and changes in stores.",
+        "Observable evidence": "Identifies source, receiving system and transfer pathway.",
+        "Misconception": "Energy disappears when motion stops.",
+        "Transfer": "Ecology; electricity"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-002",
+      "label": "Work",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Mechanical work is energy transferred by a force acting through displacement; constant-force work is the dot product of force and displacement.",
+        "Supporting knowledge": "FM-005,FM-001.",
+        "Encounter": "Move a light object along a table.",
+        "Guidance and practice": "Compare force and displacement; distinguish everyday effort from mechanical work.",
+        "Observable evidence": "Explains why holding a stationary object involves no mechanical work on that object.",
+        "Misconception": "Any effort is mechanical work.",
+        "Transfer": "Vectors; machines"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-003",
+      "label": "Power",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Power is the rate of energy transfer or work.",
+        "Supporting knowledge": "002.",
+        "Encounter": "Compare two hypothetical lifting tasks using provided data.",
+        "Guidance and practice": "Calculate average power and distinguish watts from joules.",
+        "Observable evidence": "Explains equal work at different rates.",
+        "Misconception": "Power and energy are identical.",
+        "Transfer": "Ratios; electricity"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-004",
+      "label": "Kinetic energy",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Translational kinetic energy depends on mass and squared speed in a reference frame.",
+        "Supporting knowledge": "FM-002,001.",
+        "Encounter": "Compare gentle toy-cart motion using models or data.",
+        "Guidance and practice": "Use E=mv²/2 at appropriate depth; compare speed and mass effects.",
+        "Observable evidence": "Predicts how doubling speed changes kinetic energy.",
+        "Misconception": "Doubling speed doubles kinetic energy.",
+        "Transfer": "Algebra; mechanics"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-005",
+      "label": "Potential energy",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Potential energy belongs to interacting systems and depends on configuration; near Earth's surface gravitational changes are mgΔh.",
+        "Supporting knowledge": "FM-006,001.",
+        "Encounter": "Raise a light toy a small distance.",
+        "Guidance and practice": "Compare height and mass; distinguish reference level and energy difference.",
+        "Observable evidence": "Explains changes in gravitational potential energy.",
+        "Misconception": "Potential energy is an intrinsic property independent of surroundings.",
+        "Transfer": "Gravity; geometry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-006",
+      "label": "Conservation of energy",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Total energy of an isolated system remains constant; transfers and transformations alter distribution.",
+        "Supporting knowledge": "001,004,005.",
+        "Encounter": "Observe a low ramp and rolling toy.",
+        "Guidance and practice": "Track mechanical and internal energy; include surroundings.",
+        "Observable evidence": "Explains apparent energy loss without destruction.",
+        "Misconception": "Friction destroys energy.",
+        "Transfer": "Chemistry; systems"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-007",
+      "label": "Temperature",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Temperature characterizes thermal state and determines direction of spontaneous heat transfer; ideal-gas temperature relates to average translational kinetic energy.",
+        "Supporting knowledge": "MT-003 helpful.",
+        "Encounter": "Compare room-temperature materials by touch and thermometer.",
+        "Guidance and practice": "Distinguish sensation, temperature and internal energy.",
+        "Observable evidence": "Explains why metal can feel cooler than wood at the same temperature.",
+        "Misconception": "Temperature measures total heat stored.",
+        "Transfer": "Measurement; matter"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "label": "Heat transfer",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Energy transfers due to temperature differences through conduction, convection and radiation.",
+        "Supporting knowledge": "007.",
+        "Encounter": "Compare cooling of lukewarm water in identical cups with different insulating wraps.",
+        "Guidance and practice": "Control volume, initial temperature and surroundings; model transfer pathways.",
+        "Observable evidence": "Explains insulation as slowing transfer.",
+        "Misconception": "Insulation generates heat.",
+        "Transfer": "Materials; weather"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "label": "Phase changes",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Phase transitions involve energy transfer and changes in molecular arrangement; pure substances can change phase at constant temperature under fixed pressure.",
+        "Supporting knowledge": "007,MT-002,MT-003.",
+        "Encounter": "Observe ice melting at room temperature.",
+        "Guidance and practice": "Compare temperature-time data; introduce latent heat and conditions.",
+        "Observable evidence": "Explains why energy input need not raise temperature during melting.",
+        "Misconception": "Temperature always rises when energy enters.",
+        "Transfer": "Water cycle; chemistry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-010",
+      "label": "Efficiency",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Efficiency is useful output energy divided by input energy for a defined purpose and boundary.",
+        "Supporting knowledge": "003,006.",
+        "Encounter": "Compare provided energy budgets for lamps or machines.",
+        "Guidance and practice": "Calculate percentages; discuss waste heat and purpose-dependent useful output.",
+        "Observable evidence": "Explains why lower useful output does not violate conservation.",
+        "Misconception": "Inefficient devices destroy energy.",
+        "Transfer": "Percentages; sustainability"
+      }
+    },
+    {
+      "conceptId": "science:SCI-EN-011",
+      "label": "Thermodynamics",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "fields": {
+        "Understanding": "Thermodynamics relates energy, work, heating, state variables and entropy; spontaneous processes have direction and heat engines face limits.",
+        "Supporting knowledge": "006,007,008,009.",
+        "Encounter": "Observe warm and cool water approaching a common temperature with adult supervision.",
+        "Guidance and practice": "Introduce first and second laws, system boundaries and entropy using models; advanced quantitative work with verified resources.",
+        "Observable evidence": "Distinguishes energy conservation from limits on useful energy conversion.",
+        "Misconception": "Conservation permits a perpetual-motion machine.",
+        "Transfer": "Engineering; chemistry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-001",
+      "label": "Vibration",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Oscillation is repeated variation about a reference state.",
+        "Supporting knowledge": "FM-005.",
+        "Encounter": "Pluck a safely mounted string.",
+        "Guidance and practice": "Compare displacement, period and damping.",
+        "Observable evidence": "Identifies a vibrating source.",
+        "Misconception": "All vibrations are audible.",
+        "Transfer": "Music; motion"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "label": "Sound",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Sound is a mechanical disturbance propagating through a medium.",
+        "Supporting knowledge": "001.",
+        "Encounter": "Listen to a softly tapped drum.",
+        "Guidance and practice": "Model compression and rarefaction; compare media using verified examples.",
+        "Observable evidence": "Explains why sound needs a medium.",
+        "Misconception": "Sound travels through vacuum.",
+        "Transfer": "Acoustics; hearing"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-003",
+      "label": "Pitch",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Perceived pitch relates primarily to frequency; timbre and loudness are distinct.",
+        "Supporting knowledge": "001,002.",
+        "Encounter": "Compare notes on a recorder or keyboard at comfortable volume.",
+        "Guidance and practice": "Compare frequency, amplitude and harmonics.",
+        "Observable evidence": "Distinguishes higher pitch from louder sound.",
+        "Misconception": "Louder means higher pitched.",
+        "Transfer": "Music; ratios"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "label": "Light",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Visible light is electromagnetic radiation; vision involves light reaching eyes.",
+        "Supporting knowledge": "None.",
+        "Encounter": "Observe shadows and illuminated objects.",
+        "Guidance and practice": "Use ray models and distinguish sources from reflectors.",
+        "Observable evidence": "Explains why objects need illumination to be seen.",
+        "Misconception": "Eyes emit light to see.",
+        "Transfer": "Art; astronomy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-005",
+      "label": "Reflection",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Reflection redirects waves at boundaries; specular reflection obeys equal incidence and reflection angles.",
+        "Supporting knowledge": "004.",
+        "Encounter": "Use a mirror and diffuse room light.",
+        "Guidance and practice": "Draw rays relative to the normal; compare diffuse reflection.",
+        "Observable evidence": "Predicts reflected ray direction.",
+        "Misconception": "Only mirrors reflect light.",
+        "Transfer": "Geometry; art"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "label": "Refraction",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Wave speed changes across media can alter propagation direction.",
+        "Supporting knowledge": "004.",
+        "Encounter": "Observe a pencil appearing bent in water.",
+        "Guidance and practice": "Model ray bending and distinguish apparent position from actual position.",
+        "Observable evidence": "Explains apparent displacement using refraction.",
+        "Misconception": "Pencil physically bends.",
+        "Transfer": "Optics; geometry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-007",
+      "label": "Lenses",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Lenses refract light to form images; behavior depends on shape and refractive index.",
+        "Supporting knowledge": "006.",
+        "Encounter": "Use a magnifier on printed text indoors.",
+        "Guidance and practice": "Compare converging and diverging lenses and ray diagrams.",
+        "Observable evidence": "Predicts basic image behavior.",
+        "Misconception": "All lenses magnify.",
+        "Transfer": "Vision; instruments"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-008",
+      "label": "Wave properties",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Waves have amplitude, frequency, wavelength and speed; for periodic waves v=fλ.",
+        "Supporting knowledge": "001,002.",
+        "Encounter": "Use a rope animation or low-amplitude supervised demonstration.",
+        "Guidance and practice": "Compare transverse and longitudinal models; introduce interference and resonance.",
+        "Observable evidence": "Distinguishes frequency from wavelength and amplitude.",
+        "Misconception": "Matter travels with a wave over its full path.",
+        "Transfer": "Functions; music"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-009",
+      "label": "Charge",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Electric charge is a conserved property; interactions depend on charge and fields.",
+        "Supporting knowledge": "MT-010 helpful.",
+        "Encounter": "Observe static attraction of paper using adult-held plastic comb.",
+        "Guidance and practice": "Compare attraction and repulsion; explain polarization.",
+        "Observable evidence": "Recognizes attraction does not prove opposite net charges.",
+        "Misconception": "All attracted objects are oppositely charged.",
+        "Transfer": "Atoms; fields"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-010",
+      "label": "Current",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Electric current is rate of net charge flow.",
+        "Supporting knowledge": "009.",
+        "Encounter": "Use a certified enclosed low-voltage educational circuit kit.",
+        "Guidance and practice": "Model continuous paths and distinguish current from energy transfer.",
+        "Observable evidence": "Explains why current requires a complete path in simple steady circuits.",
+        "Misconception": "Current is consumed by a lamp.",
+        "Transfer": "Rates; circuits"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-011",
+      "label": "Voltage",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Potential difference is energy transferred per unit charge between points.",
+        "Supporting knowledge": "009,010.",
+        "Encounter": "Compare simulated circuits with different source voltages.",
+        "Guidance and practice": "Use voltmeter simulations and energy-per-charge models.",
+        "Observable evidence": "Distinguishes voltage from current.",
+        "Misconception": "Voltage is a flow of charge.",
+        "Transfer": "Energy; ratios"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-012",
+      "label": "Resistance",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Resistance relates voltage and current; ohmic behavior holds under suitable conditions.",
+        "Supporting knowledge": "010,011.",
+        "Encounter": "Compare resistors in a circuit simulator.",
+        "Guidance and practice": "Plot V-I data; distinguish ohmic and nonohmic behavior.",
+        "Observable evidence": "Predicts current change at fixed voltage for an ohmic resistor.",
+        "Misconception": "All components have constant resistance.",
+        "Transfer": "Graphs; materials"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "label": "Circuits",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Circuit behavior follows charge conservation and energy relationships; series and parallel connections differ.",
+        "Supporting knowledge": "010,011,012.",
+        "Encounter": "Build simple circuits in simulation or certified enclosed kit.",
+        "Guidance and practice": "Trace paths; compare series and parallel; introduce Kirchhoff laws at depth.",
+        "Observable evidence": "Predicts effects of opening a branch.",
+        "Misconception": "Current always chooses only the least-resistance path.",
+        "Transfer": "Engineering; networks"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-014",
+      "label": "Magnetism",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Magnetic fields arise from magnets and moving charges; magnetic interactions depend on fields and orientation.",
+        "Supporting knowledge": "005 helpful.",
+        "Encounter": "Observe large enclosed magnets with adult supervision.",
+        "Guidance and practice": "Map field models and compare magnetic and nonmagnetic materials.",
+        "Observable evidence": "Distinguishes magnetic attraction from attraction of all metals.",
+        "Misconception": "All metals are magnetic.",
+        "Transfer": "Earth; materials"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-015",
+      "label": "Induction",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Changing magnetic flux induces electromotive force; induced effects oppose the change under Lenz law.",
+        "Supporting knowledge": "013,014.",
+        "Encounter": "Use a verified generator simulation.",
+        "Guidance and practice": "Compare flux changes and induced voltage; connect to generators and transformers.",
+        "Observable evidence": "Explains why a stationary magnet alone need not induce voltage.",
+        "Misconception": "A magnet always produces current in a nearby coil.",
+        "Transfer": "Energy; engineering"
+      }
+    },
+    {
+      "conceptId": "science:SCI-WE-016",
+      "label": "Electromagnetic spectrum",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "fields": {
+        "Understanding": "Electromagnetic waves span frequencies and wavelengths and propagate in vacuum; interactions depend on frequency and materials.",
+        "Supporting knowledge": "004,008,014 helpful.",
+        "Encounter": "Compare visible colors and verified diagrams of radio and infrared.",
+        "Guidance and practice": "Relate frequency and wavelength; distinguish ionizing and nonionizing radiation with nuance.",
+        "Observable evidence": "Connects applications to spectral regions without treating all radiation alike.",
+        "Misconception": "All radiation is radioactive or equally hazardous.",
+        "Transfer": "Communication; astronomy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-001",
+      "label": "Soil",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Soil is a dynamic mixture of minerals, organic matter, water, air and organisms.",
+        "Supporting knowledge": "LS-016,EC-007.",
+        "Encounter": "Compare photographs and adult-collected soil samples.",
+        "Guidance and practice": "Compare texture and drainage; wash hands; avoid contaminated soil.",
+        "Observable evidence": "Explains differences in soil properties.",
+        "Misconception": "Soil is just crushed rock.",
+        "Transfer": "Ecology; gardening"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "label": "Rocks",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Rocks are naturally occurring aggregates of minerals or other geological materials.",
+        "Supporting knowledge": "003 helpful.",
+        "Encounter": "Compare safe large rock specimens.",
+        "Guidance and practice": "Describe texture and classify with evidence.",
+        "Observable evidence": "Distinguishes rock types using observations.",
+        "Misconception": "All rocks are one mineral.",
+        "Transfer": "Materials; art"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "label": "Minerals",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Minerals are naturally occurring inorganic solids with characteristic composition and ordered structure.",
+        "Supporting knowledge": "MT-012 helpful.",
+        "Encounter": "Compare verified mineral specimens or photos.",
+        "Guidance and practice": "Compare luster, hardness using safe reference data, and crystal form.",
+        "Observable evidence": "Distinguishes minerals from rocks.",
+        "Misconception": "Every shiny stone is a mineral.",
+        "Transfer": "Chemistry; geometry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "label": "Rock cycle",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Geological processes transform rocks through multiple pathways.",
+        "Supporting knowledge": "002,003.",
+        "Encounter": "Model weathering and sediment deposition using pictures.",
+        "Guidance and practice": "Trace melting, cooling, compaction and metamorphism; avoid fixed sequence.",
+        "Observable evidence": "Explains two possible rock transformations.",
+        "Misconception": "Every rock follows one fixed cycle.",
+        "Transfer": "Matter; energy"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "label": "Water cycle",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Water moves among reservoirs through phase changes and transport driven by energy and gravity.",
+        "Supporting knowledge": "MT-002,EN-009.",
+        "Encounter": "Observe puddles drying and condensation.",
+        "Guidance and practice": "Trace evaporation, precipitation, runoff and infiltration.",
+        "Observable evidence": "Explains where water may go after rain.",
+        "Misconception": "Clouds are water vapor alone.",
+        "Transfer": "Weather; ecology"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "label": "Weather",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Weather is the atmospheric condition at a place and time.",
+        "Supporting knowledge": "005,EN-007.",
+        "Encounter": "Keep a daily weather journal.",
+        "Guidance and practice": "Compare temperature, cloud cover and rainfall; distinguish observation and forecast.",
+        "Observable evidence": "Describes changes using measurements.",
+        "Misconception": "One rainy day establishes climate.",
+        "Transfer": "Data; geography"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "label": "Climate",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Climate describes statistical patterns of weather over long periods.",
+        "Supporting knowledge": "006.",
+        "Encounter": "Compare published monthly and multi-decade climate data.",
+        "Guidance and practice": "Distinguish variability, trends and causes; introduce greenhouse effect and evidence.",
+        "Observable evidence": "Explains why local cold days do not disprove global warming.",
+        "Misconception": "Weather and climate are identical.",
+        "Transfer": "Statistics; ethics"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "label": "Atmosphere",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Earth's atmosphere is a layered mixture of gases interacting with radiation, land and oceans.",
+        "Supporting knowledge": "MT-002,EN-008.",
+        "Encounter": "Observe clouds and use atmosphere diagrams.",
+        "Guidance and practice": "Compare composition, pressure and layers; distinguish ozone and greenhouse effects.",
+        "Observable evidence": "Explains one atmospheric role with a model.",
+        "Misconception": "Atmosphere ends at a sharp boundary.",
+        "Transfer": "Chemistry; life"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "label": "Plate tectonics",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Lithospheric plates move relative to one another, producing geological changes.",
+        "Supporting knowledge": "004.",
+        "Encounter": "Compare maps of plate boundaries and earthquakes.",
+        "Guidance and practice": "Model divergent, convergent and transform boundaries; distinguish crust from plates.",
+        "Observable evidence": "Connects boundary type to likely phenomena.",
+        "Misconception": "Continents float on an ocean of liquid magma.",
+        "Transfer": "Geography; mechanics"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "label": "Geological time",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Earth history spans billions of years; relative and radiometric dating provide evidence.",
+        "Supporting knowledge": "004.",
+        "Encounter": "Make a scaled timeline of Earth history.",
+        "Guidance and practice": "Compare relative order and numerical ages; discuss uncertainty.",
+        "Observable evidence": "Places events in approximate order and scale.",
+        "Misconception": "Humans lived alongside non-avian dinosaurs.",
+        "Transfer": "Ratios; history"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "label": "Fossils",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Fossils preserve evidence of past organisms or activity; preservation is selective.",
+        "Supporting knowledge": "010,LS-014.",
+        "Encounter": "Observe fossil photos or museum replicas.",
+        "Guidance and practice": "Distinguish body and trace fossils; infer cautiously.",
+        "Observable evidence": "Explains what a fossil supports and what it cannot establish.",
+        "Misconception": "Every dead organism becomes a fossil.",
+        "Transfer": "Evolution; evidence"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "label": "Day and night",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Earth's rotation causes the daily cycle of illumination.",
+        "Supporting knowledge": "WE-004.",
+        "Encounter": "Use a globe and cool LED lamp.",
+        "Guidance and practice": "Track rotation and illumination; distinguish apparent solar motion.",
+        "Observable evidence": "Explains day and night using a model.",
+        "Misconception": "Sun orbits Earth daily.",
+        "Transfer": "Geometry; time"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "label": "Seasons",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Earth's axial tilt and orbit change sunlight angle and day length; regional seasons also reflect circulation and geography.",
+        "Supporting knowledge": "012.",
+        "Encounter": "Compare globe illumination at different orbital positions.",
+        "Guidance and practice": "Keep axis orientation consistent; compare hemispheres and monsoon context.",
+        "Observable evidence": "Explains opposite hemispheric seasons.",
+        "Misconception": "Seasons primarily result from distance to Sun.",
+        "Transfer": "Climate; geometry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "label": "Moon phases",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Phases arise from changing viewing geometry of the Moon's sunlit portion.",
+        "Supporting knowledge": "012,WE-004.",
+        "Encounter": "Observe Moon over several weeks from safe ground.",
+        "Guidance and practice": "Draw dated observations and model Sun-Earth-Moon geometry; distinguish eclipses.",
+        "Observable evidence": "Explains phases without invoking Earth's shadow.",
+        "Misconception": "Earth's shadow causes ordinary phases.",
+        "Transfer": "Patterns; culture"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "label": "Solar system",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "The Sun and orbiting bodies form a gravitational system.",
+        "Supporting knowledge": "FM-006,012.",
+        "Encounter": "Compare planet data and scale models.",
+        "Guidance and practice": "Distinguish size and distance scales; classify planets and small bodies.",
+        "Observable evidence": "Explains orbital relationships and model limitations.",
+        "Misconception": "Planets are equally spaced.",
+        "Transfer": "Ratios; gravity"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "label": "Stars",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Stars are self-gravitating luminous plasma bodies; most shine through nuclear fusion during major life stages.",
+        "Supporting knowledge": "015,EN-001.",
+        "Encounter": "Observe night sky or verified star images.",
+        "Guidance and practice": "Compare apparent brightness, distance, color and stellar evolution.",
+        "Observable evidence": "Distinguishes apparent brightness from intrinsic luminosity.",
+        "Misconception": "All stars have the same size and temperature.",
+        "Transfer": "Light; chemistry"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "label": "Galaxies",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Galaxies contain stars, gas, dust and dark matter in gravitational systems.",
+        "Supporting knowledge": "016.",
+        "Encounter": "Compare verified galaxy images.",
+        "Guidance and practice": "Distinguish solar systems, galaxies and galaxy clusters.",
+        "Observable evidence": "Locates solar system within Milky Way.",
+        "Misconception": "Galaxy and solar system are synonyms.",
+        "Transfer": "Scale; gravity"
+      }
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "label": "Cosmology",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "fields": {
+        "Understanding": "Cosmology studies universe history and structure; expansion and early hot dense state are supported by multiple observations.",
+        "Supporting knowledge": "017,WE-016.",
+        "Encounter": "Compare a model of expanding distances and verified astronomical data.",
+        "Guidance and practice": "Discuss redshift, cosmic microwave background, model limits and open questions.",
+        "Observable evidence": "Distinguishes evidence from speculation.",
+        "Misconception": "Big Bang was an explosion into preexisting empty space.",
+        "Transfer": "Mathematics; epistemology"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "label": "Senses",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Sensory receptors and nervous processing support perception; senses include balance, proprioception and internal signals as well as familiar five.",
+        "Supporting knowledge": "HB-006 helpful.",
+        "Encounter": "Notice sounds, textures and body position by choice.",
+        "Guidance and practice": "Compare perception with measurement; respect sensory preferences.",
+        "Observable evidence": "Describes how different senses provide information.",
+        "Misconception": "Everyone experiences stimuli identically.",
+        "Transfer": "Music; self-awareness"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "label": "Movement",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Bones, muscles, joints and nervous coordination enable movement.",
+        "Supporting knowledge": "LS-004.",
+        "Encounter": "Observe comfortable everyday movements.",
+        "Guidance and practice": "Model joints and opposing muscle actions; adapt for disability.",
+        "Observable evidence": "Explains how muscles and joints cooperate.",
+        "Misconception": "Muscles push bones directly.",
+        "Transfer": "Mechanics; dance"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "label": "Digestion",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Mechanical and chemical digestion breaks food down; nutrients are absorbed chiefly in the small intestine.",
+        "Supporting knowledge": "LS-004,MT-009.",
+        "Encounter": "Trace a meal on a body outline.",
+        "Guidance and practice": "Model organs, enzymes, absorption and microbiome at suitable depth.",
+        "Observable evidence": "Distinguishes digestion from absorption.",
+        "Misconception": "All digestion occurs in stomach.",
+        "Transfer": "Chemistry; nutrition"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "label": "Breathing",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Ventilation moves air; gas exchange transfers oxygen and carbon dioxide; cellular respiration is distinct.",
+        "Supporting knowledge": "LS-008.",
+        "Encounter": "Notice ordinary breathing without changing it deliberately.",
+        "Guidance and practice": "Model lungs and diaphragm; connect gas exchange to circulation.",
+        "Observable evidence": "Distinguishes breathing from cellular respiration.",
+        "Misconception": "Lungs make oxygen.",
+        "Transfer": "Energy; gases"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "label": "Circulation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Heart and blood vessels circulate blood carrying gases, nutrients, wastes and signals.",
+        "Supporting knowledge": "004.",
+        "Encounter": "Use a diagram and optionally notice own pulse at rest.",
+        "Guidance and practice": "Trace pulmonary and systemic circuits; compare arteries and veins by direction.",
+        "Observable evidence": "Explains blood flow through lungs and body.",
+        "Misconception": "All arteries carry oxygen-rich blood.",
+        "Transfer": "Systems; rates"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "label": "Nervous system",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Neural signaling and networks coordinate perception, movement and regulation.",
+        "Supporting knowledge": "LS-004.",
+        "Encounter": "Observe a comfortable voluntary movement.",
+        "Guidance and practice": "Model sensory input, processing and response; distinguish reflexes and deliberate actions.",
+        "Observable evidence": "Explains a simple sensory-motor pathway.",
+        "Misconception": "Brain alone performs every bodily response.",
+        "Transfer": "Information; psychology"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "label": "Immunity",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Innate and adaptive defenses protect against pathogens; immune responses can also cause harm.",
+        "Supporting knowledge": "LS-016.",
+        "Encounter": "Explore illustrated skin barrier and immune response stories.",
+        "Guidance and practice": "Explain barriers, immune memory and vaccination at suitable depth; avoid medical advice.",
+        "Observable evidence": "Distinguishes prevention from treatment.",
+        "Misconception": "All microbes are harmful.",
+        "Transfer": "Microbiology; public health"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "label": "Growth",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Growth and development involve cell division, differentiation and interacting genetic and environmental factors.",
+        "Supporting knowledge": "LS-003,LS-011.",
+        "Encounter": "Compare plant or fictional human life-stage illustrations.",
+        "Guidance and practice": "Distinguish growth from development; avoid body comparison and normative judgments.",
+        "Observable evidence": "Describes changes across life stages.",
+        "Misconception": "Everyone develops at the same rate.",
+        "Transfer": "Time; biology"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "label": "Reproduction",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Human reproduction involves gametes, fertilization, development and birth; puberty changes reproductive capacity.",
+        "Supporting knowledge": "LS-010,008.",
+        "Encounter": "Use age-appropriate anatomical illustrations and factual answers to questions.",
+        "Guidance and practice": "Teach accurate terms, consent, privacy and trusted adult support; distinguish reproduction from identity and family structure.",
+        "Observable evidence": "Explains age-appropriate reproductive concepts accurately.",
+        "Misconception": "Babies grow in the stomach.",
+        "Transfer": "Development; relationships"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "label": "Homeostasis",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Feedback mechanisms regulate internal conditions within ranges; sleep and circadian regulation connect multiple systems.",
+        "Supporting knowledge": "004,005,006.",
+        "Encounter": "Notice ordinary thirst, warmth or tiredness without inducing discomfort.",
+        "Guidance and practice": "Model temperature regulation and feedback; distinguish bodily cues from diagnosis.",
+        "Observable evidence": "Explains a regulatory response and its limits.",
+        "Misconception": "Healthy bodies maintain exactly constant values.",
+        "Transfer": "Systems; feedback; sleep"
+      }
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "label": "Nutrition",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "fields": {
+        "Understanding": "Food supplies energy and nutrients for growth, maintenance and regulation; needs vary.",
+        "Supporting knowledge": "003,EN-001.",
+        "Encounter": "Explore varied familiar meals and food-group illustrations.",
+        "Guidance and practice": "Connect carbohydrates, fats, proteins, vitamins, minerals, water and fiber to functions; avoid calorie tracking or moral labels for children.",
+        "Observable evidence": "Explains why varied foods support different functions.",
+        "Misconception": "One food supplies everything or foods are morally good/bad.",
+        "Transfer": "Cooking; agriculture; health"
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "label": "Observation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Distinguish noticed features from interpretations.",
+        "Encounter and practice": "Describe a leaf before explaining it.",
+        "Observable evidence": "Separates observation and inference.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "label": "Classification",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Group using explicit criteria.",
+        "Encounter and practice": "Sort leaf images in two ways.",
+        "Observable evidence": "Explains and revises criteria.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "label": "Measurement",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Quantify with units and suitable instruments.",
+        "Encounter and practice": "Measure a leaf with a ruler.",
+        "Observable evidence": "Reports units and limitations.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "label": "Questions",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Frame investigable questions.",
+        "Encounter and practice": "Ask what affects seedling growth.",
+        "Observable evidence": "Distinguishes testable and broader questions.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "label": "Predictions",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "State expected outcomes with reasons.",
+        "Encounter and practice": "Predict which ice cube melts sooner.",
+        "Observable evidence": "Links prediction to reasoning.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "label": "Hypotheses",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Propose testable explanations.",
+        "Encounter and practice": "Explain a possible cause of plant growth differences.",
+        "Observable evidence": "Distinguishes explanation from prediction.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "label": "Variables",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Identify changed, measured and relevant factors.",
+        "Encounter and practice": "Compare paper bridge designs.",
+        "Observable evidence": "Identifies variables.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "label": "Comparison",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Compare using consistent criteria.",
+        "Encounter and practice": "Compare two materials.",
+        "Observable evidence": "Justifies comparison.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "label": "Controls",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Use appropriate comparison conditions.",
+        "Encounter and practice": "Compare insulation with unwrapped cup.",
+        "Observable evidence": "Explains purpose of baseline.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "label": "Sampling",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Select observations to represent a population.",
+        "Encounter and practice": "Sample fallen leaves in several areas.",
+        "Observable evidence": "Recognizes sampling bias.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "label": "Repeatability",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Repeat procedures and compare outcomes.",
+        "Encounter and practice": "Repeat toy ramp trials.",
+        "Observable evidence": "Reports variation.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "label": "Data representation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Represent observations appropriately.",
+        "Encounter and practice": "Graph cooling data.",
+        "Observable evidence": "Chooses suitable graph.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "label": "Uncertainty",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Recognize measurement and model limits.",
+        "Encounter and practice": "Compare repeated length measurements.",
+        "Observable evidence": "Communicates uncertainty.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "label": "Models",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Use representations with explicit limits.",
+        "Encounter and practice": "Model Moon phases.",
+        "Observable evidence": "Identifies model limitations.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "label": "Evidence",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Evaluate relevance and quality of evidence.",
+        "Encounter and practice": "Compare claims about plant growth.",
+        "Observable evidence": "Distinguishes evidence from assertion.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "label": "Explanation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Connect evidence and mechanisms.",
+        "Encounter and practice": "Explain condensation.",
+        "Observable evidence": "Uses evidence and reasoning.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "label": "Argument",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Evaluate competing claims respectfully.",
+        "Encounter and practice": "Discuss alternative explanations for a shadow.",
+        "Observable evidence": "Responds to counterevidence.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "label": "Revision",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Change explanations when evidence warrants.",
+        "Encounter and practice": "Revise a prediction after investigation.",
+        "Observable evidence": "Explains what changed and why.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "label": "Scientific ethics",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "fields": {
+        "Understanding": "Consider honesty, safety, consent and impacts.",
+        "Encounter and practice": "Design wildlife observation without disturbance.",
+        "Observable evidence": "Justifies ethical choices.",
+        "Guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter."
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "status": "draft",
+  "report": {
+    "internal": 212,
+    "cross": 14,
+    "held": 36
+  },
+  "cross": [
+    {
+      "row": 50,
+      "from": "science:SCI-LS-006",
+      "to": "math:D11",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 51,
+      "from": "science:SCI-LS-012",
+      "to": "math:D20",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 52,
+      "from": "science:SCI-LS-011",
+      "to": "math:D36",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 55,
+      "from": "science:SCI-EC-002",
+      "to": "math:D25",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 58,
+      "from": "science:SCI-EC-006",
+      "to": "math:X34",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 240,
+      "from": "science:SCI-EC-002",
+      "to": "math:D07",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 241,
+      "from": "science:SCI-EC-002",
+      "to": "math:A37",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 242,
+      "from": "science:SCI-FM-002",
+      "to": "math:R12",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 243,
+      "from": "science:SCI-EN-010",
+      "to": "math:R16",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 244,
+      "from": "science:SCI-SI-013",
+      "to": "math:M44",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 245,
+      "from": "science:SCI-SI-010",
+      "to": "math:D25",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 246,
+      "from": "science:SCI-ES-006",
+      "to": "math:D11",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 247,
+      "from": "science:SCI-LS-011",
+      "to": "math:D36",
+      "type": "related_to",
+      "status": "draft"
+    },
+    {
+      "row": 248,
+      "from": "science:SCI-MT-006",
+      "to": "math:R36",
+      "type": "related_to",
+      "status": "draft"
+    }
+  ],
+  "held": [
+    149,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262
+  ],
+  "notes": "Direction and semantics provisional; cross-snapshot edges not released; original rows retained."
+}

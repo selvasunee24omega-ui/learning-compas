@@ -1,0 +1,227 @@
+{
+  "status": "draft",
+  "sourceCommit": "af9aa36c938f3c59119ef8a3ee70eefc70ef1161",
+  "records": [
+    {
+      "offeringId": "gic-001:daylight:6-9",
+      "originalConceptId": "gic-001:seasonal-daylight",
+      "status": "draft",
+      "relatedConceptCandidates": [
+        {
+          "id": "science:SCI-ES-013",
+          "label": "Seasons",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-ES-012",
+          "label": "Day and night",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-SI-001",
+          "label": "Observation",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-SI-008",
+          "label": "Comparison",
+          "relation": "contextual-related"
+        }
+      ],
+      "resourceIds": [
+        "gic-001:R01",
+        "gic-001:R02",
+        "gic-001:R03",
+        "gic-001:R04",
+        "gic-001:R05",
+        "gic-001:R06",
+        "gic-001:R07",
+        "gic-001:R08",
+        "gic-001:R09",
+        "gic-001:R10",
+        "gic-001:R11",
+        "gic-001:R12"
+      ]
+    },
+    {
+      "offeringId": "gic-002:offering",
+      "originalConceptId": "gic-002:egg-structure",
+      "status": "draft",
+      "relatedConceptCandidates": [
+        {
+          "id": "science:SCI-MT-001",
+          "label": "Material properties",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-FM-005",
+          "label": "Forces",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-FM-008",
+          "label": "Balance",
+          "relation": "contextual-related"
+        }
+      ],
+      "resourceIds": [
+        "gic-002:arch"
+      ]
+    },
+    {
+      "offeringId": "gic-003:offering",
+      "originalConceptId": "gic-003:ocean-plastic",
+      "status": "draft",
+      "relatedConceptCandidates": [
+        {
+          "id": "science:SCI-EC-012",
+          "label": "Conservation and human impacts",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-EC-004",
+          "label": "Ecosystems",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-ES-005",
+          "label": "Water cycle",
+          "relation": "contextual-related"
+        }
+      ],
+      "resourceIds": [
+        "gic-003:path"
+      ]
+    },
+    {
+      "offeringId": "gic-004:offering",
+      "originalConceptId": "gic-004:ant-load",
+      "status": "draft",
+      "relatedConceptCandidates": [
+        {
+          "id": "science:SCI-FM-005",
+          "label": "Forces",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-SI-008",
+          "label": "Comparison",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-LS-013",
+          "label": "Adaptation",
+          "relation": "contextual-related"
+        }
+      ],
+      "resourceIds": [
+        "gic-004:loads"
+      ]
+    },
+    {
+      "offeringId": "gic-005:offering",
+      "originalConceptId": "gic-005:flocks",
+      "status": "draft",
+      "relatedConceptCandidates": [
+        {
+          "id": "science:SCI-FM-001",
+          "label": "Position",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-FM-002",
+          "label": "Speed",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-EC-002",
+          "label": "Populations",
+          "relation": "contextual-related"
+        }
+      ],
+      "resourceIds": [
+        "gic-005:flock"
+      ]
+    },
+    {
+      "offeringId": "gic-006:offering",
+      "originalConceptId": "gic-006:thunder",
+      "status": "draft",
+      "relatedConceptCandidates": [
+        {
+          "id": "science:SCI-WE-004",
+          "label": "Light",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-WE-002",
+          "label": "Sound",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-WE-008",
+          "label": "Wave properties",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-ES-006",
+          "label": "Weather",
+          "relation": "contextual-related"
+        }
+      ],
+      "resourceIds": [
+        "gic-006:sequence"
+      ]
+    },
+    {
+      "offeringId": "gic-007:offering",
+      "originalConceptId": "gic-007:indirect-evidence",
+      "status": "draft",
+      "relatedConceptCandidates": [
+        {
+          "id": "science:SCI-SI-015",
+          "label": "Evidence",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-ES-002",
+          "label": "Rocks",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-ES-005",
+          "label": "Water cycle",
+          "relation": "contextual-related"
+        },
+        {
+          "id": "science:SCI-SI-014",
+          "label": "Models",
+          "relation": "contextual-related"
+        }
+      ],
+      "resourceIds": [
+        "gic-007:oil",
+        "gic-007:rock-book",
+        "gic-007:pebble",
+        "gic-007:story",
+        "gic-007:cauvery",
+        "gic-007:kallanai",
+        "gic-007:irrigation",
+        "gic-007:math"
+      ]
+    }
+  ],
+  "notes": [
+    "Offering-level contextual links only; not equivalence or per-resource relevance approval.",
+    "No runtime release; retain original resource rights and safety flags."
+  ],
+  "additionalTeachingCandidate": {
+    "conceptId": "science:SCI-HB-001",
+    "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+    "status": "draft",
+    "encounter": "Compare the sound and texture of familiar safe objects, only if the child wishes.",
+    "evidence": "Optional description or drawing of similarities and differences; no scoring.",
+    "safety": "No forced sensory exposure, blindfolding, tasting unknown objects, loud sound or diagnosis.",
+    "provenance": "New draft extension based on retained developmental offerings; independent review pending."
+  }
+}

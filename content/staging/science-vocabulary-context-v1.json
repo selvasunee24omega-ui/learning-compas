@@ -1,0 +1,591 @@
+{
+  "status": "draft",
+  "senseCandidates": [
+    {
+      "vocabularyId": "science-vocab:007",
+      "term": "cell",
+      "conceptIds": [
+        "science:SCI-LS-003",
+        "science:SCI-HB-008"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "biological",
+          "definition": "Basic structural and functional unit of life.",
+          "status": "draft"
+        },
+        {
+          "context": "electrical",
+          "definition": "Device that converts chemical energy into electrical energy.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:011",
+      "term": "organ",
+      "conceptIds": [
+        "science:SCI-LS-004"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "biological",
+          "definition": "Structure made of tissues performing functions.",
+          "status": "draft"
+        },
+        {
+          "context": "music",
+          "definition": "Keyboard instrument producing sound through pipes or electronic means.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:052",
+      "term": "producer",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "ecological",
+          "definition": "Organism making organic matter from inorganic materials.",
+          "status": "draft"
+        },
+        {
+          "context": "economic",
+          "definition": "Person or organization making goods or services.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:053",
+      "term": "consumer",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "ecological",
+          "definition": "Organism obtaining organic matter from other organisms.",
+          "status": "draft"
+        },
+        {
+          "context": "economic",
+          "definition": "Person or organization using goods or services.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:069",
+      "term": "conservation",
+      "conceptIds": [
+        "science:SCI-EC-012",
+        "science:SCI-MT-016",
+        "science:SCI-EN-006"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "ecological",
+          "definition": "Protecting and responsibly managing nature.",
+          "status": "draft"
+        },
+        {
+          "context": "physical",
+          "definition": "Constancy of a specified quantity under appropriate system conditions.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:086",
+      "term": "solution",
+      "conceptIds": [
+        "science:SCI-MT-006"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "chemical",
+          "definition": "A homogeneous mixture.",
+          "status": "draft"
+        },
+        {
+          "context": "problem-solving",
+          "definition": "An answer or approach to a problem.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:099",
+      "term": "nucleus",
+      "conceptIds": [
+        "science:SCI-MT-010"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "atomic",
+          "definition": "Central part of an atom containing protons and usually neutrons.",
+          "status": "draft"
+        },
+        {
+          "context": "cellular",
+          "definition": "Membrane-bound compartment containing most genetic material in a typical eukaryotic cell.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:107",
+      "term": "bond",
+      "conceptIds": [
+        "science:SCI-MT-014"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "chemical",
+          "definition": "Interaction holding atoms or ions together.",
+          "status": "draft"
+        },
+        {
+          "context": "relational",
+          "definition": "Connection between people.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:133",
+      "term": "force",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-009",
+        "science:SCI-FM-011",
+        "science:SCI-EN-002"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "mechanical",
+          "definition": "Interaction capable of changing momentum.",
+          "status": "draft"
+        },
+        {
+          "context": "social",
+          "definition": "Coercion or pressure on someone.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:140",
+      "term": "balance",
+      "conceptIds": [
+        "science:SCI-FM-008"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "mechanical",
+          "definition": "Condition of equilibrium.",
+          "status": "draft"
+        },
+        {
+          "context": "everyday",
+          "definition": "Stable distribution or arrangement.",
+          "status": "draft"
+        },
+        {
+          "context": "financial",
+          "definition": "Amount remaining in an account.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:154",
+      "term": "work",
+      "conceptIds": [
+        "science:SCI-EN-002",
+        "science:SCI-EN-011"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "mechanical",
+          "definition": "Energy transferred by a force through displacement.",
+          "status": "draft"
+        },
+        {
+          "context": "everyday",
+          "definition": "Effort or activity undertaken for a purpose.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:155",
+      "term": "power",
+      "conceptIds": [
+        "science:SCI-EN-003"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "physical",
+          "definition": "Energy transferred per unit time.",
+          "status": "draft"
+        },
+        {
+          "context": "social",
+          "definition": "Capacity to influence decisions or actions.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:172",
+      "term": "period",
+      "conceptIds": [
+        "science:SCI-WE-001"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "wave",
+          "definition": "Time for one complete cycle.",
+          "status": "draft"
+        },
+        {
+          "context": "history",
+          "definition": "Interval of time.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:174",
+      "term": "medium",
+      "conceptIds": [
+        "science:SCI-WE-002",
+        "science:SCI-WE-006"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "wave",
+          "definition": "Material through which a wave propagates.",
+          "status": "draft"
+        },
+        {
+          "context": "art",
+          "definition": "Material or method used for expression.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:176",
+      "term": "pitch",
+      "conceptIds": [
+        "science:SCI-WE-003"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "acoustic",
+          "definition": "Perceived highness or lowness of sound.",
+          "status": "draft"
+        },
+        {
+          "context": "everyday",
+          "definition": "A proposal presented to others.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:180",
+      "term": "reflection",
+      "conceptIds": [
+        "science:SCI-WE-005"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "optical",
+          "definition": "Light returning from a surface.",
+          "status": "draft"
+        },
+        {
+          "context": "thinking",
+          "definition": "Reconsidering an experience or idea.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:189",
+      "term": "charge",
+      "conceptIds": [
+        "science:SCI-WE-009",
+        "science:SCI-WE-010"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "electrical",
+          "definition": "Property associated with electromagnetic interactions.",
+          "status": "draft"
+        },
+        {
+          "context": "financial",
+          "definition": "Amount requested for a good or service.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:192",
+      "term": "current",
+      "conceptIds": [
+        "science:SCI-WE-010",
+        "science:SCI-WE-012",
+        "science:SCI-WE-015"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "electrical",
+          "definition": "Rate of flow of electric charge.",
+          "status": "draft"
+        },
+        {
+          "context": "fluid",
+          "definition": "Directed flow of water or air.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:201",
+      "term": "field",
+      "conceptIds": [
+        "science:SCI-WE-014"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "physical",
+          "definition": "Quantity defined across a region of space.",
+          "status": "draft"
+        },
+        {
+          "context": "everyday",
+          "definition": "An area of land or a domain of study.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:215",
+      "term": "precipitation",
+      "conceptIds": [
+        "science:SCI-ES-005"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "weather",
+          "definition": "Water falling from the atmosphere.",
+          "status": "draft"
+        },
+        {
+          "context": "chemical",
+          "definition": "Formation of a solid from solution.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:238",
+      "term": "phase",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "matter",
+          "definition": "Physically distinct region of a material system.",
+          "status": "draft"
+        },
+        {
+          "context": "astronomical",
+          "definition": "Apparent illuminated shape of the Moon or another body.",
+          "status": "draft"
+        },
+        {
+          "context": "process",
+          "definition": "Stage in a sequence.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:293",
+      "term": "control",
+      "conceptIds": [
+        "science:SCI-SI-009"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "investigation",
+          "definition": "Reference condition for evaluating an effect.",
+          "status": "draft"
+        },
+        {
+          "context": "systems",
+          "definition": "Adjustment of a system's behaviour.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "vocabularyId": "science-vocab:306",
+      "term": "model",
+      "conceptIds": [
+        "science:SCI-SI-014"
+      ],
+      "status": "draft",
+      "senses": [
+        {
+          "context": "scientific",
+          "definition": "Representation used to investigate or explain a system.",
+          "status": "draft"
+        },
+        {
+          "context": "making",
+          "definition": "Physical or digital representation of an object.",
+          "status": "draft"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "vocabularyId": "science-vocab:180",
+      "term": "reflection",
+      "accessible": "Light bouncing back from a surface.",
+      "encounter": "Look at a reflection in a mirror.",
+      "descriptive": [
+        "shiny",
+        "smooth",
+        "bright"
+      ],
+      "reasoning": [
+        "compare",
+        "direction",
+        "angle"
+      ],
+      "status": "draft"
+    },
+    {
+      "vocabularyId": "science-vocab:017",
+      "term": "germination",
+      "accessible": "A seed beginning to grow.",
+      "encounter": "Notice a seedling emerging from a planted seed.",
+      "descriptive": [
+        "tiny",
+        "swollen",
+        "green"
+      ],
+      "reasoning": [
+        "sequence",
+        "change",
+        "observe"
+      ],
+      "status": "draft"
+    },
+    {
+      "vocabularyId": "science-vocab:138",
+      "term": "friction",
+      "accessible": "A force that resists surfaces sliding past each other.",
+      "encounter": "Compare a toy sliding on cloth and a smooth table.",
+      "descriptive": [
+        "rough",
+        "smooth",
+        "slippery"
+      ],
+      "reasoning": [
+        "compare",
+        "predict",
+        "evidence"
+      ],
+      "status": "draft"
+    },
+    {
+      "vocabularyId": "science-vocab:176",
+      "term": "pitch",
+      "accessible": "How high or low a sound seems.",
+      "encounter": "Listen to two comfortable-volume musical notes.",
+      "descriptive": [
+        "high",
+        "low",
+        "clear"
+      ],
+      "reasoning": [
+        "compare",
+        "frequency",
+        "pattern"
+      ],
+      "status": "draft"
+    },
+    {
+      "vocabularyId": "science-vocab:005",
+      "term": "habitat",
+      "accessible": "The place and conditions where a living thing lives.",
+      "encounter": "Observe where insects are already living without disturbing them.",
+      "descriptive": [
+        "damp",
+        "dry",
+        "shaded"
+      ],
+      "reasoning": [
+        "notice",
+        "compare",
+        "relationship"
+      ],
+      "status": "draft"
+    },
+    {
+      "vocabularyId": "science-vocab:247",
+      "term": "evidence",
+      "accessible": "Information that helps us judge an idea.",
+      "encounter": "Compare a footprint with a proposed explanation.",
+      "descriptive": [
+        "visible",
+        "distinct",
+        "unclear"
+      ],
+      "reasoning": [
+        "infer",
+        "justify",
+        "uncertain"
+      ],
+      "status": "draft"
+    }
+  ],
+  "notes": "Candidate senses not assigned to concept-specific retrieval yet. Cross-domain senses are future reuse candidates, not new MVP scope. No forced vocabulary lesson."
+}
