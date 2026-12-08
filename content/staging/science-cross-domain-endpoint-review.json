@@ -526,7 +526,9 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
+      "atlasLabel": "Historical chronology",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
     },
     {
       "row": 250,
@@ -539,7 +541,9 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
+      "atlasLabel": "Historical chronology",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
     },
     {
       "row": 251,
@@ -552,7 +556,9 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
+      "atlasLabel": "Livelihood geography",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
     },
     {
       "row": 252,
@@ -565,7 +571,9 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
+      "atlasLabel": "Livelihood geography",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
     },
     {
       "row": 253,
@@ -578,7 +586,8 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
     },
     {
       "row": 254,
@@ -591,7 +600,9 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
+      "atlasLabel": "Historical trade networks",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
     },
     {
       "row": 255,
@@ -604,7 +615,9 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
+      "atlasLabel": "Historical trade networks",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
     },
     {
       "row": 256,
@@ -677,7 +690,8 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
     },
     {
       "row": 261,
@@ -690,7 +704,8 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
     },
     {
       "row": 262,
@@ -703,11 +718,13 @@
       "context": "",
       "section": "cross2",
       "blocked": true,
-      "disposition": "hold: unresolved domain endpoint or semantic review"
+      "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
     }
   ],
   "notes": [
     "Endpoint existence is not semantic or editorial approval. Preserve all source rows. No runtime edges.",
-    "Atlas candidate labels verified by exact table row; no promotion or new IDs."
+    "Atlas candidate labels verified by exact table row; no promotion or new IDs.",
+    "Six D05 label-only rows and four LSE/agriculture scope rows remain blocked; row 149 remains quarantined. No invented identifiers."
   ]
 }
