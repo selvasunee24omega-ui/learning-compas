@@ -1,0 +1,662 @@
+{
+  "status": "draft",
+  "sourceCommit": "99b8a2ab6596a8cd457395cdd70e89cbbf974013",
+  "cross": [
+    {
+      "from": "science:SCI-LS-006",
+      "to": "math:D11",
+      "type": "related_to",
+      "sourceRows": [
+        50
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Germination",
+        "Line graphs"
+      ]
+    },
+    {
+      "from": "science:SCI-LS-012",
+      "to": "math:D20",
+      "type": "related_to",
+      "sourceRows": [
+        51
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Variation",
+        "Distribution"
+      ]
+    },
+    {
+      "from": "science:SCI-LS-011",
+      "to": "math:D36",
+      "type": "related_to",
+      "sourceRows": [
+        52,
+        247
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Heredity",
+        "Theoretical probability"
+      ]
+    },
+    {
+      "from": "science:SCI-EC-002",
+      "to": "math:D25",
+      "type": "related_to",
+      "sourceRows": [
+        55
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Populations",
+        "Sampling methods"
+      ]
+    },
+    {
+      "from": "science:SCI-EC-006",
+      "to": "math:X34",
+      "type": "related_to",
+      "sourceRows": [
+        58
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Food webs",
+        "Feedback and systems"
+      ]
+    },
+    {
+      "from": "science:SCI-EC-002",
+      "to": "math:D07",
+      "type": "related_to",
+      "sourceRows": [
+        240
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Populations",
+        "Tally and frequency"
+      ]
+    },
+    {
+      "from": "science:SCI-EC-002",
+      "to": "math:A37",
+      "type": "related_to",
+      "sourceRows": [
+        241
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Populations",
+        "Exponential functions"
+      ]
+    },
+    {
+      "from": "science:SCI-FM-002",
+      "to": "math:R12",
+      "type": "related_to",
+      "sourceRows": [
+        242
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Speed",
+        "Unit rate"
+      ]
+    },
+    {
+      "from": "science:SCI-EN-010",
+      "to": "math:R16",
+      "type": "related_to",
+      "sourceRows": [
+        243
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Efficiency",
+        "Percent meaning"
+      ]
+    },
+    {
+      "from": "science:SCI-SI-013",
+      "to": "math:M44",
+      "type": "related_to",
+      "sourceRows": [
+        244
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Uncertainty",
+        "Uncertainty"
+      ]
+    },
+    {
+      "from": "science:SCI-SI-010",
+      "to": "math:D25",
+      "type": "related_to",
+      "sourceRows": [
+        245
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Sampling",
+        "Sampling methods"
+      ]
+    },
+    {
+      "from": "science:SCI-ES-006",
+      "to": "math:D11",
+      "type": "related_to",
+      "sourceRows": [
+        246
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Weather",
+        "Line graphs"
+      ]
+    },
+    {
+      "from": "science:SCI-MT-006",
+      "to": "math:R36",
+      "type": "related_to",
+      "sourceRows": [
+        248
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Solutions",
+        "Mixtures and concentration"
+      ]
+    }
+  ],
+  "held": [
+    {
+      "row": 149,
+      "from": "SCI-WE-005",
+      "to": "SCI-WE-014",
+      "relation": "foundation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "Helpful background",
+      "context": "",
+      "section": "support2",
+      "blocked": true,
+      "disposition": "quarantine: reflection is not established foundation for magnetism"
+    },
+    {
+      "row": 219,
+      "from": "SCI-LS-005",
+      "to": "CAND-ART-008",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "representation",
+      "context": "Observe and draw leaf structure",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 220,
+      "from": "SCI-LS-016",
+      "to": "CAND-LIF-003",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Idli fermentation; no unknown cultures",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 221,
+      "from": "SCI-LS-016",
+      "to": "CAND-LIF-012",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Food enterprise and hygiene, not microbial experimentation",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 222,
+      "from": "SCI-EC-012",
+      "to": "CAND-LIF-006",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Water and material stewardship",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 223,
+      "from": "SCI-EC-012",
+      "to": "CAND-MAK-015",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "ethical consideration",
+      "context": "Evaluate environmental design consequences",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 224,
+      "from": "SCI-MT-001",
+      "to": "CAND-MAK-001",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Choose materials for purpose",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 225,
+      "from": "SCI-MT-001",
+      "to": "CAND-ART-012",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Craft material properties",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 226,
+      "from": "SCI-FM-008",
+      "to": "CAND-MAK-004",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Balance and stable structures",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 227,
+      "from": "SCI-FM-013",
+      "to": "CAND-MAK-006",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Everyday mechanisms",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 228,
+      "from": "SCI-EN-001",
+      "to": "CAND-MAK-007",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Energy systems",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 229,
+      "from": "SCI-WE-013",
+      "to": "CAND-MAK-008",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "safety context",
+      "context": "Electrical safety, no mains experiments",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 230,
+      "from": "SCI-WE-003",
+      "to": "CAND-MUS-005",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "related concept",
+      "context": "Frequency and perceived pitch, not identical definitions",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 231,
+      "from": "SCI-WE-002",
+      "to": "CAND-MUS-007",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "related concept",
+      "context": "Sound spectra and timbre",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 232,
+      "from": "SCI-WE-004",
+      "to": "CAND-ART-004",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "related concept",
+      "context": "Light and perceived colour; pigment distinction",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 233,
+      "from": "SCI-HB-002",
+      "to": "CAND-MOV-001",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "application",
+      "context": "Movement and anatomy",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 234,
+      "from": "SCI-HB-001",
+      "to": "CAND-INR-001",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "context",
+      "context": "Voluntary sensory noticing; no assessment",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 235,
+      "from": "SCI-SI-015",
+      "to": "CAND-LAN-021",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "communication",
+      "context": "Evidence-based argument",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 236,
+      "from": "SCI-SI-016",
+      "to": "CAND-LAN-013",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "communication",
+      "context": "Informational explanations",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 237,
+      "from": "SCI-SI-018",
+      "to": "CAND-MAK-005",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "related practice",
+      "context": "Revise models and prototypes",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 238,
+      "from": "SCI-SI-019",
+      "to": "CAND-REL-007",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "ethical consideration",
+      "context": "Consent in investigation",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 239,
+      "from": "SCI-SI-019",
+      "to": "CAND-MAK-015",
+      "relation": "application",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "ethical consideration",
+      "context": "Responsible invention",
+      "section": "cross1",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 249,
+      "from": "SCI-ES-010",
+      "to": "D05 Historical chronology",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "distinguish geological and human time scales",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 250,
+      "from": "SCI-ES-011",
+      "to": "D05 Historical chronology",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "fossil evidence versus historical artifacts",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 251,
+      "from": "SCI-ES-006",
+      "to": "D05 Livelihood geography",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "weather and work",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 252,
+      "from": "SCI-ES-007",
+      "to": "D05 Livelihood geography",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "climate and agricultural livelihoods",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 253,
+      "from": "SCI-ES-005",
+      "to": "B8G agricultural economics",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "water availability and production",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 254,
+      "from": "SCI-MT-003",
+      "to": "D05 Historical trade networks",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "material processing and exchange, context only",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 255,
+      "from": "SCI-MT-001",
+      "to": "D05 Historical trade networks",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "craft materials and provenance",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 256,
+      "from": "SCI-EC-012",
+      "to": "CAND-LIF-006",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "stewardship and resource tradeoffs",
+      "context": "",
+      "section": "cross2",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 257,
+      "from": "SCI-EN-010",
+      "to": "CAND-LIF-008",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "energy cost budgeting, fictional data",
+      "context": "",
+      "section": "cross2",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 258,
+      "from": "SCI-MT-001",
+      "to": "CAND-LIF-010",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "compare product properties and durability",
+      "context": "",
+      "section": "cross2",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 259,
+      "from": "SCI-LS-016",
+      "to": "CAND-LIF-012",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "food enterprise; overlaps prior tranche, not new unique edge",
+      "context": "",
+      "section": "cross2",
+      "blocked": false,
+      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+    },
+    {
+      "row": 260,
+      "from": "SCI-EC-009",
+      "to": "B8G agricultural economics",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "biodiversity and farm resilience, evidence needed",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 261,
+      "from": "SCI-EN-001",
+      "to": "LSE enterprise scope",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "energy inputs and production costs",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    },
+    {
+      "row": 262,
+      "from": "SCI-SI-019",
+      "to": "LSE enterprise scope",
+      "relation": "related",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881409717eeae6b9f1f74",
+      "subtype": "responsible innovation and affected stakeholders",
+      "context": "",
+      "section": "cross2",
+      "blocked": true,
+      "disposition": "hold: unresolved domain endpoint or semantic review"
+    }
+  ],
+  "notes": [
+    "Endpoint existence is not semantic or editorial approval. Preserve all source rows. No runtime edges."
+  ]
+}
