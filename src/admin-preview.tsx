@@ -1,0 +1,4 @@
+import './quiet-workspace.css'
+const sections=[['Content and knowledge','Review drafts, sources, vocabulary and resources.'],['Accounts and privacy','Account support and data-rights requests.'],['Safety and system health','Review safety checks and operational alerts.'],['Releases and licensing','Review approvals, rights and release readiness.'],['Staff and audit','Review staff permissions and administrative history.']]
+// Synthetic presentation only; never an authorization boundary.
+export function AdminPreview(){return <main className="quiet-workspace"><h1>LLC administration</h1><p role="note">Development preview. No live data or administrative access.</p><section aria-label="Overview"><h2>What needs attention?</h2><p>Review readiness before release.</p></section>{sections.map(([name,description])=><details key={name}><summary>{name}</summary><p>{description}</p><p>Not connected yet.</p></details>)}</main>}
