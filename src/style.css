@@ -171,3 +171,12 @@ details[open] summary svg{rotate:90deg}
   max-width: 100%;
   padding: .5rem;
 }
+
+/* Question-first Today entry. */
+.today-entry{margin:0 0 24px;padding:clamp(20px,4vw,36px);background:#fdfbf7;border:1px solid var(--line);border-radius:16px;max-width:830px}
+.today-entry p{color:var(--muted);margin-bottom:18px}
+.today-entry .button{background:#496650;min-height:48px}
+.today-entry .button:hover{background:#344b3a}
+.today-entry .secondary-button,.today-inspiration>summary{min-height:48px}
+.today-inspiration{margin:0 0 24px;max-width:none}
+.today-inspiration>summary{color:#344b3a;font-weight:650}
