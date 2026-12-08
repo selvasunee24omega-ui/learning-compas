@@ -38,3 +38,10 @@ test('direct resource retrieval also rejects expired and unmarked current affair
  assert.equal(resourceKnowledge(r,p,true,'2026-01-05').kind,'gap');
  assert.equal(resourceKnowledge(r,p,false,'2026-01-05').kind,'pause');
 })
+
+test('expired civic claims explain the review gap',()=>{
+ const p=pack([base]);
+ for(const result of [trustedKnowledge(question,p,true,'2026-01-11'),resourceKnowledge(p.resources[0],p,true,'2026-01-11')]){
+ assert.equal(result.kind,'gap'); assert.match(result.message,/renewed review/);
+ }
+})

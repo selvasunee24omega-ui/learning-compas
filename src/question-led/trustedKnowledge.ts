@@ -24,7 +24,7 @@ export function trustedKnowledge(question:string, verified:Pack|null|undefined, 
  const history=r.detail?.claims!==undefined?revisionHistory(r.detail.claims,r.detail.claimRevisions??[]):undefined
  if(history?.kind==='invalid') return {...gap,message:knowledgeGap.message}
  const claims=history?.kind==='valid'?history.active:undefined
- if(!civicAllowed(r,claims,asOf))return gap
+ if(!civicAllowed(r,claims,asOf))return {...gap,message:'Current affairs information needs renewed review before it can be shared.'}
  return {kind:'answer' as const, text:claims ? claims.map(c=>c.text).join(' ') : r.detail!.knowledge!,claims,revisions:history?.kind==='valid'?history.revisions:undefined,integrity:claims?'structured' as const:'legacy' as const,source:r.source!,resourceId:r.id,version:verified.version}
 }
 
@@ -36,7 +36,8 @@ export function resourceKnowledge(resource:Resource,verified:Pack|null|undefined
  const r=matches[0]
  if(r.detail?.claims!==undefined){
   const history=revisionHistory(r.detail.claims,r.detail.claimRevisions??[])
-  if(history.kind!=='valid'||!civicAllowed(r,history.active,asOf))return gap
+  if(history.kind!=='valid')return gap
+  if(!civicAllowed(r,history.active,asOf))return {...gap,message:'Current affairs information needs renewed review before it can be shared.'}
   return {kind:'answer' as const,text:history.active.map(c=>c.text).join(' '),claims:history.active,source:r.source!}
  }
  if(!civicAllowed(r,undefined,asOf)||r.detail?.claimRevisions!==undefined||!r.detail?.knowledge?.trim())return gap

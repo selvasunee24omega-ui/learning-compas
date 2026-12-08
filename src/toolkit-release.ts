@@ -103,10 +103,10 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
     // Civic content remains blocked until dedicated signed provenance review exists.
     if (record.knowledgeMode === 'current-affairs' || record.claims?.some(c => 'civic' in c)) throw Error('Civic release requires dedicated provenance review: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge,library} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge,library,knowledgeMode} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
-      status:'approved',safe:true,detail:{minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      status:'approved',safe:true,detail:{knowledgeMode,minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
       ...(library && {library:{medium:library.medium,creator:library.creator,identifier:library.identifier,culturalContext:library.culturalContext,purpose:library.purpose,readiness:library.readiness,accessRoute:library.accessRoute,availabilityChecked:library.availabilityChecked,permittedUse:library.permittedUse,accessibleAlternative:library.accessibleAlternative,introduction:library.introduction}}),
       ...(conceptualBridge && {conceptualBridge:{id:conceptualBridge.id,target:conceptualBridge.target,familiarSource:conceptualBridge.familiarSource,sharedRelationship:conceptualBridge.sharedRelationship,limitation:conceptualBridge.limitation,source:conceptualBridge.source}}),
       ...(claimRevisions && {claimRevisions:claimRevisions.map(r=>({previousId:r.previousId,replacementId:r.replacementId,reason:r.reason,kind:r.kind,source:r.source,date:r.date}))}),
