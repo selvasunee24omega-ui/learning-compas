@@ -1003,31 +1003,31 @@ function App() {
     </div></header>
     <main ref={main} tabIndex={-1} className="shell">
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
-      {section === 'today' && <>
-        <header className="welcome"><p className="eyebrow"><Sun size={15}/>{date.toLocaleDateString('en', {weekday:'long',month:'long',day:'numeric'})}</p><h1>Hello, curious family.</h1><p>What might we notice together today?</p></header>
-        <details className="collection"><summary>New here? A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day. There is no required lesson or reflection to finish.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them. Keep safety boundaries clear while welcoming questions.</p><p>Recording is optional. Avoid unnecessary personal details and review <a className="text-link" href="#library">journal privacy and backup information</a> before saving family notes or images.</p></details>
-        <section className="collection today-entry" aria-labelledby="today-entry-title">
-          <h2 id="today-entry-title">What caught your child’s attention?</h2>
-          <p>A question, an observation, or a little discovery. Begin wherever curiosity begins.</p>
+      {section === 'today' && <div className="today-quiet">
+        <header className="welcome"><h1>Hello, curious hearts.</h1></header>
+        <section className="today-entry" aria-labelledby="today-entry-title">
+          <h2 id="today-entry-title">What are we wondering today?</h2>
           <div className="form-actions">
             <a className="button" href="#wonder">Bring a question</a>
             <a className="secondary-button" href="#observe">Share a noticing</a>
           </div>
         </section>
-        <details className="collection today-inspiration"><summary>I’d love a little inspiration <ChevronRight size={17}/></summary>
+        <details className="today-inspiration today-fold"><summary>I’d love a little inspiration <ChevronRight size={17}/></summary>
         <section className="hero" aria-labelledby="daily-title">
           <MomentToNotice/>
           <img src="/meadow.jpg" alt="Soft morning light across a grassy meadow"/>
         </section>
+          <aside className="activity"><img src="/leaves.jpg" alt="Green leaves in soft light"/><div><p className="eyebrow"><Leaf size={14}/> A small thing to try</p><h2>A leaf’s hidden lines</h2><p>Place a fallen leaf under paper and rub gently with the side of a crayon. Look closely at the pattern that appears.</p><a className="text-link" href="#observe">Record what you notice</a></div></aside>
         </details>
-        <div className="home-grid">
+        <a className="today-journal" href="#library"><span>Our living wonders</span><ChevronRight size={17}/></a>
+        <details className="today-fold"><summary>Return to a wonder <ChevronRight size={17}/></summary>
           <section className="home-questions"><div className="section-bar"><h2>Questions we’re carrying</h2><a className="text-link" href="#wonder"><Plus size={16}/> Add a question</a></div>
             {carrying.length ? questionRows(carrying.slice(0,3)) : <p>What did you wonder about today?</p>}
           </section>
-          <aside className="activity"><img src="/leaves.jpg" alt="Green leaves in soft light"/><div><p className="eyebrow"><Leaf size={14}/> A small thing to try</p><h2>A leaf’s hidden lines</h2><p>Place a fallen leaf under paper and rub gently with the side of a crayon. Look closely at the pattern that appears.</p><a className="text-link" href="#observe">Record what you notice</a></div></aside>
-        </div>
         <section className="recent"><div className="section-bar"><h2>Recent discoveries</h2><a className="text-link" href="#library">Open the library <ChevronRight size={16}/></a></div><div className="recent-grid">{recent.map(item => <a key={item.id} href={'#library/' + item.id}><Sprout size={20}/><span className="eyebrow">{item.label} · {readable(item.date)}</span><h3>{item.title}</h3></a>)}</div></section>
-      </>}
+        </details>
+        <details className="collection"><summary>New here? A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day. There is no required lesson or reflection to finish.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them. Keep safety boundaries clear while welcoming questions.</p><p>Recording is optional. Avoid unnecessary personal details and review <a className="text-link" href="#library">journal privacy and backup information</a> before saving family notes or images.</p></details>
+      </div>}
       {section === 'observe' && <>
         <PageHeading label="Observe" title={observation ? 'Edit observation' : 'Make a field note'}>Put what you noticed into your own words.</PageHeading>
         {selected && !observation ? <p>That observation could not be found. <a className="text-link" href="#library">Open the journal</a></p>
