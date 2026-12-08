@@ -28,7 +28,7 @@ for(const width of [360,1280]){
 }
 
 test('optional fictional recall clears on child switch',async({page})=>{
- await page.goto('/tests/fixtures/family-profile.html');
+ await page.goto('http://127.0.0.1:4192/tests/fixtures/family-profile.html');
  await page.getByLabel('Choose child').selectOption('fixture-b');
  await expect(page.getByText('Why does the Sun shine?')).toBeHidden();
  await page.getByText('Revisit an earlier wonder',{exact:true}).click();
