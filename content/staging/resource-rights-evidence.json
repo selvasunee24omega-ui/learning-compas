@@ -1,0 +1,26 @@
+{
+  "status": "draft",
+  "reviewDate": "2026-12-08",
+  "records": [
+    {
+      "work": "Impression III (Concert)",
+      "source": "https://www.lenbachhaus.de/digital/sammlung-online/detail/impression-iii-konzert-30012206",
+      "asset": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Impression_III_(Konzert)_-_GMS_78_-_Lenbachhaus.jpg",
+      "identity": "1911, GMS 78",
+      "rightsEvidence": "Commons identifies this reproduction as CC BY-SA 4.0; attribution, licence link, change notice and applicable share-alike required. Confirm institutional licence provenance before use.",
+      "runtimeEligible": false
+    },
+    {
+      "ids": [
+        "gic-001:R11",
+        "llc63:sky:seasons"
+      ],
+      "policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rightsEvidence": "General NASA media policy reviewed; third-party material, logos, identifiable persons and endorsement restrictions apply. Exact page assets and link suitability not checked.",
+      "runtimeEligible": false
+    }
+  ],
+  "notes": [
+    "Partial source review only. Other works remain pending. No media downloaded or embedded; no legal or editorial clearance."
+  ]
+}
