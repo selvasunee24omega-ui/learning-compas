@@ -1,0 +1,434 @@
+{
+  "status": "draft",
+  "sourceCommit": "17981326dfb45226c5d8d8f58000a0f7dec5acbc",
+  "math": [
+    {
+      "from": "science:SCI-LS-006",
+      "to": "math:D11",
+      "type": "related_to",
+      "sourceRows": [
+        50
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Germination",
+        "Line graphs"
+      ],
+      "semanticReviewCandidate": "Plot repeated measurements over time; do not infer continuous change from sparse observations.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-LS-012",
+      "to": "math:D20",
+      "type": "related_to",
+      "sourceRows": [
+        51
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Variation",
+        "Distribution"
+      ],
+      "semanticReviewCandidate": "Describe observed variation; avoid ranking children or treating all variation as normally distributed.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-LS-011",
+      "to": "math:D36",
+      "type": "related_to",
+      "sourceRows": [
+        52,
+        247
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Heredity",
+        "Theoretical probability"
+      ],
+      "semanticReviewCandidate": "Use simplified inheritance models only with explicit limits; no personal genetic predictions.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-EC-002",
+      "to": "math:D25",
+      "type": "related_to",
+      "sourceRows": [
+        55
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Populations",
+        "Sampling methods"
+      ],
+      "semanticReviewCandidate": "Sampling estimates populations; explain representativeness and uncertainty.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-EC-006",
+      "to": "math:X34",
+      "type": "related_to",
+      "sourceRows": [
+        58
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Food webs",
+        "Feedback and systems"
+      ],
+      "semanticReviewCandidate": "Food webs represent feeding relationships; feedback requires a separately justified mechanism.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-EC-002",
+      "to": "math:D07",
+      "type": "related_to",
+      "sourceRows": [
+        240
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Populations",
+        "Tally and frequency"
+      ],
+      "semanticReviewCandidate": "Count observations with consistent units; counts are not necessarily population estimates.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-EC-002",
+      "to": "math:A37",
+      "type": "related_to",
+      "sourceRows": [
+        241
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Populations",
+        "Exponential functions"
+      ],
+      "semanticReviewCandidate": "Exponential growth is a conditional model, not a universal population trajectory.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-FM-002",
+      "to": "math:R12",
+      "type": "related_to",
+      "sourceRows": [
+        242
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Speed",
+        "Unit rate"
+      ],
+      "semanticReviewCandidate": "Compare distance per unit time; distinguish average and instantaneous speed.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-EN-010",
+      "to": "math:R16",
+      "type": "related_to",
+      "sourceRows": [
+        243
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Efficiency",
+        "Percent meaning"
+      ],
+      "semanticReviewCandidate": "Specify useful output and total input in compatible units.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-SI-013",
+      "to": "math:M44",
+      "type": "related_to",
+      "sourceRows": [
+        244
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Uncertainty",
+        "Uncertainty"
+      ],
+      "semanticReviewCandidate": "Distinguish measurement uncertainty from broader scientific uncertainty.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-SI-010",
+      "to": "math:D25",
+      "type": "related_to",
+      "sourceRows": [
+        245
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Sampling",
+        "Sampling methods"
+      ],
+      "semanticReviewCandidate": "Compare sampling approaches and limitations without claiming representativeness automatically.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-ES-006",
+      "to": "math:D11",
+      "type": "related_to",
+      "sourceRows": [
+        246
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Weather",
+        "Line graphs"
+      ],
+      "semanticReviewCandidate": "Plot weather measurements with units and dates; weather is not climate.",
+      "runtimeEligible": false
+    },
+    {
+      "from": "science:SCI-MT-006",
+      "to": "math:R36",
+      "type": "related_to",
+      "sourceRows": [
+        248
+      ],
+      "status": "draft",
+      "endpointVerified": true,
+      "labels": [
+        "Solutions",
+        "Mixtures and concentration"
+      ],
+      "semanticReviewCandidate": "Specify concentration units and distinguish dissolved solutions from mixtures generally.",
+      "runtimeEligible": false
+    }
+  ],
+  "other": [
+    {
+      "row": 219,
+      "from": "science:SCI-LS-005",
+      "to": "CAND-ART-008",
+      "label": "observational drawing",
+      "semanticReviewCandidate": "Observe and draw leaf structure",
+      "runtimeEligible": false
+    },
+    {
+      "row": 220,
+      "from": "science:SCI-LS-016",
+      "to": "CAND-LIF-003",
+      "label": "food preparation",
+      "semanticReviewCandidate": "Idli fermentation; no unknown cultures",
+      "runtimeEligible": false
+    },
+    {
+      "row": 221,
+      "from": "science:SCI-LS-016",
+      "to": "CAND-LIF-012",
+      "label": "entrepreneurship",
+      "semanticReviewCandidate": "Food enterprise and hygiene, not microbial experimentation",
+      "runtimeEligible": false
+    },
+    {
+      "row": 222,
+      "from": "science:SCI-EC-012",
+      "to": "CAND-LIF-006",
+      "label": "resource stewardship",
+      "semanticReviewCandidate": "Water and material stewardship",
+      "runtimeEligible": false
+    },
+    {
+      "row": 223,
+      "from": "science:SCI-EC-012",
+      "to": "CAND-MAK-015",
+      "label": "design ethics",
+      "semanticReviewCandidate": "Evaluate environmental design consequences",
+      "runtimeEligible": false
+    },
+    {
+      "row": 224,
+      "from": "science:SCI-MT-001",
+      "to": "CAND-MAK-001",
+      "label": "material selection",
+      "semanticReviewCandidate": "Choose materials for purpose",
+      "runtimeEligible": false
+    },
+    {
+      "row": 225,
+      "from": "science:SCI-MT-001",
+      "to": "CAND-ART-012",
+      "label": "craft and materials",
+      "semanticReviewCandidate": "Craft material properties",
+      "runtimeEligible": false
+    },
+    {
+      "row": 226,
+      "from": "science:SCI-FM-008",
+      "to": "CAND-MAK-004",
+      "label": "structural stability",
+      "semanticReviewCandidate": "Balance and stable structures",
+      "runtimeEligible": false
+    },
+    {
+      "row": 227,
+      "from": "science:SCI-FM-013",
+      "to": "CAND-MAK-006",
+      "label": "mechanisms",
+      "semanticReviewCandidate": "Everyday mechanisms",
+      "runtimeEligible": false
+    },
+    {
+      "row": 228,
+      "from": "science:SCI-EN-001",
+      "to": "CAND-MAK-007",
+      "label": "energy systems",
+      "semanticReviewCandidate": "Energy systems",
+      "runtimeEligible": false
+    },
+    {
+      "row": 229,
+      "from": "science:SCI-WE-013",
+      "to": "CAND-MAK-008",
+      "label": "electrical safety",
+      "semanticReviewCandidate": "Electrical safety, no mains experiments",
+      "runtimeEligible": false
+    },
+    {
+      "row": 230,
+      "from": "science:SCI-WE-003",
+      "to": "CAND-MUS-005",
+      "label": "pitch",
+      "semanticReviewCandidate": "Frequency and perceived pitch, not identical definitions",
+      "runtimeEligible": false
+    },
+    {
+      "row": 231,
+      "from": "science:SCI-WE-002",
+      "to": "CAND-MUS-007",
+      "label": "timbre",
+      "semanticReviewCandidate": "Sound spectra and timbre",
+      "runtimeEligible": false
+    },
+    {
+      "row": 232,
+      "from": "science:SCI-WE-004",
+      "to": "CAND-ART-004",
+      "label": "colour",
+      "semanticReviewCandidate": "Light and perceived colour; pigment distinction",
+      "runtimeEligible": false
+    },
+    {
+      "row": 233,
+      "from": "science:SCI-HB-002",
+      "to": "CAND-MOV-001",
+      "label": "body movement",
+      "semanticReviewCandidate": "Movement and anatomy",
+      "runtimeEligible": false
+    },
+    {
+      "row": 234,
+      "from": "science:SCI-HB-001",
+      "to": "CAND-INR-001",
+      "label": "sensory noticing",
+      "semanticReviewCandidate": "Voluntary sensory noticing; no assessment",
+      "runtimeEligible": false
+    },
+    {
+      "row": 235,
+      "from": "science:SCI-SI-015",
+      "to": "CAND-LAN-021",
+      "label": "argument and rhetoric",
+      "semanticReviewCandidate": "Evidence-based argument",
+      "runtimeEligible": false
+    },
+    {
+      "row": 236,
+      "from": "science:SCI-SI-016",
+      "to": "CAND-LAN-013",
+      "label": "informational text",
+      "semanticReviewCandidate": "Informational explanations",
+      "runtimeEligible": false
+    },
+    {
+      "row": 237,
+      "from": "science:SCI-SI-018",
+      "to": "CAND-MAK-005",
+      "label": "prototype and iteration",
+      "semanticReviewCandidate": "Revise models and prototypes",
+      "runtimeEligible": false
+    },
+    {
+      "row": 238,
+      "from": "science:SCI-SI-019",
+      "to": "CAND-REL-007",
+      "label": "consent",
+      "semanticReviewCandidate": "Consent in investigation",
+      "runtimeEligible": false
+    },
+    {
+      "row": 239,
+      "from": "science:SCI-SI-019",
+      "to": "CAND-MAK-015",
+      "label": "design ethics",
+      "semanticReviewCandidate": "Responsible invention",
+      "runtimeEligible": false
+    },
+    {
+      "row": 256,
+      "from": "science:SCI-EC-012",
+      "to": "CAND-LIF-006",
+      "label": "resource stewardship",
+      "semanticReviewCandidate": "stewardship and resource tradeoffs",
+      "runtimeEligible": false
+    },
+    {
+      "row": 257,
+      "from": "science:SCI-EN-010",
+      "to": "CAND-LIF-008",
+      "label": "budgeting",
+      "semanticReviewCandidate": "energy cost budgeting, fictional data",
+      "runtimeEligible": false
+    },
+    {
+      "row": 258,
+      "from": "science:SCI-MT-001",
+      "to": "CAND-LIF-010",
+      "label": "consumer awareness",
+      "semanticReviewCandidate": "compare product properties and durability",
+      "runtimeEligible": false
+    },
+    {
+      "row": 259,
+      "from": "science:SCI-LS-016",
+      "to": "CAND-LIF-012",
+      "label": "entrepreneurship",
+      "semanticReviewCandidate": "food enterprise; overlaps prior tranche, not new unique edge",
+      "runtimeEligible": false
+    }
+  ],
+  "heldRows": [
+    149,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    260,
+    261,
+    262
+  ],
+  "notes": [
+    "Optional contextual bridges, not prerequisite or recommendation rules. All remain draft; source and age-band review pending.",
+    "Repeated source rows retained; do not count as unique relationships."
+  ]
+}
