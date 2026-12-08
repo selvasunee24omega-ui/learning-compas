@@ -15,6 +15,8 @@ for(const width of [360,1280]){
  await expect(draft).toHaveValue('')
  await chooser.selectOption('fixture-a')
  await expect(draft).toHaveValue('')
+ await expect(page.getByLabel('Developmental band',{exact:true})).toBeHidden()
+ await page.getByText('Add a child',{exact:true}).click()
  await page.getByLabel('Developmental band',{exact:true}).selectOption('15-18')
  await page.getByRole('button',{name:'Add fictional child'}).focus()
  await page.keyboard.press('Enter')

@@ -1,3 +1,4 @@
+import './quiet-workspace.css'
 import {useState} from 'react'
 import type {AgeBand} from './inquiry'
 type Profile={id:string;name:string;band:AgeBand}
@@ -15,5 +16,5 @@ export function FamilyProfilePreview(){
  const [band,setBand]=useState<AgeBand>('unknown')
  const active=profiles.find(p=>p.id===selected)!
  function select(id:string){if(id!==selected){setSelected(id);setGeneration(g=>g+1)}}
- return <section aria-label="Family profile preview"><h2>Our family</h2><p role="note">Fictional development preview. Nothing is stored. Switching clears this temporary draft.</p><label>Choose child <select value={selected} onChange={e=>select(e.target.value)}>{profiles.map(p=><option key={p.id} value={p.id}>{p.name}</option>)}</select></label><p role="status">Viewing {active.name}</p><ChildWorkspace key={active.id+':'+generation} profile={active}/><fieldset><legend>Add fictional profile</legend><label htmlFor="fixture-development-band">Developmental band</label><select id="fixture-development-band" value={band} onChange={e=>setBand(e.target.value as AgeBand)}>{bands.map(b=><option key={b}>{b}</option>)}</select><button type="button" onClick={()=>{const id=crypto.randomUUID();setProfiles(p=>[...p,{id,name:'Child '+(p.length+1),band}]);select(id)}}>Add fictional child</button></fieldset></section>
+ return <section className="quiet-workspace" aria-label="Family profile preview"><h2>Our family</h2><p role="note">Fictional development preview. Nothing is stored. Switching clears this temporary draft.</p><label>Choose child <select value={selected} onChange={e=>select(e.target.value)}>{profiles.map(p=><option key={p.id} value={p.id}>{p.name}</option>)}</select></label><p role="status">Viewing {active.name}</p><ChildWorkspace key={active.id+':'+generation} profile={active}/><details><summary>Add a child</summary><fieldset><legend>Fictional profile</legend><label htmlFor="fixture-development-band">Developmental band</label><select id="fixture-development-band" value={band} onChange={e=>setBand(e.target.value as AgeBand)}>{bands.map(b=><option key={b}>{b}</option>)}</select><button type="button" onClick={()=>{const id=crypto.randomUUID();setProfiles(p=>[...p,{id,name:'Child '+(p.length+1),band}]);select(id)}}>Add fictional child</button></fieldset></details></section>
 }

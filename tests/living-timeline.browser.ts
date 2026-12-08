@@ -7,6 +7,8 @@ for(const width of [360,1280]){
   await expect(page.getByRole('listitem')).toHaveCount(2)
   await expect(page.getByRole('listitem').first()).toContainText('Example ancient event')
   await expect(page.getByText('Unencountered fixture')).toHaveCount(0)
+  await expect(page.getByLabel('Subject')).toBeHidden()
+  await page.getByText('Filter discoveries',{exact:true}).click()
   await page.getByLabel('Subject').selectOption('Science')
   await expect(page.getByRole('listitem')).toHaveCount(1)
   await expect(page.getByRole('listitem')).toContainText('Example scientific discovery')
@@ -14,6 +16,7 @@ for(const width of [360,1280]){
   await expect(page.getByRole('listitem')).toHaveCount(1)
   await page.getByText('Source',{exact:true}).click()
   await expect(page.getByText('Synthetic fixture — not a historical source')).toBeVisible()
+  await page.getByText('Make time your own',{exact:true}).click()
   await page.getByRole('button',{name:'Dismiss note'}).focus()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('complementary',{name:'Make time your own'})).toHaveCount(0)
@@ -28,6 +31,7 @@ for(const width of [360,1280]){
 
 test('voluntary save, correction and removal in synthetic preview',async({page})=>{
  await page.goto('http://127.0.0.1:4191/tests/fixtures/living-timeline.html')
+ await page.getByText('Manage encounters',{exact:true}).click()
  const save=page.getByRole('button',{name:'Save encountered event'})
  await expect(save).toBeDisabled()
  await page.getByLabel('Personal note').fill('My fictional observation')

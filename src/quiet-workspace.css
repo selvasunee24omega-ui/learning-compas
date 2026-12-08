@@ -1,0 +1,15 @@
+.quiet-workspace { max-width: 680px; margin: 0 auto; padding: clamp(16px,4vw,32px); color: #34483e; background: #faf9f5; font: 16px/1.6 system-ui,sans-serif; box-sizing:border-box; overflow-wrap:anywhere; }
+.quiet-workspace .quiet-workspace { padding:0; }
+.quiet-workspace h2 { font-size: 1.5rem; font-weight: 550; margin: 0 0 12px; }
+.quiet-workspace h3 { font-size: 1rem; font-weight: 600; }
+.quiet-workspace p { margin: 8px 0 16px; }
+.quiet-workspace [role=note] { font-size: .85rem; color:#52645a; }
+.quiet-workspace details { border-top:1px solid #dce2d9; margin:12px 0; }
+.quiet-workspace summary { cursor:pointer; padding:12px 0; min-height:48px; box-sizing:border-box; }
+.quiet-workspace label { display:block; margin:12px 0; }
+.quiet-workspace input:not([type=checkbox]), .quiet-workspace select, .quiet-workspace button { font:inherit; max-width:100%; min-height:44px; box-sizing:border-box; border:1px solid #9ba99c; border-radius:8px; padding:8px 12px; background:#fff; color:#34483e; }
+.quiet-workspace button:disabled { opacity:.55; }
+.quiet-workspace :focus-visible { outline:3px solid #476c55; outline-offset:3px; }
+.quiet-workspace ol { padding-left:24px; }
+.quiet-workspace li { padding:8px 0 16px; }
+.quiet-workspace fieldset { min-width:0; border:0; padding:0; }
