@@ -1,0 +1,96 @@
+{
+  "status": "draft",
+  "sourceCommit": "dfaeb06a27a23d80e771bdce83e8df22e86d4cc6",
+  "notionSource": "https://app.notion.com/p/424ff1fabf1881daadddc8d2864a0e5c",
+  "existingAliasCandidates": [
+    {
+      "ids": [
+        "gic-001:R11",
+        "llc63:sky:seasons"
+      ],
+      "locator": "https://spaceplace.nasa.gov/seasons/en/",
+      "reason": "Same title and URL; retain both contextual records until asset/version and guidance reconciliation."
+    }
+  ],
+  "unresolvedExisting": [
+    {
+      "id": "gic-001:R05",
+      "reason": "No specific recording or source; do not equate with unspecified Chaurasia candidate."
+    }
+  ],
+  "records": [
+    {
+      "creator": "Kandinsky",
+      "title": "Impression III (Concert)",
+      "locator": null,
+      "kind": "art",
+      "existingResourceId": null,
+      "status": "draft",
+      "runtimeEligible": false,
+      "review": "Exact edition/asset, source, contextual suitability and per-use rights pending; no verified equivalence to existing pack."
+    },
+    {
+      "creator": "John Cage",
+      "title": "4′33″",
+      "locator": null,
+      "kind": "music",
+      "existingResourceId": null,
+      "status": "draft",
+      "runtimeEligible": false,
+      "review": "Exact edition/asset, source, contextual suitability and per-use rights pending; no verified equivalence to existing pack."
+    },
+    {
+      "creator": "Hariprasad Chaurasia",
+      "title": "Unspecified recording",
+      "locator": null,
+      "kind": "music",
+      "existingResourceId": null,
+      "status": "draft",
+      "runtimeEligible": false,
+      "review": "Exact edition/asset, source, contextual suitability and per-use rights pending; no verified equivalence to existing pack."
+    },
+    {
+      "creator": "Hokusai",
+      "title": "Great Wave",
+      "locator": null,
+      "kind": "art",
+      "existingResourceId": null,
+      "status": "draft",
+      "runtimeEligible": false,
+      "review": "Exact edition/asset, source, contextual suitability and per-use rights pending; no verified equivalence to existing pack."
+    },
+    {
+      "creator": "Rabindranath Tagore",
+      "title": "The Champa Flower",
+      "locator": "https://www.gutenberg.org/cache/epub/6520/pg6520-images.html",
+      "kind": "literature",
+      "existingResourceId": null,
+      "status": "draft",
+      "runtimeEligible": false,
+      "review": "Exact edition/asset, source, contextual suitability and per-use rights pending; no verified equivalence to existing pack."
+    },
+    {
+      "creator": "Rabindranath Tagore",
+      "title": "Paper Boats",
+      "locator": "https://bichitra.jdvu.ac.in/bibliography/master_list_poems_and_songs.php",
+      "kind": "literature",
+      "existingResourceId": null,
+      "status": "draft",
+      "runtimeEligible": false,
+      "review": "Exact edition/asset, source, contextual suitability and per-use rights pending; no verified equivalence to existing pack."
+    },
+    {
+      "creator": "Deepanjana Pal; Rajiv Eipe",
+      "title": "A Book for Puchku",
+      "locator": "https://stories-littleleaf.com/books/3005/",
+      "kind": "literature",
+      "existingResourceId": null,
+      "status": "draft",
+      "runtimeEligible": false,
+      "review": "Exact edition/asset, source, contextual suitability and per-use rights pending; no verified equivalence to existing pack."
+    }
+  ],
+  "notes": [
+    "Selected named examples only, not exhaustive catalogue. No new canonical IDs, external source verification or rights clearance."
+  ]
+}
