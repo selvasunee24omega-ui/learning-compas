@@ -45,3 +45,23 @@ test('expired civic claims explain the review gap',()=>{
  assert.equal(result.kind,'gap'); assert.match(result.message,/renewed review/);
  }
 })
+
+test('fictional party labels do not alter structural evidence standards',()=>{
+ for(const party of ['Fictional Party A','Fictional Party B']){
+  const claim={...base,text:party+' proposed a measure.',civic:{...base.civic,attribution:party}};
+  assert.equal(validCivicClaim(claim,'2026-01-05'),true);
+  assert.equal(validCivicClaim(claim,'2026-01-11'),false);
+  assert.equal(validCivicClaim({...claim,civic:{...claim.civic,role:'allegation'}},'2026-01-05'),false);
+ }
+});
+test('unresolved competing accounts require explicit uncertainty',()=>{
+ const claim={...base,kind:'interpretation',text:'Two fictional accounts disagree.',limitation:'The available evidence does not resolve the disagreement.',civic:{...base.civic,role:'unresolved'}};
+ assert.equal(validCivicClaim(claim,'2026-01-05'),true);
+ assert.equal(validCivicClaim({...claim,limitation:undefined},'2026-01-05'),false);
+ assert.equal(validCivicClaim({...claim,kind:'fact'},'2026-01-05'),false);
+});
+test('ambiguous reviewed concept matches abstain instead of choosing a side',()=>{
+ const p=pack([base]);
+ p.offerings.push({...p.offerings[0],conceptId:'other-fixture'});
+ assert.equal(trustedKnowledge(question,p,true,'2026-01-05').kind,'gap');
+});
