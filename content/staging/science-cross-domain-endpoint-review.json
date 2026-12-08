@@ -198,7 +198,10 @@
       "context": "",
       "section": "support2",
       "blocked": true,
-      "disposition": "quarantine: reflection is not established foundation for magnetism"
+      "disposition": "quarantine: reflection is not established foundation for magnetism",
+      "semanticReviewCandidate": "Reject proposed prerequisite: optical reflection is not required to understand magnetism. Preserve original row for provenance.",
+      "nextOwner": "science editorial review",
+      "runtimeEligible": false
     },
     {
       "row": 219,
@@ -528,7 +531,10 @@
       "blocked": true,
       "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
       "atlasLabel": "Historical chronology",
-      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+      "semanticReviewCandidate": "Compare geological time with human historical chronology; not interchangeable timescales.",
+      "nextOwner": "existing D05 canonical concept reconciliation",
+      "runtimeEligible": false
     },
     {
       "row": 250,
@@ -543,7 +549,10 @@
       "blocked": true,
       "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
       "atlasLabel": "Historical chronology",
-      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+      "semanticReviewCandidate": "Compare fossil evidence with historical artifacts; distinguish dating and interpretation methods.",
+      "nextOwner": "existing D05 canonical concept reconciliation",
+      "runtimeEligible": false
     },
     {
       "row": 251,
@@ -558,7 +567,10 @@
       "blocked": true,
       "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
       "atlasLabel": "Livelihood geography",
-      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+      "semanticReviewCandidate": "Explore how weather affects work without assuming a single livelihood response.",
+      "nextOwner": "existing D05 canonical concept reconciliation",
+      "runtimeEligible": false
     },
     {
       "row": 252,
@@ -573,7 +585,10 @@
       "blocked": true,
       "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
       "atlasLabel": "Livelihood geography",
-      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+      "semanticReviewCandidate": "Connect climate to agricultural livelihoods with regional and social context.",
+      "nextOwner": "existing D05 canonical concept reconciliation",
+      "runtimeEligible": false
     },
     {
       "row": 253,
@@ -587,7 +602,10 @@
       "section": "cross2",
       "blocked": true,
       "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
-      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522",
+      "semanticReviewCandidate": "Water availability and agricultural production; defer endpoint to existing agriculture economics review.",
+      "nextOwner": "existing LSE/A3-GAP-01",
+      "runtimeEligible": false
     },
     {
       "row": 254,
@@ -602,7 +620,10 @@
       "blocked": true,
       "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
       "atlasLabel": "Historical trade networks",
-      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+      "semanticReviewCandidate": "Connect material processing and exchange using specific historically sourced examples.",
+      "nextOwner": "existing D05 canonical concept reconciliation",
+      "runtimeEligible": false
     },
     {
       "row": 255,
@@ -617,7 +638,10 @@
       "blocked": true,
       "disposition": "Exact Atlas label verified; no canonical ID; remain blocked pending semantic review",
       "atlasLabel": "Historical trade networks",
-      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6"
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+      "semanticReviewCandidate": "Trace craft material provenance and exchange without assuming trade routes.",
+      "nextOwner": "existing D05 canonical concept reconciliation",
+      "runtimeEligible": false
     },
     {
       "row": 256,
@@ -691,7 +715,10 @@
       "section": "cross2",
       "blocked": true,
       "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
-      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522",
+      "semanticReviewCandidate": "Explore biodiversity and agricultural resilience only with context-specific evidence.",
+      "nextOwner": "existing LSE/A3-GAP-01",
+      "runtimeEligible": false
     },
     {
       "row": 261,
@@ -705,7 +732,10 @@
       "section": "cross2",
       "blocked": true,
       "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
-      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522",
+      "semanticReviewCandidate": "Connect energy inputs and production costs; distinguish energy quantities from monetary costs.",
+      "nextOwner": "existing LSE/A3-GAP-01",
+      "runtimeEligible": false
     },
     {
       "row": 262,
@@ -719,12 +749,16 @@
       "section": "cross2",
       "blocked": true,
       "disposition": "Founder scope reference verified; exact concept endpoint unresolved; defer to existing LSE/A3-GAP-01 audit",
-      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522"
+      "scopeSource": "https://app.notion.com/p/42dff1fabf1881a28788f2c8f2b22522",
+      "semanticReviewCandidate": "Consider affected stakeholders and responsible innovation without prescriptive enterprise advice.",
+      "nextOwner": "existing LSE/A3-GAP-01",
+      "runtimeEligible": false
     }
   ],
   "notes": [
     "Endpoint existence is not semantic or editorial approval. Preserve all source rows. No runtime edges.",
     "Atlas candidate labels verified by exact table row; no promotion or new IDs.",
-    "Six D05 label-only rows and four LSE/agriculture scope rows remain blocked; row 149 remains quarantined. No invented identifiers."
+    "Six D05 label-only rows and four LSE/agriculture scope rows remain blocked; row 149 remains quarantined. No invented identifiers.",
+    "2026-12-08: all eleven blocked rows have explicit semantic review proposals and ownership routing; no endpoint approval or unblock. Row 149 proposed rejection, pending editorial confirmation."
   ]
 }
