@@ -211,7 +211,9 @@
       "context": "Observe and draw leaf structure",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "observational drawing",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 220,
@@ -224,7 +226,9 @@
       "context": "Idli fermentation; no unknown cultures",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "food preparation",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 221,
@@ -237,7 +241,9 @@
       "context": "Food enterprise and hygiene, not microbial experimentation",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "entrepreneurship",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 222,
@@ -250,7 +256,9 @@
       "context": "Water and material stewardship",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "resource stewardship",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 223,
@@ -263,7 +271,9 @@
       "context": "Evaluate environmental design consequences",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "design ethics",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 224,
@@ -276,7 +286,9 @@
       "context": "Choose materials for purpose",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "material selection",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 225,
@@ -289,7 +301,9 @@
       "context": "Craft material properties",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "craft and materials",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 226,
@@ -302,7 +316,9 @@
       "context": "Balance and stable structures",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "structural stability",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 227,
@@ -315,7 +331,9 @@
       "context": "Everyday mechanisms",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "mechanisms",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 228,
@@ -328,7 +346,9 @@
       "context": "Energy systems",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "energy systems",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 229,
@@ -341,7 +361,9 @@
       "context": "Electrical safety, no mains experiments",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "electrical safety",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 230,
@@ -354,7 +376,9 @@
       "context": "Frequency and perceived pitch, not identical definitions",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "pitch",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 231,
@@ -367,7 +391,9 @@
       "context": "Sound spectra and timbre",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "timbre",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 232,
@@ -380,7 +406,9 @@
       "context": "Light and perceived colour; pigment distinction",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "colour",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 233,
@@ -393,7 +421,9 @@
       "context": "Movement and anatomy",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "body movement",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 234,
@@ -406,7 +436,9 @@
       "context": "Voluntary sensory noticing; no assessment",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "sensory noticing",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 235,
@@ -419,7 +451,9 @@
       "context": "Evidence-based argument",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "argument and rhetoric",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 236,
@@ -432,7 +466,9 @@
       "context": "Informational explanations",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "informational text",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 237,
@@ -445,7 +481,9 @@
       "context": "Revise models and prototypes",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "prototype and iteration",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 238,
@@ -458,7 +496,9 @@
       "context": "Consent in investigation",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "consent",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 239,
@@ -471,7 +511,9 @@
       "context": "Responsible invention",
       "section": "cross1",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "design ethics",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 249,
@@ -575,7 +617,9 @@
       "context": "",
       "section": "cross2",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "resource stewardship",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 257,
@@ -588,7 +632,9 @@
       "context": "",
       "section": "cross2",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "budgeting",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 258,
@@ -601,7 +647,9 @@
       "context": "",
       "section": "cross2",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "consumer awareness",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 259,
@@ -614,7 +662,9 @@
       "context": "",
       "section": "cross2",
       "blocked": false,
-      "disposition": "hold: candidate endpoint not verified in canonical snapshots"
+      "disposition": "Atlas candidate identifier verified; canonical runtime membership and semantic approval pending",
+      "atlasLabel": "entrepreneurship",
+      "atlasSource": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6?pvs=204"
     },
     {
       "row": 260,
@@ -657,6 +707,7 @@
     }
   ],
   "notes": [
-    "Endpoint existence is not semantic or editorial approval. Preserve all source rows. No runtime edges."
+    "Endpoint existence is not semantic or editorial approval. Preserve all source rows. No runtime edges.",
+    "Atlas candidate labels verified by exact table row; no promotion or new IDs."
   ]
 }
