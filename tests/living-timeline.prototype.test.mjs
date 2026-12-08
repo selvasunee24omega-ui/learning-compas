@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {livingTimeline,astronomicalYear,yearsBeforeEpoch,validEvent} from '../.inquiry-test/living-timeline.js';
+const event=(id,start,extra={})=>({id,start,end:null,label:String(start),reviewed:true,revision:'1',title:id,domain:'synthetic',source:'fixture',precision:'year',...extra});
+const events=[event('late',1900),event('early',-100,{end:-90,precision:'range',label:'approximate range'}),event('unknown',null,{precision:'unknown',label:'unknown'}),event('draft',1,{reviewed:false})];
+const save=(eventId,extra={})=>({scope:'a',eventId,revision:'1',encounterId:'e',confirmed:true,saved:true,...extra});
+test('empty and unconfirmed encounters excluded',()=>assert.deepEqual(livingTimeline('a',events,[save('late',{confirmed:false}),save('early',{syntheticSample:true}),save('unknown',{saved:false})]),[]));
+test('chronology uncertainty deduplication and scope',()=>assert.deepEqual(livingTimeline('a',events,[save('late'),save('early'),save('early'),save('unknown'),save('draft'),save('late',{scope:'b'})]).map(e=>e.id),['early','late','unknown']));
+test('other scope and unrelated events excluded',()=>assert.deepEqual(livingTimeline('a',events,[save('late',{scope:'b'})]),[]));
+test('invalid intervals and duplicate catalog IDs excluded',()=>assert.deepEqual(livingTimeline('a',[...events,events[0],event('bad',5,{end:1,precision:'range'})],[save('late'),save('bad')]),[]));
+test('BCE CE boundary and deep time',()=>{assert.equal(astronomicalYear('BCE',1),0);assert.equal(astronomicalYear('CE',1),1);assert.equal(yearsBeforeEpoch(4600000000,1950),-4599998050);assert.throws(()=>astronomicalYear('BCE',0));assert.throws(()=>yearsBeforeEpoch(-1,1950));});
+test('malformed records fail closed',()=>{assert.deepEqual(livingTimeline('a',[null,{},event('x',NaN)],[null,{},save('x')]),[]);assert.deepEqual(livingTimeline(null,events,[]),[]);assert.equal(validEvent(event('x',1,{source:''})),false);});
+test('revision mismatch excluded',()=>assert.deepEqual(livingTimeline('a',events,[save('late',{revision:'2'})]),[]));
+test('approximate label retained and unexpected fields stripped',()=>{const e=event('deep',-4600000000,{precision:'approximate',label:'about 4.6 billion years',privateNote:'not projected'});const [out]=livingTimeline('a',[e],[save('deep')]);assert.equal(out.label,e.label);assert.equal('privateNote' in out,false);});
