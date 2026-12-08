@@ -1,0 +1,552 @@
+{
+  "status": "draft",
+  "sourceCommit": "bbb8e26c23016a0829c0a6927ca577258508793e",
+  "summary": {
+    "records": 48,
+    "clusterLinked": 47,
+    "branchOnly": 1
+  },
+  "notes": [
+    "Does not change explicit extension counts or release eligibility.",
+    "Legacy named thinking routines retained as historical provenance only; use LLC independently authored practices.",
+    "No automatic age gate, resource recommendation, or sensitive data collection."
+  ],
+  "records": [
+    {
+      "conceptId": "science:SCI-ES-001",
+      "label": "Soil",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "label": "Rocks",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "label": "Minerals",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "label": "Rock cycle",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "label": "Water cycle",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems",
+        "Ocean and atmosphere"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "label": "Weather",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Ocean and atmosphere",
+        "Climate and environment"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "label": "Climate",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Climate and environment"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "label": "Atmosphere",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Ocean and atmosphere",
+        "Climate and environment"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "label": "Plate tectonics",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "label": "Geological time",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "label": "Fossils",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Earth systems"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "label": "Day and night",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Astronomy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "label": "Seasons",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Astronomy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "label": "Moon phases",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Astronomy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "label": "Solar system",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Astronomy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "label": "Stars",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Astronomy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "label": "Galaxies",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Astronomy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "label": "Cosmology",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Astronomy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "label": "Senses",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "label": "Movement",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "label": "Digestion",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "label": "Breathing",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "label": "Circulation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "label": "Nervous system",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "label": "Immunity",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Health literacy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "label": "Growth",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "label": "Reproduction",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Health literacy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "label": "Homeostasis",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "label": "Nutrition",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "branchSection": "Developmental offerings",
+      "clusterCandidates": [
+        "Regulation and transport",
+        "Health literacy"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "label": "Observation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "label": "Classification",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "label": "Measurement",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Measurement"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "label": "Questions",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods",
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "label": "Predictions",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "label": "Hypotheses",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods",
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "label": "Variables",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "label": "Comparison",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "label": "Controls",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "label": "Sampling",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods",
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "label": "Repeatability",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Measurement",
+        "Practical methods",
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "label": "Data representation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Measurement"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "label": "Uncertainty",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Measurement",
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "label": "Models",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Practical methods"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "label": "Evidence",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "label": "Explanation",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "label": "Argument",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "label": "Revision",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "label": "Scientific ethics",
+      "status": "draft",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "branchSection": "Developmental progression",
+      "clusterCandidates": [
+        "Research integrity"
+      ],
+      "review": "contextual candidate only; individual extension and applicability review required"
+    }
+  ]
+}
