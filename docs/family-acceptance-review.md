@@ -1,0 +1,6 @@
+# FAC-20 acceptance review
+Verified application/database runs for API (47479100980/47479100981), media (47479152323/47479152367), data rights (47479205225/47479205214). Migration database 47479268169 passed, application 47479268173 pending. Workspace 47479320628/47479320611 pending. Combined PR #37 remains draft.
+
+Prototype acceptance: scoped repository, profile switch, timeline projection, developmental identity, authorization predicate, default-deny SQL, immutable record updates, API input boundary, media completion, rights and migration planning, asynchronous workspace guard. Tests are synthetic; no production claims.
+
+Release blockers: select and verify provider terms, costs and legal/data processing obligations; trusted identity binding and actual non-bypass RLS policies; transactional authorized API implementation; validated private media storage; durable consent/export/deletion jobs; real legacy parser and migration transaction; production UI wiring and shared-device cache isolation; authenticated multi-account API/database/media tests; manual accessibility/security review; reviewed signed content and pilot consent. No real child data until all gates approved. Do not merge as production-ready. Separate prototype integration acceptance from pilot release.
