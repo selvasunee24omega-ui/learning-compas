@@ -91,3 +91,7 @@ The current experience path, unsubmitted reports and unsubmitted wonders are ses
 ## 2026-12-03 · Stabilize the frozen MVP on the audit branch
 
 Merge the reviewed integration head into the audit branch and retain all four original audit documents. Correct existing contrast and accessible naming defects within frozen scope. Keep engineering verification, canonical screen acceptance, and pilot readiness distinct. Synthetic signatures and passing CI do not approve a family pilot or release. See the [MVP readiness report](MVP_READINESS_REPORT.md).
+
+## 2026-12-07 · Keep science matrix staging separate from runtime
+
+The editorial matrix preserves provenance and quarantine flags; inspection emits no runtime edges. This avoids publishing draft knowledge or bypassing signed packs. Canonical ID reconciliation and approval remain separate gates.

@@ -69,3 +69,7 @@ The next review of GIC-001 includes switching between painting, book, music, and
 ## MVP integration stabilization
 
 The audit branch includes PR #24’s journal and guidance changes and retains all four original audit documents. The full Verify workflow passed on the stabilized implementation. Pilot release remains blocked by editorial review and signed content for the 24 encounters, pilot consent and accessibility checks, and unresolved canonical UX acceptance gates. See the [MVP readiness report](MVP_READINESS_REPORT.md).
+
+## Science matrix editorial staging (in review)
+
+262 draft rows, inspection adapter and regression tests incorporated into unified draft PR #39 from PR #40. No runtime edges. Canonical runtime ID reconciliation, editorial approval, source rights and authorized release remain pending. English-only MVP; no scope expansion.
