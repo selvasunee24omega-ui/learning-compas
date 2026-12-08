@@ -18,6 +18,24 @@
       "policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "rightsEvidence": "General NASA media policy reviewed; third-party material, logos, identifiable persons and endorsement restrictions apply. Exact page assets and link suitability not checked.",
       "runtimeEligible": false
+    },
+    {
+      "work": "4′33″",
+      "source": "https://data-johncage.org/pp/John-Cage-Work-Detail.cfm?work_ID=17",
+      "rightsPolicy": "https://johncage.org/rights",
+      "identity": "1952; Peters EP 6777/6777a",
+      "rightsEvidence": "Official Trust identifies licensing contacts for score reproduction, synchronization and mechanical rights. No recording selected or permission obtained.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "A Book for Puchku",
+      "source": "https://storyweaver.org.in/stories/24620-a-book-for-puchku",
+      "secondaryEvidence": [
+        "https://stories-littleleaf.com/books/3005/",
+        "https://content.digitallibrary.io/wp-content/uploads/2020/10/20821-7c82e3c3967af7cd0fc0bc6c6c18d468.pdf"
+      ],
+      "rightsEvidence": "Secondary edition credits identify Pratham Books 2017, Deepanjana Pal and Rajiv Eipe, CC BY 4.0 story and illustrations. Original publisher page not directly verified; narration excluded.",
+      "runtimeEligible": false
     }
   ],
   "notes": [
