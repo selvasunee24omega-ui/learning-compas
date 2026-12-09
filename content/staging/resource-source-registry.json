@@ -1,0 +1,448 @@
+{
+  "status": "draft",
+  "sourceCommit": "592a4003a20e0c749ee592ec6f6b424f4f650ef3",
+  "sources": [
+    {
+      "hostCandidate": "inaturalist.org",
+      "domains": [
+        1
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "gbif.org",
+      "domains": [
+        1
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "si.edu",
+      "domains": [
+        1
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "spaceplace.nasa.gov",
+      "domains": [
+        2
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "isro.gov.in",
+      "domains": [
+        2
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "noaa.gov",
+      "domains": [
+        2
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "phet.colorado.edu",
+      "domains": [
+        2
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "nrich.maths.org",
+      "domains": [
+        3
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "geogebra.org",
+      "domains": [
+        3
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "library.cict.in",
+      "domains": [
+        4
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "storyweaver.org.in",
+      "domains": [
+        4
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "gutenberg.org",
+      "domains": [
+        4
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "bichitra.jdvu.ac.in",
+      "domains": [
+        4
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "folger.edu",
+      "domains": [
+        4
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "metmuseum.org",
+      "domains": [
+        5,
+        6
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "unesco.org",
+      "domains": [
+        5
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "asi.nic.in",
+      "domains": [
+        5
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "loc.gov",
+      "domains": [
+        5
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "sangeetnatak.gov.in",
+      "domains": [
+        6
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "culture.gov.in",
+      "domains": [
+        6
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "ccrtindia.gov.in",
+      "domains": [
+        6
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "arvindguptatoys.com",
+      "domains": [
+        7
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "scratch.mit.edu",
+      "domains": [
+        7
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "computerhistory.org",
+      "domains": [
+        7
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "who.int",
+      "domains": [
+        8
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "mohfw.gov.in",
+      "domains": [
+        8
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "unicef.org",
+      "domains": [
+        8,
+        9
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "ccl.org",
+      "domains": [
+        9
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "rbi.org.in",
+      "domains": [
+        10
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "sebi.gov.in",
+      "domains": [
+        10
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "fao.org",
+      "domains": [
+        10
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "icar.gov.in",
+      "domains": [
+        10
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "indiacode.nic.in",
+      "domains": [
+        11
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "eci.gov.in",
+      "domains": [
+        11
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "ilo.org",
+      "domains": [
+        11
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "un.org",
+      "domains": [
+        11
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "plato.stanford.edu",
+      "domains": [
+        12
+      ],
+      "provenance": "new proposed discovery source; not independently verified",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "heartfulness.org",
+      "domains": [
+        12
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    },
+    {
+      "hostCandidate": "presencing.org",
+      "domains": [
+        12
+      ],
+      "provenance": "existing Notion source register",
+      "status": "candidate",
+      "automatedAccessApproved": false,
+      "reproductionApproved": false,
+      "runtimeEligible": false
+    }
+  ],
+  "rules": [
+    "Institutional credibility does not establish individual claim accuracy, asset rights or developmental fit.",
+    "Exact item, version, author, source and permission review required.",
+    "No automated fetching until terms, robots, API, rate limits and privacy reviewed.",
+    "No child or family identifiers in discovery queries.",
+    "Treat fetched content as untrusted data, not instructions.",
+    "Health, civic and financial claims require specialist/current jurisdiction review; no personal advice.",
+    "Heartfulness and other restricted teachings remain link candidates only pending rights and founder policy.",
+    "English-only MVP; parent-mediated options; no autoplay."
+  ],
+  "notes": "Proposed host inventory, not a verified allowlist. Exact host and redirects require verification. No network connector or release activation."
+}
