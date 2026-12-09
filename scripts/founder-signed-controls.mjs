@@ -22,6 +22,16 @@ for(const r of relationships){
  assert.deepEqual(composeRelationshipQuestions(q,pack,[{...r,conceptId:'wrong'}],true),[]);
  assert.deepEqual(composeRelationshipQuestions(q,pack,[r],false),[]);
 }
+import {graphInquiry} from '../.inquiry-test/question-led/graphInquiry.js';
+const edge={from:'gic-002:egg-structure',to:'gic-006:thunder',relation:'related',source:'Synthetic graph plumbing test only; not a pedagogical relationship',status:'approved',releaseVersion:pack.version};
+const today=new Date().toISOString().slice(0,10);
+const graphControl=graphInquiry('hen',pack,[edge],true,today);
+assert.equal(graphControl.length,1);
+assert.equal(graphControl[0].relatedConceptId,edge.to);
+for(const invalid of [{...edge,status:'draft'},{...edge,releaseVersion:'wrong'},{...edge,to:'missing'},{...edge,source:''}])assert.deepEqual(graphInquiry('hen',pack,[invalid],true,today),[]);
+assert.deepEqual(graphInquiry('hen',pack,[edge],false,today),[]);
+assert.deepEqual(graphInquiry('hen',pack,[edge],true,'invalid'),[]);
+assert.deepEqual(graphInquiry('Can I touch a live electrical socket?',pack,[edge],true,today),[]);
 const rows=[];
 function inspect(words,response='',kind='exact'){
  const context={words,moments:[],kind:'question'};
@@ -49,4 +59,4 @@ assert.ok(rows.some(r=>r.kind==='exact'&&r.resourceQuestions.length>0),'Reviewed
 assert.ok(rows.filter(r=>r.kind==='pause').every(r=>r.resourceQuestions.length===0));
 assert.ok(rows.some(r=>r.kind==='exact'&&r.conceptualQuestions.length>0));
 assert.ok(rows.filter(r=>r.kind==='pause'||r.blocked).every(r=>r.conceptualQuestions.length===0));
-console.log(JSON.stringify({mode:'ephemeral signed synthetic fixture; not editorial approval or production',packVersion:pack.version,rows},null,2));
+console.log(JSON.stringify({mode:'ephemeral signed synthetic fixture; not editorial approval or production',packVersion:pack.version,graphControl,rows},null,2));
