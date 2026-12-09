@@ -148,7 +148,7 @@ for (const width of [390, 1280]) {
 }
 
 for (const width of [390,1280]) {
- test('GIC-001 v2 Think together, exact refinement, explanation and decline at ' + width, async ({page}) => {
+ test('GIC-001 v2 Inquiry questions, exact refinement, explanation and decline at ' + width, async ({page}) => {
   await page.setViewportSize({width,height:850})
   await page.goto('/#observe')
   const narrative = '  At six last month we could see the football players. Now it is dark. She thinks it is winter and the Sun feels cold.  '
@@ -158,7 +158,7 @@ for (const width of [390,1280]) {
   const focal = page.locator('form h2')
   await expect(focal).toHaveText('Which part of the evening sky changed for you?')
   const depth = page.getByRole('button',{name:'Explore further'})
-  const think = page.getByRole('button',{name:'Think together',exact:true})
+  const think = page.getByRole('button',{name:'Inquiry questions',exact:true})
   const openThink = async () => {
    await depth.click()
    await think.click()
@@ -168,7 +168,7 @@ for (const width of [390,1280]) {
   await think.click()
   const response = page.getByLabel('Your child’s words or what happened (optional)')
   await expect(response).toBeFocused()
-  await page.getByRole('button',{name:'Close Think together'}).click()
+  await page.getByRole('button',{name:'Close inquiry questions'}).click()
   await expect(think).toBeFocused()
   await think.click()
   await page.getByRole('button',{name:'Find one way to respond'}).click()
@@ -176,7 +176,7 @@ for (const width of [390,1280]) {
   await expect(focal).toBeFocused()
   await depth.click()
   await page.getByRole('button',{name:'Next steps'}).click()
-  await expect(page.getByText(/Thinking practice · Trace Your Thought/)).toBeVisible()
+  await expect(page.getByText(/Thinking practice · Trace Your Thought/)).toHaveCount(0)
   await think.click()
   await expect(page.getByText(/Thinking practice · Trace Your Thought/)).toHaveCount(0)
   const unexpected = '  My socks have a blue stripe.  '
@@ -705,7 +705,7 @@ for(const width of [390,1280]){
   await page.getByRole('button',{name:'Save question'}).click()
   await page.getByRole('link',{name:'Explore this question'}).click()
   await page.getByRole('button',{name:'Explore further'}).click()
-  await page.getByRole('button',{name:'Think together',exact:true}).click()
+  await page.getByRole('button',{name:'Inquiry questions',exact:true}).click()
   const region=page.getByRole('region',{name:'Contextual inquiry questions'})
   await expect(region.getByRole('listitem')).toHaveCount(3)
   const response=page.getByLabel('Your child’s words or what happened (optional)')
@@ -736,7 +736,7 @@ for(const [wonder,expected] of [
   await page.getByRole('button',{name:'Save question'}).click()
   await page.getByRole('link',{name:'Explore this question'}).click()
   await page.getByRole('button',{name:'Explore further'}).click()
-  await page.getByRole('button',{name:'Think together',exact:true}).click()
+  await page.getByRole('button',{name:'Inquiry questions',exact:true}).click()
   const region=page.getByRole('region',{name:'Contextual inquiry questions'})
   await expect(region).toContainText(expected)
   await page.getByLabel('Your child’s words or what happened (optional)').fill('I am tired')
