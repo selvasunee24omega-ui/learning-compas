@@ -15,12 +15,18 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: npx tsc src/contextual-questions.ts src/encounter.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict
+      - run: npx tsc src/contextual-questions.ts src/encounter.ts src/question-led/reviewedConcept.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict
       - name: Execute real engine fallback baseline
         run: |
           set -o pipefail
           node scripts/founder-inquiry-baseline.mjs | tee founder-inquiry-baseline.json
+      - name: Execute signed synthetic controls
+        run: |
+          set -o pipefail
+          node scripts/founder-signed-controls.mjs | tee founder-signed-controls.json
       - uses: actions/upload-artifact@v4
         with:
           name: founder-inquiry-baseline
-          path: founder-inquiry-baseline.json
+          path: |
+            founder-inquiry-baseline.json
+            founder-signed-controls.json
