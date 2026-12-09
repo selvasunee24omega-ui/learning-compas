@@ -16,7 +16,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run compile:content
-      - run: npx tsc src/contextual-questions.ts src/question-led/reviewedConcept.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict
+      - run: npx tsc src/contextual-questions.ts src/question-led/reviewedConcept.ts src/question-led/conceptualComposer.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict
       - name: Execute real engine fallback baseline
         run: |
           set -o pipefail
