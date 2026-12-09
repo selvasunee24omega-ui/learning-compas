@@ -1,0 +1,26 @@
+name: Founder inquiry baseline
+on:
+  push:
+    branches: [audit/founder-inquiry-lab]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx tsc src/contextual-questions.ts src/encounter.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict
+      - name: Execute real engine fallback baseline
+        run: |
+          set -o pipefail
+          node scripts/founder-inquiry-baseline.mjs | tee founder-inquiry-baseline.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: founder-inquiry-baseline
+          path: founder-inquiry-baseline.json
