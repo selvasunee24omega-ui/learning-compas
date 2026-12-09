@@ -1,6 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
-import { practices } from './thinking-practices'
 import type { Resource } from './pedagogy'
 
 const panels = ['Guide me','Words','Explore','For you','Learning connections','Remember','Follow a new wonder'] as const
@@ -53,7 +52,6 @@ export function ExperienceShell({resource, alternatives, collections, onOpen, re
       {panel && <section aria-labelledby="experience-panel-title" className="experience-panel">
         <h4 id="experience-panel-title" ref={title} tabIndex={-1}>{panel}</h4>
         {panel === 'Guide me' && <>
-          {guidance?.practice && <p className="step-hint">{practices[guidance.practice]}</p>}
           {contextPrompt ? <p>{contextPrompt}</p> : guidance ? <>
             <label className="field"><span>Where are you now?</span>
               <select value={phase} onChange={event => setPhase(event.target.value as typeof phase)}>

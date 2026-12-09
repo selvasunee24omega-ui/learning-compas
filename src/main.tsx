@@ -5,7 +5,7 @@ import {VerifiedVisual} from './VerifiedVisual'
 import {reviewedConcept as visualConcept} from './question-led/reviewedConcept'
 import { ExperienceShell } from './experience-shell'
 import { reviewedContextualQuestions } from './contextual-questions'
-import { feedbackLabels, practices } from './thinking-practices'
+import { feedbackLabels } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
 import { createRoot } from "react-dom/client"
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
@@ -415,7 +415,6 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const thinkRef = useRef<HTMLButtonElement>(null)
   const move = Object.entries(facilitationQuestions).find(([id]) => invitation?.id === 'think-' + id)?.[1]
   const savedChildQuestion = [...moments].reverse().find(moment => moment.refinedQuestion)?.refinedQuestion
-  const practice = move && 'practice' in move ? practices[move.practice] : undefined
   const canTry = Boolean(invitation) && !composed.blocked
   const [readyResource,setReadyResource] = useState('')
   const categoryRef = useRef<HTMLButtonElement>(null)
@@ -677,7 +676,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
         onClick={() => {setDetails(!details);setResourceIndex(null)}}>Explore further</button>
       <div id="inquiry-depth" hidden={!details}>
         <div className="form-actions toolkit-options">
-          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],['think','Think together'],['family-resource','Our own activity'],['new-wonder','Follow a new wonder']] as const).map(([id,label]) =>
+          {([['parent','Next steps'],['knowledge','Subject knowledge'],['expression','Express'],['think','Inquiry questions'],['family-resource','Our own activity'],['new-wonder','Follow a new wonder']] as const).map(([id,label]) =>
             <button key={id} ref={id === 'think' ? thinkRef : section === id ? categoryRef : undefined} className="text-link" type="button" aria-expanded={details && section === id}
               aria-controls="inquiry-toolkit-selection"
               onClick={() => chooseSection(id)}>{label}</button>)}
@@ -705,10 +704,9 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
 
         {section === 'parent' && <>
           <p>{composed.parentNextStep}</p>
-          {practice && <p>Thinking practice · {practice}</p>}
         </>}
         {section === 'knowledge' && invitation?.id !== 'teach' && <SubjectKnowledge eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>}
-        {thinking && <section aria-label="Think together">
+        {thinking && <section aria-label="Inquiry questions">
           {savedChildQuestion && <p><strong>Their last question</strong>{' '}{savedChildQuestion}</p>}
           <p>Use this if your child wants to keep thinking together. Give them time to answer or pass. If they ask for an explanation, you can share it straight away.</p>
           <label className="field"><span>Your child’s words or what happened (optional)</span>
@@ -741,7 +739,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
             <button className="text-link" type="button" onClick={() => {
               setSection('')
               thinkRef.current?.focus()
-            }}>Close Think together</button>
+            }}>Close inquiry questions</button>
           </div>
         </section>}
         {section === 'expression' && <section aria-label="Expression Studio">
