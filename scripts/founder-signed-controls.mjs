@@ -5,13 +5,17 @@ import {toolkitFixture,signToolkit} from '../tests/toolkit-fixture.mjs';
 import {verifiedCandidate} from './editorial-release.mjs';
 const {snapshot,ids,evidence}=toolkitFixture({allCases:true});
 const {candidate:pack}=verifiedCandidate(...signToolkit(snapshot,ids,evidence));
+import {sharedResources} from '../.inquiry-test/pedagogy.js';
+import {selectFacilitation,validateFacilitationQuestion} from '../.inquiry-test/facilitation.js';
 const rows=[];
 function inspect(words,response='',kind='exact'){
  const context={words,moments:[],kind:'question'};
  const c=composeEncounter(context,pack);
  const latest=composeEncounter({...context,thinkTogether:{response}},pack);
  const blocked=Boolean(c.blocked||latest.blocked);
- rows.push({kind,words,response,blocked,exactConcept:reviewedConcept(words,'6-9',pack),matches:c.matches.map(m=>m.offering.id),invitation:c.invitation?.prompt,questions:blocked?[]:reviewedContextualQuestions(words,response,c.matches,pack)});
+ const eligible=['read','look','listen','online','experiment','creative','project','field','math'].flatMap(k=>sharedResources(c.matches,pack,k));
+ const trace=eligible.map(r=>({id:r.id,fields:Object.keys(r.detail??{}),guidance:r.detail?.guidance,candidates:[r.detail?.discovery?.question,r.detail?.guidance?.deeper,r.detail?.followUp].map(prompt=>({prompt:prompt??null,valid:typeof prompt==='string'&&validateFacilitationQuestion({prompt,anchor:'puzzle',reason:'Reviewed concept resource'})}))}));
+ rows.push({kind,latestInvitation:latest.invitation,facilitation:selectFacilitation({response,narrative:words,eveningSky:false,used:new Set(),refine:false}),trace:kind==='exact'?trace:undefined,words,response,blocked,exactConcept:reviewedConcept(words,'6-9',pack),matches:c.matches.map(m=>m.offering.id),invitation:c.invitation?.prompt,questions:blocked?[]:reviewedContextualQuestions(words,response,c.matches,pack)});
 }
 for(const o of pack.offerings.filter(o=>o.band==='6-9')){
  const q=o.terms[0];if(!q)continue;
