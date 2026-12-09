@@ -3303,152 +3303,152 @@
     {
       "conceptId": "science:SCI-SI-001",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Describe a leaf before explaining it.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-002",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Sort leaf images in two ways.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-003",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Measure a leaf with a ruler.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-004",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Ask what affects seedling growth.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-005",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Predict which ice cube melts sooner.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-006",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Explain a possible cause of plant growth differences.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-007",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Compare paper bridge designs.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-008",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Compare two materials.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-009",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Compare insulation with unwrapped cup.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-010",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Sample fallen leaves in several areas.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-011",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Repeat toy ramp trials.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-012",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Graph cooling data.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-013",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Compare repeated length measurements.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-014",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Model Moon phases.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-015",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Compare claims about plant growth.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-016",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Explain condensation.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-017",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Discuss alternative explanations for a shadow.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-018",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Revise a prediction after investigation.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     },
     {
       "conceptId": "science:SCI-SI-019",
       "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
-      "encounter": null,
-      "guidance": null,
+      "encounter": "Design wildlife observation without disturbance.",
+      "guidance": "offer one adaptive prompt, model explicitly if needed, then invite independent application in another strand. Do not infer mastery from one encounter.",
       "transfer": null,
       "runtimeEligible": false
     }
