@@ -1,0 +1,3 @@
+# Resource integration checkpoint — 2026-12-09
+
+Draft PR39 only. Twelve-domain coverage register, 39 source candidates, discovery, identity, cache, editorial and asset-policy prototypes. Research intake composes planning, cache lookup, staging and identity; synthetic integration tests cover independent review without release and conflicting identity rejection. No live discovery, durable storage, connected admin UI, evidence validation, signed manifest or runtime release. Source candidates are not verified allowlist. Exact item extraction, rights, source terms, privacy, security, accessibility and pilot verification remain open. CI must pass before closure. No production merge.
