@@ -239,7 +239,7 @@ for (const width of [390,1280]) {
   }
   await choose('Look')
   await page.getByRole('button',{name:'Guide me',exact:true}).click()
-  await expect(page.getByText('Notice Anew',{exact:true}).last()).toBeVisible()
+  await expect(page.getByText('Notice Anew',{exact:true})).toHaveCount(0)
   await expect(page.getByText('Notice one patch of colour where water meets sky.')).toBeVisible()
   await page.getByRole('button',{name:'Words',exact:true}).click()
   await expect(page.getByText('muted',{exact:true})).toBeVisible()
