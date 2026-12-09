@@ -47,6 +47,7 @@ export function LocalFamily({renderWorkspace}:{renderWorkspace:(store:ScopedJour
  const [busy,setBusy]=useState(false)
  const [deleting,setDeleting]=useState('')
  const pending=useRef(false)
+ const stateVersion=useRef(0)
  const mounted=useRef<AbortController|null>(null)
  const privacyState=useRef<string|undefined>(undefined)
  const channel=useRef<BroadcastChannel|null>(null)
@@ -103,13 +104,14 @@ export function LocalFamily({renderWorkspace}:{renderWorkspace:(store:ScopedJour
   const sync=async()=>{
    if(pending.current||syncing)return
    syncing=true
-   try{const next=await readState();if(alive&&!pending.current)reconcile(next)}
+   const version=stateVersion.current
+   try{const next=await readState();if(alive&&!pending.current&&version===stateVersion.current)reconcile(next)}
    catch{if(alive&&!pending.current){clear();setMessage('The local service is unavailable.')}}
    finally{syncing=false}
   }
   const crossTab=new BroadcastChannel('llc-family-context')
   channel.current=crossTab
-  crossTab.onmessage=()=>{clear();void sync()}
+  crossTab.onmessage=()=>{++stateVersion.current;clear();setState(undefined);void sync()}
   const hidden=()=>{if(document.visibilityState==='hidden')clear();else void sync()}
   const resume=(event:PageTransitionEvent)=>{if(event.persisted){clear();void sync()}}
   window.addEventListener('pageshow',resume)
@@ -122,6 +124,7 @@ export function LocalFamily({renderWorkspace}:{renderWorkspace:(store:ScopedJour
  async function action(run:()=>Promise<void>,invalidate=false){
   if(pending.current)return
   pending.current=true
+  ++stateVersion.current
   setBusy(true);setMessage('')
   if(invalidate)clear()
   try{await run()}
