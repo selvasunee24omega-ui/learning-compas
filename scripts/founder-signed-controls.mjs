@@ -9,6 +9,19 @@ import {sharedResources} from '../.inquiry-test/pedagogy.js';
 import {selectFacilitation,validateFacilitationQuestion} from '../.inquiry-test/facilitation.js';
 import assert from 'node:assert/strict';
 import {composeConceptualQuestions} from '../.inquiry-test/question-led/conceptualComposer.js';
+import {composeRelationshipQuestions} from '../.inquiry-test/question-led/relationshipComposer.js';
+const relationships=[
+ {id:'fixture:egg',conceptId:'gic-002:egg-structure',band:'6-9',terms:['hen','egg','eggshell'],source:'Synthetic test only',status:'approved',subject:'eggshell',factor:'shell shape',outcome:'shell strength',kind:'influence'},
+ {id:'fixture:ant',conceptId:'gic-004:ant-load',band:'6-9',terms:['ant','ants'],source:'Synthetic test only',status:'approved',subject:'ants',factor:'load size',outcome:'ant movement',kind:'influence'},
+ {id:'fixture:light',conceptId:'gic-006:thunder',band:'6-9',terms:['lightning','thunder'],source:'Synthetic test only',status:'approved',subject:'storm',factor:'light',outcome:'sound',kind:'comparison'}
+];
+for(const r of relationships){
+ const q=r.terms[0];
+ assert.ok(composeRelationshipQuestions(q,pack,[r],true).length>0);
+ assert.deepEqual(composeRelationshipQuestions(q,pack,[{...r,status:'draft'}],true),[]);
+ assert.deepEqual(composeRelationshipQuestions(q,pack,[{...r,conceptId:'wrong'}],true),[]);
+ assert.deepEqual(composeRelationshipQuestions(q,pack,[r],false),[]);
+}
 const rows=[];
 function inspect(words,response='',kind='exact'){
  const context={words,moments:[],kind:'question'};
@@ -22,7 +35,8 @@ function inspect(words,response='',kind='exact'){
  assert.ok(resourceQuestions.every(q=>eligible.some(r=>r.id===q.resourceId)));
  const conceptualQuestions=blocked?[]:composeConceptualQuestions(words,response,pack);
  assert.ok(conceptualQuestions.every(q=>q.conceptId&&q.practice&&q.source&&q.version===pack.version));
- rows.push({kind,conceptualQuestions,resourceQuestions,latestInvitation:latest.invitation,facilitation:selectFacilitation({response,narrative:words,eveningSky:false,used:new Set(),refine:false}),trace:kind==='exact'?trace:undefined,words,response,blocked,exactConcept:reviewedConcept(words,'6-9',pack),matches:c.matches.map(m=>m.offering.id),invitation:c.invitation?.prompt,questions:blocked?[]:reviewedContextualQuestions(words,response,c.matches,pack)});
+ const relationshipQuestions=blocked||response.trim()?[]:composeRelationshipQuestions(words,pack,relationships,true);
+ rows.push({kind,relationshipQuestions,conceptualQuestions,resourceQuestions,latestInvitation:latest.invitation,facilitation:selectFacilitation({response,narrative:words,eveningSky:false,used:new Set(),refine:false}),trace:kind==='exact'?trace:undefined,words,response,blocked,exactConcept:reviewedConcept(words,'6-9',pack),matches:c.matches.map(m=>m.offering.id),invitation:c.invitation?.prompt,questions:blocked?[]:reviewedContextualQuestions(words,response,c.matches,pack)});
 }
 for(const o of pack.offerings.filter(o=>o.band==='6-9')){
  const q=o.terms[0];if(!q)continue;
