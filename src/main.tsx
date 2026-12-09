@@ -4,7 +4,7 @@ import type {LibraryDetail} from './pedagogy'
 import {VerifiedVisual} from './VerifiedVisual'
 import {reviewedConcept as visualConcept} from './question-led/reviewedConcept'
 import { ExperienceShell } from './experience-shell'
-import { reviewedContextualQuestions } from './contextual-questions'
+import { contextualQuestions, reviewedContextualQuestions } from './contextual-questions'
 import { feedbackLabels } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
 import { createRoot } from "react-dom/client"
@@ -392,7 +392,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
   const reviewedQuestions=reviewedContextualQuestions(words,responseText,composed.matches,encounterPack)
   const latestGuidance=composeEncounter({...context,moments,thinkTogether:{response:responseText}},encounterPack)
-  const inquiryQuestions=composed.blocked||latestGuidance.blocked?[]:reviewedQuestions
+  const inquiryQuestions=composed.blocked||latestGuidance.blocked?[]:import.meta.env.MODE === 'contextual-test' && !verifiedToolkit ? contextualQuestions(words,responseText) : reviewedQuestions
   const [evidenceKind,setEvidenceKind] = useState<EvidenceKind>('unclear')
   const compass = understandingCompass([{words:responseText,kind:evidenceKind,support:'unknown'}],!composed.blocked)
   const [refinedQuestion,setRefinedQuestion] = useState<string>(
