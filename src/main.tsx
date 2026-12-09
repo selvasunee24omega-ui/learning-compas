@@ -28,7 +28,7 @@ import { contextualExpression, contextualExpressionOptions } from './question-le
 import { contextualJoy, contextualJoyOptions } from './question-led/contextualJoy'
 import type { JoyMode } from './joy'
 import { adaptiveDecision } from './question-led/adaptiveDecision'
-import { depths } from './question-led/conceptualDepth'
+import { depths, releasedDepthOptions } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
 import type { EvidenceKind } from './question-led/understandingCompass'
 import type { Depth } from './question-led/conceptualDepth'
@@ -263,6 +263,7 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
   </section>
   const result=decision.kind==='explain'?decision.knowledge:undefined
   const allowRecommendations=choice==='explain' && (decision.kind==='explain' || decision.kind==='gap')
+  const depthOptions=allowRecommendations?releasedDepthOptions(words??'','6-9',verifiedToolkit,willing):[]
   return <div>
     <details><summary>Tell us a little more (optional)</summary>
       <label className="field"><span>What did your child say or do?</span><textarea value={observed} onChange={e=>setObserved(e.target.value)} rows={3}/></label>
@@ -275,8 +276,8 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
     {result?.kind === 'answer' ? <>{result.claims ? result.claims.map(c=><section key={c.id}><p>{c.text}</p><details><summary>About this knowledge · {c.kind.replaceAll('-',' ')}</summary><p>Scope: {c.scope}</p><p>Basis: {c.basis}</p>{c.limitation && <p>Limitation: {c.limitation}</p>}{c.perspectives?.map(p=><div key={p.position}><p>{p.position} — {p.basis}</p><p>Source: {p.source}</p></div>)}<p>Source: {c.source}</p><p>Version: {c.version}</p>{c.supersedes && <p>Revises claim: {c.supersedes}</p>}</details></section>) : <><p>{result.text}</p><p className="step-hint">Source: {result.source} · Earlier reviewed resource; structured claim metadata not yet available.</p></>}</> : <p>{eveningSky ? <>{eveningSkyKnowledge}{' '}
     <a href="https://spaceplace.nasa.gov/seasons/en/" rel="noreferrer" target="_blank">NASA Space Place (opens in a new tab)</a></>
     : 'There is no reviewed explanation for this encounter yet. You can share what you know or say you would like to find out together.'}</p>}
-    <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.map(d=><option key={d} value={d}>{d}</option>)}</select></label>
-    {depth && <p role="status">No released explanation at this dimension is available here yet. You can keep the question open.</p>}
+    {depthOptions.length>0 && <label className="field"><span>Explore another dimension (optional)</span><select value={depth} onChange={e=>setDepth(e.target.value as Depth | '')}><option value="">Stay with this explanation</option>{depths.filter(d=>depthOptions.some(o=>o.depth===d)).map(d=><option key={d} value={d}>{d}</option>)}</select></label>}
+    {depth && depthOptions.filter(o=>o.depth===depth).map(o=><details key={o.resource.id}><summary>{o.resource.title}</summary><ReviewedResourceKnowledge resource={o.resource} willing={willing}/></details>)}
     </>}
     {allowRecommendations && <ContextualLibraryOffer key={words??''} question={words??''} willing={willing}/>}
     {allowRecommendations && <ContextualJoyOffer key={words??''} question={words??''}/>}

@@ -11,6 +11,7 @@ export type ResourceKind = typeof resourceKinds[number]
 export const libraryMedia=['living-book','picture-book','biography','poetry-literature','scientific-source','documentary','music','visual-art','oral-tradition','museum-archive'] as const
 export type LibraryDetail={medium:typeof libraryMedia[number];creator:string;identifier:string;culturalContext:string;purpose:string;readiness:string;accessRoute:string;availabilityChecked:string;permittedUse:string;accessibleAlternative:string;introduction:string}
 export type ResourceDetail = {
+  conceptualDepth?: import('./question-led/conceptualDepth.js').Depth;
   knowledgeMode?: 'stable' | 'current-affairs';
   library?:LibraryDetail;
   claims?:readonly Claim[];

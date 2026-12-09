@@ -71,6 +71,7 @@ export function stageToolkit(raw:unknown): Staging {
         || (record.livingBook !== undefined && (typeof record.livingBook !== 'boolean' || resource.kind !== 'read'))
         || (record.conceptualBridge !== undefined && (!record.conceptualBridge || resource.rights !== 'original' || ![record.conceptualBridge.id,record.conceptualBridge.target,record.conceptualBridge.familiarSource,record.conceptualBridge.sharedRelationship,record.conceptualBridge.limitation,record.conceptualBridge.source].every(text) || !https(record.conceptualBridge.source)))
         || (record.discovery !== undefined && (!record.discovery || resource.rights !== 'original' || ![record.discovery.question,record.discovery.representation,record.discovery.prerequisite,record.discovery.modelLimit,record.discovery.invitation,record.discovery.source].every(text) || !https(record.discovery.source)))
+        || (record.conceptualDepth !== undefined && (!['experiential','descriptive','relational','mechanistic','formal','foundational'].includes(record.conceptualDepth) || resource.rights !== 'original' || (!record.knowledge && !record.claims?.length)))
         || (record.knowledgeMode !== undefined && !['stable','current-affairs'].includes(record.knowledgeMode))
         || (record.claimRevisions !== undefined && record.claims === undefined)
         || (record.claims !== undefined && (revisionHistory(record.claims,record.claimRevisions??[]).kind !== 'valid' || resource.rights !== 'original'))
@@ -103,10 +104,10 @@ export function adaptToolkitRelease(snapshot: Staging, approvedIds: readonly str
         || (resource.kind === 'online' && !resource.href)) throw Error('Toolkit resource is blocked or lacks review evidence: ' + resource.id)
     // Civic content remains blocked until dedicated signed provenance review exists.
     if (record.knowledgeMode === 'current-affairs' || record.claims?.some(c => 'civic' in c)) throw Error('Civic release requires dedicated provenance review: ' + resource.id)
-    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge,library,knowledgeMode} = record
+    const {minutes,materials,facilitation,safety,followUp,entry,guidance,nextIds,livingBook,knowledge,connections,curriculum,joy,discovery,claims,claimRevisions,conceptualBridge,library,knowledgeMode,conceptualDepth} = record
     const {id,title,kind,source,href,language,bands,rights,instruction} = resource
     resources.push({id,title,kind,source,href,language,bands,rights,instruction,
-      status:'approved',safe:true,detail:{knowledgeMode,minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
+      status:'approved',safe:true,detail:{knowledgeMode,conceptualDepth,minutes,materials,facilitation,safety,followUp,entry,nextIds,livingBook,knowledge,connections,
       ...(library && {library:{medium:library.medium,creator:library.creator,identifier:library.identifier,culturalContext:library.culturalContext,purpose:library.purpose,readiness:library.readiness,accessRoute:library.accessRoute,availabilityChecked:library.availabilityChecked,permittedUse:library.permittedUse,accessibleAlternative:library.accessibleAlternative,introduction:library.introduction}}),
       ...(conceptualBridge && {conceptualBridge:{id:conceptualBridge.id,target:conceptualBridge.target,familiarSource:conceptualBridge.familiarSource,sharedRelationship:conceptualBridge.sharedRelationship,limitation:conceptualBridge.limitation,source:conceptualBridge.source}}),
       ...(claimRevisions && {claimRevisions:claimRevisions.map(r=>({previousId:r.previousId,replacementId:r.replacementId,reason:r.reason,kind:r.kind,source:r.source,date:r.date}))}),
