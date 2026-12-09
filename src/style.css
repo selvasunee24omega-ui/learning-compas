@@ -207,3 +207,15 @@ details[open] summary svg{rotate:90deg}
 @media(max-width:480px){.doorway-grid{grid-template-columns:1fr}}
 
 .site-header nav a{min-height:48px}
+
+.family-main{max-width:53rem;margin:auto;padding:clamp(1rem,4vw,3rem);display:grid;gap:1rem}
+.family-main h1{margin-bottom:1rem;font-size:clamp(2rem,5vw,3rem)}
+.family-main p{margin:.5rem 0}
+.family-main details{margin:.85rem 0}
+.family-main summary{cursor:pointer;padding:.5rem 0}
+.family-main button,.family-nav button{min-height:44px}
+.family-nav{display:flex;gap:.35rem;flex-wrap:wrap}
+.family-nav button{background:transparent;border:1px solid var(--line);border-radius:.45rem;padding:.4rem .7rem;color:inherit}
+.family-status{max-width:70rem;margin:.5rem auto;padding:0 1rem}
+.family-profile{border-block-start:1px solid var(--line);padding:1.1rem 0}
+.family-profile button{margin:.25rem}

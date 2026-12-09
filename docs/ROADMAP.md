@@ -79,3 +79,7 @@ The unified candidate now has verified science staging and fail-closed retrieval
 ## Founder exploration acceptance
 
 The unified candidate has four parent browsing doorways, Atlas label search within Interests, and independently expandable resource sections. Live canonical links and approved content remain behind editorial and signature gates. See the [screen crosswalk and access plan](FOUNDER_EXPLORATION_ACCEPTANCE.md).
+
+## Local authenticated Family integration
+
+The synthetic local preview connects parent sign-in, Family, Journal and Living Timeline to the verified identity adapter and PostgreSQL authorization. Continue through reviewed email and Google configuration, independent security review, migration authorization, private media, real reviewed timeline content, and founder acceptance before considering a pilot. See [Authenticated Family integration](AUTHENTICATED_FAMILY_ACCEPTANCE.md).

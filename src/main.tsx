@@ -1,3 +1,4 @@
+import { LocalFamily, useLocalChild, type ScopedJournal } from './local-family'
 import { ParentExplore } from './ParentExplore'
 import {contextualLibraryOptions} from './question-led/contextualLibrary'
 import {libraryMedia} from './pedagogy'
@@ -122,6 +123,7 @@ function Form({ children, action, save, attachments = false, initialPhoto, extra
   extraActions?: (pending: boolean) => ReactNode
   reset?: boolean
 }) {
+  const selectedChild = useLocalChild()
   const [error, setError] = useState('')
   const [image, setImage] = useState({photo:initialPhoto ?? '', pending:false})
   const [saving, setSaving] = useState(false)
@@ -143,7 +145,7 @@ function Form({ children, action, save, attachments = false, initialPhoto, extra
     }
   }
   return <form className="journal-form" onSubmit={submit}>{children}
-    {attachments && <PhotoField initialPhoto={initialPhoto} onChange={(photo, pending) => setImage({photo, pending})}/>}
+    {attachments && !selectedChild && <PhotoField initialPhoto={initialPhoto} onChange={(photo, pending) => setImage({photo, pending})}/>}
     {image.pending && <p role="status">Preparing image…</p>}
     {error && <p className="error" role="alert">{error}</p>}
     <div className="form-actions">
@@ -354,12 +356,19 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   parent?: Inquiry['parent']
   save: (inquiry: Inquiry, original?: Inquiry, branch?: {words:string; resourceId?:string}) => Promise<void>
 }) {
+  const selectedChild = useLocalChild()
+  const draftMemory = useRef(new Map<string,string>())
+  const draftStorage = selectedChild ? {
+    getItem: (key:string) => draftMemory.current.get(key),
+    setItem: (key:string,value:string) => draftMemory.current.set(key,value),
+    removeItem: (key:string) => draftMemory.current.delete(key),
+  } : sessionStorage
   const [original] = useState(entry)
   const draftKey = 'learning-compass.encounter.v1.' + source.kind + '.' + source.id
   const previousDraftKey = source.kind === 'question' ? 'learning-compass.draft.v1.' + source.id : undefined
   const [draft] = useState(() => {
     try {
-      const value = JSON.parse(sessionStorage.getItem(draftKey) ?? 'null')
+      const value = JSON.parse(draftStorage.getItem(draftKey) ?? 'null')
       return value && value.baseline === JSON.stringify(entry ?? null) && typeof value.response === 'string'
         && Array.isArray(value.moments) && Array.isArray(value.skipped) ? value : null
     } catch { return null }
@@ -372,7 +381,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const [returnTo,setReturnTo] = useState<{id:string;scroll:number}>()
   const experienceHeading = useRef<HTMLHeadingElement>(null)
   const [previousDraft] = useState(() => {
-    try { return previousDraftKey ? sessionStorage.getItem(previousDraftKey) ?? '' : '' }
+    try { return previousDraftKey ? draftStorage.getItem(previousDraftKey) ?? '' : '' }
     catch { return '' }
   })
   const [moments, setMoments] = useState<InquiryMoment[]>(draft?.moments ?? entry?.moments ?? [])
@@ -503,10 +512,10 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     setProjectRequested(false)
   }
   useEffect(() => {
-    if (composed.blocked || reproductiveInquiry([responseText,refinedQuestion,...Object.values(resourceNotes),...Object.values(wonderNotes)].join(' ')) || bodySafetyInquiry([responseText,refinedQuestion,...Object.values(resourceNotes),...Object.values(wonderNotes)].join(' '))) { try { sessionStorage.removeItem(draftKey) } catch { /* no new draft */ } return }
+    if (composed.blocked || reproductiveInquiry([responseText,refinedQuestion,...Object.values(resourceNotes),...Object.values(wonderNotes)].join(' ')) || bodySafetyInquiry([responseText,refinedQuestion,...Object.values(resourceNotes),...Object.values(wonderNotes)].join(' '))) { try { draftStorage.removeItem(draftKey) } catch { /* no new draft */ } return }
     if (!resource && !trail.length && !Object.values(wonderNotes).some(Boolean) && !Object.values(resourceNotes).some(Boolean) && !familyTitle && !trying && !draft && !moments.length && !skipped.length && !responseText && !refinedQuestion && !override
         && !['express','teach'].includes(invitation?.id ?? '') && !/^(?:toolkit:|think-)/.test(invitation?.id ?? '')) return
-    try { sessionStorage.setItem(draftKey, JSON.stringify({baseline:JSON.stringify(entry ?? null), moments,
+    try { draftStorage.setItem(draftKey, JSON.stringify({baseline:JSON.stringify(entry ?? null), moments,
       preview:resource && {id:resource.id,kind:resource.kind}, id, skipped, override, invitation, response:responseText, refinedQuestion, trying, resourceNotes, wonderNotes, trail, familyTitle, familyId, requestedExplanation, projectRequested})) }
     catch { setDraftError(true) }
   }, [draftKey, entry, draft, resource?.id, moments, skipped, override, invitation, responseText, refinedQuestion, trying, resourceNotes, wonderNotes, trail, familyTitle, familyId, requestedExplanation, projectRequested, id])
@@ -539,7 +548,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       : []
     const nextMoments = [...moments,...(moment ? [moment] : []),...pendingFeedback]
     if (intent === 'stop' && !original && !nextMoments.length && !Object.values(resourceNotes).some(Boolean) && !Object.values(wonderNotes).some(Boolean)) {
-      try { sessionStorage.removeItem(draftKey) } catch { /* journal remains available */ }
+      try { draftStorage.removeItem(draftKey) } catch { /* journal remains available */ }
       location.hash = 'library/' + source.id
       return
     }
@@ -572,13 +581,13 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
         if (following) delete remainingWonders[wonderKey]
         if ((following && selectedResource) || (intent !== 'stop' && (trail.length || resource)) || Object.values(resourceNotes).some(Boolean) || Object.values(remainingWonders).some(Boolean)
           || (following && (responseText || refinedQuestion))) {
-          sessionStorage.setItem(draftKey,JSON.stringify({baseline:JSON.stringify(item),id,moments:nextMoments,
+          draftStorage.setItem(draftKey,JSON.stringify({baseline:JSON.stringify(item),id,moments:nextMoments,
             skipped:nextSkipped,override:nextOverride,invitation:nextInvitation,response:following ? responseText : '',
             refinedQuestion:following ? refinedQuestion : '',resourceNotes,wonderNotes:remainingWonders,branchReturnScroll:branchScroll,preview:intent !== 'stop' && resource && {id:resource.id,kind:resource.kind},trail:intent === 'stop' ? [] : following && !trail.length && selectedResource ? [{id:selectedResource.id,scroll:window.scrollY}] : trail,familyTitle,familyId,projectRequested,requestedExplanation}))
-        } else sessionStorage.removeItem(draftKey)
+        } else draftStorage.removeItem(draftKey)
         if (previousDraftKey && nextMoments.some(item => item.response === previousDraft)) {
-          sessionStorage.removeItem(previousDraftKey)
-          sessionStorage.removeItem('learning-compass.draft.context.v1.' + source.id)
+          draftStorage.removeItem(previousDraftKey)
+          draftStorage.removeItem('learning-compass.draft.context.v1.' + source.id)
         }
       } catch { /* saved journal takes precedence */ }
       return
@@ -806,8 +815,10 @@ function UnderstandingTimeline({entries,onSave,onDelete}:{entries:UnderstandingE
  </form></details>
 }
 
-function App() {
-  const [journal, setJournal] = useState(() => journalStore.read())
+function App({ scoped }: {scoped?: ScopedJournal}) {
+  const store = scoped ?? journalStore
+  const selectedChild = useLocalChild()
+  const [journal, setJournal] = useState(() => store.read())
   const [{ route, legacy }, setNavigation] = useState(() => readNavigation(getRoute(), journal))
   const [filter, setFilter] = useState<Kind>('All')
   const [message, setMessage] = useState('')
@@ -843,15 +854,16 @@ function App() {
     function change() {
       const next = getRoute()
       setPrivateQuestion('')
-      try { setNavigation(readNavigation(next, journalStore.read())) }
+      try { setNavigation(readNavigation(next, store.read())) }
       catch { setMessage('Journal storage needs recovery. Your data has been retained.') }
       if (next.startsWith('library/')) setFilter('All')
       main.current?.focus()
       window.scrollTo(0, 0)
     }
     function sync(event: StorageEvent) {
+      if (scoped) return
       if (event.key !== null && event.key !== 'learning-compass.journal.v1') return
-      try { setJournal(journalStore.read()) }
+      try { setJournal(store.read()) }
       catch { setMessage('Journal storage needs recovery. Your data has been retained.') }
     }
     window.addEventListener('hashchange', change)
@@ -862,7 +874,7 @@ function App() {
     if (section === 'library' && selected) document.getElementById('entry-' + selected)?.scrollIntoView({ block: 'nearest' })
   }, [section, selected])
   async function commit(update: (latest: Journal) => Journal, next: string, notice: string) {
-    const updated = await journalStore.update(latest => {
+    const updated = await store.update(latest => {
       const candidate = update(latest)
       // Compare records rather than rejecting unrelated edits to historical entries.
       const previous = new Set([ ...latest.observations, ...latest.questions, ...latest.explorations, ...(latest.inquiries ?? []), ...(latest.understanding ?? []) ].map(item=>JSON.stringify(item)))
@@ -872,6 +884,7 @@ function App() {
       }
       return candidate
     })
+    if (scoped && !scoped.active()) return
     setJournal(updated)
     setFilter('All')
     setMessage(notice)
@@ -1065,6 +1078,8 @@ function App() {
         </PageHeading>
         {legacy && question ? <ExplorationForm key={route} entry={legacy} editing={Boolean(editingExploration)}
           save={(original, notes, photo, resumeStep) => saveExploration(question, original, notes, photo, editingExploration ? undefined : resumeStep)}/>
+        : source && inquiryWords && selectedChild && selectedChild.band!=='6-9'
+          ? <p>Guided invitations are validated for ages 6–9 in this preview. You can still keep and revisit this child’s notes.</p>
         : source && inquiryWords ? <InquiryGuide key={route} source={source} words={inquiryWords} sourceContext={inquiryContext} entry={inquiry} parent={inquiry?.parent ?? sourceQuestion?.parentInquiry} save={saveInquiry}/>
         : selected ? <p>That entry could not be found. <a className="text-link" href="#library">Open the journal</a></p>
         : <>
@@ -1085,10 +1100,10 @@ function App() {
         <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
         <div className="journal-backup">
           <p>This journal is stored in this browser on this device. Anyone with access to this browser profile may be able to read it. Avoid recording identifying or sensitive details that are not needed for learning. Download a copy of your notes and images if you wish, and keep that file private. You can restore a supported backup below after reviewing and confirming replacement. Clearing browser data may erase your journal; exported copies are not erased when you delete a journal entry.</p>
-          <button className="secondary-button" onClick={() => downloadJournal(journalStore.read())}>Download JSON backup</button>
-          <div><label>Choose journal backup<input style={{display:"block",width:"100%",minWidth:0,maxWidth:"100%",boxSizing:"border-box"}} type="file" accept=".json,application/json" disabled={restoring||erasing||confirmErase} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';const request=++restoreRequest.current;setRestoreCandidate(null);setRestoreError('');if(!file)return;try{if(file.size>12000000)throw new Error('Large backup');const candidate=parseJournalBackup(await file.text());if(request===restoreRequest.current){restoreBaseline.current=JSON.stringify(journalStore.read());setRestoreCandidate(candidate)}}catch{if(request===restoreRequest.current)setRestoreError('This backup is invalid, too large or unsupported. Your journal has not changed.')}}}/></label>
-          {restoreCandidate&&<div role="group" aria-label="Confirm journal restoration"><p>Backup contains {restoreCandidate.observations.length} observations, {restoreCandidate.questions.length} questions, {restoreCandidate.explorations.length} explorations, {restoreCandidate.inquiries?.length??0} inquiries and {restoreCandidate.understanding?.length??0} thinking moments.</p><p>Restoring replaces your current saved journal and clears temporary learning drafts in this tab. Download a backup first if needed. Close other journal tabs before restoring.</p><button type="button" disabled={restoring} onClick={()=>{++restoreRequest.current;setRestoreCandidate(null)}}>Cancel restoration</button><button type="button" disabled={restoring||erasing} onClick={async()=>{setRestoring(true);setRestoreError('');try{await commit(latest=>{if(JSON.stringify(latest)!==restoreBaseline.current)throw new Error('Journal changed');return restoreCandidate},'library','Journal backup restored.');for(const key of Object.keys(sessionStorage)){if(['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'].some(prefix=>key.startsWith(prefix)))sessionStorage.removeItem(key)};setRestoreCandidate(null)}catch{setRestoreError('Could not restore the backup. Your journal may have changed; select the backup again and review before replacing.')}finally{setRestoring(false)}}}>Replace journal with backup</button></div>}{restoreError&&<p role="alert">{restoreError}</p>}</div>
-          <div><button type="button" className="secondary-button" disabled={erasing||restoring} onClick={()=>{++restoreRequest.current;setRestoreCandidate(null);setConfirmErase(true);setEraseError('')}}>Delete all journal records</button>{confirmErase&&<div role="group" aria-label="Confirm journal deletion"><p>This permanently clears saved observations, questions, discoveries, images and thinking moments in this browser. Drafts in this tab are also cleared. Drafts in other open tabs may remain; close those tabs first. Exported backups are unchanged. Download a backup first if you want to keep a copy.</p><button type="button" disabled={erasing} onClick={()=>setConfirmErase(false)}>Cancel</button><button type="button" disabled={erasing} onClick={async()=>{setErasing(true);setEraseError('');try{await commit(()=>({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]}),'library','Journal records deleted.');for(const key of Object.keys(sessionStorage)){if(['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'].some(prefix=>key.startsWith(prefix)))sessionStorage.removeItem(key)};setConfirmErase(false)}catch{setEraseError('Could not clear the journal. Please try again.')}finally{setErasing(false)}}}>Permanently delete journal records</button></div>}{eraseError&&<p role="alert">{eraseError}</p>}</div>
+          <button className="secondary-button" onClick={() => { if (!scoped) downloadJournal(store.read()); else void scoped.exportJournal().then(journal=>{if(scoped.active())downloadJournal(journal)}).catch(()=>setMessage('Could not export this child’s journal.')) }}>Download JSON backup</button>
+          {!scoped && <div><label>Choose journal backup<input style={{display:"block",width:"100%",minWidth:0,maxWidth:"100%",boxSizing:"border-box"}} type="file" accept=".json,application/json" disabled={restoring||erasing||confirmErase} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';const request=++restoreRequest.current;setRestoreCandidate(null);setRestoreError('');if(!file)return;try{if(file.size>12000000)throw new Error('Large backup');const candidate=parseJournalBackup(await file.text());if(request===restoreRequest.current){restoreBaseline.current=JSON.stringify(store.read());setRestoreCandidate(candidate)}}catch{if(request===restoreRequest.current)setRestoreError('This backup is invalid, too large or unsupported. Your journal has not changed.')}}}/></label>
+          {restoreCandidate&&<div role="group" aria-label="Confirm journal restoration"><p>Backup contains {restoreCandidate.observations.length} observations, {restoreCandidate.questions.length} questions, {restoreCandidate.explorations.length} explorations, {restoreCandidate.inquiries?.length??0} inquiries and {restoreCandidate.understanding?.length??0} thinking moments.</p><p>Restoring replaces your current saved journal and clears temporary learning drafts in this tab. Download a backup first if needed. Close other journal tabs before restoring.</p><button type="button" disabled={restoring} onClick={()=>{++restoreRequest.current;setRestoreCandidate(null)}}>Cancel restoration</button><button type="button" disabled={restoring||erasing} onClick={async()=>{setRestoring(true);setRestoreError('');try{await commit(latest=>{if(JSON.stringify(latest)!==restoreBaseline.current)throw new Error('Journal changed');return restoreCandidate},'library','Journal backup restored.');for(const key of scoped ? [] : Object.keys(sessionStorage)){if(['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'].some(prefix=>key.startsWith(prefix)))sessionStorage.removeItem(key)};setRestoreCandidate(null)}catch{setRestoreError('Could not restore the backup. Your journal may have changed; select the backup again and review before replacing.')}finally{setRestoring(false)}}}>Replace journal with backup</button></div>}{restoreError&&<p role="alert">{restoreError}</p>}</div>}
+          <div><button type="button" className="secondary-button" disabled={erasing||restoring} onClick={()=>{++restoreRequest.current;setRestoreCandidate(null);setConfirmErase(true);setEraseError('')}}>Delete all journal records</button>{confirmErase&&<div role="group" aria-label="Confirm journal deletion"><p>This permanently clears saved observations, questions, discoveries, images and thinking moments in {scoped ? 'the selected child’s workspace, including Living Timeline. Previously downloaded copies remain with you.' : 'this browser. Drafts in this tab are also cleared. Drafts in other open tabs may remain; close those tabs first. Exported backups are unchanged. Download a backup first if you want to keep a copy.'}</p><button type="button" disabled={erasing} onClick={()=>setConfirmErase(false)}>Cancel</button><button type="button" disabled={erasing} onClick={async()=>{setErasing(true);setEraseError('');try{if(scoped){await scoped.erase();setJournal(scoped.read());setMessage('Saved child records deleted.')}else await commit(()=>({observations:[],questions:[],explorations:[],inquiries:[],understanding:[]}),'library','Journal records deleted.');for(const key of scoped ? [] : Object.keys(sessionStorage)){if(['learning-compass.encounter.v1.','learning-compass.draft.v1.','learning-compass.draft.context.v1.'].some(prefix=>key.startsWith(prefix)))sessionStorage.removeItem(key)};setConfirmErase(false)}catch{setEraseError('Could not clear the journal. Please try again.')}finally{setErasing(false)}}}>Permanently delete journal records</button></div>}{eraseError&&<p role="alert">{eraseError}</p>}</div>
         </div>
         <div className="filters" role="group" aria-label="Filter journal">{kinds.map(kind => <button key={kind} aria-pressed={filter === kind} onClick={() => {setFilter(kind); if (selected) location.hash = 'library'}}>{kind}</button>)}</div>
         <section className="timeline" aria-label="Journal entries">
@@ -1105,4 +1120,4 @@ function App() {
 }
 
 const root=createRoot(document.getElementById('root')!)
-try {journalStore.read();root.render(<App/>)} catch {root.render(<main role="alert"><h1>Journal needs recovery</h1><p>Your stored data has not been overwritten. Please keep this browser's storage intact and seek technical help before continuing.</p><button onClick={()=>{const raw=journalStore.exportRaw();if(raw===null)return;const url=URL.createObjectURL(new Blob([raw],{type:'application/octet-stream'}));const a=document.createElement('a');a.href=url;a.download='journal-recovery.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}}>Export private recovery copy</button><p>Keep this file private; it may contain family observations and images.</p></main>)}
+if(document.querySelector('meta[name=llc-mode][content=local-family]')) root.render(<LocalFamily renderWorkspace={scoped=><App scoped={scoped}/>}/>); else try {journalStore.read();root.render(<App/>)} catch {root.render(<main role="alert"><h1>Journal needs recovery</h1><p>Your stored data has not been overwritten. Please keep this browser's storage intact and seek technical help before continuing.</p><button onClick={()=>{const raw=journalStore.exportRaw();if(raw===null)return;const url=URL.createObjectURL(new Blob([raw],{type:'application/octet-stream'}));const a=document.createElement('a');a.href=url;a.download='journal-recovery.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}}>Export private recovery copy</button><p>Keep this file private; it may contain family observations and images.</p></main>)}

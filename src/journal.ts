@@ -48,7 +48,7 @@ const sample: Journal = {
   explorations: [{id:'e1', date:daysAgo(4), questionId:'q4', notes:['We guessed the shadow would move.', 'We looked at the edge of the shadow.', 'We moved the torch closer to a toy.', 'A toy, a torch and a wall.', 'We watched the size of the shadow.', 'The shadow grew as the torch got closer to the toy.', 'Can two lights make two shadows?', 'We drew around the toy’s shadow.']}],
 }
 const key = 'learning-compass.journal.v1'
-function validJournal(v: unknown): v is Journal {
+export function validJournal(v: unknown): v is Journal {
  if(!v||typeof v!=='object')return false
  const j=v as Journal
  const base=(x:any)=>x&&typeof x.id==='string'&&typeof x.date==='string'

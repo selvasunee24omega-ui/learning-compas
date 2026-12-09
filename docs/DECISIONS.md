@@ -103,3 +103,7 @@ Retain the 33 imported files exactly as staged in PR #40. Add regression coverag
 ## 2026-12-09 · Project Atlas navigation separately from editorial content
 
 Reuse the LLC-88 stable navigation IDs and staging crosswalks. Expose the approved labels as browsable pathways. Publication of a concept link requires an approved mapping and a matching verified offering. Resource disclosures stay independent; the parent chooses whether and when to open or use a resource. See the [founder exploration acceptance record](FOUNDER_EXPLORATION_ACCEPTANCE.md).
+
+## 2026-12-09 · Integrate a loopback-only, authenticated Family workspace
+
+Mount the existing learning app behind an explicit local server entry point. Verify provider identity before mapping it to the existing parent account and run the Family API and PostgreSQL RLS checks for each selected-child operation. Browser sessions use a bounded opaque cookie and keep the provider token server-side. Profile switches, consent revisions and confirmed data deletion invalidate old contexts. Use the existing Journal shape and Timeline projection over separate scoped records. Keep legacy bytes quarantined and use no private media or real resources for the synthetic Timeline. The static regression build retains its existing journal entry point. Provider, email recovery, storage and pilot rollout decisions remain open.
