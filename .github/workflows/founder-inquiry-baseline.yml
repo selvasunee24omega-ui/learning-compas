@@ -25,6 +25,21 @@ jobs:
         run: |
           set -o pipefail
           node scripts/founder-signed-controls.mjs | tee founder-signed-controls.json
+      - name: Verify local browser lab HTTP boundaries
+        run: |
+          set -euo pipefail
+          node scripts/founder-inquiry-http.mjs > founder-http.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4179/ > founder-http.html; then break; fi
+            sleep 1
+          done
+          grep -q 'Run actual engine' founder-http.html
+          curl -fsS -H 'Origin: http://127.0.0.1:4179' -H 'Content-Type: application/json' -d '{"words":"How do bees build a hive?"}' http://127.0.0.1:4179/inquiry > founder-http.json
+          node -e "const a=require('./founder-http.json'); if(a.status!=='gap')process.exit(1)"
+          test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Origin: https://example.org' -H 'Content-Type: application/json' -d '{"words":"bee"}' http://127.0.0.1:4179/inquiry)" = 403
+          test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: example.org' http://127.0.0.1:4179/)" = 403
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -32,3 +47,5 @@ jobs:
           path: |
             founder-inquiry-baseline.json
             founder-signed-controls.json
+            founder-http.log
+            founder-http.json
