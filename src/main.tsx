@@ -1,4 +1,4 @@
-import {contextualLibrary} from './question-led/contextualLibrary'
+import {contextualLibraryOptions} from './question-led/contextualLibrary'
 import {libraryMedia} from './pedagogy'
 import type {LibraryDetail} from './pedagogy'
 import {VerifiedVisual} from './VerifiedVisual'
@@ -308,13 +308,11 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
 function ContextualLibraryOffer({question,willing}:{question:string;willing:boolean}){
  const [medium,setMedium]=useState<LibraryDetail['medium']|''>('')
  const [ready,setReady]=useState(false)
- const [skipped,setSkipped]=useState<string[]>([])
- const resource=ready?contextualLibrary(question,verifiedToolkit,{band:'6-9',language:'en',willing,safe:ready,paused:false,sensitive:false,privateInner:false,requested:true,readinessConfirmed:ready,medium:medium||undefined,skipped,today:new Date().toISOString().slice(0,10)}):null
- const library=resource?.detail?.library
+ const resources=ready?contextualLibraryOptions(question,verifiedToolkit,{band:'6-9',language:'en',willing,safe:ready,paused:false,sensitive:false,privateInner:false,requested:true,readinessConfirmed:ready,medium:medium||undefined,skipped:[],today:new Date().toISOString().slice(0,10)}):[]
  return <details><summary>Living Library (optional)</summary>
-  <label className="field"><span>Filter by medium (optional)</span><select value={medium} onChange={e=>{setMedium(e.target.value as typeof medium);setReady(false);setSkipped([])}}><option value="">Any medium</option>{libraryMedia.map(m=><option key={m} value={m}>{m.replaceAll('-',' ')}</option>)}</select></label>
-  <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show a reviewed resource — my child is interested and this is a safe, suitable moment.</label>
-  {ready && (resource&&library?<section><h4>{resource.title}</h4><p>{library.creator} · {library.medium.replaceAll('-',' ')}</p><p>Why this resource: {library.purpose}</p><p>Readiness: {library.readiness}</p><p>Introduce it: {library.introduction}</p><p>Access: {library.accessRoute} (checked {library.availabilityChecked})</p><p>Alternative: {library.accessibleAlternative}</p><p>Permitted use: {library.permittedUse}</p><p>Source: {resource.source}</p>{resource.href&&<a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}<button type="button" onClick={()=>setSkipped(ids=>[...ids,resource.id])}>Another resource</button></section>:<p role="status">No reviewed resource matches these preferences right now.</p>)}
+  <label className="field"><span>Filter by medium (optional)</span><select value={medium} onChange={e=>setMedium(e.target.value as typeof medium)}><option value="">Any medium</option>{libraryMedia.map(m=><option key={m} value={m}>{m.replaceAll('-',' ')}</option>)}</select></label>
+  <label><input type="checkbox" checked={ready} onChange={e=>setReady(e.target.checked)}/> Show reviewed resources — this is a safe, suitable moment.</label>
+  {ready && (resources.length?resources.map(resource=>{const library=resource.detail!.library!;return <details key={resource.id}><summary>{resource.title} · {library.medium.replaceAll('-',' ')}</summary><p>{library.creator}</p><p>Why this resource: {library.purpose}</p><p>Readiness: {library.readiness}</p><p>Introduce it: {library.introduction}</p><p>Access: {library.accessRoute} (checked {library.availabilityChecked})</p><p>Alternative: {library.accessibleAlternative}</p><p>Permitted use: {library.permittedUse}</p><p>Source: {resource.source}</p>{resource.href&&<a href={resource.href} target="_blank" rel="noreferrer">Open resource (new tab)</a>}</details>}):<p role="status">No reviewed resource matches these preferences right now.</p>)}
   {ready&&<button type="button" onClick={()=>setReady(false)}>Not now</button>}
  </details>
 }
