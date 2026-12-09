@@ -1,0 +1,209 @@
+{
+  "status": "draft",
+  "source": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+  "domains": [
+    {
+      "domain": 5,
+      "sourceSections": [
+        "## H2.2-R — Independent structural audit and corrective instruction (27 November 2026)",
+        "## H2.2-R — Corrective instruction overlay, batch 2",
+        "## H2.2-R — Corrective instruction overlay, batch 3",
+        "## H2.2-R — Corrective instruction overlay, batch 4",
+        "## H2.2-R — Corrective instruction overlay, batch 5",
+        "## H2.2-R — Consolidated design QA and pilot reconciliation",
+        "## H2.2-R — Consolidated QA checkpoint",
+        "## H2.2-R — Offering acceptance overlay A1 (19 historical offerings)",
+        "## H2.2-R — Offering acceptance overlay A2 (15 offerings)",
+        "## H2.2-R — Offering acceptance overlay A3 (17 geographical offerings)",
+        "## H2.2-R — Offering acceptance overlay A4 (23 cultural and human geography offerings)",
+        "## H2.3.1 / H2.3.2 — Parallel validation checkpoint (27 November 2026)",
+        "## H2.3 scope clarification — global benchmark first",
+        "## H2.3 global benchmark — first reverse-gap audit",
+        "## H2.3 global benchmark — collection-level geography and IB review",
+        "## H2.3 — Coastal and advanced geography benchmark",
+        "## H2.3 — Human geography benchmark and research progression",
+        "## H2.3 — International history content reverse audit",
+        "## H2.3 — World history collection matrix, source-index pass",
+        "## H2.3 / Domain 11 parallel evidence batch — 27 Nov 2026",
+        "## D05/D11 evidence batch — political science and Egypt",
+        "## D05/D11 — Sociology, anthropology and Maya evidence batch",
+        "## D05/D11 — Psychology and East Asian evidence batch",
+        "## H2.3 historical acquisition — Andean networks checkpoint",
+        "## H2.3 historical acquisition — Achaemenid and Mauryan inscriptions",
+        "## H2.3 historical acquisition — African centres beyond Egypt",
+        "## H2.3 historical acquisition — Srivijaya and Southeast Asian exchange",
+        "## H2.3 historical acquisition — Greek and Roman institutions and infrastructure",
+        "## H2.3 historical acquisition — Pacific wayfinding and living heritage",
+        "## H2.3 historical acquisition — connected routes and printing",
+        "## H2.3 historical acquisition — Chola maritime relations and experimental optics",
+        "## H2.3 historical acquisition — Indian mathematical algorithms and algebra",
+        "## H2.3 historical acquisition — Scientific observation and industrial labour reform",
+        "## H2.3 historical acquisition — industrial energy, Indian textiles and climate",
+        "## H2.3 historical acquisition — resistance, abolition and self-determination",
+        "## H2.3 historical acquisition — contemporary institutions and constitutional development",
+        "## H2.4-A — bidirectional competency audit opening",
+        "## H2.4-B1 — Cambridge history and population content audit",
+        "## H2.4-B2 — geography full topic scope crosswalk",
+        "## H2.4-C1 — foundational and primary benchmark crosswalk",
+        "## H2.4-C2 — middle-years benchmark scope and transition",
+        "## H2.4-C3 — NCF middle-stage competency crosswalk",
+        "## H2.4-C4 — preparatory World Around Us benchmark"
+      ],
+      "status": "source-section located; item extraction pending",
+      "runtimeEligible": false
+    },
+    {
+      "domain": 7,
+      "sourceSections": [
+        "## D07-C sequence amendment — dedicated electronics before robotics (29 Nov 2026)",
+        "## D07-C1 — initial concept and developmental inventory (29 Nov)",
+        "## D07-C2 — Computer architecture and operating systems, initial review inventory",
+        "## D07-C3 — Computational thinking, algorithms and data structures (29 Nov)",
+        "## D07-C4 — Programming and creative coding, initial review inventory (29 Nov)",
+        "## D07-C5 — Software engineering and product creation, initial review inventory (29 Nov)",
+        "## D07-C6 — Databases, knowledge organization and data engineering (29 Nov)",
+        "## D07-C7 — Networks, internet, web and cloud computing (29 Nov)",
+        "## D07-C8 — Cybersecurity, privacy and cryptography (29 Nov)",
+        "## D07-C9 — Data science, statistics and evidence-based thinking (29 Nov)",
+        "## D07-C10 — AI foundations and machine learning (29 Nov)",
+        "## D07-C11 — Modern AI, generative models and human–AI collaboration (29 Nov)",
+        "## D07-C12 — Electronics and electronic systems (29 Nov)",
+        "## D07-C13 — Robotics, embedded systems, IoT and control engineering (29 Nov)",
+        "## D07-C14 — HCI, digital society and responsible technology (29 Nov)",
+        "## D07-C15 — Emerging computing technologies (29 Nov 2026)",
+        "## D07 P1–P2 consolidated practical engineering draft",
+        "## D07 P3 — energy/electronics/control reuse checkpoint",
+        "## D07 P4–P5 consolidated product lifecycle and responsible invention checkpoint",
+        "## D07 P6 — consolidated reconciliation checkpoint"
+      ],
+      "status": "source-section located; item extraction pending",
+      "runtimeEligible": false
+    },
+    {
+      "domain": 8,
+      "sourceSections": [
+        "## A3.5 Batch 9A — Human Health Literacy and Preventive Healthcare",
+        "## A3.5 Batch 9B — First Aid and Emergency Response Literacy",
+        "## A3.5 Batch 9C — Caregiving, Child Development, Ageing and Disability",
+        "## A3.5 Batch 9D — Fire, Electrical, Road and Water Safety",
+        "## A3.5 Batch 9E — Disaster Management and Community Resilience",
+        "## A3.5 Batch 9F — Public Health, Sanitation and Epidemiology",
+        "## A3.5 Batch 9G — Ergonomics, Accessibility and Assistive Technologies",
+        "## A3.5 Batch 9H — Healthcare Navigation and Practical Safety Auditing",
+        "## Accelerated Batch 1 — D08 health domain reconciliation"
+      ],
+      "status": "source-section located; item extraction pending",
+      "runtimeEligible": false
+    },
+    {
+      "domain": 9,
+      "sourceSections": [
+        "## A3.6 — relationships, Inner Compass and wisdom reconciliation (28 November 2026)",
+        "## 11V — Love, relationships, non-possessiveness and the art of relating (review-only)",
+        "## 11-AA2B — Existing candidate ownership and six-band review matrix",
+        "## Accelerated Batch 2 — D09+D12 reconciliation"
+      ],
+      "status": "source-section located; item extraction pending",
+      "runtimeEligible": false
+    },
+    {
+      "domain": 10,
+      "sourceSections": [
+        "## A3.5 extension — Practical Arts Batch 4 electrical, appliances and thermal comfort (29 November 2026)",
+        "## A3.5 Batch 4 extension — Energy literacy and practical resource auditing (29 November 2026)",
+        "## A3.5 extension — Practical Arts Batch 5 mechanical systems, fabrication and textiles (29 November 2026)",
+        "## A3.5 extension — Practical Arts Batch 6 commerce, administration, logistics and enterprise (29 November 2026)",
+        "## A3.5 Batch 7 scope extension — Culinary Science, Food Science and Home Science",
+        "## A3.5 Batch 7A — Culinary Science and Culinary Arts",
+        "## A3.5 Batch 7B — Food Science, Food Technology and Preservation",
+        "## A3.5 Batch 7C — Nutrition, Dietetics and Meal Planning",
+        "## A3.5 Batch 7D — Home Science, Human Ecology and Resource Management",
+        "## A3.5 Batch 7E — Traditional Indian and Global Culinary Knowledge",
+        "## A3.5 Batch 7F — Household Practical Competencies and Auditing",
+        "## A3.5 Batch 8A — Agricultural Science, Agronomy and Soil Science",
+        "## A3.5 Batch 8B — Horticulture, Gardening, Seed Stewardship and Plant Breeding",
+        "## A3.5 Batch 8C — Agricultural Engineering, Irrigation and Emerging Technologies",
+        "## A3.5 Batch 8D — Animal Husbandry, Veterinary Literacy, Beekeeping and Fisheries",
+        "## A3.5 Batch 8E — Traditional Agriculture, Agroforestry, Permaculture and Regenerative Systems",
+        "## A3.5 Batch 8F — Biodiversity Conservation, Forestry and Ecological Restoration",
+        "## A3.5 Batch 8F extension — Kanha Shanti Vanam and Forests by Heartfulness",
+        "## A3.5 Batch 8G — Agricultural Economics, Food Security and Practical Agricultural Auditing",
+        "## Accelerated Batch 3 — D10+D11 reconciliation"
+      ],
+      "status": "source-section located; item extraction pending",
+      "runtimeEligible": false
+    },
+    {
+      "domain": 11,
+      "sourceSections": [
+        "## D05/D11 evidence batch — political science and Egypt",
+        "## D05/D11 — Sociology, anthropology and Maya evidence batch",
+        "## D05/D11 — Psychology and East Asian evidence batch",
+        "## D11 philosophy and integrated social sciences preliminary matrix — 28 Nov 2026",
+        "## 11Z — Service, contribution, selflessness and living for the whole (review-only)",
+        "## 11Z-A/B — Service without servitude, service as duty, service with anonymity",
+        "## Accelerated Batch 3 — D10+D11 reconciliation"
+      ],
+      "status": "source-section located; item extraction pending",
+      "runtimeEligible": false
+    },
+    {
+      "domain": 12,
+      "sourceSections": [
+        "## 11S — Self-inquiry, identity, conditioning and inner freedom (review-only)",
+        "## 11Y — Silence, stillness, presence, inner listening and intuition (review-only)",
+        "## 11Y-A — Experiential practices and Heartfulness Relaxation (review-only)",
+        "## 11-AA1 — Inner Compass consolidation inventory and reconciliation gates",
+        "## 11-AA2 — Recovery and provisional ownership reconciliation",
+        "## 11-AA2B — Existing candidate ownership and six-band review matrix",
+        "## Accelerated Batch 2 — D09+D12 reconciliation"
+      ],
+      "status": "source-section located; item extraction pending",
+      "runtimeEligible": false
+    }
+  ],
+  "readback": [
+    {
+      "domain": 5,
+      "section": "H2.3 — World history collection matrix, source-index pass",
+      "count": 20,
+      "unit": "collection scopes",
+      "sources": [
+        "https://www.metmuseum.org/it/toah/chronology/index.html",
+        "https://www.unesco.org/en/general-history-africa?hub=180364"
+      ]
+    },
+    {
+      "domain": 7,
+      "section": "D07 P6 — consolidated reconciliation checkpoint",
+      "count": 108,
+      "unit": "contextual draft positions",
+      "anchors": 15
+    },
+    {
+      "domain": 9,
+      "section": "Accelerated Batch 2 — D09+D12 reconciliation",
+      "anchors": 12
+    },
+    {
+      "domain": 10,
+      "section": "Accelerated Batch 3 — D10+D11 reconciliation",
+      "anchors": 13
+    },
+    {
+      "domain": 11,
+      "section": "Accelerated Batch 3 — D10+D11 reconciliation",
+      "count": 80,
+      "unit": "non-reuse provisional labels",
+      "reuse": 9
+    },
+    {
+      "domain": 12,
+      "section": "Accelerated Batch 2 — D09+D12 reconciliation",
+      "anchors": 13
+    }
+  ],
+  "notes": [
+    "Counts are inherited source-reported denominators, not assets or newly validated rows. Sections located by heading are not full extraction. Keep LSE under A3-GAP-01; no parallel registry or release."
+  ]
+}
