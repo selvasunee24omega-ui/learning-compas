@@ -75,3 +75,7 @@ The audit branch includes PR #24’s journal and guidance changes and retains al
 262 draft rows, inspection adapter and regression tests incorporated into unified draft PR #39 from PR #40. No runtime edges. Canonical runtime ID reconciliation, editorial approval, source rights and authorized release remain pending. English-only MVP; no scope expansion.
 
 The unified candidate now has verified science staging and fail-closed retrieval coverage. The [integration evidence](SCIENCE_MATRIX_INTEGRATION.md) records file identity, test runs, unresolved identifiers, and the editorial release gates.
+
+## Founder exploration acceptance
+
+The unified candidate has four parent browsing doorways, Atlas label search within Interests, and independently expandable resource sections. Live canonical links and approved content remain behind editorial and signature gates. See the [screen crosswalk and access plan](FOUNDER_EXPLORATION_ACCEPTANCE.md).

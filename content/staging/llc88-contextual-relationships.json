@@ -1,0 +1,1225 @@
+{
+  "version": 1,
+  "status": "draft",
+  "links": [
+    {
+      "nodeId": "everyday:01:03",
+      "label": "Cooking",
+      "relationships": [
+        {
+          "sourceId": "SCI-EN-008",
+          "label": "Heat transfer",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-004",
+          "label": "Mixtures",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-009",
+          "label": "Chemical change",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M22",
+          "label": "Capacity",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M24",
+          "label": "Mass",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LIF-003",
+          "label": "food preparation",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:01:13",
+      "label": "Cooking methods",
+      "relationships": [
+        {
+          "sourceId": "SCI-EN-008",
+          "label": "Heat transfer",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-004",
+          "label": "Mixtures",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-009",
+          "label": "Chemical change",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M22",
+          "label": "Capacity",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M24",
+          "label": "Mass",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LIF-003",
+          "label": "food preparation",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:02:07",
+      "label": "Buildings",
+      "relationships": [
+        {
+          "sourceId": "CAND-MAK-001",
+          "label": "material selection",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-005",
+          "label": "prototype and iteration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:02:12",
+      "label": "Light and shadows",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-004",
+          "label": "Light",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:03",
+      "label": "Garden & Outdoors",
+      "relationships": [
+        {
+          "sourceId": "SCI-LS-005",
+          "label": "Plant structure",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-006",
+          "label": "Germination",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-007",
+          "label": "Photosynthesis",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-001",
+          "label": "Soil",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:04:03",
+      "label": "Moon",
+      "relationships": [
+        {
+          "sourceId": "SCI-ES-014",
+          "label": "Moon phases",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-015",
+          "label": "Solar system",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:04:05",
+      "label": "Clouds and rain",
+      "relationships": [
+        {
+          "sourceId": "SCI-ES-005",
+          "label": "Water cycle",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-006",
+          "label": "Weather",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:05:02",
+      "label": "Buildings",
+      "relationships": [
+        {
+          "sourceId": "CAND-MAK-001",
+          "label": "material selection",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-005",
+          "label": "prototype and iteration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:06",
+      "label": "Markets & Shopping",
+      "relationships": [
+        {
+          "sourceId": "M33",
+          "label": "Money units",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M34",
+          "label": "Cost and change",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M35",
+          "label": "Unit price",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LIF-007",
+          "label": "money choices",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LIF-010",
+          "label": "consumer awareness",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:11:06:01",
+      "label": "Rhymes and sound patterns",
+      "relationships": [
+        {
+          "sourceId": "CAND-LAN-004",
+          "label": "phonological awareness",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LAN-018",
+          "label": "poetry and figurative language",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:11:06:01:01",
+      "label": "Rhyming words",
+      "relationships": [
+        {
+          "sourceId": "CAND-LAN-004",
+          "label": "phonological awareness",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LAN-018",
+          "label": "poetry and figurative language",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:11:06:01:06",
+      "label": "Repetition and refrains",
+      "relationships": [
+        {
+          "sourceId": "CAND-LAN-004",
+          "label": "phonological awareness",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LAN-018",
+          "label": "poetry and figurative language",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:11:06:01:07",
+      "label": "Rhyme schemes",
+      "relationships": [
+        {
+          "sourceId": "CAND-LAN-004",
+          "label": "phonological awareness",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LAN-018",
+          "label": "poetry and figurative language",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "everyday:11:07",
+      "label": "Silence and listening",
+      "relationships": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-REL-004",
+          "label": "reflective listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-001",
+          "label": "sensory noticing",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-HB-001",
+          "label": "Senses",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "domains:10:04",
+      "label": "Gardening",
+      "relationships": [
+        {
+          "sourceId": "SCI-LS-005",
+          "label": "Plant structure",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-006",
+          "label": "Germination",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-007",
+          "label": "Photosynthesis",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-001",
+          "label": "Soil",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:02:02",
+      "label": "Moon",
+      "relationships": [
+        {
+          "sourceId": "SCI-ES-014",
+          "label": "Moon phases",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-015",
+          "label": "Solar system",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03",
+      "label": "Music & Instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:04",
+      "label": "Instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:01",
+      "label": "Wind instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:02",
+      "label": "String instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:04",
+      "label": "Keyboard instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:05",
+      "label": "Electronic instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:06",
+      "label": "Traditional and Indigenous instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:04:07",
+      "label": "Unusual instruments",
+      "relationships": [
+        {
+          "sourceId": "SCI-WE-001",
+          "label": "Vibration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-003",
+          "label": "Pitch",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:08",
+      "label": "Instrument making",
+      "relationships": [
+        {
+          "sourceId": "CAND-MAK-001",
+          "label": "material selection",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-005",
+          "label": "prototype and iteration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:08:08",
+      "label": "Experimental instruments",
+      "relationships": [
+        {
+          "sourceId": "CAND-MAK-001",
+          "label": "material selection",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-005",
+          "label": "prototype and iteration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:12:04:01",
+      "label": "Art of listening",
+      "relationships": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-REL-004",
+          "label": "reflective listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-001",
+          "label": "sensory noticing",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-HB-001",
+          "label": "Senses",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:12:04:02",
+      "label": "Discovering silence",
+      "relationships": [
+        {
+          "sourceId": "CAND-INR-001",
+          "label": "sensory noticing",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-013",
+          "label": "inner stillness",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:12:04:03",
+      "label": "Silence within music",
+      "relationships": [
+        {
+          "sourceId": "CAND-MUS-003",
+          "label": "duration and rests",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:03:12:04:04",
+      "label": "Listening within",
+      "relationships": [
+        {
+          "sourceId": "CAND-INR-001",
+          "label": "sensory noticing",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-013",
+          "label": "inner stillness",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:06",
+      "label": "Cooking & Baking",
+      "relationships": [
+        {
+          "sourceId": "SCI-EN-008",
+          "label": "Heat transfer",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-004",
+          "label": "Mixtures",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-009",
+          "label": "Chemical change",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M22",
+          "label": "Capacity",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M24",
+          "label": "Mass",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LIF-003",
+          "label": "food preparation",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:06:13",
+      "label": "Fermentation",
+      "relationships": [
+        {
+          "sourceId": "SCI-LS-016",
+          "label": "Microorganisms",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-009",
+          "label": "Chemical change",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:07",
+      "label": "Buildings & Structures",
+      "relationships": [
+        {
+          "sourceId": "CAND-MAK-001",
+          "label": "material selection",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-005",
+          "label": "prototype and iteration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:10",
+      "label": "Nature & Gardening",
+      "relationships": [
+        {
+          "sourceId": "SCI-LS-005",
+          "label": "Plant structure",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-006",
+          "label": "Germination",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-007",
+          "label": "Photosynthesis",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-001",
+          "label": "Soil",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "interests:10:13",
+      "label": "Gardens",
+      "relationships": [
+        {
+          "sourceId": "SCI-LS-005",
+          "label": "Plant structure",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-006",
+          "label": "Germination",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-007",
+          "label": "Photosynthesis",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-001",
+          "label": "Soil",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "experiences:03",
+      "label": "Make & Build",
+      "relationships": [
+        {
+          "sourceId": "CAND-MAK-001",
+          "label": "material selection",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-MAK-005",
+          "label": "prototype and iteration",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "experiences:04:04",
+      "label": "Food gardens",
+      "relationships": [
+        {
+          "sourceId": "SCI-LS-005",
+          "label": "Plant structure",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-006",
+          "label": "Germination",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-007",
+          "label": "Photosynthesis",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-001",
+          "label": "Soil",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "experiences:04:07",
+      "label": "Gardening",
+      "relationships": [
+        {
+          "sourceId": "SCI-LS-005",
+          "label": "Plant structure",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-006",
+          "label": "Germination",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-LS-007",
+          "label": "Photosynthesis",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-EC-001",
+          "label": "Habitats",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-ES-001",
+          "label": "Soil",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "experiences:05",
+      "label": "Cook & Prepare",
+      "relationships": [
+        {
+          "sourceId": "SCI-EN-008",
+          "label": "Heat transfer",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-004",
+          "label": "Mixtures",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-009",
+          "label": "Chemical change",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M22",
+          "label": "Capacity",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M24",
+          "label": "Mass",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LIF-003",
+          "label": "food preparation",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "experiences:05:11",
+      "label": "Traditional cooking",
+      "relationships": [
+        {
+          "sourceId": "SCI-EN-008",
+          "label": "Heat transfer",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-004",
+          "label": "Mixtures",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-MT-009",
+          "label": "Chemical change",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M22",
+          "label": "Capacity",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "M24",
+          "label": "Mass",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-LIF-003",
+          "label": "food preparation",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "experiences:13",
+      "label": "Listen & Be Present",
+      "relationships": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-REL-004",
+          "label": "reflective listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-001",
+          "label": "sensory noticing",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-HB-001",
+          "label": "Senses",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    },
+    {
+      "nodeId": "experiences:13:02",
+      "label": "Attentive listening",
+      "relationships": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-REL-004",
+          "label": "reflective listening",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-001",
+          "label": "sensory noticing",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-HB-001",
+          "label": "Senses",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        },
+        {
+          "sourceId": "SCI-WE-002",
+          "label": "Sound",
+          "type": "related-learning-concept",
+          "status": "review-required"
+        }
+      ]
+    }
+  ],
+  "note": "Manually proposed contextual relationships, validated source IDs only; not canonical equivalence, not existing matrix edges, not runtime approved."
+}

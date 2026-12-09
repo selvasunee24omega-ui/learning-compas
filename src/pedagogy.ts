@@ -68,7 +68,16 @@ export function enrich(ctx:InquiryContext,pack:Pack=pilotPack,language='en',conc
  return {...decision,invitation,classifiedIntent:intent,contentVersion:pack.version,matches,dimension:decision.invitation.id==='reflect'?'self':['evidence','listen'].includes(decision.invitation.id)?'thinking':'world'}
 }
 
-export function sharedResources(matches: ReturnType<typeof retrieve>, pack: Pack, kind: ResourceKind, language = 'en') {
+export function recentLibraryAccess(checked: string, today: string): boolean {
+ const parse = (value:string) => {
+   const time = Date.parse(value + 'T00:00:00Z')
+   return /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(time) && new Date(time).toISOString().slice(0,10) === value ? time : NaN
+ }
+ const age = (parse(today) - parse(checked)) / 86400000
+ return age >= 0 && age <= 180
+}
+
+export function sharedResources(matches: ReturnType<typeof retrieve>, pack: Pack, kind: ResourceKind, language = 'en', today = new Date().toISOString().slice(0,10)) {
  const allowed = new Map<string, Band>()
  for (const {offering} of matches) {
    for (const id of offering.resourceIds ?? (offering.resourceId ? [offering.resourceId] : [])) allowed.set(id, offering.band)
@@ -77,6 +86,7 @@ export function sharedResources(matches: ReturnType<typeof retrieve>, pack: Pack
    const band = allowed.get(resource.id)
    if (!band || resource.kind !== kind || resource.status !== 'approved' || resource.safe !== true
        || !resource.source?.trim() || resource.language !== language || !resource.bands.includes(band)) return false
+   if (resource.detail?.library && !recentLibraryAccess(resource.detail.library.availabilityChecked,today)) return false
    if (!resource.href) return resource.rights === 'original' && ['experiment','creative','project','read','look','listen','field','math'].includes(kind)
    if (!['original','link-only'].includes(resource.rights)) return false
    try {

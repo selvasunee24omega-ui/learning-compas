@@ -87,7 +87,7 @@ async function check(browser, width) {
     await button('Skip invitation').click()
     await prompt('What does it remind you of?')
     await button('Another approach').click()
-    await button('Through Other Eyes').click()
+    await button('How might someone else see this?').click()
     await prompt('How might someone else see this?')
     await button('Try this').focus()
     await page.keyboard.press('Enter')

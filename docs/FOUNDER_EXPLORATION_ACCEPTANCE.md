@@ -1,0 +1,17 @@
+# Founder acceptance · exploration pathways and contextual toolkit
+
+Source decisions are the [UX Master Specification](https://app.notion.com/p/42bff1fabf1881b188bac4d7d6403dd9), [Master Knowledge Atlas](https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6), and [Living Resource Library](https://app.notion.com/p/424ff1fabf1881daadddc8d2864a0e5c). This work continues [PR #39](https://github.com/selvasunee24omega-ui/learning-compas/pull/39) from `cda17cd7ddba53e7a82f7eb94bbaffa35e15ad00` and reuses LLC-88 source commit `68b170db1510058a3348127b1f1293bb1d4989e7`.
+
+| Canonical IDs | Implemented | Acceptance still open |
+| --- | --- | --- |
+| B05, D01–D03, D05, D07 | Explore the World from Today and Explore. Four doorway cards, 52 primary categories and 812 stable Atlas navigation nodes. Dense branches expand independently and every topic has a direct link. | Review approved illustrations and real-device browse usability. Deep semantic relationship links remain in editorial staging. |
+| D04, D08 | Topic page shows reviewed material only after an approved route-to-concept link and a signed, eligible offering. Missing routes and unavailable material have explicit states. | The source link register has zero approved links. The 123 review candidates, including 15 ambiguous rows, need semantic and editorial review. |
+| D06 | Search planned labels across the Interests doorway, with a bring-your-own-question fallback. | Broader full-text knowledge search remains a separate scope gate. |
+| C01–C11, E01–E07, G01–G04 | Optional toolkit categories and nested resource sections start collapsed and can remain open together. Parent selects resources and timing; one focused resource experience preserves its existing navigation and draft behavior. Contextual questions replace visible named practice labels. | Authorized production content coverage and all 24 pilot checks remain open. Child-led inquiry, direct explanation, stop and safety retain their existing gates. |
+| K02 | Main navigation target height is at least 48 CSS pixels. The Experience options control group has a semantic role and accessible label. | Manual TalkBack, high zoom and touch checks remain open. |
+
+The nine LLC-88 crosswalk and reconciliation files are retained as editorial staging. `scripts/project-parent-navigation.mjs` projects only navigation IDs and labels from the draft Atlas. It will accept route mappings only from an approved mapping register with explicit approved records and source references. The runtime then checks the exact concept ID against the verified toolkit and applies the existing age, language, safety, rights and source filters. Dated library access checks reject stale, future or invalid dates. Draft knowledge, mappings and unapproved works remain outside the preview catalogue.
+
+## Local and Android access
+
+The local Founder Acceptance Preview uses the loopback launcher and a separate loopback-only signed synthetic fixture. The Cloud Runtime reports an empty portal list and offers no programmatic HTTP portal creation. The environment owner can use **Edit Environment → HTTP Previews → Apply to this chat** if that control is available for the selected environment. Verify an authenticated owner-only portal before handing out an Android link. An explicitly approved private Sites build is an alternative for longer-lived Android access. The local signed fixture is excluded from any remote sharing.

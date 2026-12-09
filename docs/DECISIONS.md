@@ -99,3 +99,7 @@ The editorial matrix preserves provenance and quarantine flags; inspection emits
 ## 2026-12-09 · Verify the science transfer against the unified candidate
 
 Retain the 33 imported files exactly as staged in PR #40. Add regression coverage for canonical identifiers, source-row accounting, and the draft boundary in the inquiry graph and retrieval pipeline. The existing decision to keep the matrix inspection-only still applies. See the [integration evidence](SCIENCE_MATRIX_INTEGRATION.md).
+
+## 2026-12-09 · Project Atlas navigation separately from editorial content
+
+Reuse the LLC-88 stable navigation IDs and staging crosswalks. Expose the approved labels as browsable pathways. Publication of a concept link requires an approved mapping and a matching verified offering. Resource disclosures stay independent; the parent chooses whether and when to open or use a resource. See the [founder exploration acceptance record](FOUNDER_EXPLORATION_ACCEPTANCE.md).

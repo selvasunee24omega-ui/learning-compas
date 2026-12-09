@@ -39,7 +39,7 @@ export function ExperienceShell({resource, alternatives, collections, onOpen, re
     onKeyDown={event => {if (event.key === 'Escape' && panel) {event.stopPropagation();close()}}}>
     <p>{resource.instruction}</p>
     <p className="step-hint"><strong>Safety</strong> {resource.detail?.safety}</p>
-    <div className="form-actions toolkit-options" aria-label="Experience options">
+    <div className="form-actions toolkit-options" role="group" aria-label="Experience options">
       {panels.map(label => <button key={label} id={label === 'Follow a new wonder' ? 'experience-wonder-action' : undefined} ref={label === 'Explore' ? exploreButton : undefined} type="button"
         className="text-link" aria-expanded={panel === label} aria-controls="experience-panel"
         onClick={event => {
@@ -75,7 +75,7 @@ export function ExperienceShell({resource, alternatives, collections, onOpen, re
             <button type="button" className="text-link" data-experience={item.id} onClick={() => onOpen(item.id)}>{item.title}</button>
           </li>)}</ul>}
           {collections}
-          <details name="experience-exploration" open={restoring && books.some(book => book.id === restoring) && !next.some(item => item.id === restoring) ? true : undefined}><summary>Living books</summary>
+          <details open={restoring && books.some(book => book.id === restoring) && !next.some(item => item.id === restoring) ? true : undefined}><summary>Living books</summary>
             {books.length ? <ul>{books.map(item => <li key={item.id}><button type="button" className="text-link"
               data-experience={item.id} disabled={item.id === resource.id} onClick={() => onOpen(item.id)}>{item.title}</button></li>)}</ul>
               : <p>A reviewed living book is still needed for this collection.</p>}

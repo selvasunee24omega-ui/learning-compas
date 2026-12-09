@@ -192,3 +192,18 @@ details[open] summary svg{rotate:90deg}
 .today-quiet .today-fold>summary:focus-visible,.today-journal:focus-visible{outline:2px solid #496650;outline-offset:4px}
 .today-quiet .today-journal{padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .today-quiet .activity,.today-quiet .home-questions,.today-quiet .recent{margin-top:18px}
+
+.parent-explore{max-width:54rem}
+.parent-explore h1{font-size:clamp(2rem,5vw,3.5rem);margin:.45em 0}
+.browse-crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 1rem}
+.browse-crumbs a,.browse-leaf,.browse-branch a,.interest-search a{display:inline-flex;align-items:center;min-height:48px;color:#7b3e2c;overflow-wrap:anywhere}
+.doorway-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.doorway-grid a{display:flex;align-items:center;gap:.75rem;padding:1rem;border:1px solid #b7c3a9;border-radius:.7rem;min-height:76px;background:#ecf0e6;font-weight:700;color:#253b2b}
+.doorway-grid svg{flex:none}
+.browse-branch summary{min-height:48px}
+.browse-branch ul,.interest-search ul{padding-left:1.4rem}
+.browse-leaf{display:flex}
+.interest-search{margin:1.1rem 0}
+@media(max-width:480px){.doorway-grid{grid-template-columns:1fr}}
+
+.site-header nav a{min-height:48px}

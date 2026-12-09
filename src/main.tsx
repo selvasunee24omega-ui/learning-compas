@@ -1,3 +1,4 @@
+import { ParentExplore } from './ParentExplore'
 import {contextualLibraryOptions} from './question-led/contextualLibrary'
 import {libraryMedia} from './pedagogy'
 import type {LibraryDetail} from './pedagogy'
@@ -623,12 +624,12 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
       const next = allResources.find(candidate => candidate.id === nextId)
       if (next) openExperience(next)
     }}
-    collections={<details name="experience-exploration" open={returnTo && !item.detail?.nextIds?.includes(returnTo.id) && !allResources.find(candidate => candidate.id === returnTo.id)?.detail?.livingBook ? true : undefined}><summary>Living Library</summary>
+    collections={<details open={returnTo && !item.detail?.nextIds?.includes(returnTo.id) && !allResources.find(candidate => candidate.id === returnTo.id)?.detail?.livingBook ? true : undefined}><summary>Living Library</summary>
       {resourceKinds.map(kind => {
         const alternatives = composed.parentToolkit(kind).filter(candidate => candidate.id !== item.id && !trail.some(step => step.id === candidate.id))
-        return alternatives.length ? <div key={kind}><h5>{toolkitLabels[kind]}</h5><ul>{alternatives.map(candidate =>
+        return alternatives.length ? <details key={kind} open={alternatives.some(candidate => candidate.id === returnTo?.id) || undefined}><summary>{toolkitLabels[kind]}</summary><ul>{alternatives.map(candidate =>
           <li key={candidate.id}><button type="button" className="text-link" data-experience={candidate.id}
-            onClick={() => openExperience(candidate)}>{candidate.title}</button></li>)}</ul></div> : null
+            onClick={() => openExperience(candidate)}>{candidate.title}</button></li>)}</ul></details> : null
       })}
     </details>}
     feedback={<ExperienceFeedback note={resourceNotes[item.id] ?? ''} onNote={updateResourceNote}/>}
@@ -667,7 +668,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     {invitation?.id === 'teach' && (explanation && (explanation.detail?.knowledge || explanation.detail?.claims) ? <ReviewedResourceKnowledge resource={explanation} willing={!composed.blocked}/> : <SubjectKnowledge direct eveningSky={composed.eveningSky} words={words} willing={!composed.blocked}/>)}
     {previousDraft && composed.blocked && <p role="status">A previous draft remains in this browser.</p>}
     {focalResource && !composed.blocked && !resource && (!details || !section) && renderExperience(focalResource)}
-    {invitation && !focalResource && <p className="step-hint">{!invitation.id.startsWith('think-') && !['teach','safety','wait','reflect','express'].includes(invitation.id) && <>{routines[invitation.routine].title} · </>}{invitation.reason}</p>}
+    {invitation && !focalResource && <p className="step-hint">{invitation.reason}</p>}
     {trying && !thinking && <label className="field"><span>Your child’s words or what happened (optional)</span><textarea ref={responseRef} name="response" rows={3} value={responseText} onChange={event => setResponseText(event.target.value)}/></label>}
     {trying && <p className="step-hint">You can add a photo or drawing, save and return later, or stay with what you noticed.</p>}
 
@@ -683,7 +684,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
         </div>
         <div className="parent-resource-categories">
           {resourceKinds.map(kind => {
-            const choices = composed.parentToolkit(kind)
+            const choices = latestGuidance.blocked ? [] : composed.parentToolkit(kind)
             return <details key={kind}>
               <summary>{toolkitLabels[kind]}</summary>
               {choices.length ? <ul>{choices.map((item,index) =>
@@ -697,7 +698,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
     {section === 'approach' && <fieldset className="approach-picker">
       <legend>Choose an approach</legend>
       <div className="form-actions">
-        {routineIds.filter(routine => routine !== invitation?.routine).map(routine => <button key={routine} className="secondary-button" value={'approach-' + routine} >{routines[routine].title}</button>)}
+        {routineIds.filter(routine => routine !== invitation?.routine).map(routine => <button key={routine} className="secondary-button" value={'approach-' + routine} >{routines[routine].prompts[0]}</button>)}
         {override && <button className="text-link" value="suggest">Use the suggestion</button>}
       </div>
     </fieldset>}
@@ -758,7 +759,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
           <ExperienceFeedback note={resourceNotes[familyId] ?? ''} onNote={updateResourceNote}/>
         </section>}
         {section === 'new-wonder' && wonderForm}
-        {resourceKind && <section aria-label={toolkitLabels[resourceKind]}>
+        {resourceKind && !latestGuidance.blocked && <section aria-label={toolkitLabels[resourceKind]}>
           {resourceIndex === null ? <button className="secondary-button" type="button"
             onClick={() => {setProjectRequested(resourceKind === 'project');setResourceIndex(0)}}>
             {resourceKind === 'project' && !composed.sustainedInterest ? 'Ask for a project idea' : 'Show a reviewed resource'}
@@ -996,10 +997,11 @@ function App() {
   return <>
     <header className="site-header"><div className="header-inner">
       <a className="brand" href="#today"><span className="brand-icon"><Compass size={24} strokeWidth={1.45}/></span><span>Learning Compass<small>A FAMILY FIELD JOURNAL</small></span></a>
-      <nav aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} aria-current={section === id ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
+      <nav aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} aria-current={section === id || (section === 'parent-explore' && id === 'explore') ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
     </div></header>
     <main ref={main} tabIndex={-1} className="shell">
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
+      {section === 'parent-explore' && <ParentExplore id={selected}/>}
       {section === 'today' && <div className="today-quiet">
         <header className="welcome"><h1>Hello, curious hearts.</h1></header>
         <section className="today-entry" aria-labelledby="today-entry-title">
@@ -1007,6 +1009,7 @@ function App() {
           <div className="form-actions">
             <a className="button" href="#wonder">Bring a question</a>
             <a className="secondary-button" href="#observe">Share a noticing</a>
+            <a className="secondary-button" href="#parent-explore">Explore the World</a>
           </div>
         </section>
         <details className="today-inspiration today-fold"><summary>I’d love a little inspiration <ChevronRight size={17}/></summary>
@@ -1066,6 +1069,7 @@ function App() {
         : selected ? <p>That entry could not be found. <a className="text-link" href="#library">Open the journal</a></p>
         : <>
           <div className="form-actions"><a className="button" href="#observe">Capture a noticing</a><a className="secondary-button" href="#wonder">Capture a wondering</a></div>
+          <a className="text-link browse-leaf" href="#parent-explore">Explore the World</a>
           <section className="collection"><h2>Our questions</h2>{questionRows(journal.questions)}</section>
           {journal.explorations.some(item => item.resumeStep !== undefined) && <section className="collection"><h2>Saved exploration drafts</h2>
             {journal.explorations.filter(item => item.resumeStep !== undefined).map(item => <a className="question-row" key={item.id} href={'#explore/' + item.questionId + '/' + item.id}>
@@ -1094,7 +1098,7 @@ function App() {
           {filter === 'Photos & drawings' && !entries.some(entry => entry.photo || ('hasPhotos' in entry && entry.hasPhotos)) && <p>Photos and pictures of drawings you attach to entries will appear here.</p>}
         </section>
       </>}
-      {!routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
+      {section !== 'parent-explore' && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
     </main>
     <footer><div><Compass size={18}/> Learning Compass</div><span>Your journal entries are saved in this browser.</span></footer>
   </>
