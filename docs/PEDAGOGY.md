@@ -60,3 +60,6 @@ Resource guidance offers separate before, during, and after ideas. Parents can u
 
 ## Founder decision — 2026-12-09: inquiry questions supersede Living Thinking Practices
 The eleven practice families are no longer a separate pedagogical or parent-facing framework. Their useful cognitive purposes belong in natural contextual inquiry questions. Legacy IDs remain solely for compatibility with existing draft records and tests until migration is verified; do not author new practice-labelled experiences. Questions remain optional, independently reviewed, concept-linked, and responsive to willingness. No forced sequence or learner scoring. Older routine references require IP review; do not reproduce third-party prompts. This supersedes earlier sections describing named practices as parent-facing guidance.
+
+## Superseding founder clarification — 2026-12-09
+Preserve Living Thinking Practices as active internal pedagogical architecture, including stable IDs and branches. Only separate parent-facing labels are retired. Translate relevant practices into contextual inquiry questions; verify coverage, do not delete internal selectors. Future Parent & Educator educational layer may explicitly teach the framework, subject to IP/publication review; no MVP expansion. This supersedes earlier migration-away language. No implementation change in this documentation commit.
