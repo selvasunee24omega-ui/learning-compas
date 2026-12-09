@@ -1,0 +1,2524 @@
+{
+  "status": "draft",
+  "sourceCommit": "31cc31b6606fdd46dca501b1e32bd88176f8b4fc",
+  "domains": [
+    {
+      "domain": 1,
+      "label": "Nature & living systems",
+      "videoCandidatePlacements": 21,
+      "culturalCandidatePlacements": 0,
+      "sourceSections": [],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 2,
+      "label": "Physical world & science",
+      "videoCandidatePlacements": 45,
+      "culturalCandidatePlacements": 0,
+      "sourceSections": [],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 3,
+      "label": "Mathematics & patterns",
+      "videoCandidatePlacements": 14,
+      "culturalCandidatePlacements": 0,
+      "sourceSections": [],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 4,
+      "label": "Language & literature",
+      "videoCandidatePlacements": 0,
+      "culturalCandidatePlacements": 41,
+      "sourceSections": [],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 5,
+      "label": "History, geography & culture",
+      "videoCandidatePlacements": 0,
+      "culturalCandidatePlacements": 34,
+      "sourceSections": [
+        "## H2.2-R — Independent structural audit and corrective instruction (27 November 2026)",
+        "## H2.2-R — Corrective instruction overlay, batch 2",
+        "## H2.2-R — Corrective instruction overlay, batch 3",
+        "## H2.2-R — Corrective instruction overlay, batch 4",
+        "## H2.2-R — Corrective instruction overlay, batch 5",
+        "## H2.2-R — Consolidated design QA and pilot reconciliation",
+        "## H2.2-R — Consolidated QA checkpoint",
+        "## H2.2-R — Offering acceptance overlay A1 (19 historical offerings)",
+        "## H2.2-R — Offering acceptance overlay A2 (15 offerings)",
+        "## H2.2-R — Offering acceptance overlay A3 (17 geographical offerings)",
+        "## H2.2-R — Offering acceptance overlay A4 (23 cultural and human geography offerings)",
+        "## H2.3.1 / H2.3.2 — Parallel validation checkpoint (27 November 2026)",
+        "## H2.3 scope clarification — global benchmark first",
+        "## H2.3 global benchmark — first reverse-gap audit",
+        "## H2.3 global benchmark — collection-level geography and IB review",
+        "## H2.3 — Coastal and advanced geography benchmark",
+        "## H2.3 — Human geography benchmark and research progression",
+        "## H2.3 — International history content reverse audit",
+        "## H2.3 — World history collection matrix, source-index pass",
+        "## H2.3 / Domain 11 parallel evidence batch — 27 Nov 2026",
+        "## D05/D11 evidence batch — political science and Egypt",
+        "## D05/D11 — Sociology, anthropology and Maya evidence batch",
+        "## D05/D11 — Psychology and East Asian evidence batch",
+        "## H2.3 historical acquisition — Andean networks checkpoint",
+        "## H2.3 historical acquisition — Achaemenid and Mauryan inscriptions",
+        "## H2.3 historical acquisition — African centres beyond Egypt",
+        "## H2.3 historical acquisition — Srivijaya and Southeast Asian exchange",
+        "## H2.3 historical acquisition — Greek and Roman institutions and infrastructure",
+        "## H2.3 historical acquisition — Pacific wayfinding and living heritage",
+        "## H2.3 historical acquisition — connected routes and printing",
+        "## H2.3 historical acquisition — Chola maritime relations and experimental optics",
+        "## H2.3 historical acquisition — Indian mathematical algorithms and algebra",
+        "## H2.3 historical acquisition — Scientific observation and industrial labour reform",
+        "## H2.3 historical acquisition — industrial energy, Indian textiles and climate",
+        "## H2.3 historical acquisition — resistance, abolition and self-determination",
+        "## H2.3 historical acquisition — contemporary institutions and constitutional development",
+        "## H2.4-A — bidirectional competency audit opening",
+        "## H2.4-B1 — Cambridge history and population content audit",
+        "## H2.4-B2 — geography full topic scope crosswalk",
+        "## H2.4-C1 — foundational and primary benchmark crosswalk",
+        "## H2.4-C2 — middle-years benchmark scope and transition",
+        "## H2.4-C3 — NCF middle-stage competency crosswalk",
+        "## H2.4-C4 — preparatory World Around Us benchmark"
+      ],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 6,
+      "label": "Arts, music & movement",
+      "videoCandidatePlacements": 9,
+      "culturalCandidatePlacements": 52,
+      "sourceSections": [],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 7,
+      "label": "Making & technology",
+      "videoCandidatePlacements": 41,
+      "culturalCandidatePlacements": 12,
+      "sourceSections": [
+        "## D07-C sequence amendment — dedicated electronics before robotics (29 Nov 2026)",
+        "## D07-C1 — initial concept and developmental inventory (29 Nov)",
+        "## D07-C2 — Computer architecture and operating systems, initial review inventory",
+        "## D07-C3 — Computational thinking, algorithms and data structures (29 Nov)",
+        "## D07-C4 — Programming and creative coding, initial review inventory (29 Nov)",
+        "## D07-C5 — Software engineering and product creation, initial review inventory (29 Nov)",
+        "## D07-C6 — Databases, knowledge organization and data engineering (29 Nov)",
+        "## D07-C7 — Networks, internet, web and cloud computing (29 Nov)",
+        "## D07-C8 — Cybersecurity, privacy and cryptography (29 Nov)",
+        "## D07-C9 — Data science, statistics and evidence-based thinking (29 Nov)",
+        "## D07-C10 — AI foundations and machine learning (29 Nov)",
+        "## D07-C11 — Modern AI, generative models and human–AI collaboration (29 Nov)",
+        "## D07-C12 — Electronics and electronic systems (29 Nov)",
+        "## D07-C13 — Robotics, embedded systems, IoT and control engineering (29 Nov)",
+        "## D07-C14 — HCI, digital society and responsible technology (29 Nov)",
+        "## D07-C15 — Emerging computing technologies (29 Nov 2026)",
+        "## D07 P1–P2 consolidated practical engineering draft",
+        "## D07 P3 — energy/electronics/control reuse checkpoint",
+        "## D07 P4–P5 consolidated product lifecycle and responsible invention checkpoint",
+        "## D07 P6 — consolidated reconciliation checkpoint"
+      ],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 8,
+      "label": "Body, health & wellbeing",
+      "videoCandidatePlacements": 13,
+      "culturalCandidatePlacements": 0,
+      "sourceSections": [
+        "## A3.5 Batch 9A — Human Health Literacy and Preventive Healthcare",
+        "## A3.5 Batch 9B — First Aid and Emergency Response Literacy",
+        "## A3.5 Batch 9C — Caregiving, Child Development, Ageing and Disability",
+        "## A3.5 Batch 9D — Fire, Electrical, Road and Water Safety",
+        "## A3.5 Batch 9E — Disaster Management and Community Resilience",
+        "## A3.5 Batch 9F — Public Health, Sanitation and Epidemiology",
+        "## A3.5 Batch 9G — Ergonomics, Accessibility and Assistive Technologies",
+        "## A3.5 Batch 9H — Healthcare Navigation and Practical Safety Auditing",
+        "## Accelerated Batch 1 — D08 health domain reconciliation"
+      ],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 9,
+      "label": "Relationships & Compassionate Communication",
+      "videoCandidatePlacements": 0,
+      "culturalCandidatePlacements": 8,
+      "sourceSections": [
+        "## A3.6 — relationships, Inner Compass and wisdom reconciliation (28 November 2026)",
+        "## 11V — Love, relationships, non-possessiveness and the art of relating (review-only)",
+        "## 11-AA2B — Existing candidate ownership and six-band review matrix",
+        "## Accelerated Batch 2 — D09+D12 reconciliation"
+      ],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 10,
+      "label": "Practical life & financial literacy",
+      "videoCandidatePlacements": 13,
+      "culturalCandidatePlacements": 8,
+      "sourceSections": [
+        "## A3.5 extension — Practical Arts Batch 4 electrical, appliances and thermal comfort (29 November 2026)",
+        "## A3.5 Batch 4 extension — Energy literacy and practical resource auditing (29 November 2026)",
+        "## A3.5 extension — Practical Arts Batch 5 mechanical systems, fabrication and textiles (29 November 2026)",
+        "## A3.5 extension — Practical Arts Batch 6 commerce, administration, logistics and enterprise (29 November 2026)",
+        "## A3.5 Batch 7 scope extension — Culinary Science, Food Science and Home Science",
+        "## A3.5 Batch 7A — Culinary Science and Culinary Arts",
+        "## A3.5 Batch 7B — Food Science, Food Technology and Preservation",
+        "## A3.5 Batch 7C — Nutrition, Dietetics and Meal Planning",
+        "## A3.5 Batch 7D — Home Science, Human Ecology and Resource Management",
+        "## A3.5 Batch 7E — Traditional Indian and Global Culinary Knowledge",
+        "## A3.5 Batch 7F — Household Practical Competencies and Auditing",
+        "## A3.5 Batch 8A — Agricultural Science, Agronomy and Soil Science",
+        "## A3.5 Batch 8B — Horticulture, Gardening, Seed Stewardship and Plant Breeding",
+        "## A3.5 Batch 8C — Agricultural Engineering, Irrigation and Emerging Technologies",
+        "## A3.5 Batch 8D — Animal Husbandry, Veterinary Literacy, Beekeeping and Fisheries",
+        "## A3.5 Batch 8E — Traditional Agriculture, Agroforestry, Permaculture and Regenerative Systems",
+        "## A3.5 Batch 8F — Biodiversity Conservation, Forestry and Ecological Restoration",
+        "## A3.5 Batch 8F extension — Kanha Shanti Vanam and Forests by Heartfulness",
+        "## A3.5 Batch 8G — Agricultural Economics, Food Security and Practical Agricultural Auditing",
+        "## Accelerated Batch 3 — D10+D11 reconciliation"
+      ],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 11,
+      "label": "Society, ethics & service",
+      "videoCandidatePlacements": 14,
+      "culturalCandidatePlacements": 8,
+      "sourceSections": [
+        "## D05/D11 evidence batch — political science and Egypt",
+        "## D05/D11 — Sociology, anthropology and Maya evidence batch",
+        "## D05/D11 — Psychology and East Asian evidence batch",
+        "## D11 philosophy and integrated social sciences preliminary matrix — 28 Nov 2026",
+        "## 11Z — Service, contribution, selflessness and living for the whole (review-only)",
+        "## 11Z-A/B — Service without servitude, service as duty, service with anonymity",
+        "## Accelerated Batch 3 — D10+D11 reconciliation"
+      ],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    },
+    {
+      "domain": 12,
+      "label": "Self-inquiry & inner awareness",
+      "videoCandidatePlacements": 0,
+      "culturalCandidatePlacements": 8,
+      "sourceSections": [
+        "## 11S — Self-inquiry, identity, conditioning and inner freedom (review-only)",
+        "## 11Y — Silence, stillness, presence, inner listening and intuition (review-only)",
+        "## 11Y-A — Experiential practices and Heartfulness Relaxation (review-only)",
+        "## 11-AA1 — Inner Compass consolidation inventory and reconciliation gates",
+        "## 11-AA2 — Recovery and provisional ownership reconciliation",
+        "## 11-AA2B — Existing candidate ownership and six-band review matrix",
+        "## Accelerated Batch 2 — D09+D12 reconciliation"
+      ],
+      "conceptLevelCoverage": "not measured exhaustively",
+      "confirmedGaps": [],
+      "releaseReady": "not established"
+    }
+  ],
+  "inventory": {
+    "structuredPackRecords": 48,
+    "approvedSafePackRecords": 0,
+    "videoPlacements": 53,
+    "culturalPlacements": 93,
+    "mathMvpOfferings": 336,
+    "scienceTeachingRecords": 137
+  },
+  "conceptLinks": {
+    "math": [
+      {
+        "conceptId": "math:N01",
+        "offeringId": "math:N01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N02",
+        "offeringId": "math:N02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N03",
+        "offeringId": "math:N03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N04",
+        "offeringId": "math:N04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N05",
+        "offeringId": "math:N05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N06",
+        "offeringId": "math:N06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N07",
+        "offeringId": "math:N07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N08",
+        "offeringId": "math:N08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N09",
+        "offeringId": "math:N09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N10",
+        "offeringId": "math:N10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N11",
+        "offeringId": "math:N11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N12",
+        "offeringId": "math:N12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N13",
+        "offeringId": "math:N13:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N14",
+        "offeringId": "math:N14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N15",
+        "offeringId": "math:N15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N16",
+        "offeringId": "math:N16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N17",
+        "offeringId": "math:N17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N18",
+        "offeringId": "math:N18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N19",
+        "offeringId": "math:N19:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N20",
+        "offeringId": "math:N20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N21",
+        "offeringId": "math:N21:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N22",
+        "offeringId": "math:N22:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N23",
+        "offeringId": "math:N23:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N24",
+        "offeringId": "math:N24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N25",
+        "offeringId": "math:N25:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N26",
+        "offeringId": "math:N26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N27",
+        "offeringId": "math:N27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N28",
+        "offeringId": "math:N28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N29",
+        "offeringId": "math:N29:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N30",
+        "offeringId": "math:N30:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N31",
+        "offeringId": "math:N31:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N32",
+        "offeringId": "math:N32:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N33",
+        "offeringId": "math:N33:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N34",
+        "offeringId": "math:N34:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N35",
+        "offeringId": "math:N35:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N36",
+        "offeringId": "math:N36:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N37",
+        "offeringId": "math:N37:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N38",
+        "offeringId": "math:N38:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N39",
+        "offeringId": "math:N39:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N40",
+        "offeringId": "math:N40:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N41",
+        "offeringId": "math:N41:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N42",
+        "offeringId": "math:N42:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N43",
+        "offeringId": "math:N43:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N44",
+        "offeringId": "math:N44:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N45",
+        "offeringId": "math:N45:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N46",
+        "offeringId": "math:N46:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N47",
+        "offeringId": "math:N47:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N48",
+        "offeringId": "math:N48:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N49",
+        "offeringId": "math:N49:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N50",
+        "offeringId": "math:N50:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N51",
+        "offeringId": "math:N51:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N52",
+        "offeringId": "math:N52:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N53",
+        "offeringId": "math:N53:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N54",
+        "offeringId": "math:N54:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N55",
+        "offeringId": "math:N55:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N56",
+        "offeringId": "math:N56:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N57",
+        "offeringId": "math:N57:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N58",
+        "offeringId": "math:N58:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N59",
+        "offeringId": "math:N59:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N60",
+        "offeringId": "math:N60:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N61",
+        "offeringId": "math:N61:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N62",
+        "offeringId": "math:N62:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N63",
+        "offeringId": "math:N63:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N64",
+        "offeringId": "math:N64:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N65",
+        "offeringId": "math:N65:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N66",
+        "offeringId": "math:N66:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N67",
+        "offeringId": "math:N67:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N68",
+        "offeringId": "math:N68:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N69",
+        "offeringId": "math:N69:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N70",
+        "offeringId": "math:N70:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N71",
+        "offeringId": "math:N71:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N72",
+        "offeringId": "math:N72:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N73",
+        "offeringId": "math:N73:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N74",
+        "offeringId": "math:N74:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N77",
+        "offeringId": "math:N77:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N81",
+        "offeringId": "math:N81:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:N85",
+        "offeringId": "math:N85:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A01",
+        "offeringId": "math:A01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A02",
+        "offeringId": "math:A02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A03",
+        "offeringId": "math:A03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A04",
+        "offeringId": "math:A04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A05",
+        "offeringId": "math:A05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A06",
+        "offeringId": "math:A06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A07",
+        "offeringId": "math:A07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A08",
+        "offeringId": "math:A08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A09",
+        "offeringId": "math:A09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A10",
+        "offeringId": "math:A10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A11",
+        "offeringId": "math:A11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A12",
+        "offeringId": "math:A12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A13",
+        "offeringId": "math:A13:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A14",
+        "offeringId": "math:A14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A15",
+        "offeringId": "math:A15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A16",
+        "offeringId": "math:A16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A17",
+        "offeringId": "math:A17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A18",
+        "offeringId": "math:A18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A19",
+        "offeringId": "math:A19:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A20",
+        "offeringId": "math:A20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A21",
+        "offeringId": "math:A21:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A22",
+        "offeringId": "math:A22:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A23",
+        "offeringId": "math:A23:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A24",
+        "offeringId": "math:A24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A26",
+        "offeringId": "math:A26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A27",
+        "offeringId": "math:A27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A28",
+        "offeringId": "math:A28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A29",
+        "offeringId": "math:A29:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A30",
+        "offeringId": "math:A30:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A32",
+        "offeringId": "math:A32:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A36",
+        "offeringId": "math:A36:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A37",
+        "offeringId": "math:A37:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:A42",
+        "offeringId": "math:A42:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G01",
+        "offeringId": "math:G01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G02",
+        "offeringId": "math:G02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G03",
+        "offeringId": "math:G03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G04",
+        "offeringId": "math:G04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G05",
+        "offeringId": "math:G05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G06",
+        "offeringId": "math:G06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G07",
+        "offeringId": "math:G07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G08",
+        "offeringId": "math:G08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G09",
+        "offeringId": "math:G09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G10",
+        "offeringId": "math:G10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G11",
+        "offeringId": "math:G11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G12",
+        "offeringId": "math:G12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G13",
+        "offeringId": "math:G13:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G14",
+        "offeringId": "math:G14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G15",
+        "offeringId": "math:G15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G16",
+        "offeringId": "math:G16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G17",
+        "offeringId": "math:G17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G18",
+        "offeringId": "math:G18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G19",
+        "offeringId": "math:G19:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G20",
+        "offeringId": "math:G20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G21",
+        "offeringId": "math:G21:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G22",
+        "offeringId": "math:G22:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G23",
+        "offeringId": "math:G23:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G24",
+        "offeringId": "math:G24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G25",
+        "offeringId": "math:G25:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G26",
+        "offeringId": "math:G26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G27",
+        "offeringId": "math:G27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G28",
+        "offeringId": "math:G28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G29",
+        "offeringId": "math:G29:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G30",
+        "offeringId": "math:G30:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G31",
+        "offeringId": "math:G31:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G32",
+        "offeringId": "math:G32:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G33",
+        "offeringId": "math:G33:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G34",
+        "offeringId": "math:G34:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G40",
+        "offeringId": "math:G40:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:G42",
+        "offeringId": "math:G42:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M01",
+        "offeringId": "math:M01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M02",
+        "offeringId": "math:M02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M03",
+        "offeringId": "math:M03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M04",
+        "offeringId": "math:M04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M05",
+        "offeringId": "math:M05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M06",
+        "offeringId": "math:M06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M07",
+        "offeringId": "math:M07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M08",
+        "offeringId": "math:M08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M09",
+        "offeringId": "math:M09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M10",
+        "offeringId": "math:M10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M11",
+        "offeringId": "math:M11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M12",
+        "offeringId": "math:M12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M13",
+        "offeringId": "math:M13:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M14",
+        "offeringId": "math:M14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M15",
+        "offeringId": "math:M15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M16",
+        "offeringId": "math:M16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M17",
+        "offeringId": "math:M17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M18",
+        "offeringId": "math:M18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M19",
+        "offeringId": "math:M19:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M20",
+        "offeringId": "math:M20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M21",
+        "offeringId": "math:M21:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M22",
+        "offeringId": "math:M22:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M23",
+        "offeringId": "math:M23:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M24",
+        "offeringId": "math:M24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M25",
+        "offeringId": "math:M25:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M26",
+        "offeringId": "math:M26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M27",
+        "offeringId": "math:M27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M28",
+        "offeringId": "math:M28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M29",
+        "offeringId": "math:M29:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M30",
+        "offeringId": "math:M30:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M31",
+        "offeringId": "math:M31:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M33",
+        "offeringId": "math:M33:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M34",
+        "offeringId": "math:M34:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M35",
+        "offeringId": "math:M35:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M36",
+        "offeringId": "math:M36:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M37",
+        "offeringId": "math:M37:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M38",
+        "offeringId": "math:M38:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M40",
+        "offeringId": "math:M40:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M41",
+        "offeringId": "math:M41:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M42",
+        "offeringId": "math:M42:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M43",
+        "offeringId": "math:M43:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M44",
+        "offeringId": "math:M44:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M47",
+        "offeringId": "math:M47:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:M48",
+        "offeringId": "math:M48:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R01",
+        "offeringId": "math:R01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R02",
+        "offeringId": "math:R02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R03",
+        "offeringId": "math:R03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R04",
+        "offeringId": "math:R04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R05",
+        "offeringId": "math:R05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R06",
+        "offeringId": "math:R06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R07",
+        "offeringId": "math:R07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R08",
+        "offeringId": "math:R08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R09",
+        "offeringId": "math:R09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R10",
+        "offeringId": "math:R10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R11",
+        "offeringId": "math:R11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R12",
+        "offeringId": "math:R12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R13",
+        "offeringId": "math:R13:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R14",
+        "offeringId": "math:R14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R15",
+        "offeringId": "math:R15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R16",
+        "offeringId": "math:R16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R17",
+        "offeringId": "math:R17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R18",
+        "offeringId": "math:R18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R20",
+        "offeringId": "math:R20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R24",
+        "offeringId": "math:R24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R26",
+        "offeringId": "math:R26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R27",
+        "offeringId": "math:R27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R28",
+        "offeringId": "math:R28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R29",
+        "offeringId": "math:R29:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R30",
+        "offeringId": "math:R30:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R31",
+        "offeringId": "math:R31:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R32",
+        "offeringId": "math:R32:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R33",
+        "offeringId": "math:R33:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R34",
+        "offeringId": "math:R34:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R35",
+        "offeringId": "math:R35:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R36",
+        "offeringId": "math:R36:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R37",
+        "offeringId": "math:R37:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R38",
+        "offeringId": "math:R38:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:R40",
+        "offeringId": "math:R40:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D01",
+        "offeringId": "math:D01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D02",
+        "offeringId": "math:D02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D03",
+        "offeringId": "math:D03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D04",
+        "offeringId": "math:D04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D05",
+        "offeringId": "math:D05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D06",
+        "offeringId": "math:D06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D07",
+        "offeringId": "math:D07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D08",
+        "offeringId": "math:D08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D09",
+        "offeringId": "math:D09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D10",
+        "offeringId": "math:D10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D11",
+        "offeringId": "math:D11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D12",
+        "offeringId": "math:D12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D14",
+        "offeringId": "math:D14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D15",
+        "offeringId": "math:D15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D16",
+        "offeringId": "math:D16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D17",
+        "offeringId": "math:D17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D18",
+        "offeringId": "math:D18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D19",
+        "offeringId": "math:D19:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D20",
+        "offeringId": "math:D20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D21",
+        "offeringId": "math:D21:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D24",
+        "offeringId": "math:D24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D25",
+        "offeringId": "math:D25:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D26",
+        "offeringId": "math:D26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D27",
+        "offeringId": "math:D27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D28",
+        "offeringId": "math:D28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D29",
+        "offeringId": "math:D29:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D32",
+        "offeringId": "math:D32:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D33",
+        "offeringId": "math:D33:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D34",
+        "offeringId": "math:D34:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D35",
+        "offeringId": "math:D35:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D36",
+        "offeringId": "math:D36:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D37",
+        "offeringId": "math:D37:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D38",
+        "offeringId": "math:D38:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D39",
+        "offeringId": "math:D39:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D40",
+        "offeringId": "math:D40:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D52",
+        "offeringId": "math:D52:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D53",
+        "offeringId": "math:D53:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:D54",
+        "offeringId": "math:D54:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L01",
+        "offeringId": "math:L01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L02",
+        "offeringId": "math:L02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L03",
+        "offeringId": "math:L03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L04",
+        "offeringId": "math:L04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L05",
+        "offeringId": "math:L05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L06",
+        "offeringId": "math:L06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L07",
+        "offeringId": "math:L07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L08",
+        "offeringId": "math:L08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L09",
+        "offeringId": "math:L09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L10",
+        "offeringId": "math:L10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L11",
+        "offeringId": "math:L11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L12",
+        "offeringId": "math:L12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L13",
+        "offeringId": "math:L13:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L14",
+        "offeringId": "math:L14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L15",
+        "offeringId": "math:L15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L16",
+        "offeringId": "math:L16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L17",
+        "offeringId": "math:L17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L18",
+        "offeringId": "math:L18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L19",
+        "offeringId": "math:L19:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L20",
+        "offeringId": "math:L20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L21",
+        "offeringId": "math:L21:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L22",
+        "offeringId": "math:L22:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L23",
+        "offeringId": "math:L23:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L24",
+        "offeringId": "math:L24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L25",
+        "offeringId": "math:L25:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L26",
+        "offeringId": "math:L26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L27",
+        "offeringId": "math:L27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L28",
+        "offeringId": "math:L28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L30",
+        "offeringId": "math:L30:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L31",
+        "offeringId": "math:L31:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L32",
+        "offeringId": "math:L32:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L35",
+        "offeringId": "math:L35:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L36",
+        "offeringId": "math:L36:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L38",
+        "offeringId": "math:L38:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L39",
+        "offeringId": "math:L39:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:L40",
+        "offeringId": "math:L40:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X01",
+        "offeringId": "math:X01:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X02",
+        "offeringId": "math:X02:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X03",
+        "offeringId": "math:X03:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X04",
+        "offeringId": "math:X04:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X05",
+        "offeringId": "math:X05:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X06",
+        "offeringId": "math:X06:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X07",
+        "offeringId": "math:X07:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X08",
+        "offeringId": "math:X08:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X09",
+        "offeringId": "math:X09:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X10",
+        "offeringId": "math:X10:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X11",
+        "offeringId": "math:X11:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X12",
+        "offeringId": "math:X12:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X13",
+        "offeringId": "math:X13:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X14",
+        "offeringId": "math:X14:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X15",
+        "offeringId": "math:X15:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X16",
+        "offeringId": "math:X16:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X17",
+        "offeringId": "math:X17:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X18",
+        "offeringId": "math:X18:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X19",
+        "offeringId": "math:X19:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X20",
+        "offeringId": "math:X20:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X21",
+        "offeringId": "math:X21:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X22",
+        "offeringId": "math:X22:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X23",
+        "offeringId": "math:X23:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X24",
+        "offeringId": "math:X24:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X25",
+        "offeringId": "math:X25:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X26",
+        "offeringId": "math:X26:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X27",
+        "offeringId": "math:X27:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X28",
+        "offeringId": "math:X28:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X29",
+        "offeringId": "math:X29:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X30",
+        "offeringId": "math:X30:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X31",
+        "offeringId": "math:X31:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X32",
+        "offeringId": "math:X32:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X33",
+        "offeringId": "math:X33:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X34",
+        "offeringId": "math:X34:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X35",
+        "offeringId": "math:X35:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X36",
+        "offeringId": "math:X36:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X37",
+        "offeringId": "math:X37:6-9",
+        "status": "draft target"
+      },
+      {
+        "conceptId": "math:X38",
+        "offeringId": "math:X38:6-9",
+        "status": "draft target"
+      }
+    ],
+    "science": [
+      {
+        "conceptId": "science:SCI-LS-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-012",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-013",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-014",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-015",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-LS-016",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EC-012",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-012",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-013",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-014",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-015",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-016",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-017",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-018",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-019",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-MT-020",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-012",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-013",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-FM-014",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-EN-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-012",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-013",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-014",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-015",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-WE-016",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-012",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-013",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-014",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-015",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-016",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-017",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-ES-018",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-HB-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-001",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-002",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-003",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-004",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-005",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-006",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-007",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-008",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-009",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-010",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-011",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-012",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-013",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-014",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-015",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-016",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-017",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-018",
+        "status": "draft teaching encounter"
+      },
+      {
+        "conceptId": "science:SCI-SI-019",
+        "status": "draft teaching encounter"
+      }
+    ]
+  },
+  "knownGaps": [
+    {
+      "domain": 4,
+      "source": "Language L7 resource audit",
+      "labels": [
+        "022",
+        "023",
+        "028",
+        "030",
+        "042"
+      ],
+      "status": "source-reported missing explicit instructional links; verify individual records"
+    }
+  ],
+  "categories": [
+    "living books",
+    "reference materials",
+    "authentic images and art",
+    "music and performance",
+    "video and simulation",
+    "hands-on investigation",
+    "practical experience",
+    "expression",
+    "creation and invention",
+    "parent vocabulary",
+    "inquiry questions"
+  ],
+  "states": [
+    "unassessed",
+    "source located",
+    "candidate extracted",
+    "concept linked",
+    "material developed",
+    "independently reviewed",
+    "signed release eligible"
+  ],
+  "notes": [
+    "Group-level domain counts overlap and are not item-level mappings. Zero approved-safe in inspected packs is not a whole-library release audit. Unassessed cells are not gaps. No runtime eligibility granted."
+  ]
+}
