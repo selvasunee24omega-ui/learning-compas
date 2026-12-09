@@ -1,0 +1,8 @@
+# Foundational inquiry and creation pathway — 2026-12-09
+Founder invariant: the internal inquiry framework and eleven Living Thinking Practices are permanent foundational architecture. Preserve active selectors, branches and identifiers; parent-facing output is contextual questions, not named practices. Future educator layer is separate. Refactoring must preserve behavior and regression coverage.
+
+## Creation pathway
+Existing Expression Studio, creative activities, optional projects, family-owned activity and journal support are the integration points. No mandatory sequence. When interest deepens, offer contextual authored questions that invite the child to identify a puzzle or need, imagine alternatives, design or investigate, compare evidence, refine and optionally share. Discovery need not produce an invention; expression and enjoyment are valid outcomes. Parent can choose any eligible reviewed option, decline or stop. No automatic project assignment, achievement score, or claim of novelty. Consider safety, material suitability and effects on people and environment; no moral scoring. 
+
+## Implementation audit
+Contextual expression options already list reviewed forms, while the selected invitation is still individually gated by parent confirmation. Project requests and sustained-interest gating exist in composeEncounter. Existing family activity notes permit original ideas. No consistent reviewed invention/refinement content across all domains has been demonstrated. Author and independently review concept-linked questions using the existing internal framework, then validate through synthetic signed fixtures. Do not introduce a parallel engine or promote draft content. This checkpoint is documentation, not runtime completion.
