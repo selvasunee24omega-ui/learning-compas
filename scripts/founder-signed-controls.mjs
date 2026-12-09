@@ -32,6 +32,13 @@ for(const invalid of [{...edge,status:'draft'},{...edge,releaseVersion:'wrong'},
 assert.deepEqual(graphInquiry('hen',pack,[edge],false,today),[]);
 assert.deepEqual(graphInquiry('hen',pack,[edge],true,'invalid'),[]);
 assert.deepEqual(graphInquiry('Can I touch a live electrical socket?',pack,[edge],true,today),[]);
+import {founderInquiry} from '../.inquiry-test/question-led/founderInquiry.js';
+const unified=founderInquiry({words:'hen',willing:true,resourceId:'gic-002:arch',asOf:today},pack,relationships,[edge]);
+assert.equal(unified.status,'candidate');
+assert.ok(unified.relationships.length&&unified.resource.length&&unified.conceptual.length);
+assert.equal(founderInquiry({words:'hen',willing:false,asOf:today},pack).status,'pause');
+assert.equal(founderInquiry({words:'hen',response:'I think it is strong',willing:true,asOf:today},pack).status,'follow-up-unvalidated');
+assert.equal(founderInquiry({words:'Can I touch a live electrical socket?',willing:true,asOf:today},pack).status,'safety');
 const rows=[];
 function inspect(words,response='',kind='exact'){
  const context={words,moments:[],kind:'question'};
@@ -59,4 +66,4 @@ assert.ok(rows.some(r=>r.kind==='exact'&&r.resourceQuestions.length>0),'Reviewed
 assert.ok(rows.filter(r=>r.kind==='pause').every(r=>r.resourceQuestions.length===0));
 assert.ok(rows.some(r=>r.kind==='exact'&&r.conceptualQuestions.length>0));
 assert.ok(rows.filter(r=>r.kind==='pause'||r.blocked).every(r=>r.conceptualQuestions.length===0));
-console.log(JSON.stringify({mode:'ephemeral signed synthetic fixture; not editorial approval or production',packVersion:pack.version,graphControl,rows},null,2));
+console.log(JSON.stringify({mode:'ephemeral signed synthetic fixture; not editorial approval or production',packVersion:pack.version,graphControl,unified,rows},null,2));
