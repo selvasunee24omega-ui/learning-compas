@@ -1,0 +1,554 @@
+{
+  "status": "draft",
+  "source": "https://app.notion.com/p/424ff1fabf1881daadddc8d2864a0e5c",
+  "groups": [
+    {
+      "section": "L6.2",
+      "kind": "classical literature",
+      "domainCandidates": [
+        4,
+        5
+      ],
+      "records": [
+        {
+          "title": "Tirukkural",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Silappatikaram",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Manimekalai",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kuruntokai",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Purananuru",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Naladiyar",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Shakespeare Sonnet 18",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Odyssey Book IX (Butler)",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "The Champa Flower",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "The Astronomer",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Paper Boats",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "A Book for Puchku",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    },
+    {
+      "section": "LR-06",
+      "kind": "art",
+      "domainCandidates": [
+        6
+      ],
+      "records": [
+        {
+          "title": "Starry Night",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Great Piece of Turf",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Children's Games",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Great Wave",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Water Lilies",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Shakuntala",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    },
+    {
+      "section": "LR-06",
+      "kind": "visual tradition",
+      "domainCandidates": [
+        5,
+        6
+      ],
+      "records": [
+        {
+          "title": "Kolam",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Gond",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Warli",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Mithila",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kalamkari",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Thanjavur painting",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Pattachitra",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Pahari miniatures",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Chola bronze",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Ajanta murals",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    },
+    {
+      "section": "LR-06",
+      "kind": "music",
+      "domainCandidates": [
+        6
+      ],
+      "records": [
+        {
+          "title": "Four Seasons",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Carnival of the Animals",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Peter and the Wolf",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Pastoral",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Cello Suites",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Planets",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Pancharatna Kritis",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Chinnanchiru Kiliye",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Odi Vilayadu Pappa",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kavadi Chindu",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Hindustani alap",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "konnakol",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    },
+    {
+      "section": "LR-06",
+      "kind": "instrument pathway",
+      "domainCandidates": [
+        6,
+        7
+      ],
+      "records": [
+        {
+          "title": "bansuri",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "veena",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "mridangam",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "ghatam",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "nadaswaram",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "violin",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "tabla",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "guitar",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "piano",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "cajon",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "jal tarang",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "morsing",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    },
+    {
+      "section": "LR-06",
+      "kind": "dance pathway",
+      "domainCandidates": [
+        5,
+        6
+      ],
+      "records": [
+        {
+          "title": "Bharatanatyam",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kathak",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kathakali",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Odissi",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kuchipudi",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Manipuri",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Sattriya",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kummi",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Kolattam",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "ballet",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "flamenco",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "contemporary",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    },
+    {
+      "section": "LR-07",
+      "kind": "original story brief",
+      "domainCandidates": [
+        4,
+        9,
+        10,
+        11,
+        12
+      ],
+      "records": [
+        {
+          "title": "Great Competition to Be Humble",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Autobiography of an Idli",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Railway Station of Thoughts",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Robot That Translated Arguments",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Village of Invisible Inventors",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Museum of Beautiful Mistakes",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Earth Sent an Invoice",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Little Cloud That Wanted All the Credit",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    },
+    {
+      "section": "L6.3",
+      "kind": "instructional specification",
+      "domainCandidates": [
+        4
+      ],
+      "records": [
+        {
+          "title": "Responsive conversation card",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Tamil vowel length",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Tamil script tiles",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Tamil controlled word strips",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "English sound counters",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "English tiles",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Spelling patterns",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Controlled English reading",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Word building",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Vocabulary map",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Grammar strips",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Oral story cards",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Reading companion",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Information comparison",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Writing invitation",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Rhythm and poetry",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Comparative translation",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Shared crayons disagreement",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Research card",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Biodiversity field guide",
+          "runtimeEligible": false,
+          "canonicalId": null
+        },
+        {
+          "title": "Language and society",
+          "runtimeEligible": false,
+          "canonicalId": null
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Source-level candidate placements, not unique assets. Reconcile overlaps with resource-work-crosswalk and existing IDs before ingestion. Group domain candidates are not item-level links. No copied works, rights clearance or new source verification. Preserve Tamil and older age records outside MVP eligibility."
+  ]
+}
