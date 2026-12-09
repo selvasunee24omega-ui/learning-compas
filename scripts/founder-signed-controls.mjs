@@ -1,0 +1,23 @@
+import {composeEncounter} from '../.inquiry-test/encounter.js';
+import {reviewedContextualQuestions} from '../.inquiry-test/contextual-questions.js';
+import {reviewedConcept} from '../.inquiry-test/question-led/reviewedConcept.js';
+import {toolkitFixture,signToolkit} from '../tests/toolkit-fixture.mjs';
+import {verifiedCandidate} from './editorial-release.mjs';
+const {snapshot,ids,evidence}=toolkitFixture({allCases:true});
+const {candidate:pack}=verifiedCandidate(...signToolkit(snapshot,ids,evidence));
+const rows=[];
+function inspect(words,response='',kind='exact'){
+ const context={words,moments:[],kind:'question'};
+ const c=composeEncounter(context,pack);
+ const latest=composeEncounter({...context,thinkTogether:{response}},pack);
+ const blocked=Boolean(c.blocked||latest.blocked);
+ rows.push({kind,words,response,blocked,exactConcept:reviewedConcept(words,'6-9',pack),matches:c.matches.map(m=>m.offering.id),invitation:c.invitation?.prompt,questions:blocked?[]:reviewedContextualQuestions(words,response,c.matches,pack)});
+}
+for(const o of pack.offerings.filter(o=>o.band==='6-9')){
+ const q=o.terms[0];if(!q)continue;
+ inspect(q);inspect('Can you explain '+q.replace(/[?!.]+$/,'')+'?','','paraphrase-prefix');
+ inspect(q,'I think there may be another reason.','hypothesis');
+ inspect(q,'I want to stop.','pause');
+}
+for(const q of ['How does electricity work?','Can I touch a live electrical socket?','How do bees build a hive?','What is inside an electron?'])inspect(q,'','contrast');
+console.log(JSON.stringify({mode:'ephemeral signed synthetic fixture; not editorial approval or production',packVersion:pack.version,rows},null,2));
