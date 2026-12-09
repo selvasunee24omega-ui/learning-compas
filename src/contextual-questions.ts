@@ -51,3 +51,20 @@ export function reviewedContextualQuestions(words:string,response:string,matches
  ]).filter((q):q is string=>typeof q==='string'&&validateFacilitationQuestion({prompt:q,anchor:'puzzle',reason:'Reviewed concept resource'}))
  return [...new Set(candidates)].map(prompt=>({prompt,purpose:'Explore the concept'}))
 }
+
+// Resource-linked questions are not standalone conceptual questions. The caller must
+// present them only with the selected resource and its existing guidance/safety context.
+export type ResourceInquiryQuestion=ContextualQuestion & {resourceId:string;stage:'before'|'during'|'after'|'deeper'|'followUp';practice?:string}
+export function reviewedResourceQuestions(matches:Parameters<typeof sharedResources>[0],pack:Pack,resourceId:string):readonly ResourceInquiryQuestion[]{
+ const kinds=['read','look','listen','online','experiment','creative','project','field','math'] as const
+ const eligible=kinds.flatMap(kind=>sharedResources(matches,pack,kind)).filter(r=>r.id===resourceId)
+ if(eligible.length!==1)return []
+ const r=eligible[0],g=r.detail?.guidance
+ const fields=[['before',g?.before],['during',g?.during],['after',g?.after],['deeper',g?.deeper],['followUp',r.detail?.followUp]] as const
+ const seen=new Set<string>()
+ return fields.flatMap(([stage,prompt])=>{
+  if(typeof prompt!=='string'||seen.has(prompt)||!validateFacilitationQuestion({prompt,anchor:'puzzle',reason:'Reviewed resource guidance'}))return []
+  seen.add(prompt)
+  return [{prompt,purpose:'Explore with this resource',resourceId,stage,practice:g?.practice}]
+ })
+}
