@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "review-only-concept-edge-candidates",
-  "reconciliationBlob": "abb394a6b0e6447c4ce6fb731a0886e6c2447aba",
+  "reconciliationBlob": "5a4f671eef72ac0aa7b41fb1dd4b044cb5fd41c8",
   "release": "blocked",
   "notes": "Optional relationships only. Relation vocabulary requires runtime reconciliation; related is a proposed generic label. Private reflection deliberately excluded from graph retrieval. No canonical IDs or runtime edges created.",
   "edges": [
@@ -39,7 +39,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     },
     {
       "from": "SCI-FM-005",
@@ -51,7 +52,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     },
     {
       "from": "CAND-LAN-011",
@@ -75,7 +77,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     },
     {
       "from": "math:N41",
@@ -111,7 +114,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     },
     {
       "from": "SCI-LS-006",
@@ -123,7 +127,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     },
     {
       "from": "SCI-WE-003",
@@ -135,7 +140,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     },
     {
       "from": "SCI-EN-008",
@@ -147,7 +153,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     },
     {
       "from": "CAND-REL-004",
@@ -171,7 +178,8 @@
       "depth": "experiential",
       "required": false,
       "status": "draft",
-      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9"
+      "provenance": "https://app.notion.com/423ff1fabf18819eb55ceaf1cd570ac9",
+      "reconciliationDisposition": "Retained as draft contextual relationship; science canonical identity and offering remain unverified; not runtime eligible."
     }
   ]
 }
