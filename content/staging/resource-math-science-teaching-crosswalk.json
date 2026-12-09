@@ -1,0 +1,3459 @@
+{
+  "status": "draft",
+  "sourceCommit": "3ec50353b8a93de79f24db70559052d40cf50ea1",
+  "math": [
+    {
+      "conceptId": "math:N01",
+      "offeringId": "math:N01:6-9",
+      "target": "use one-to-one correspondence to compare sets",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N02",
+      "offeringId": "math:N02:6-9",
+      "target": "count across hundreds boundaries",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N03",
+      "offeringId": "math:N03:6-9",
+      "target": "organize scattered objects systematically",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N04",
+      "offeringId": "math:N04:6-9",
+      "target": "derive total by grouping",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N05",
+      "offeringId": "math:N05:6-9",
+      "target": "explain structured ten-frame quantity",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N06",
+      "offeringId": "math:N06:6-9",
+      "target": "choose what counts as one unit",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N07",
+      "offeringId": "math:N07:6-9",
+      "target": "explain order-independent total",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N08",
+      "offeringId": "math:N08:6-9",
+      "target": "justify conservation by pairing",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N09",
+      "offeringId": "math:N09:6-9",
+      "target": "read multi-digit numerals",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N10",
+      "offeringId": "math:N10:6-9",
+      "target": "order multi-digit numbers",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N11",
+      "offeringId": "math:N11:6-9",
+      "target": "use zero in arithmetic and place value",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N12",
+      "offeringId": "math:N12:6-9",
+      "target": "distinguish rank from quantity",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N13",
+      "offeringId": "math:N13:6-9",
+      "target": "make ten to add",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N14",
+      "offeringId": "math:N14:6-9",
+      "target": "find missing part and regroup",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N15",
+      "offeringId": "math:N15:6-9",
+      "target": "locate and estimate whole numbers",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N16",
+      "offeringId": "math:N16:6-9",
+      "target": "bundle tens and hundreds",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N17",
+      "offeringId": "math:N17:6-9",
+      "target": "exchange ten ones for one ten",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N18",
+      "offeringId": "math:N18:6-9",
+      "target": "represent 34 in two ways",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N19",
+      "offeringId": "math:N19:6-9",
+      "target": "explain 205 has zero tens",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N20",
+      "offeringId": "math:N20:6-9",
+      "target": "expand 205 as 200+5",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N21",
+      "offeringId": "math:N21:6-9",
+      "target": "exchange without changing value",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N22",
+      "offeringId": "math:N22:6-9",
+      "target": "read Indian and international place charts",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N23",
+      "offeringId": "math:N23:6-9",
+      "target": "round on number line",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N24",
+      "offeringId": "math:N24:6-9",
+      "target": "represent tenths and hundredths",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N25",
+      "offeringId": "math:N25:6-9",
+      "target": "optional tally systems",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N26",
+      "offeringId": "math:N26:6-9",
+      "target": "represent combine problems symbolically",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N27",
+      "offeringId": "math:N27:6-9",
+      "target": "solve unknown start/change/result",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N28",
+      "offeringId": "math:N28:6-9",
+      "target": "solve varied subtraction stories",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N29",
+      "offeringId": "math:N29:6-9",
+      "target": "solve additive comparison",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N30",
+      "offeringId": "math:N30:6-9",
+      "target": "solve missing-number equations",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N31",
+      "offeringId": "math:N31:6-9",
+      "target": "use jumps on number line",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N32",
+      "offeringId": "math:N32:6-9",
+      "target": "retrieve and derive bonds",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N33",
+      "offeringId": "math:N33:6-9",
+      "target": "explain addition commutativity",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N34",
+      "offeringId": "math:N34:6-9",
+      "target": "regroup sums with explanation",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N35",
+      "offeringId": "math:N35:6-9",
+      "target": "check subtraction by addition",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N36",
+      "offeringId": "math:N36:6-9",
+      "target": "make ten and compensate",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N37",
+      "offeringId": "math:N37:6-9",
+      "target": "align columns and explain method",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N38",
+      "offeringId": "math:N38:6-9",
+      "target": "subtract across zero using exchange",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N39",
+      "offeringId": "math:N39:6-9",
+      "target": "plan multistep shop problem",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N40",
+      "offeringId": "math:N40:6-9",
+      "target": "estimate and inverse-check answer",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N41",
+      "offeringId": "math:N41:6-9",
+      "target": "represent groups and group size",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N42",
+      "offeringId": "math:N42:6-9",
+      "target": "connect repeated sum to whole-number product",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N43",
+      "offeringId": "math:N43:6-9",
+      "target": "rotate and partition kolam arrays",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N44",
+      "offeringId": "math:N44:6-9",
+      "target": "distinguish times-as-many from more-than",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N45",
+      "offeringId": "math:N45:6-9",
+      "target": "justify product commutativity",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N46",
+      "offeringId": "math:N46:6-9",
+      "target": "derive 7×6 from known products",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N47",
+      "offeringId": "math:N47:6-9",
+      "target": "derive and recall multiplication facts",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N48",
+      "offeringId": "math:N48:6-9",
+      "target": "find size of each group",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N49",
+      "offeringId": "math:N49:6-9",
+      "target": "find number of groups",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N50",
+      "offeringId": "math:N50:6-9",
+      "target": "interpret 17÷5 remainder in context",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N51",
+      "offeringId": "math:N51:6-9",
+      "target": "check division by multiplication",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N52",
+      "offeringId": "math:N52:6-9",
+      "target": "list factor pairs and multiples",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N53",
+      "offeringId": "math:N53:6-9",
+      "target": "classify small primes with arrays",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N54",
+      "offeringId": "math:N54:6-9",
+      "target": "compare simple repeating cycles",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N55",
+      "offeringId": "math:N55:6-9",
+      "target": "multiply and divide multidigit integers",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N56",
+      "offeringId": "math:N56:6-9",
+      "target": "interpret simple brackets",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N57",
+      "offeringId": "math:N57:6-9",
+      "target": "identify reference whole in diagram",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N58",
+      "offeringId": "math:N58:6-9",
+      "target": "justify equal shares despite shape differences",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N59",
+      "offeringId": "math:N59:6-9",
+      "target": "represent 1/n on line",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N60",
+      "offeringId": "math:N60:6-9",
+      "target": "iterate unit fraction to make 3/4",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N61",
+      "offeringId": "math:N61:6-9",
+      "target": "label numerator and denominator",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N62",
+      "offeringId": "math:N62:6-9",
+      "target": "locate fractions on unit line",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N63",
+      "offeringId": "math:N63:6-9",
+      "target": "combine halves beyond one",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N64",
+      "offeringId": "math:N64:6-9",
+      "target": "show 1/2=2/4",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N65",
+      "offeringId": "math:N65:6-9",
+      "target": "compare with benchmarks",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N66",
+      "offeringId": "math:N66:6-9",
+      "target": "represent simple division as fraction",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N67",
+      "offeringId": "math:N67:6-9",
+      "target": "find 3/4 of 20",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N68",
+      "offeringId": "math:N68:6-9",
+      "target": "add same-unit fractions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N69",
+      "offeringId": "math:N69:6-9",
+      "target": "explore half of half",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N70",
+      "offeringId": "math:N70:6-9",
+      "target": "explore how many halves fit",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N71",
+      "offeringId": "math:N71:6-9",
+      "target": "represent tenths and hundredths",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N72",
+      "offeringId": "math:N72:6-9",
+      "target": "add simple money amounts",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N73",
+      "offeringId": "math:N73:6-9",
+      "target": "recognize familiar half as 50%",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N74",
+      "offeringId": "math:N74:6-9",
+      "target": "match familiar half representations",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N77",
+      "offeringId": "math:N77:6-9",
+      "target": "encounter below-zero temperatures",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N81",
+      "offeringId": "math:N81:6-9",
+      "target": "build square arrays",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:N85",
+      "offeringId": "math:N85:6-9",
+      "target": "hear very large numbers",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A01",
+      "offeringId": "math:A01:6-9",
+      "target": "sort same collection by different rules",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A02",
+      "offeringId": "math:A02:6-9",
+      "target": "use two-way sorting grid",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A03",
+      "offeringId": "math:A03:6-9",
+      "target": "order numbers and explain criterion",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A04",
+      "offeringId": "math:A04:6-9",
+      "target": "identify shortest repeating unit",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A05",
+      "offeringId": "math:A05:6-9",
+      "target": "represent same pattern in symbols",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A06",
+      "offeringId": "math:A06:6-9",
+      "target": "justify missing term and alternative rules",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A07",
+      "offeringId": "math:A07:6-9",
+      "target": "build connected squares and count sticks",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A08",
+      "offeringId": "math:A08:6-9",
+      "target": "describe next stage from previous",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A09",
+      "offeringId": "math:A09:6-9",
+      "target": "predict distant stage using structure",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A10",
+      "offeringId": "math:A10:6-9",
+      "target": "balance 5+3=4+4",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A11",
+      "offeringId": "math:A11:6-9",
+      "target": "compare arithmetic expressions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A12",
+      "offeringId": "math:A12:6-9",
+      "target": "explain commutativity and distributivity",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A13",
+      "offeringId": "math:A13:6-9",
+      "target": "solve 7+3=x+4",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A14",
+      "offeringId": "math:A14:6-9",
+      "target": "check operations by inverse",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A15",
+      "offeringId": "math:A15:6-9",
+      "target": "explain odd plus odd with pairs",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A16",
+      "offeringId": "math:A16:6-9",
+      "target": "find exception to all shapes claim",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A17",
+      "offeringId": "math:A17:6-9",
+      "target": "use box for unknown",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A18",
+      "offeringId": "math:A18:6-9",
+      "target": "write number sentence without equals",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A19",
+      "offeringId": "math:A19:6-9",
+      "target": "replace box with given number",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A20",
+      "offeringId": "math:A20:6-9",
+      "target": "group same kinds of objects",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A21",
+      "offeringId": "math:A21:6-9",
+      "target": "split numerical array",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A22",
+      "offeringId": "math:A22:6-9",
+      "target": "find common numerical factor",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A23",
+      "offeringId": "math:A23:6-9",
+      "target": "solve missing number by balance",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A24",
+      "offeringId": "math:A24:6-9",
+      "target": "use comparison symbols",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A26",
+      "offeringId": "math:A26:6-9",
+      "target": "locate cells on grid",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A27",
+      "offeringId": "math:A27:6-9",
+      "target": "notice two quantities changing",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A28",
+      "offeringId": "math:A28:6-9",
+      "target": "use simple input-output rule",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A29",
+      "offeringId": "math:A29:6-9",
+      "target": "draw and describe pattern",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A30",
+      "offeringId": "math:A30:6-9",
+      "target": "count constant increments",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A32",
+      "offeringId": "math:A32:6-9",
+      "target": "build square arrays",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A36",
+      "offeringId": "math:A36:6-9",
+      "target": "extend numerical pattern",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A37",
+      "offeringId": "math:A37:6-9",
+      "target": "double collections",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:A42",
+      "offeringId": "math:A42:6-9",
+      "target": "make simple cost prediction",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G01",
+      "offeringId": "math:G01:6-9",
+      "target": "give route directions with viewpoint",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G02",
+      "offeringId": "math:G02:6-9",
+      "target": "compare box openings",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G03",
+      "offeringId": "math:G03:6-9",
+      "target": "recognize rotated shapes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G04",
+      "offeringId": "math:G04:6-9",
+      "target": "predict hidden blocks",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G05",
+      "offeringId": "math:G05:6-9",
+      "target": "justify shape membership",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G06",
+      "offeringId": "math:G06:6-9",
+      "target": "compose same outline differently",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G07",
+      "offeringId": "math:G07:6-9",
+      "target": "distinguish ideal objects",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G08",
+      "offeringId": "math:G08:6-9",
+      "target": "compare and measure angles",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G09",
+      "offeringId": "math:G09:6-9",
+      "target": "identify rotated examples",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G10",
+      "offeringId": "math:G10:6-9",
+      "target": "classify by sides",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G11",
+      "offeringId": "math:G11:6-9",
+      "target": "classify sides and angles",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G12",
+      "offeringId": "math:G12:6-9",
+      "target": "explain square is rectangle",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G13",
+      "offeringId": "math:G13:6-9",
+      "target": "identify centre radius diameter",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G14",
+      "offeringId": "math:G14:6-9",
+      "target": "distinguish sphere and circle",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G15",
+      "offeringId": "math:G15:6-9",
+      "target": "count cube features",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G16",
+      "offeringId": "math:G16:6-9",
+      "target": "predict cube net folding",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G17",
+      "offeringId": "math:G17:6-9",
+      "target": "draw top and front views",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G18",
+      "offeringId": "math:G18:6-9",
+      "target": "complete mirror motif",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G19",
+      "offeringId": "math:G19:6-9",
+      "target": "find order of symmetry",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G20",
+      "offeringId": "math:G20:6-9",
+      "target": "translate grid motif",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G21",
+      "offeringId": "math:G21:6-9",
+      "target": "reflect grid points",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G22",
+      "offeringId": "math:G22:6-9",
+      "target": "rotate about marked centre",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G23",
+      "offeringId": "math:G23:6-9",
+      "target": "enlarge grid drawing",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G24",
+      "offeringId": "math:G24:6-9",
+      "target": "tile without gaps",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G25",
+      "offeringId": "math:G25:6-9",
+      "target": "locate cells and points distinctly",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G26",
+      "offeringId": "math:G26:6-9",
+      "target": "find halfway on grid segment",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G27",
+      "offeringId": "math:G27:6-9",
+      "target": "draw measured angles with protractor",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G28",
+      "offeringId": "math:G28:6-9",
+      "target": "notice right and straight angles",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G29",
+      "offeringId": "math:G29:6-9",
+      "target": "fit paper corners together",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G30",
+      "offeringId": "math:G30:6-9",
+      "target": "overlay and compare",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G31",
+      "offeringId": "math:G31:6-9",
+      "target": "compare scaled drawings",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G32",
+      "offeringId": "math:G32:6-9",
+      "target": "explore square areas",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G33",
+      "offeringId": "math:G33:6-9",
+      "target": "notice radius and chord",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G34",
+      "offeringId": "math:G34:6-9",
+      "target": "explain shape classification",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G40",
+      "offeringId": "math:G40:6-9",
+      "target": "follow displacement arrows",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:G42",
+      "offeringId": "math:G42:6-9",
+      "target": "draw simple room plan",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M01",
+      "offeringId": "math:M01:6-9",
+      "target": "choose attribute explicitly",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M02",
+      "offeringId": "math:M02:6-9",
+      "target": "compare lengths from common start",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M03",
+      "offeringId": "math:M03:6-9",
+      "target": "compare tables with string",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M04",
+      "offeringId": "math:M04:6-9",
+      "target": "insert object by measured value",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M05",
+      "offeringId": "math:M05:6-9",
+      "target": "explain unchanged volume",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M06",
+      "offeringId": "math:M06:6-9",
+      "target": "compare different unit sizes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M07",
+      "offeringId": "math:M07:6-9",
+      "target": "count intervals not endpoints",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M08",
+      "offeringId": "math:M08:6-9",
+      "target": "select standard unit",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M09",
+      "offeringId": "math:M09:6-9",
+      "target": "estimate using benchmark",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M10",
+      "offeringId": "math:M10:6-9",
+      "target": "choose ruler scale jug",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M11",
+      "offeringId": "math:M11:6-9",
+      "target": "read cm mm m and nonzero start",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M12",
+      "offeringId": "math:M12:6-9",
+      "target": "convert m and cm concretely",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M13",
+      "offeringId": "math:M13:6-9",
+      "target": "add polygon sides",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M14",
+      "offeringId": "math:M14:6-9",
+      "target": "count square units",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M15",
+      "offeringId": "math:M15:6-9",
+      "target": "explain rows times columns",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M16",
+      "offeringId": "math:M16:6-9",
+      "target": "partition simple tile shape",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M17",
+      "offeringId": "math:M17:6-9",
+      "target": "rearrange paper shapes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M18",
+      "offeringId": "math:M18:6-9",
+      "target": "compare circumference and diameter",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M19",
+      "offeringId": "math:M19:6-9",
+      "target": "count cubic units including hidden layers",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M20",
+      "offeringId": "math:M20:6-9",
+      "target": "build layered cube array",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M21",
+      "offeringId": "math:M21:6-9",
+      "target": "cover box faces",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M22",
+      "offeringId": "math:M22:6-9",
+      "target": "measure mL and L",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M23",
+      "offeringId": "math:M23:6-9",
+      "target": "encounter mL and cubic cm model",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M24",
+      "offeringId": "math:M24:6-9",
+      "target": "measure g and kg",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M25",
+      "offeringId": "math:M25:6-9",
+      "target": "notice everyday heaviness",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M26",
+      "offeringId": "math:M26:6-9",
+      "target": "describe event sequence",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M27",
+      "offeringId": "math:M27:6-9",
+      "target": "measure elapsed minutes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M28",
+      "offeringId": "math:M28:6-9",
+      "target": "read analog and digital time",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M29",
+      "offeringId": "math:M29:6-9",
+      "target": "use dates and weeks",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M30",
+      "offeringId": "math:M30:6-9",
+      "target": "calculate simple elapsed minutes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M31",
+      "offeringId": "math:M31:6-9",
+      "target": "read Celsius thermometer",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M33",
+      "offeringId": "math:M33:6-9",
+      "target": "make equivalent rupee paise amounts",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M34",
+      "offeringId": "math:M34:6-9",
+      "target": "calculate total and change",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M35",
+      "offeringId": "math:M35:6-9",
+      "target": "compare equal-size packs",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M36",
+      "offeringId": "math:M36:6-9",
+      "target": "draw simple room map",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M37",
+      "offeringId": "math:M37:6-9",
+      "target": "compare distance in same time",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M38",
+      "offeringId": "math:M38:6-9",
+      "target": "compare equal-volume samples",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M40",
+      "offeringId": "math:M40:6-9",
+      "target": "build cm square grid",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M41",
+      "offeringId": "math:M41:6-9",
+      "target": "compare ruler marks",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M42",
+      "offeringId": "math:M42:6-9",
+      "target": "notice differing readings",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M43",
+      "offeringId": "math:M43:6-9",
+      "target": "tare scale with adult",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M44",
+      "offeringId": "math:M44:6-9",
+      "target": "notice measurement variation",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M47",
+      "offeringId": "math:M47:6-9",
+      "target": "compare tiny and huge objects",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:M48",
+      "offeringId": "math:M48:6-9",
+      "target": "estimate household quantity",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R01",
+      "offeringId": "math:R01:6-9",
+      "target": "explain group count and size",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R02",
+      "offeringId": "math:R02:6-9",
+      "target": "reverse doubling by halving",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R03",
+      "offeringId": "math:R03:6-9",
+      "target": "state difference and factor",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R04",
+      "offeringId": "math:R04:6-9",
+      "target": "identify factor both directions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R05",
+      "offeringId": "math:R05:6-9",
+      "target": "describe ordered comparison",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R06",
+      "offeringId": "math:R06:6-9",
+      "target": "distinguish part-part and part-whole",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R07",
+      "offeringId": "math:R07:6-9",
+      "target": "label simple colon ratios",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R08",
+      "offeringId": "math:R08:6-9",
+      "target": "generate equivalent pairs",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R09",
+      "offeringId": "math:R09:6-9",
+      "target": "group into equal batches",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R10",
+      "offeringId": "math:R10:6-9",
+      "target": "record doubled recipe",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R11",
+      "offeringId": "math:R11:6-9",
+      "target": "align simple paired counts",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R12",
+      "offeringId": "math:R12:6-9",
+      "target": "find cost of one item",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R13",
+      "offeringId": "math:R13:6-9",
+      "target": "compare same-size packs",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R14",
+      "offeringId": "math:R14:6-9",
+      "target": "share using equal ratio parts",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R15",
+      "offeringId": "math:R15:6-9",
+      "target": "write part-whole fraction",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R16",
+      "offeringId": "math:R16:6-9",
+      "target": "shade hundred grid as discovery",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R17",
+      "offeringId": "math:R17:6-9",
+      "target": "match half and 50%",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R18",
+      "offeringId": "math:R18:6-9",
+      "target": "find half or quarter as percent",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R20",
+      "offeringId": "math:R20:6-9",
+      "target": "compare equal wholes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R24",
+      "offeringId": "math:R24:6-9",
+      "target": "pretend simple half-price shop",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R26",
+      "offeringId": "math:R26:6-9",
+      "target": "double groups repeatedly",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R27",
+      "offeringId": "math:R27:6-9",
+      "target": "scale fixed-price quantities",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R28",
+      "offeringId": "math:R28:6-9",
+      "target": "plot simple pairs with adult",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R29",
+      "offeringId": "math:R29:6-9",
+      "target": "notice fixed fee example",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R30",
+      "offeringId": "math:R30:6-9",
+      "target": "share fixed total among groups",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R31",
+      "offeringId": "math:R31:6-9",
+      "target": "solve missing equivalent pair",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R32",
+      "offeringId": "math:R32:6-9",
+      "target": "draw miniature plan",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R33",
+      "offeringId": "math:R33:6-9",
+      "target": "build doubled square",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R34",
+      "offeringId": "math:R34:6-9",
+      "target": "build doubled cube",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R35",
+      "offeringId": "math:R35:6-9",
+      "target": "compare corresponding lengths",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R36",
+      "offeringId": "math:R36:6-9",
+      "target": "compare component and total",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R37",
+      "offeringId": "math:R37:6-9",
+      "target": "compare toy travel distances",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R38",
+      "offeringId": "math:R38:6-9",
+      "target": "compare cube sizes",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:R40",
+      "offeringId": "math:R40:6-9",
+      "target": "test recipe doubling",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D01",
+      "offeringId": "math:D01:6-9",
+      "target": "explain alternative groupings",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D02",
+      "offeringId": "math:D02:6-9",
+      "target": "ask question anticipating variation",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D03",
+      "offeringId": "math:D03:6-9",
+      "target": "define leaf length consistently",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D04",
+      "offeringId": "math:D04:6-9",
+      "target": "count categories",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D05",
+      "offeringId": "math:D05:6-9",
+      "target": "distinguish count and measurement",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D06",
+      "offeringId": "math:D06:6-9",
+      "target": "observe birds for equal intervals",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D07",
+      "offeringId": "math:D07:6-9",
+      "target": "tally and verify totals",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D08",
+      "offeringId": "math:D08:6-9",
+      "target": "read headings and units",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D09",
+      "offeringId": "math:D09:6-9",
+      "target": "read scaled key",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D10",
+      "offeringId": "math:D10:6-9",
+      "target": "read labelled scale",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D11",
+      "offeringId": "math:D11:6-9",
+      "target": "plot plant height by date",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D12",
+      "offeringId": "math:D12:6-9",
+      "target": "place dots for measurements",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D14",
+      "offeringId": "math:D14:6-9",
+      "target": "explore equal circle shares",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D15",
+      "offeringId": "math:D15:6-9",
+      "target": "choose picture or bar graph",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D16",
+      "offeringId": "math:D16:6-9",
+      "target": "redistribute blocks",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D17",
+      "offeringId": "math:D17:6-9",
+      "target": "find middle ordered object",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D18",
+      "offeringId": "math:D18:6-9",
+      "target": "identify most frequent category",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D19",
+      "offeringId": "math:D19:6-9",
+      "target": "compare longest and shortest",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D20",
+      "offeringId": "math:D20:6-9",
+      "target": "notice clusters in dot plot",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D21",
+      "offeringId": "math:D21:6-9",
+      "target": "notice unusual measurement",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D24",
+      "offeringId": "math:D24:6-9",
+      "target": "survey some family members",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D25",
+      "offeringId": "math:D25:6-9",
+      "target": "draw numbered cards randomly",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D26",
+      "offeringId": "math:D26:6-9",
+      "target": "notice missing voices",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D27",
+      "offeringId": "math:D27:6-9",
+      "target": "compare two question wordings",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D28",
+      "offeringId": "math:D28:6-9",
+      "target": "mark missed observation",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D29",
+      "offeringId": "math:D29:6-9",
+      "target": "check repeated entries",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D32",
+      "offeringId": "math:D32:6-9",
+      "target": "suggest alternative explanation",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D33",
+      "offeringId": "math:D33:6-9",
+      "target": "compare two plant conditions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D34",
+      "offeringId": "math:D34:6-9",
+      "target": "compare likelihoods",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D35",
+      "offeringId": "math:D35:6-9",
+      "target": "list simple outcomes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D36",
+      "offeringId": "math:D36:6-9",
+      "target": "compare fair spinner sectors",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D37",
+      "offeringId": "math:D37:6-9",
+      "target": "record repeated tosses",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D38",
+      "offeringId": "math:D38:6-9",
+      "target": "notice varying toss totals",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D39",
+      "offeringId": "math:D39:6-9",
+      "target": "identify not-red outcomes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D40",
+      "offeringId": "math:D40:6-9",
+      "target": "sort overlapping attributes",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D52",
+      "offeringId": "math:D52:6-9",
+      "target": "compare differently scaled pictures",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D53",
+      "offeringId": "math:D53:6-9",
+      "target": "avoid names in simple survey",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:D54",
+      "offeringId": "math:D54:6-9",
+      "target": "sort fictional examples by rule",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L01",
+      "offeringId": "math:L01:6-9",
+      "target": "explain correspondence",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L02",
+      "offeringId": "math:L02:6-9",
+      "target": "sort same objects two ways",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L03",
+      "offeringId": "math:L03:6-9",
+      "target": "insert new item by criterion",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L04",
+      "offeringId": "math:L04:6-9",
+      "target": "explain recipe order",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L05",
+      "offeringId": "math:L05:6-9",
+      "target": "explain basis of prediction",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L06",
+      "offeringId": "math:L06:6-9",
+      "target": "distinguish claim and reason",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L07",
+      "offeringId": "math:L07:6-9",
+      "target": "identify nonexample",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L08",
+      "offeringId": "math:L08:6-9",
+      "target": "define even number with examples",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L09",
+      "offeringId": "math:L09:6-9",
+      "target": "identify preserved properties",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L10",
+      "offeringId": "math:L10:6-9",
+      "target": "state tentative rule",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L11",
+      "offeringId": "math:L11:6-9",
+      "target": "list outfit combinations",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L12",
+      "offeringId": "math:L12:6-9",
+      "target": "find nonsquare rectangle",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L13",
+      "offeringId": "math:L13:6-9",
+      "target": "explain even sum pattern",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L14",
+      "offeringId": "math:L14:6-9",
+      "target": "distinguish guess from certainty",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L15",
+      "offeringId": "math:L15:6-9",
+      "target": "explain square implies rectangle",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L16",
+      "offeringId": "math:L16:6-9",
+      "target": "state assumed conditions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L17",
+      "offeringId": "math:L17:6-9",
+      "target": "identify checkable claim",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L18",
+      "offeringId": "math:L18:6-9",
+      "target": "negate all red correctly",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L19",
+      "offeringId": "math:L19:6-9",
+      "target": "check both conditions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L20",
+      "offeringId": "math:L20:6-9",
+      "target": "include overlap",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L21",
+      "offeringId": "math:L21:6-9",
+      "target": "test square implies rectangle",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L22",
+      "offeringId": "math:L22:6-9",
+      "target": "notice reversed shape claim",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L23",
+      "offeringId": "math:L23:6-9",
+      "target": "notice square needs four sides",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L24",
+      "offeringId": "math:L24:6-9",
+      "target": "notice square guarantees rectangle",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L25",
+      "offeringId": "math:L25:6-9",
+      "target": "match equivalent descriptions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L26",
+      "offeringId": "math:L26:6-9",
+      "target": "find exception to all",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L27",
+      "offeringId": "math:L27:6-9",
+      "target": "identify membership",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L28",
+      "offeringId": "math:L28:6-9",
+      "target": "represent overlap with hoops",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L30",
+      "offeringId": "math:L30:6-9",
+      "target": "notice faulty reason",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L31",
+      "offeringId": "math:L31:6-9",
+      "target": "explain even pairs visually",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L32",
+      "offeringId": "math:L32:6-9",
+      "target": "sort all parity cases",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L35",
+      "offeringId": "math:L35:6-9",
+      "target": "build odd-number squares",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L36",
+      "offeringId": "math:L36:6-9",
+      "target": "find one solution",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L38",
+      "offeringId": "math:L38:6-9",
+      "target": "write and test drawing steps",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L39",
+      "offeringId": "math:L39:6-9",
+      "target": "compare two explanations",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:L40",
+      "offeringId": "math:L40:6-9",
+      "target": "explain changed idea",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X01",
+      "offeringId": "math:X01:6-9",
+      "target": "state practical need",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X02",
+      "offeringId": "math:X02:6-9",
+      "target": "specify quantity sought",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X03",
+      "offeringId": "math:X03:6-9",
+      "target": "select relevant quantities",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X04",
+      "offeringId": "math:X04:6-9",
+      "target": "respect material limit",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X05",
+      "offeringId": "math:X05:6-9",
+      "target": "split picnic task",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X06",
+      "offeringId": "math:X06:6-9",
+      "target": "estimate with benchmark",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X07",
+      "offeringId": "math:X07:6-9",
+      "target": "identify assumed portion size",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X08",
+      "offeringId": "math:X08:6-9",
+      "target": "record height and date",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X09",
+      "offeringId": "math:X09:6-9",
+      "target": "notice fixed item price",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X10",
+      "offeringId": "math:X10:6-9",
+      "target": "draw room plan",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X11",
+      "offeringId": "math:X11:6-9",
+      "target": "choose operations for portions",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X12",
+      "offeringId": "math:X12:6-9",
+      "target": "estimate tile count",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X13",
+      "offeringId": "math:X13:6-9",
+      "target": "scale recipe quantities",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X14",
+      "offeringId": "math:X14:6-9",
+      "target": "compare fixed fee examples",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X15",
+      "offeringId": "math:X15:6-9",
+      "target": "build growing squares",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X16",
+      "offeringId": "math:X16:6-9",
+      "target": "notice variable plant growth",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X17",
+      "offeringId": "math:X17:6-9",
+      "target": "list spinner outcomes",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X18",
+      "offeringId": "math:X18:6-9",
+      "target": "round up buses needed",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X19",
+      "offeringId": "math:X19:6-9",
+      "target": "observe changing water level",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X20",
+      "offeringId": "math:X20:6-9",
+      "target": "label quantities with units",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X21",
+      "offeringId": "math:X21:6-9",
+      "target": "check totals another way",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X22",
+      "offeringId": "math:X22:6-9",
+      "target": "round up required containers",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X23",
+      "offeringId": "math:X23:6-9",
+      "target": "check model fits space",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X24",
+      "offeringId": "math:X24:6-9",
+      "target": "measure actual recipe yield",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X25",
+      "offeringId": "math:X25:6-9",
+      "target": "notice prediction difference",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X26",
+      "offeringId": "math:X26:6-9",
+      "target": "revise estimate after observation",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X27",
+      "offeringId": "math:X27:6-9",
+      "target": "vary number of guests",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X28",
+      "offeringId": "math:X28:6-9",
+      "target": "plan for two guest counts",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X29",
+      "offeringId": "math:X29:6-9",
+      "target": "compare paper layouts",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X30",
+      "offeringId": "math:X30:6-9",
+      "target": "compare cost and durability",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X31",
+      "offeringId": "math:X31:6-9",
+      "target": "simulate spinner trials",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X32",
+      "offeringId": "math:X32:6-9",
+      "target": "write recipe instructions",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X33",
+      "offeringId": "math:X33:6-9",
+      "target": "predict next observation",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X34",
+      "offeringId": "math:X34:6-9",
+      "target": "track inflow and outflow",
+      "triage": "D",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X35",
+      "offeringId": "math:X35:6-9",
+      "target": "plan for possible rain",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X36",
+      "offeringId": "math:X36:6-9",
+      "target": "explain plan with drawing",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X37",
+      "offeringId": "math:X37:6-9",
+      "target": "notice who cannot use design",
+      "triage": "E",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "math:X38",
+      "offeringId": "math:X38:6-9",
+      "target": "investigate small practical question",
+      "triage": "D",
+      "runtimeEligible": false
+    }
+  ],
+  "science": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Compare a stone, a plant and a dry bean; revisit the bean after germination.",
+      "guidance": "Compare multiple characteristics, not movement alone.",
+      "transfer": "Classification; philosophy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Compare plants in different familiar habitats.",
+      "guidance": "Distinguish energy sources, water, nutrients and environmental conditions.",
+      "transfer": "Ecology; matter",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Observe prepared onion epidermis slides or verified micrographs.",
+      "guidance": "Compare plant and animal cells; introduce membrane, cytoplasm and genetic material at appropriate depth.",
+      "transfer": "Scale; microscopy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Compare leaf and root functions.",
+      "guidance": "Build a nested cell–tissue–organ model for a multicellular organism.",
+      "transfer": "Systems; body",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Draw a familiar plant from observation.",
+      "guidance": "Compare structures and functions; introduce reproductive structures when relevant.",
+      "transfer": "Art; geometry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Observe beans on damp paper with adult supervision.",
+      "guidance": "Compare moist and dry conditions; record daily; discuss seed reserves.",
+      "transfer": "Time; data",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Compare leaf locations and light exposure.",
+      "guidance": "Use a matter-and-energy model; distinguish inputs from energy; later introduce chemical equation.",
+      "transfer": "Chemistry; energy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Compare breathing and energy use during ordinary movement.",
+      "guidance": "Distinguish breathing from cellular respiration; plants respire too.",
+      "transfer": "Energy; body",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Observe coloured water moving in a cut celery stalk with adult help.",
+      "guidance": "Model water movement and sugar transport; discuss limits of demonstration.",
+      "transfer": "Fluids; systems",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Observe flowers and fruit or propagation from a cutting.",
+      "guidance": "Compare pollination, fertilization, seed formation and vegetative reproduction.",
+      "transfer": "Life cycles; ecology",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Compare leaf traits among related plants.",
+      "guidance": "Use fictional or plant examples; introduce genes and inheritance models later.",
+      "transfer": "Probability; ethics",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Measure leaves from one species.",
+      "guidance": "Record distributions and compare conditions.",
+      "transfer": "Statistics; art",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Compare cactus and other plant structures.",
+      "guidance": "Distinguish adaptation from individual acclimation; discuss trade-offs.",
+      "transfer": "Ecology; design",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Model variation and differential survival with paper shapes.",
+      "guidance": "Explain selection, drift and evidence from fossils and genetics at appropriate depth.",
+      "transfer": "History; probability",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Sort leaves using different criteria.",
+      "guidance": "Compare descriptive groupings with biological classification and branching trees.",
+      "transfer": "Sets; logic",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "source": "https://app.notion.com/424ff1fabf1881deb9fdddcbeda68799",
+      "encounter": "Observe idli batter rising; use verified micrographs.",
+      "guidance": "Explain microbial fermentation without culturing unknown organisms.",
+      "transfer": "Food; chemistry; health",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Compare a shaded garden corner and sunny balcony.",
+      "guidance": "Observe without disturbing; map shelter, water and food.",
+      "transfer": "Geography; plant needs",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Count visible plants of one recognizable kind in a small plot.",
+      "guidance": "Define boundaries; distinguish count from estimate; repeat sampling.",
+      "transfer": "Sampling; statistics",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Observe a garden and record different organisms.",
+      "guidance": "Construct a relationship map; distinguish observed from inferred interactions.",
+      "transfer": "Classification; systems",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Observe a pond from a safe distance or a garden.",
+      "guidance": "Model sunlight, water, soil and organisms; trace interactions.",
+      "transfer": "Earth science; energy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Use familiar plant, caterpillar and bird illustrations.",
+      "guidance": "Build evidence-supported chains; distinguish producers and consumers.",
+      "transfer": "Energy; diagrams",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Connect illustrated local organisms with verified feeding links.",
+      "guidance": "Compare alternative pathways and discuss limits of predictions.",
+      "transfer": "Networks; causal reasoning",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Observe fallen leaves outdoors over time without handling mold.",
+      "guidance": "Compare leaf changes; distinguish decomposition from disappearance.",
+      "transfer": "Chemistry; compost",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Trace water and carbon through a garden model.",
+      "guidance": "Introduce carbon and nitrogen cycles at suitable depth; distinguish matter from energy.",
+      "transfer": "Chemistry; climate",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Make a non-destructive local species observation journal.",
+      "guidance": "Compare richness and abundance; discuss sampling limitations.",
+      "transfer": "Statistics; art",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Study verified examples such as lichens and parasitic plants.",
+      "guidance": "Compare mutualism, commensalism and parasitism; context can change outcomes.",
+      "transfer": "Relationships; evolution",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Revisit a patch of ground or compare dated photographs.",
+      "guidance": "Record changes; distinguish observations from predictions; avoid assuming fixed climax.",
+      "transfer": "Time; history; data",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "source": "https://app.notion.com/424ff1fabf1881238a18ef02402b0179",
+      "encounter": "Observe litter or habitat changes safely from a distance.",
+      "guidance": "Compare prevention, restoration and protection; evaluate a small action with evidence.",
+      "transfer": "Ethics; civic life; design",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Compare cloth, paper, wood and metal.",
+      "guidance": "Sort by absorbency, flexibility and other observable properties; compare fairly.",
+      "transfer": "Design; measurement",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Observe ice, water and air in a syringe without needle.",
+      "guidance": "Compare shape, volume and compressibility; avoid heating.",
+      "transfer": "Weather; physics",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Model particles with drawings and counters.",
+      "guidance": "Explain diffusion and state changes; discuss model limits.",
+      "transfer": "Energy; models",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Combine dry rice and lentils.",
+      "guidance": "Compare uniform and nonuniform mixtures.",
+      "transfer": "Cooking; classification",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Sieve rice and flour with adult help.",
+      "guidance": "Compare sieving, filtration, settling and evaporation conceptually.",
+      "transfer": "Engineering; water",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Dissolve salt in water.",
+      "guidance": "Distinguish solute, solvent and solution; recover salt by adult-supervised passive evaporation.",
+      "transfer": "Cooking; conservation",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Add small measured amounts of salt to room-temperature water.",
+      "guidance": "Distinguish rate from capacity; compare quantities and conditions.",
+      "transfer": "Graphs; measurement",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Observe ice melting and paper folding.",
+      "guidance": "Compare reversible and irreversible physical changes.",
+      "transfer": "Energy; art",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Observe browning of cut apple or rust on a photograph sequence.",
+      "guidance": "Discuss evidence and its limitations; distinguish reaction from physical change.",
+      "transfer": "Food; biology",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Use labeled atom models.",
+      "guidance": "Distinguish atoms, molecules and ions; introduce nucleus and electrons.",
+      "transfer": "Scale; history",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Compare verified element cards for oxygen, carbon and iron.",
+      "guidance": "Distinguish element from elemental substance and compound.",
+      "transfer": "Earth; periodicity",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Build water and carbon dioxide models.",
+      "guidance": "Contrast compounds with mixtures; distinguish molecular and ionic examples.",
+      "transfer": "Biology; ratios",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Explore a simplified periodic table.",
+      "guidance": "Compare groups and periods; connect patterns to electron structure at deeper depth.",
+      "transfer": "Patterns; history",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Compare diagrams of water and sodium chloride.",
+      "guidance": "Introduce covalent, ionic and metallic models and limitations.",
+      "transfer": "Materials; electricity",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Use paper atom tokens to model a reaction.",
+      "guidance": "Balance simple equations without changing formulas; discuss energy.",
+      "transfer": "Algebra; energy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Compare mass of sealed bag of dry materials before and after mixing.",
+      "guidance": "Explain open-system exchanges; use data for gas-producing reactions rather than sealing reactive mixtures.",
+      "transfer": "Measurement; systems",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Use adult-prepared red cabbage indicator with small food-grade samples.",
+      "guidance": "Compare qualitative acidity; introduce proton transfer and pH later.",
+      "transfer": "Food; logarithms",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Analyze provided time-series data or observe apple browning.",
+      "guidance": "Compare variables; distinguish rate from final amount.",
+      "transfer": "Graphs; enzymes",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Use counters to model opposing processes.",
+      "guidance": "Distinguish equal rates from equal quantities; introduce equilibrium shifts.",
+      "transfer": "Systems; probability",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "source": "https://app.notion.com/424ff1fabf18817594fbdfd86974bcfe",
+      "encounter": "Build carbon-chain models and examine food labels.",
+      "guidance": "Introduce functional groups, isomers and structure-property relationships.",
+      "transfer": "Nutrition; polymers",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Describe a toy's location relative to a table.",
+      "guidance": "Use maps, coordinates and reference points; distinguish distance and displacement.",
+      "transfer": "Geometry; geography",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Time a toy moving along a measured path.",
+      "guidance": "Compare repeated trials and calculate average speed.",
+      "transfer": "Ratios; measurement",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Compare two toy cars moving in opposite directions.",
+      "guidance": "Represent displacement and velocity with arrows; distinguish average and instantaneous quantities.",
+      "transfer": "Vectors; graphs",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Observe a toy rolling down a gentle ramp.",
+      "guidance": "Compare position at equal time intervals; interpret velocity-time graphs.",
+      "transfer": "Graphs; calculus",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Push a toy or gently stretch a large elastic material with adult help.",
+      "guidance": "Draw force arrows; distinguish net force from individual forces.",
+      "transfer": "Design; materials",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Drop two safe soft objects from a low height.",
+      "guidance": "Compare air resistance and gravitational effects; distinguish mass and weight.",
+      "transfer": "Astronomy; measurement",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Roll or slide a toy on different surfaces.",
+      "guidance": "Compare surfaces with controlled conditions; distinguish rolling resistance from sliding friction.",
+      "transfer": "Materials; transport",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Balance a ruler on a broad low support using large objects.",
+      "guidance": "Compare load and distance; introduce center of mass and torque.",
+      "transfer": "Ratios; geometry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Compare toy carts with different loads and gentle pushes.",
+      "guidance": "Model net force, mass and acceleration; distinguish action-reaction pairs on different bodies.",
+      "transfer": "Algebra; engineering",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Observe low-speed collisions of soft toy carts.",
+      "guidance": "Use provided data or models; distinguish momentum from kinetic energy.",
+      "transfer": "Vectors; conservation",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Compare broad and narrow supports pressing into soft dough.",
+      "guidance": "Relate force and area; explore fluid pressure with safe demonstrations.",
+      "transfer": "Ratios; fluids",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Compare a clay ball and clay boat in a shallow bowl.",
+      "guidance": "Compare displacement, average density and weight; use adult supervision.",
+      "transfer": "Density; ship design",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Use a low ramp or simple lever with light loads.",
+      "guidance": "Compare input force and distance; introduce mechanical advantage and losses.",
+      "transfer": "Engineering; ratios",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "source": "https://app.notion.com/424ff1fabf18818486aaed3e57ed9459",
+      "encounter": "Trace a toy moving along a curved path or use animation.",
+      "guidance": "Draw tangential velocity and inward acceleration; avoid spinning tethered objects.",
+      "transfer": "Geometry; astronomy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-001",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Observe a rolling toy slowing down.",
+      "guidance": "Define system boundaries; trace transfers and changes in stores.",
+      "transfer": "Ecology; electricity",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-002",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Move a light object along a table.",
+      "guidance": "Compare force and displacement; distinguish everyday effort from mechanical work.",
+      "transfer": "Vectors; machines",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-003",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Compare two hypothetical lifting tasks using provided data.",
+      "guidance": "Calculate average power and distinguish watts from joules.",
+      "transfer": "Ratios; electricity",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-004",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Compare gentle toy-cart motion using models or data.",
+      "guidance": "Use E=mv²/2 at appropriate depth; compare speed and mass effects.",
+      "transfer": "Algebra; mechanics",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-005",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Raise a light toy a small distance.",
+      "guidance": "Compare height and mass; distinguish reference level and energy difference.",
+      "transfer": "Gravity; geometry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-006",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Observe a low ramp and rolling toy.",
+      "guidance": "Track mechanical and internal energy; include surroundings.",
+      "transfer": "Chemistry; systems",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-007",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Compare room-temperature materials by touch and thermometer.",
+      "guidance": "Distinguish sensation, temperature and internal energy.",
+      "transfer": "Measurement; matter",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Compare cooling of lukewarm water in identical cups with different insulating wraps.",
+      "guidance": "Control volume, initial temperature and surroundings; model transfer pathways.",
+      "transfer": "Materials; weather",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Observe ice melting at room temperature.",
+      "guidance": "Compare temperature-time data; introduce latent heat and conditions.",
+      "transfer": "Water cycle; chemistry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-010",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Compare provided energy budgets for lamps or machines.",
+      "guidance": "Calculate percentages; discuss waste heat and purpose-dependent useful output.",
+      "transfer": "Percentages; sustainability",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-EN-011",
+      "source": "https://app.notion.com/424ff1fabf188115812bcffb5359aa65",
+      "encounter": "Observe warm and cool water approaching a common temperature with adult supervision.",
+      "guidance": "Introduce first and second laws, system boundaries and entropy using models; advanced quantitative work with verified resources.",
+      "transfer": "Engineering; chemistry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-001",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Pluck a safely mounted string.",
+      "guidance": "Compare displacement, period and damping.",
+      "transfer": "Music; motion",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Listen to a softly tapped drum.",
+      "guidance": "Model compression and rarefaction; compare media using verified examples.",
+      "transfer": "Acoustics; hearing",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-003",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Compare notes on a recorder or keyboard at comfortable volume.",
+      "guidance": "Compare frequency, amplitude and harmonics.",
+      "transfer": "Music; ratios",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Observe shadows and illuminated objects.",
+      "guidance": "Use ray models and distinguish sources from reflectors.",
+      "transfer": "Art; astronomy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-005",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Use a mirror and diffuse room light.",
+      "guidance": "Draw rays relative to the normal; compare diffuse reflection.",
+      "transfer": "Geometry; art",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Observe a pencil appearing bent in water.",
+      "guidance": "Model ray bending and distinguish apparent position from actual position.",
+      "transfer": "Optics; geometry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-007",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Use a magnifier on printed text indoors.",
+      "guidance": "Compare converging and diverging lenses and ray diagrams.",
+      "transfer": "Vision; instruments",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-008",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Use a rope animation or low-amplitude supervised demonstration.",
+      "guidance": "Compare transverse and longitudinal models; introduce interference and resonance.",
+      "transfer": "Functions; music",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-009",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Observe static attraction of paper using adult-held plastic comb.",
+      "guidance": "Compare attraction and repulsion; explain polarization.",
+      "transfer": "Atoms; fields",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-010",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Use a certified enclosed low-voltage educational circuit kit.",
+      "guidance": "Model continuous paths and distinguish current from energy transfer.",
+      "transfer": "Rates; circuits",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-011",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Compare simulated circuits with different source voltages.",
+      "guidance": "Use voltmeter simulations and energy-per-charge models.",
+      "transfer": "Energy; ratios",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-012",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Compare resistors in a circuit simulator.",
+      "guidance": "Plot V-I data; distinguish ohmic and nonohmic behavior.",
+      "transfer": "Graphs; materials",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Build simple circuits in simulation or certified enclosed kit.",
+      "guidance": "Trace paths; compare series and parallel; introduce Kirchhoff laws at depth.",
+      "transfer": "Engineering; networks",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-014",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Observe large enclosed magnets with adult supervision.",
+      "guidance": "Map field models and compare magnetic and nonmagnetic materials.",
+      "transfer": "Earth; materials",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-015",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Use a verified generator simulation.",
+      "guidance": "Compare flux changes and induced voltage; connect to generators and transformers.",
+      "transfer": "Energy; engineering",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-WE-016",
+      "source": "https://app.notion.com/424ff1fabf18814d9970d1677c3b8422",
+      "encounter": "Compare visible colors and verified diagrams of radio and infrared.",
+      "guidance": "Relate frequency and wavelength; distinguish ionizing and nonionizing radiation with nuance.",
+      "transfer": "Communication; astronomy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-001",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare photographs and adult-collected soil samples.",
+      "guidance": "Compare texture and drainage; wash hands; avoid contaminated soil.",
+      "transfer": "Ecology; gardening",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare safe large rock specimens.",
+      "guidance": "Describe texture and classify with evidence.",
+      "transfer": "Materials; art",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare verified mineral specimens or photos.",
+      "guidance": "Compare luster, hardness using safe reference data, and crystal form.",
+      "transfer": "Chemistry; geometry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Model weathering and sediment deposition using pictures.",
+      "guidance": "Trace melting, cooling, compaction and metamorphism; avoid fixed sequence.",
+      "transfer": "Matter; energy",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Observe puddles drying and condensation.",
+      "guidance": "Trace evaporation, precipitation, runoff and infiltration.",
+      "transfer": "Weather; ecology",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Keep a daily weather journal.",
+      "guidance": "Compare temperature, cloud cover and rainfall; distinguish observation and forecast.",
+      "transfer": "Data; geography",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare published monthly and multi-decade climate data.",
+      "guidance": "Distinguish variability, trends and causes; introduce greenhouse effect and evidence.",
+      "transfer": "Statistics; ethics",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Observe clouds and use atmosphere diagrams.",
+      "guidance": "Compare composition, pressure and layers; distinguish ozone and greenhouse effects.",
+      "transfer": "Chemistry; life",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare maps of plate boundaries and earthquakes.",
+      "guidance": "Model divergent, convergent and transform boundaries; distinguish crust from plates.",
+      "transfer": "Geography; mechanics",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Make a scaled timeline of Earth history.",
+      "guidance": "Compare relative order and numerical ages; discuss uncertainty.",
+      "transfer": "Ratios; history",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Observe fossil photos or museum replicas.",
+      "guidance": "Distinguish body and trace fossils; infer cautiously.",
+      "transfer": "Evolution; evidence",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Use a globe and cool LED lamp.",
+      "guidance": "Track rotation and illumination; distinguish apparent solar motion.",
+      "transfer": "Geometry; time",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare globe illumination at different orbital positions.",
+      "guidance": "Keep axis orientation consistent; compare hemispheres and monsoon context.",
+      "transfer": "Climate; geometry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Observe Moon over several weeks from safe ground.",
+      "guidance": "Draw dated observations and model Sun-Earth-Moon geometry; distinguish eclipses.",
+      "transfer": "Patterns; culture",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare planet data and scale models.",
+      "guidance": "Distinguish size and distance scales; classify planets and small bodies.",
+      "transfer": "Ratios; gravity",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Observe night sky or verified star images.",
+      "guidance": "Compare apparent brightness, distance, color and stellar evolution.",
+      "transfer": "Light; chemistry",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare verified galaxy images.",
+      "guidance": "Distinguish solar systems, galaxies and galaxy clusters.",
+      "transfer": "Scale; gravity",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "source": "https://app.notion.com/424ff1fabf18818a9da8e98fcd1ffda5",
+      "encounter": "Compare a model of expanding distances and verified astronomical data.",
+      "guidance": "Discuss redshift, cosmic microwave background, model limits and open questions.",
+      "transfer": "Mathematics; epistemology",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Notice sounds, textures and body position by choice.",
+      "guidance": "Compare perception with measurement; respect sensory preferences.",
+      "transfer": "Music; self-awareness",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Observe comfortable everyday movements.",
+      "guidance": "Model joints and opposing muscle actions; adapt for disability.",
+      "transfer": "Mechanics; dance",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Trace a meal on a body outline.",
+      "guidance": "Model organs, enzymes, absorption and microbiome at suitable depth.",
+      "transfer": "Chemistry; nutrition",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Notice ordinary breathing without changing it deliberately.",
+      "guidance": "Model lungs and diaphragm; connect gas exchange to circulation.",
+      "transfer": "Energy; gases",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Use a diagram and optionally notice own pulse at rest.",
+      "guidance": "Trace pulmonary and systemic circuits; compare arteries and veins by direction.",
+      "transfer": "Systems; rates",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Observe a comfortable voluntary movement.",
+      "guidance": "Model sensory input, processing and response; distinguish reflexes and deliberate actions.",
+      "transfer": "Information; psychology",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Explore illustrated skin barrier and immune response stories.",
+      "guidance": "Explain barriers, immune memory and vaccination at suitable depth; avoid medical advice.",
+      "transfer": "Microbiology; public health",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Compare plant or fictional human life-stage illustrations.",
+      "guidance": "Distinguish growth from development; avoid body comparison and normative judgments.",
+      "transfer": "Time; biology",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Use age-appropriate anatomical illustrations and factual answers to questions.",
+      "guidance": "Teach accurate terms, consent, privacy and trusted adult support; distinguish reproduction from identity and family structure.",
+      "transfer": "Development; relationships",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Notice ordinary thirst, warmth or tiredness without inducing discomfort.",
+      "guidance": "Model temperature regulation and feedback; distinguish bodily cues from diagnosis.",
+      "transfer": "Systems; feedback; sleep",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "source": "https://app.notion.com/424ff1fabf1881e3a9cdccb30beabbdc",
+      "encounter": "Explore varied familiar meals and food-group illustrations.",
+      "guidance": "Connect carbohydrates, fats, proteins, vitamins, minerals, water and fiber to functions; avoid calorie tracking or moral labels for children.",
+      "transfer": "Cooking; agriculture; health",
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "source": "https://app.notion.com/424ff1fabf18812586ffe02daf7f71ac",
+      "encounter": null,
+      "guidance": null,
+      "transfer": null,
+      "runtimeEligible": false
+    }
+  ],
+  "notes": [
+    "Math targets are learning offerings, not finished activities or licensed assets. Science encounters are authored draft teaching records, not independently verified experiments. No promotion or inferred suitability. Existing extension index remains authoritative for explicit extension links."
+  ]
+}
