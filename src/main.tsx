@@ -4,7 +4,7 @@ import type {LibraryDetail} from './pedagogy'
 import {VerifiedVisual} from './VerifiedVisual'
 import {reviewedConcept as visualConcept} from './question-led/reviewedConcept'
 import { ExperienceShell } from './experience-shell'
-import { contextualQuestions, reviewedContextualQuestions } from './contextual-questions'
+import { reviewedContextualQuestions } from './contextual-questions'
 import { feedbackLabels, practices } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
 import { createRoot } from "react-dom/client"
@@ -293,7 +293,7 @@ function SubjectKnowledge({ eveningSky, words, willing = true }: {eveningSky:boo
           if(!resource) return null
           return <details key={id}><summary>{resource.title}</summary>
             {category==='representation'?<VerifiedVisual resourceId={id} conceptId={visualConcept(words??'','6-9',verifiedToolkit)??''} fallback={resource.instruction}/>:<p>{resource.instruction}</p>}
-            {category==='vocabulary' && resource.detail?.guidance?.vocabulary?.map(word=><p key={word.word}><strong>{word.word}</strong>: {word.meaning} {word.example}</p>)}
+            {category==='vocabulary' && <><p className="step-hint">Words for your own conversation. Use them naturally when relevant; no need to teach or test them.</p>{resource.detail?.guidance?.vocabulary?.map(word=><p key={word.word}><strong>{word.word}</strong>: {word.meaning} {word.example}</p>)}</>}
             {category==='parentDepth' && !resource.detail?.claims && resource.detail?.knowledge && <p>{resource.detail.knowledge}</p>}
             {category==='connections' && resource.detail?.connections?.map(connection=><p key={connection}>{connection}</p>)}
             {resource.detail?.safety && <p className="step-hint">Safety: {resource.detail.safety}</p>}
@@ -392,7 +392,7 @@ function InquiryGuide({ source, words, sourceContext, entry, parent, save }: {
   const [responseText, setResponseText] = useState<string>(draft?.response ?? previousDraft)
   const reviewedQuestions=reviewedContextualQuestions(words,responseText,composed.matches,encounterPack)
   const latestGuidance=composeEncounter({...context,moments,thinkTogether:{response:responseText}},encounterPack)
-  const inquiryQuestions=composed.blocked||latestGuidance.blocked?[]:reviewedQuestions.length?reviewedQuestions:contextualQuestions(words,responseText)
+  const inquiryQuestions=composed.blocked||latestGuidance.blocked?[]:reviewedQuestions
   const [evidenceKind,setEvidenceKind] = useState<EvidenceKind>('unclear')
   const compass = understandingCompass([{words:responseText,kind:evidenceKind,support:'unknown'}],!composed.blocked)
   const [refinedQuestion,setRefinedQuestion] = useState<string>(

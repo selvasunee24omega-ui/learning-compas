@@ -49,5 +49,5 @@ export function reviewedContextualQuestions(words:string,response:string,matches
  const candidates=resources.flatMap(kind=>sharedResources(matches,pack,kind)).flatMap(r=>[
   r.detail?.discovery?.question,r.detail?.guidance?.deeper,r.detail?.followUp
  ]).filter((q):q is string=>typeof q==='string'&&validateFacilitationQuestion({prompt:q,anchor:'puzzle',reason:'Reviewed concept resource'}))
- return [...new Set(candidates)].slice(0,3).map(prompt=>({prompt,purpose:'Explore the concept'}))
+ return [...new Set(candidates)].map(prompt=>({prompt,purpose:'Explore the concept'}))
 }

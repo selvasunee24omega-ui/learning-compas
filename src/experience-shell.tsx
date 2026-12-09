@@ -67,9 +67,9 @@ export function ExperienceShell({resource, alternatives, collections, onOpen, re
           {guide}
         </>}
         {panel === 'Words' && (guidance?.vocabulary?.length
-          ? <dl>{guidance.vocabulary.map(({word,meaning,example}) => <div key={word}>
+          ? <><p className="step-hint">Words for your conversation. Use them naturally when relevant; no need to teach or test them.</p><dl>{guidance.vocabulary.map(({word,meaning,example}) => <div key={word}>
             <dt>{word}</dt><dd>{meaning} <em>{example}</em></dd>
-          </div>)}</dl>
+          </div>)}</dl></>
           : <p>Leave room for the words your child already uses.</p>)}
         {panel === 'Explore' && <>
           {(guidance?.deeper ?? resource.detail?.followUp) && <p>{guidance?.deeper ?? resource.detail?.followUp}</p>}
