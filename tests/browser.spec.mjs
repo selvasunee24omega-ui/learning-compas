@@ -698,7 +698,8 @@ test('LLC-61 observation cannot persist recognized sensitive text',async({page})
 });
 
 for(const width of [390,1280]){
- test('contextual dragonfly questions adapt without forcing a sequence at '+width,async({page})=>{
+ test('contextual candidate fixture: dragonfly questions adapt without forcing a sequence at '+width,async({page})=>{
+  test.skip(process.env.COMPASS_TEST_CONTEXTUAL !== '1','Requires isolated authored-candidate build')
   await page.setViewportSize({width,height:850})
   await page.goto('/#wonder')
   await page.getByLabel('What are we wondering?').fill('How does a dragonfly egg survive in summer?')
@@ -730,7 +731,8 @@ for(const [wonder,expected] of [
  ['How can we share five dosas equally?','same amount'],
  ['Why is taking turns fair?','each person']
 ]){
- test('contextual guidance across domains: '+wonder,async({page})=>{
+ test('contextual candidate fixture: guidance across domains: '+wonder,async({page})=>{
+  test.skip(process.env.COMPASS_TEST_CONTEXTUAL !== '1','Requires isolated authored-candidate build')
   await page.goto('/#wonder')
   await page.getByLabel('What are we wondering?').fill(wonder)
   await page.getByRole('button',{name:'Save question'}).click()
@@ -793,3 +795,14 @@ for(const width of [390,1280]){
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
  })
 }
+
+ test('unsigned default build does not expose draft contextual questions',async({page})=>{
+  test.skip(Boolean(process.env.COMPASS_TEST_TOOLKIT_DIST)||process.env.COMPASS_TEST_CONTEXTUAL==='1','Default unsigned build only')
+  await page.goto('/#wonder')
+  await page.getByLabel('What are we wondering?').fill('How does a dragonfly egg survive in summer?')
+  await page.getByRole('button',{name:'Save question'}).click()
+  await page.getByRole('link',{name:'Explore this question'}).click()
+  await page.getByRole('button',{name:'Explore further'}).click()
+  await page.getByRole('button',{name:'Inquiry questions',exact:true}).click()
+  await expect(page.getByRole('region',{name:'Contextual inquiry questions'})).toHaveCount(0)
+ })
