@@ -95,3 +95,7 @@ Merge the reviewed integration head into the audit branch and retain all four or
 ## 2026-12-07 · Keep science matrix staging separate from runtime
 
 The editorial matrix preserves provenance and quarantine flags; inspection emits no runtime edges. This avoids publishing draft knowledge or bypassing signed packs. Canonical ID reconciliation and approval remain separate gates.
+
+## 2026-12-09 · Verify the science transfer against the unified candidate
+
+Retain the 33 imported files exactly as staged in PR #40. Add regression coverage for canonical identifiers, source-row accounting, and the draft boundary in the inquiry graph and retrieval pipeline. The existing decision to keep the matrix inspection-only still applies. See the [integration evidence](SCIENCE_MATRIX_INTEGRATION.md).

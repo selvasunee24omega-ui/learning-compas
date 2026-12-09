@@ -73,3 +73,5 @@ The audit branch includes PR #24’s journal and guidance changes and retains al
 ## Science matrix editorial staging (in review)
 
 262 draft rows, inspection adapter and regression tests incorporated into unified draft PR #39 from PR #40. No runtime edges. Canonical runtime ID reconciliation, editorial approval, source rights and authorized release remain pending. English-only MVP; no scope expansion.
+
+The unified candidate now has verified science staging and fail-closed retrieval coverage. The [integration evidence](SCIENCE_MATRIX_INTEGRATION.md) records file identity, test runs, unresolved identifiers, and the editorial release gates.
