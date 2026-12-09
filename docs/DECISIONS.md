@@ -107,3 +107,7 @@ Reuse the LLC-88 stable navigation IDs and staging crosswalks. Expose the approv
 ## 2026-12-09 · Integrate a loopback-only, authenticated Family workspace
 
 Mount the existing learning app behind an explicit local server entry point. Verify provider identity before mapping it to the existing parent account and run the Family API and PostgreSQL RLS checks for each selected-child operation. Browser sessions use a bounded opaque cookie and keep the provider token server-side. Profile switches, consent revisions and confirmed data deletion invalidate old contexts. Use the existing Journal shape and Timeline projection over separate scoped records. Keep legacy bytes quarantined and use no private media or real resources for the synthetic Timeline. The static regression build retains its existing journal entry point. Provider, email recovery, storage and pilot rollout decisions remain open.
+
+## 2026-12-09 · Keep editorial evidence outside publication inputs
+
+Attach passage evidence, contextual suitability and clearance decisions to existing encounter, route, matrix and resource identifiers. Keep the review overlays documentation-only. Identifiers and factual support do not establish editorial approval, rights or signing. Retain unresolved rows in quarantine and treat cross-disciplinary relationships as optional encounter context.

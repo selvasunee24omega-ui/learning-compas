@@ -83,3 +83,7 @@ The unified candidate has four parent browsing doorways, Atlas label search with
 ## Local authenticated Family integration
 
 The synthetic local preview connects parent sign-in, Family, Journal and Living Timeline to the verified identity adapter and PostgreSQL authorization. Continue through reviewed email and Google configuration, independent security review, migration authorization, private media, real reviewed timeline content, and founder acceptance before considering a pilot. See [Authenticated Family integration](AUTHENTICATED_FAMILY_ACCEPTANCE.md).
+
+## Knowledge and editorial readiness
+
+The review packet reconciles the existing 24 pilot encounters, 123 Atlas candidates, 262 Science Matrix rows and resource clearance inventory. Independent subject, pedagogy, safeguarding and rights approval remain pending. Use the [editorial readiness report and founder queue](EDITORIAL_READINESS_REPORT.md).
