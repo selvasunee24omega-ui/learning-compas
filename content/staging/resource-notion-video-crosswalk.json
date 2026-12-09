@@ -1,0 +1,420 @@
+{
+  "status": "draft",
+  "notionSource": "https://app.notion.com/p/424ff1fabf1881daadddc8d2864a0e5c",
+  "sourceSection": "LR-05",
+  "groups": [
+    {
+      "provider": "NASA",
+      "listing": "https://spaceplace.nasa.gov/menu/videos/",
+      "domainCandidates": [
+        2,
+        7
+      ],
+      "records": [
+        {
+          "title": "Why Is the Sky Blue?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Causes the Seasons?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Is a Solar Eclipse?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "How Did the Solar System Form?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Is a Nebula?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Is an Aurora?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "How Does GPS Work?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "How Much Water Is on Earth?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Where Does the Sun's Energy Come From?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Searching for Other Planets Like Ours",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "How Do We Launch Things Into Space?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Is a Black Hole?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        }
+      ]
+    },
+    {
+      "provider": "NOAA",
+      "listing": "https://www.youtube.com/@scijinks",
+      "domainCandidates": [
+        2,
+        7
+      ],
+      "records": [
+        {
+          "title": "Making a Weather Forecast with a GOES-R Series Weather Satellite",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Causes Lightning?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Are the Different Types of Clouds?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Why Does the Wind Blow?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Causes Tides?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Causes a Thunderstorm?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Why Don't Satellites Fall Out of the Sky?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What Is El Niño?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        }
+      ]
+    },
+    {
+      "provider": "TED-Ed",
+      "listing": "https://www.ted.com/watch/ted-ed",
+      "domainCandidates": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "records": [
+        {
+          "title": "How playing an instrument benefits your brain",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "The physics of the hardest move in ballet",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "The unexpected math behind Van Gogh's Starry Night",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What gives a dollar bill its value",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What really happens to the plastic you throw away",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "What would happen if you didn't sleep",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Why are cats so weird?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Why should you listen to Vivaldi's Four Seasons?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "How do airplanes stay in the air?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        }
+      ]
+    },
+    {
+      "provider": "ISRO",
+      "listing": "https://www.isro.gov.in/ISRO_EN/Ch3_Video_Lunar_Orbit_Insertion.html",
+      "domainCandidates": [
+        2,
+        7
+      ],
+      "records": [
+        {
+          "title": "Chandrayaan-3 onboard footage",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Lander hop",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Rover rotation",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "APXS",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Rover movement",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Lander camera Moon",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Lunar orbit insertion",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        }
+      ]
+    },
+    {
+      "provider": "StoryBots",
+      "listing": "https://qr.netflix.com/in/title/80108159",
+      "domainCandidates": [
+        1,
+        2,
+        8,
+        10
+      ],
+      "records": [
+        {
+          "title": "Why Do I Have to Brush My Teeth?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Why Is the Sky Blue?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Where Do French Fries Come From?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Where Does Rain Come From?",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        }
+      ]
+    },
+    {
+      "provider": "PBS",
+      "listing": "https://pbskids.org/videos/playlist/wild-kratts-full-episodes/1385807",
+      "domainCandidates": [
+        1
+      ],
+      "records": [
+        {
+          "title": "Honey Seekers",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Mystery of the Flamingo's Pink",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "To Touch a Hummingbird",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Puffin Rescue",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Butternut Tree",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Blue Heron",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Owl Odyssey",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Road Runner",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        }
+      ]
+    },
+    {
+      "provider": "Arvind Gupta",
+      "listing": "https://www.arvindguptatoys.com/",
+      "domainCandidates": [
+        2,
+        3,
+        7,
+        11
+      ],
+      "records": [
+        {
+          "title": "Turning Trash Into Toys",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "IUCAA Children's Science Centre",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Maths Through Activities Hindi",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Science Through Activities Hindi",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        },
+        {
+          "title": "Kishan and His Magic Chariot",
+          "assetLocator": null,
+          "runtimeEligible": false,
+          "review": "Individual locator, language, India access, preview and rights pending"
+        }
+      ]
+    }
+  ],
+  "languageAudit": {
+    "sourceSection": "Language L7 resource audit",
+    "concepts": 48,
+    "linked": 43,
+    "gaps": [
+      "022",
+      "023",
+      "028",
+      "030",
+      "042"
+    ],
+    "status": "source-reported; individual links not independently checked"
+  },
+  "notes": [
+    "Domain candidates apply to group, not each item. No canonical IDs or asset approval. Hindi materials not eligible for English MVP without separate approved English resource. Source listings are inherited, not newly web verified."
+  ]
+}
