@@ -25,6 +25,10 @@ jobs:
         run: |
           set -o pipefail
           node scripts/founder-signed-controls.mjs | tee founder-signed-controls.json
+      - name: Natural inquiry acceptance baseline
+        run: |
+          set -o pipefail
+          node scripts/founder-natural-inquiries.mjs | tee founder-natural-inquiries.json
       - name: Verify local browser lab HTTP boundaries
         run: |
           set -euo pipefail
@@ -49,3 +53,4 @@ jobs:
             founder-signed-controls.json
             founder-http.log
             founder-http.json
+            founder-natural-inquiries.json
