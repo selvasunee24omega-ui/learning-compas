@@ -31,6 +31,8 @@ jobs:
         run: node scripts/inquiry-interpretation-contract.mjs
       - name: Branch-grounded composition controls
         run: node scripts/branch-grounded-composer.mjs
+      - name: Grounded inquiry pipeline controls
+        run: node scripts/grounded-inquiry-pipeline.mjs
       - name: Natural inquiry acceptance baseline
         run: |
           set -o pipefail
