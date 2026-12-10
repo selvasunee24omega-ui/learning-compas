@@ -27,6 +27,8 @@ jobs:
           node scripts/founder-signed-controls.mjs | tee founder-signed-controls.json
       - name: Verify pedagogical registry and grounding metadata
         run: node scripts/audit-pedagogical-registry.mjs
+      - name: Interpretation boundary controls
+        run: node scripts/inquiry-interpretation-contract.mjs
       - name: Branch-grounded composition controls
         run: node scripts/branch-grounded-composer.mjs
       - name: Natural inquiry acceptance baseline
