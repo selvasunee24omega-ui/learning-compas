@@ -35,6 +35,8 @@ jobs:
         run: node scripts/grounded-inquiry-pipeline.mjs
       - name: Authenticated release grounding controls
         run: node scripts/grounded-release-controls.mjs
+      - name: Audit staged matrix grounding eligibility
+        run: node scripts/matrix-grounding-audit.mjs
       - name: Natural inquiry acceptance baseline
         run: |
           set -o pipefail
