@@ -33,6 +33,8 @@ jobs:
         run: node scripts/branch-grounded-composer.mjs
       - name: Grounded inquiry pipeline controls
         run: node scripts/grounded-inquiry-pipeline.mjs
+      - name: Authenticated release grounding controls
+        run: node scripts/grounded-release-controls.mjs
       - name: Natural inquiry acceptance baseline
         run: |
           set -o pipefail
