@@ -25,6 +25,8 @@ jobs:
         run: |
           set -o pipefail
           node scripts/founder-signed-controls.mjs | tee founder-signed-controls.json
+      - name: Verify pedagogical registry and grounding metadata
+        run: node scripts/audit-pedagogical-registry.mjs
       - name: Natural inquiry acceptance baseline
         run: |
           set -o pipefail
