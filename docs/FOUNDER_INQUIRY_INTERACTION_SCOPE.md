@@ -1,0 +1,8 @@
+# Founder decision — inquiry interaction scope
+2026-12-10
+
+MVP: for a parent-submitted inquiry, observation, experience or question, generate a relevant collection of contextual inquiry questions grounded in knowledge and the complete internal pedagogical framework. Preserve all 11 LTP IDs and other approved pedagogical constructs. Parent chooses questions and conducts conversation outside the app. No mandatory sequence, inferred readiness/willingness gate, automatic conversational continuation or separate practice taxonomy. Keep existing explanation, vocabulary, resources, connections and expression scope unchanged. Accuracy, relevance, safety, uncertainty and explicit privacy/consent safeguards remain. A new standalone inquiry can be submitted independently.
+
+Future feature: restore an optional Think Together interaction (working name). Parent selects or submits a question, optionally relays the child's answer, observation or new question, and receives contextual follow-up possibilities. Iterative back-and-forth, parent-controlled continuation and exit; no invented child answers or forced disclosure. Parent-facing, not child chatbot. Separate future acceptance and privacy review.
+
+Supersedes prior MVP requirements for interactive responsive facilitation and follow-up validation as release gates, not the internal pedagogical framework. Preserve existing experimental code for future evaluation; do not delete internal practices. Reconcile prior scope documents and tests before implementation changes. No runtime change or release approval in this commit. Notion/Jira reconciliation pending.
