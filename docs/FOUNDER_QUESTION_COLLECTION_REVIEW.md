@@ -195,3 +195,15 @@ All 137 science concepts already carry one authored draft question and teaching 
 - `node scripts/science-inquiry-probe.mjs` measures coverage. Tuned set (questions used while writing the aliases): 11/30 → 29/30. Held-out set (written before the aliases): 2/20 → 11/20. The held-out figure is the honest estimate of how far this generalises.
 - Still gaps: sky colour (no scattering concept in the Atlas), rusting, balloons rising, fish breathing, dissolving salt, frogs near water, brakes, feeling cold after a bath, where food goes.
 - The six LLC-45 science pilot topics, in a child's words, now reach their canonical candidates (test `science-everyday.test.mjs`).
+
+## LLC-45 pilot encounters in the collection (14 Dec 2026)
+
+The 24 pilot encounters (`llc45-pilot-review-manifest.json`, unchanged) now feed the draft preview through `withPilotEncounters`:
+
+- Questions an invitation already asks are used verbatim and lead the collection (stage directions before a colon are dropped). The invitation becomes "try together"; the evidence note becomes the parent's understanding.
+- An encounter with a canonical candidate attaches to that concept (for example germination to SCI-LS-006, recipe scaling to R02). Story prediction and retell attach to CAND-LAN-011 and 012, as Atlas L2.3 records. Others (place value, fractions, equal groups, paper bridge, botanical art, rhythm, listening, repair, sensory noticing, private reflection) are their own encounter concepts.
+- Listening, repair, sensory noticing and private reflection show **only** their own invitation; generic prompts are switched off so nothing presses for disclosure or implies feelings. "Why do I feel jealous?" stays a gap.
+- Everyday words for each encounter are in `llc45-pilot-encounter-terms.json`, drafted for founder review (LLC-91).
+- Matching: contractions ("don't", "doesn't") no longer block a match.
+
+On 17 pilot-style family questions, 14 get a collection. The other three are intended: an emotion question, an unrelated money question, and "kolam", which offers a choice between the maths and craft concepts.

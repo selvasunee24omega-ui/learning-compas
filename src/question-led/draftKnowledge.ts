@@ -110,3 +110,37 @@ export function languageDraftConcepts(s: LanguageStaging, candidates?: LanguageQ
       : undefined,
   }))
 }
+
+export type PilotManifest = { encounters: readonly { encounterKey: string; title: string; canonicalCandidate: string | null; invitation: string;
+  evidence: string; status: string }[] }
+export type PilotTerms = { attach: Record<string, string>; noComposedPrompts: readonly string[];
+  records: readonly { encounterKey: string; terms: readonly string[]; verbs?: readonly string[] }[] }
+/** The questions an encounter invitation already asks, verbatim; text before a colon is a stage direction. */
+export function invitationQuestions(invitation: string): string[] {
+  return (invitation.match(/[^.?!]*\?/g) ?? []).map(s => s.split(':').pop()!.trim()).filter(s => /^[A-Z][^?!]*\?$/.test(s))
+}
+const pilotTarget = (e: PilotManifest['encounters'][number], terms: PilotTerms) =>
+  terms.attach[e.encounterKey] ?? (e.canonicalCandidate ? (e.canonicalCandidate.startsWith('SCI-') ? 'science:' : 'math:') + e.canonicalCandidate : undefined)
+/** LLC-45 pilot encounters (draft) in the collection: attached to their canonical candidate when that concept is present,
+ * otherwise as their own encounter concept. Invitation questions lead; the invitation becomes what to try together. */
+export function withPilotEncounters(concepts: readonly CollectionConcept[], manifest: PilotManifest, terms: PilotTerms): CollectionConcept[] {
+  const words = new Map(terms.records.map(r => [r.encounterKey, r]))
+  const byId = new Map(concepts.map(c => [c.conceptId, c]))
+  const extra: CollectionConcept[] = []
+  for (const e of manifest.encounters.filter(x => x.status === 'draft')) {
+    const authored = invitationQuestions(e.invitation).map(text => ({ text, purpose: 'LLC-45 pilot encounter (draft)' }))
+    const w = words.get(e.encounterKey)
+    const target = pilotTarget(e, terms)
+    const host = target ? byId.get(target) : undefined
+    if (host && host.status === 'draft') {
+      byId.set(host.conceptId, { ...host, authored: [...authored, ...host.authored.filter(a => !authored.some(b => b.text === a.text))],
+        aliases: [...(host.aliases ?? []), ...(w?.terms ?? [])], verbs: [...(host.verbs ?? []), ...(w?.verbs ?? [])], tryTogether: e.invitation })
+      continue
+    }
+    extra.push({ conceptId: `encounter:${e.encounterKey}`, label: e.title, topic: e.title.toLowerCase(), status: 'draft', terms: [],
+      aliases: [...(w?.terms ?? [])], verbs: [...(w?.verbs ?? [])], source: 'LLC-45 pilot review manifest (draft)', authored,
+      composedPrompts: terms.noComposedPrompts.includes(e.encounterKey) ? false : undefined,
+      tryTogether: e.invitation, understanding: e.evidence })
+  }
+  return [...concepts.map(c => byId.get(c.conceptId)!), ...extra]
+}

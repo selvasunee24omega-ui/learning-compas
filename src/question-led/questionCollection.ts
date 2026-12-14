@@ -23,6 +23,8 @@ export type CollectionConcept = ConceptTerms & {
   /** Concept-specific safety guidance for the parent, shown with the collection. */
   readonly safety?: string
   readonly practices?: readonly PracticeId[]
+  /** false: show only authored questions (relationship and self-inquiry encounters). */
+  readonly composedPrompts?: boolean
   readonly understanding?: string
   readonly misconception?: string
   readonly tryTogether?: string
@@ -134,7 +136,7 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
   // A verb the family used ('spell') is not a topic to ask about; fall back to the concept's own topic.
   const concrete = (concept.verbs ?? []).some(same) ? null : inquiryTopic(words, mention.match.term)
   const topic = concrete ?? labelTopic(concept)
-  if (topic) {
+  if (topic && concept.composedPrompts !== false) {
     const relevant = new Set(concept.practices ?? [])
     for (const tpl of templates) {
       if (hazard && tpl.handsOn) continue
