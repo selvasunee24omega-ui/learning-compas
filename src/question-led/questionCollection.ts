@@ -69,7 +69,8 @@ const verbish = /\b(fly|flies|flying|together|is|are|make|makes|build|builds|wor
 const proper = new Set(['Moon', 'Sun', 'Earth', 'Newton', 'India'])
 // 'ants', 'penguins' take 'do'; 'a hive', 'electricity', 'the Sun' take 'does'.
 const plural = (t: string) => { const w = t.split(' '); return w.length === 1 && /[^su]s$/.test(w[0]) }
-const determiners = new Set(['a', 'an', 'the', 'this', 'that', 'these', 'those', 'our', 'my', 'your'])
+// Possessives are left out: the parent asks the child, so the family's 'my' would point at the wrong person.
+const determiners = new Set(['a', 'an', 'the', 'this', 'that', 'these', 'those'])
 const nounLike = (s: string) => /^[a-zA-Z]+(?: [a-zA-Z]+){0,2}$/.test(s) && !verbish.test(s)
 
 /** The family's own word for the matched term, with their determiner: "a hive", "the Sun", "ants". */
@@ -130,7 +131,8 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
     const item: CollectionItem = { prompt: a.text.trim(), purpose: onTopic ? (a.purpose || 'Explore the idea') : 'A related idea from this topic', practice: a.practice ?? 'LTP-03', origin: 'authored', status: concept.status, source: concept.source }
     ;(onTopic ? items : later).push(item)
   }
-  const concrete = inquiryTopic(words, mention.match.term)
+  // A verb the family used ('spell') is not a topic to ask about; fall back to the concept's own topic.
+  const concrete = (concept.verbs ?? []).some(same) ? null : inquiryTopic(words, mention.match.term)
   const topic = concrete ?? labelTopic(concept)
   if (topic) {
     const relevant = new Set(concept.practices ?? [])
@@ -142,6 +144,7 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
     }
   }
   items.push(...later.filter(l => !items.some(i => i.prompt === l.prompt)))
+  if (!items.length) return { status: 'gap', mode, message: `We found ${concept.label ?? mention.match.term}, but there are no questions for it yet.` }
   return {
     status: 'collection', mode,
     concept: { conceptId: concept.conceptId, label: concept.label ?? mention.match.term, matchedTerm: mention.match.term, status: concept.status, source: concept.source },

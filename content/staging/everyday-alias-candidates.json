@@ -352,6 +352,199 @@
       "rationale": "Germs and getting sick start from immunity. Health questions need qualified review before release.",
       "status": "draft",
       "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-004",
+      "aliases": [
+        "rhyme",
+        "rhyming words",
+        "sounds in words"
+      ],
+      "rationale": "Rhyme and hearing sounds in words is phonological awareness (Atlas: poetry/rhyme links LAN-004 and LAN-018).",
+      "status": "draft",
+      "verbs": [
+        "rhyme"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-006",
+      "aliases": [
+        "learn to read",
+        "sound out"
+      ],
+      "rationale": "Working out an unfamiliar printed word is decoding.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-009",
+      "aliases": [
+        "new word",
+        "new words",
+        "word mean",
+        "word means",
+        "word meaning"
+      ],
+      "rationale": "What a word means is vocabulary.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-011",
+      "aliases": [
+        "what happens next",
+        "story ending"
+      ],
+      "rationale": "Guessing what happens next from clues is inference and prediction (LLC-45 pilot: story prediction).",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-012",
+      "aliases": [
+        "retell",
+        "tell the story again"
+      ],
+      "rationale": "Retelling a story in order is narrative structure and retelling (LLC-45 pilot: story retell).",
+      "status": "draft",
+      "verbs": [
+        "retell"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-015",
+      "aliases": [
+        "spell",
+        "spelling",
+        "spelt",
+        "spelled"
+      ],
+      "rationale": "How words are spelled is spelling.",
+      "status": "draft",
+      "verbs": [
+        "spell"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-016",
+      "aliases": [
+        "write a letter",
+        "write a story",
+        "write a note"
+      ],
+      "rationale": "Writing for a purpose and a reader is written composition.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-018",
+      "aliases": [
+        "poem",
+        "poetry"
+      ],
+      "rationale": "Poems are poetry and figurative language.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-020",
+      "aliases": [
+        "two languages",
+        "other language",
+        "another language",
+        "speak tamil",
+        "speak hindi",
+        "speak english"
+      ],
+      "rationale": "Using more than one language is multilingual transfer.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-031",
+      "aliases": [
+        "translate",
+        "translation"
+      ],
+      "rationale": "Carrying meaning from one language to another is translation and interpretation.",
+      "status": "draft",
+      "verbs": [
+        "translate"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-022",
+      "aliases": [
+        "advertisement",
+        "advert"
+      ],
+      "rationale": "Who made an advert and why is critical media reading.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-023",
+      "aliases": [
+        "left to right"
+      ],
+      "rationale": "Which way print runs and how books work is print concepts.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-024",
+      "aliases": [
+        "handwriting"
+      ],
+      "rationale": "Forming letters or using a writing tool is letter formation and transcription.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-032",
+      "aliases": [
+        "accent",
+        "dialect"
+      ],
+      "rationale": "Different ways of speaking the same language is register and language variation.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-037",
+      "aliases": [
+        "two meanings",
+        "same word different meaning"
+      ],
+      "rationale": "Words with more than one meaning is lexical semantics.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-039",
+      "aliases": [
+        "full stop",
+        "question mark",
+        "comma"
+      ],
+      "rationale": "Marks that show sentence boundaries are punctuation.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-047",
+      "aliases": [
+        "chatgpt",
+        "chatbot",
+        "artificial intelligence"
+      ],
+      "rationale": "Checking claims from AI tools is information and AI literacy.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
     }
   ]
 }

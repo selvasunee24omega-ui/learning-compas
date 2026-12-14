@@ -35,7 +35,7 @@ test('a snapshot with a missing row fails instead of importing silently', () => 
   cpSync(script, join(root, 'scripts', 'import-notion-registry.mjs'))
   const src = new URL('../content/source/notion/r2.2-b2c-texture-space-composition-drawing.md', import.meta.url)
   const lines = readFileSync(src, 'utf8').split('\n')
-  writeFileSync(join(root, 'content', 'source', 'notion', 'page.md'), lines.filter((l, i) => i !== lines.findIndex(x => x.startsWith('| ART-SUB-'))).join('\n'))
+  writeFileSync(join(root, 'content', 'source', 'notion', 'r2.2-page.md'), lines.filter((l, i) => i !== lines.findIndex(x => x.startsWith('| ART-SUB-'))).join('\n'))
   assert.throws(() => execFileSync('node', [join(root, 'scripts', 'import-notion-registry.mjs')], {stdio:'pipe'}))
 })
 
