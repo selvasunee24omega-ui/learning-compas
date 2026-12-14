@@ -1,0 +1,147 @@
+{
+  "status": "draft",
+  "purpose": "Everyday words that lead a family inquiry to an LLC-45 pilot encounter, and where each encounter attaches. Drafted by Claude (engineering) on 14 Dec 2026; founder review required row by row (LLC-91). Draft preview only. Encounter texts come unchanged from llc45-pilot-review-manifest.json.",
+  "attach": {
+    "llc45:story-prediction": "language:CAND-LAN-011",
+    "llc45:story-retell": "language:CAND-LAN-012"
+  },
+  "attachNote": "Atlas Domain 04 L2.3 preserves the LLC-45 story prediction as CAND-LAN-011 and the retell as CAND-LAN-012.",
+  "noComposedPrompts": [
+    "llc45:listening",
+    "llc45:repair",
+    "llc45:sensory-noticing",
+    "llc45:private-reflection"
+  ],
+  "noComposedNote": "Relationship and self-inquiry encounters show only their own authored invitation: generic prompts could press for disclosure or imply feelings (Atlas D09/D12 safeguards).",
+  "records": [
+    {
+      "encounterKey": "llc45:place-value",
+      "terms": [
+        "place value",
+        "tens and ones",
+        "bundle of ten"
+      ]
+    },
+    {
+      "encounterKey": "llc45:fractions",
+      "terms": [
+        "fraction",
+        "half",
+        "quarter"
+      ]
+    },
+    {
+      "encounterKey": "llc45:equal-groups",
+      "terms": [
+        "equal groups",
+        "times tables",
+        "multiplication"
+      ],
+      "verbs": [
+        "multiply"
+      ]
+    },
+    {
+      "encounterKey": "llc45:paper-bridge",
+      "terms": [
+        "bridge",
+        "paper bridge"
+      ]
+    },
+    {
+      "encounterKey": "llc45:botanical-art",
+      "terms": [
+        "draw a leaf",
+        "draw a flower",
+        "draw plants",
+        "sketch a plant"
+      ]
+    },
+    {
+      "encounterKey": "llc45:rhythm",
+      "terms": [
+        "rhythm",
+        "clap a pattern"
+      ]
+    },
+    {
+      "encounterKey": "llc45:listening",
+      "terms": [
+        "listen to me",
+        "not listening",
+        "take turns",
+        "turn taking"
+      ],
+      "verbs": [
+        "listen"
+      ]
+    },
+    {
+      "encounterKey": "llc45:repair",
+      "terms": [
+        "fight with",
+        "fought with",
+        "argument",
+        "disagreement",
+        "quarrel",
+        "say sorry",
+        "make up"
+      ]
+    },
+    {
+      "encounterKey": "llc45:sensory-noticing",
+      "terms": [
+        "noticing",
+        "notice things"
+      ]
+    },
+    {
+      "encounterKey": "llc45:private-reflection",
+      "terms": [
+        "quiet time alone",
+        "time to think"
+      ]
+    },
+    {
+      "encounterKey": "llc45:kolam",
+      "terms": [
+        "kolam",
+        "rangoli"
+      ]
+    },
+    {
+      "encounterKey": "llc45:length",
+      "terms": [
+        "how long",
+        "measure",
+        "ruler"
+      ]
+    },
+    {
+      "encounterKey": "llc45:tally",
+      "terms": [
+        "tally",
+        "count how many"
+      ]
+    },
+    {
+      "encounterKey": "llc45:recipe-scaling",
+      "terms": [
+        "recipe",
+        "double the recipe"
+      ]
+    },
+    {
+      "encounterKey": "llc45:shopping",
+      "terms": [
+        "shopping",
+        "price",
+        "costs more"
+      ],
+      "verbs": [
+        "buy",
+        "cost"
+      ]
+    }
+  ]
+}

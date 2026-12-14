@@ -122,3 +122,9 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 - 11 of 15 child-phrased language questions now get a collection, including both LLC-45 language pilot topics (story prediction, retelling). Remaining gaps: script differences, dialects, decoding long words, homographs.
 - Engine: possessives no longer echoed in prompts ("about my handwriting"); a verb is never used as the topic ("about spell"); a matched concept with no questions is reported as a gap.
 - 314 unit tests pass; the 24-case corpus is unchanged.
+
+## LLC-45 pilot encounters wired into the preview (14 Dec 2026)
+
+- All 24 pilot encounters now reach families' questions in draft preview, using their own invitation questions verbatim. Relationship and self-inquiry encounters show only their authored invitation.
+- What Notion does not hold yet: authored inquiry questions for relationships (12 REL), self-inquiry (13 INR) and practical life (13 LIF) beyond one starter each and the pilot encounters. These need founder authorship or approval to draft, and safeguarding review for REL/INR.
+- 319 unit tests pass; the 24-case corpus is unchanged; held-out science 12/20.

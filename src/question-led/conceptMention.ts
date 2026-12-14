@@ -19,7 +19,7 @@ export type Mention =
 const filler = new Set(('a an the this that these those my our your his her their its some any of in on at to for from with by about into onto over under ' +
   'and or but so if than then as is are was were be been being do does did can could would should will shall may might must ' +
   'how why what when where which who whom whose i we you he she it they me us him them there here very more most much many ' +
-  'make makes made get gets got have has had go goes went see saw seen').split(' '))
+  'make makes made get gets got have has had go goes went see saw seen not').split(' '))
 // Descriptive words that may sit before a term without changing what it refers to.
 const harmlessModifiers = new Set(('big small tiny little large huge old new young baby raw boiled broken cracked whole white brown black red green yellow blue ' +
   'strong weak hard soft dry wet hot cold warm cool dark bright light heavy long short tall round flat empty full first last same different ' +
@@ -57,7 +57,8 @@ export function stem(w: string) {
   return s
 }
 export function tokens(text: string): string[] {
-  return text.normalize('NFKC').toLowerCase().replace(/['’]s\b/g, '').replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(Boolean)
+  // "don't" -> "do not": a stray 't' would otherwise read as a noun before the next word.
+  return text.normalize('NFKC').toLowerCase().replace(/n['’]t\b/g, ' not').replace(/['’](?:re|ve|ll|d|m)\b/g, '').replace(/['’]s\b/g, '').replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(Boolean)
 }
 const genericStems = new Set([...generic].map(w => stem(w)))
 /** Content-word stems of a text (filler words removed). */
