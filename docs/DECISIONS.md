@@ -123,3 +123,9 @@ Each authored facilitation move now maps to one approved registry branch (`facil
 ## 2026-12-14 · Question collection pipeline and draft preview mode (engine/question-collection)
 
 Implements the 10 December MVP interaction: a parent inquiry returns a grounded question collection. Concept matching moves from whole-sentence equality to bounded mention resolution with abstention and ambiguity reporting. Hazard screening distinguishes knowledge questions from dangerous actions. A founder-lab draft preview mode shows what staged draft knowledge would produce; the family-facing path stays reviewed-only. Everyday-word alias candidates are draft and need founder review row by row. Consequence: coverage now depends mainly on structured, approved knowledge outside mathematics and science, and on authored concept-specific questions.
+
+## 2026-12-14 · Founder decisions after the engineering handover; question relevance
+
+Recorded with the founder on 14 Dec: template-composed questions are approved alongside authored ones in the question collection, including the released mode; each merge is approved by the founder per PR; PRs #31–33 stay closed (their commits are in the candidate).
+
+Question quality: authored questions that share no content word with the inquiry now follow the composed prompts and are labelled as a related idea, so an off-topic authored question never leads. Concepts can carry their own safety guidance for the parent. The handover's bee-hive example is a draft founder encounter record and a regression test.
