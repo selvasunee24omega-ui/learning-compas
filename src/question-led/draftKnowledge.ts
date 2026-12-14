@@ -83,6 +83,8 @@ export type FounderEncounters = { records: readonly { id: string; label: string;
   questions: readonly { text: string; practice: string; purpose?: string; focus?: readonly string[]; start?: boolean; handsOn?: boolean; before?: string
     followUps?: readonly { when: string; ask: string }[] }[]
   answer?: string; representation?: string; misconception?: string; vocabulary?: readonly string[]; relatedConcepts?: readonly string[]
+  /** A staged concept this set belongs to; attachQuestionSets merges it there instead of adding a rival concept. */
+  attachTo?: string
   tryTogether?: string; safety?: string; status: string }[] }
 /** Founder-described and draft-authored encounter guidance (e.g. the handover's bee-hive example) as draft concepts. */
 export function founderEncounterConcepts(f: FounderEncounters): CollectionConcept[] {
@@ -95,8 +97,22 @@ export function founderEncounterConcepts(f: FounderEncounters): CollectionConcep
       ...(q.before ? { before: q.before } : {}), ...(q.followUps ? { followUps: q.followUps } : {}) })),
     practices: [...new Set(r.questions.map(q => q.practice as PracticeId))],
     answer: r.answer, representation: r.representation, misconception: r.misconception, vocabulary: r.vocabulary,
-    tryTogether: r.tryTogether, safety: r.safety,
+    tryTogether: r.tryTogether, safety: r.safety, ...(r.attachTo ? { attachTo: r.attachTo } : {}),
   }))
+}
+
+/** Merges question sets marked `attachTo` into that concept when it is present, so one concept carries
+ * its questions instead of two concepts competing for the same inquiry. Sets whose target is absent stay standalone. */
+export function attachQuestionSets(concepts: readonly (CollectionConcept & { attachTo?: string })[]): CollectionConcept[] {
+  const ids = new Set(concepts.map(c => c.conceptId))
+  const sets = new Map(concepts.filter(c => c.attachTo && ids.has(c.attachTo)).map(c => [c.attachTo!, c]))
+  return concepts.filter(c => !(c.attachTo && ids.has(c.attachTo))).map(c => {
+    const set = sets.get(c.conceptId)
+    if (!set) return c
+    return { ...c, terms: [...new Set([...c.terms, ...set.terms])], authored: [...set.authored, ...c.authored],
+      answer: set.answer ?? c.answer, representation: set.representation ?? c.representation,
+      safety: [c.safety, set.safety].filter(Boolean).join(' ') || undefined, source: `${c.source}; questions: ${set.source}` }
+  })
 }
 
 export type LanguageStaging = { records: readonly { conceptId: string; label: string; definition: string; model: string; transfer: string;
