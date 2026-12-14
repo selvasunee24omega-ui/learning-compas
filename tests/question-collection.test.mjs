@@ -76,7 +76,7 @@ test('prompts use only reviewed terms and the family word that matched one, neve
   assert.match(text, /a hive/)
   assert.doesNotMatch(text, /LTP-|Living Thinking|practice/i)
   assert.ok(r.questions.every(q => /^[A-Z][^?!]*\?$/.test(q.prompt)))
-  assert.match(composeQuestionCollection('Why do ants march?', concepts, 'released').questions.map(q=>q.prompt).join(' '), /What do ants remind you of\?/)
+  assert.match(composeQuestionCollection('Why do ants march?', concepts, 'released').questions.map(q=>q.prompt).join(' '), /What have you noticed about ants\?/)
 })
 
 test('natural inquiry corpus: draft preview finds concepts for 18 of 24 without wrong matches', async () => {

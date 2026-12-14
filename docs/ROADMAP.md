@@ -128,3 +128,7 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 - All 24 pilot encounters now reach families' questions in draft preview, using their own invitation questions verbatim. Relationship and self-inquiry encounters show only their authored invitation.
 - What Notion does not hold yet: authored inquiry questions for relationships (12 REL), self-inquiry (13 INR) and practical life (13 LIF) beyond one starter each and the pilot encounters. These need founder authorship or approval to draft, and safeguarding review for REL/INR.
 - 319 unit tests pass; the 24-case corpus is unchanged; held-out science 12/20.
+
+## Thinking questions (14 Dec 2026)
+
+Shipped on the integration candidate: inquiry-kind questions, starting question, follow-ups, parent answer first, draft question sets for 17 corpus inquiries. Draft preview: 21 of 24 inquiries return questions (was 18), every one with a starting question. Remaining: founder and independent review of the draft sets; author sets for the remaining science and maths concepts in the same style; self and relationship inquiries need a founder decision and qualified review; the parent-facing screen for the collection.
