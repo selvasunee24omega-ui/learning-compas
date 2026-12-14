@@ -101,5 +101,5 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 ## Music and movement registries (14 Dec 2026)
 
 - 114 more authored records staged as draft: music R2.2-B3a–B3d (79) and movement R2.2-B4 (35), with review-local IDs under existing candidate parents. Founder draft preview now answers "What is a raga?", "What is a chord?" and "What is Bharatanatyam?".
-- Word-sense guard widened for music and movement vocabulary; aliases separated from vocabulary. 304 unit tests pass; the natural corpus stays at 18/24 draft and 6/24 released with no wrong matches.
+- Word-sense guard widened for music and movement vocabulary; aliases separated from vocabulary. 303 unit tests pass; the natural corpus stays at 18/24 draft and 6/24 released with no wrong matches.
 - Next: B5 theatre and B6 craft, then history and language 6–9 (LLC-90).
