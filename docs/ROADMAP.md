@@ -139,3 +139,9 @@ Shipped on the integration candidate: inquiry-kind questions, starting question,
 - Child-phrased history questions: 0/18 before, 13/18 after on a set written before the import. 25 everyday-word alias rows are for founder review.
 - Engine: people (Paati, Thatha, friend…) are never the topic of a question, and the shared "our" is kept.
 - The 24-case corpus now answers 19/24: "Why do people have different jobs?" reaches livelihood geography. 323 unit tests pass.
+
+## Relationships, self-inquiry, practical life (14 Dec 2026)
+
+- 38 drafted question sets, one per Atlas REL, INR and LIF key, for founder review. 14/17 family-style questions get a collection, showing only the drafted questions with safeguards.
+- Person-struck messages ("my brother hit me") now go to safety. 336 unit tests pass; draft corpus 21/24.
+- Next: society (D11, 29 specifications), making (D07), then health with a qualified reviewer.

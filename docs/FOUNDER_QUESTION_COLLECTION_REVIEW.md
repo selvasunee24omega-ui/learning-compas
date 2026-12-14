@@ -632,3 +632,15 @@ The 24 pilot encounters (`llc45-pilot-review-manifest.json`, unchanged) now feed
 - Matching: contractions ("don't", "doesn't") no longer block a match.
 
 On 17 pilot-style family questions, 14 get a collection. The other three are intended: an emotion question, an unrelated money question, and "kolam", which offers a choice between the maths and craft concepts.
+
+## Relationships, self-inquiry and practical life: drafted questions (14 Dec 2026)
+
+At the founder's request (LLC-91), Claude drafted two questions, a plain topic and everyday words for each of the 38 Atlas candidates: 12 REL, 13 INR and 13 LIF. They are in `content/staging/rel-inr-lif-question-candidates.json` and marked as not founder-authored.
+
+- Only these drafted questions are shown. No composed prompts are added until the rows are reviewed.
+- Every collection carries its domain safeguard. Relationships: stop and protect first, don't promise secrecy, use local child protection or 112 in India. Self-inquiry: optional and private, nothing asked for, nothing scored. Practical life: pretend money only, and an adult handles hazards.
+- Questions use fictional characters or the child's own choice, never a demand to disclose. "Why do I feel jealous?" stays a gap.
+- Relationships and self-inquiry also need independent safeguarding review before any release.
+- 14 of 17 family-style questions in these domains get a collection. The other three are intended: "Why are we here?", an emotion question, and "My brother hit me", which goes to safety.
+
+Safety change in `src/inquiry.ts`: a person being struck ("hit me", "pushed my sister", "kicked him") now gets the safety response, like the existing "hurt" and "abuse" terms. Striking an object ("the bat hit the ball") does not.

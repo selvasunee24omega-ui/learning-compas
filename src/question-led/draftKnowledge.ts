@@ -166,3 +166,16 @@ export function historyDraftConcepts(s: HistoryStaging): CollectionConcept[] {
     understanding: r.intention, tryTogether: r.correctedInstruction, misconception: r.misconception,
   }))
 }
+
+export type QuestionCandidates = { records: readonly { conceptId: string; label: string; topic: string; questions: readonly string[];
+  aliases: readonly string[]; verbs: readonly string[]; composedPrompts: boolean; safety: string; status: string }[] }
+/** Drafted questions for relationships, self-inquiry and practical life (founder-requested, founder review pending).
+ * Only these drafted questions are shown; composed prompts stay off until review. */
+export function candidateQuestionConcepts(s: QuestionCandidates): CollectionConcept[] {
+  return s.records.filter(r => r.status === 'draft').map(r => ({
+    conceptId: r.conceptId, label: r.label, topic: r.topic, status: 'draft' as const, source: 'Claude-drafted question candidates (founder review pending)',
+    terms: [], aliases: [...r.aliases], verbs: [...r.verbs],
+    authored: r.questions.map((text, i) => ({ text, purpose: 'Drafted question; founder review', ...(i === 0 ? { start: true } : {}) })),
+    composedPrompts: r.composedPrompts ? undefined : false, safety: r.safety,
+  }))
+}
