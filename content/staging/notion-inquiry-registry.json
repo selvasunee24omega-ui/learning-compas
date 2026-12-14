@@ -1,0 +1,907 @@
+{
+  "status": "draft",
+  "purpose": "Authored inquiry questions imported from Notion registries for founder draft preview. Not approved; no new canonical IDs.",
+  "pages": [
+    {
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "edited": "2026-12-04T14:42:07Z",
+      "rows": 27,
+      "sharedGuidance": "Shared readiness: interest, access to indicated representation, safe materials and adult support; demonstrate first if unfamiliar. Non-use: direct-answer request, refusal, sensory discomfort, unavailable evidence or unsafe materials. No direct bright-light viewing, electrical handling or hazardous pigments. Colour models differ; no universal colour symbolism; specialist review of saturation/chroma and colour perception needed. Mass comparison does not equate mass with volume. Follow actual response, explain or pause as needed. No compulsory art or scoring. Row-specific metadata and source/rights review pending."
+    },
+    {
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "edited": "2026-12-04T14:43:27Z",
+      "rows": 32,
+      "sharedGuidance": "Shared readiness: voluntary interest, safe accessible representation, offer demonstration before unfamiliar concepts; direct answer and stop override. Non-use: discomfort, inaccessible evidence, unsafe materials, no consent. No forced touch, aesthetic ranking or compulsory drawing. Perspective conventions are not a hierarchy of cultural sophistication; use reviewed contextualized artworks and rights. Sighting example is a simple length comparison, not full instruction in artist sighting; refine in editorial review. Horizon example applies to open landscape; distinguish apparent horizon from eye level in perspective. Contingent response: explain, model, compare or pause based on child response. Row-specific non-use, category, misconception and source review pending. No observed child data."
+    }
+  ],
+  "records": [
+    {
+      "conceptId": "art:ART-SUB-001-01",
+      "label": "mark and stroke",
+      "practice": "LTP-01",
+      "context": "Make marks with a crayon",
+      "question": "What marks can you make with its side?",
+      "vocabulary": {
+        "word": "stroke",
+        "meaning": "A mark made by moving a tool",
+        "example": "A broad stroke covers the paper."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-001-02",
+      "label": "contour and outline",
+      "practice": "LTP-01",
+      "context": "Observe a leaf",
+      "question": "Where does the leaf's edge curve?",
+      "vocabulary": {
+        "word": "contour",
+        "meaning": "The shape of an edge",
+        "example": "Trace the leaf's contour."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-001-03",
+      "label": "gesture and movement",
+      "practice": "LTP-11",
+      "context": "Watch a ribbon move",
+      "question": "How could a line show that movement?",
+      "vocabulary": {
+        "word": "gesture drawing",
+        "meaning": "Drawing that captures action",
+        "example": "A quick gesture drawing shows a turn."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-001-05",
+      "label": "direction and orientation",
+      "practice": "LTP-05",
+      "context": "Compare drawn paths",
+      "question": "Which way does this line travel?",
+      "vocabulary": {
+        "word": "orientation",
+        "meaning": "The direction something faces or lies",
+        "example": "Turn the paper to change its orientation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-001-06",
+      "label": "continuous and broken line",
+      "practice": "LTP-01",
+      "context": "Compare two drawn paths",
+      "question": "Where does this line stop and begin again?",
+      "vocabulary": {
+        "word": "broken line",
+        "meaning": "A line interrupted by gaps",
+        "example": "A broken line marks the path."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-001-08",
+      "label": "implied line",
+      "practice": "LTP-02",
+      "context": "Arrange dots in a curve",
+      "question": "What path do your eyes follow?",
+      "vocabulary": {
+        "word": "implied line",
+        "meaning": "A suggested path without a continuous mark",
+        "example": "The dots suggest an implied line."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-002-01",
+      "label": "geometric shapes",
+      "practice": "LTP-01",
+      "context": "Compare paper shapes",
+      "question": "Which shapes have straight edges?",
+      "vocabulary": {
+        "word": "polygon",
+        "meaning": "A closed flat shape with straight sides",
+        "example": "A triangle is a polygon."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-002-02",
+      "label": "organic shapes",
+      "practice": "LTP-05",
+      "context": "Compare leaf and paper outlines",
+      "question": "How does this leaf outline differ from the square?",
+      "vocabulary": {
+        "word": "organic shape",
+        "meaning": "An irregular or natural-looking shape",
+        "example": "The puddle has an organic shape."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-002-03",
+      "label": "silhouette",
+      "practice": "LTP-01",
+      "context": "Observe a dark cutout",
+      "question": "Which details can you recognize from its outline?",
+      "vocabulary": {
+        "word": "silhouette",
+        "meaning": "A solid shape showing an object's outline",
+        "example": "The bird's silhouette shows its wings."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-002-04",
+      "label": "positive shape",
+      "practice": "LTP-01",
+      "context": "Arrange cutouts on paper",
+      "question": "Which areas are occupied by the cutouts?",
+      "vocabulary": {
+        "word": "positive shape",
+        "meaning": "The area occupied by a depicted subject",
+        "example": "The leaf is the positive shape."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-002-06",
+      "label": "shape overlap",
+      "practice": "LTP-06",
+      "context": "Layer paper circles",
+      "question": "What happens to the lower circle when you cover it?",
+      "vocabulary": {
+        "word": "overlap",
+        "meaning": "One shape extending over another",
+        "example": "The circles overlap."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-002-07",
+      "label": "shape transformation",
+      "practice": "LTP-11",
+      "context": "Rearrange flexible paper shapes",
+      "question": "How could you change this shape?",
+      "vocabulary": {
+        "word": "transformation",
+        "meaning": "A change in shape or arrangement",
+        "example": "Folding creates a transformation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-003-01",
+      "label": "volume and mass",
+      "practice": "LTP-07",
+      "context": "Compare equal-sized clay and foam blocks",
+      "question": "Which block feels heavier?",
+      "vocabulary": {
+        "word": "mass",
+        "meaning": "Amount of matter in an object",
+        "example": "The clay block has more mass."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-003-02",
+      "label": "geometric solids",
+      "practice": "LTP-01",
+      "context": "Compare cube and sphere",
+      "question": "Which solid has flat faces?",
+      "vocabulary": {
+        "word": "solid",
+        "meaning": "A three-dimensional shape",
+        "example": "A cube is a geometric solid."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-003-03",
+      "label": "organic forms",
+      "practice": "LTP-05",
+      "context": "Compare pebble and cube",
+      "question": "How does the pebble's surface differ from the cube's?",
+      "vocabulary": {
+        "word": "organic form",
+        "meaning": "An irregular or natural-looking three-dimensional form",
+        "example": "The pebble has an organic form."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-003-05",
+      "label": "surface and structure",
+      "practice": "LTP-06",
+      "context": "Compare folded and flat card",
+      "question": "What helps the folded card stand?",
+      "vocabulary": {
+        "word": "structure",
+        "meaning": "The arrangement of supporting parts",
+        "example": "The folds form a supporting structure."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-003-06",
+      "label": "represented three-dimensionality",
+      "practice": "LTP-02",
+      "context": "Compare shaded and unshaded circles",
+      "question": "Which marks suggest a rounded surface?",
+      "vocabulary": {
+        "word": "shading",
+        "meaning": "Using light and dark marks to suggest form",
+        "example": "Shading makes the circle look rounded."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-01",
+      "label": "light and colour perception",
+      "practice": "LTP-07",
+      "context": "Compare same paper under two safe lamps",
+      "question": "How does the paper's colour appear under each light?",
+      "vocabulary": {
+        "word": "illumination",
+        "meaning": "Light falling on something",
+        "example": "The illumination changes its appearance."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-02",
+      "label": "hue",
+      "practice": "LTP-01",
+      "context": "Compare colour swatches",
+      "question": "Which swatches look like different kinds of colour?",
+      "vocabulary": {
+        "word": "hue",
+        "meaning": "The kind of colour, such as red or blue",
+        "example": "These swatches have different hues."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-04",
+      "label": "saturation and chroma",
+      "practice": "LTP-01",
+      "context": "Compare vivid and muted swatches",
+      "question": "Which colour looks more vivid?",
+      "vocabulary": {
+        "word": "saturation",
+        "meaning": "How vivid or muted a colour appears",
+        "example": "This red looks more saturated."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-05",
+      "label": "warm and cool relationships",
+      "practice": "LTP-08",
+      "context": "Compare colour arrangements",
+      "question": "Which colours feel warm to you?",
+      "vocabulary": {
+        "word": "warm colour",
+        "meaning": "A colour conventionally associated with warmth",
+        "example": "Orange is often described as warm."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-06",
+      "label": "analogous colours",
+      "practice": "LTP-05",
+      "context": "Look at a demonstrated colour wheel",
+      "question": "Which colours sit next to this green?",
+      "vocabulary": {
+        "word": "analogous colours",
+        "meaning": "Neighbouring hues on a colour wheel",
+        "example": "Blue and blue-green are analogous."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-07",
+      "label": "complementary colours",
+      "practice": "LTP-05",
+      "context": "Compare pairs on a specified artist colour wheel",
+      "question": "Which colour sits opposite this one?",
+      "vocabulary": {
+        "word": "complementary colours",
+        "meaning": "Opposing hues in a specified colour model",
+        "example": "Red and green oppose each other on a traditional artist wheel."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-08",
+      "label": "additive light mixing",
+      "practice": "LTP-07",
+      "context": "Use a reviewed simulation of coloured lights",
+      "question": "What colour appears where the lights overlap?",
+      "vocabulary": {
+        "word": "additive mixing",
+        "meaning": "Combining coloured light",
+        "example": "Red and green light can combine to appear yellow."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-10",
+      "label": "colour interaction",
+      "practice": "LTP-02",
+      "context": "Place identical swatches on different backgrounds",
+      "question": "How does the same swatch appear on each background?",
+      "vocabulary": {
+        "word": "colour interaction",
+        "meaning": "How surrounding colours influence appearance",
+        "example": "A grey patch may look different on two backgrounds."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-11",
+      "label": "limited palette",
+      "practice": "LTP-11",
+      "context": "Choose a few safe paints",
+      "question": "What picture could you make with these colours?",
+      "vocabulary": {
+        "word": "palette",
+        "meaning": "The selection of colours used",
+        "example": "My palette contains blue and yellow."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-12",
+      "label": "colour symbolism and context",
+      "practice": "LTP-08",
+      "context": "Compare reviewed cultural artworks with context",
+      "question": "What does the source say this colour represents?",
+      "vocabulary": {
+        "word": "symbolism",
+        "meaning": "Using something to represent an idea",
+        "example": "A colour may symbolize celebration in a particular context."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
+      "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-005-01",
+      "label": "tactile texture",
+      "practice": "LTP-01",
+      "context": "Compare safe fabric samples",
+      "question": "How do these surfaces feel different?",
+      "vocabulary": {
+        "word": "tactile",
+        "meaning": "Related to touch",
+        "example": "The fabric has a tactile texture."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-005-03",
+      "label": "surface pattern versus texture",
+      "practice": "LTP-02",
+      "context": "Compare printed and raised dots",
+      "question": "Which dots can you feel?",
+      "vocabulary": {
+        "word": "surface pattern",
+        "meaning": "An arrangement of marks on a surface",
+        "example": "The printed dots form a pattern."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-005-04",
+      "label": "mark-making for texture",
+      "practice": "LTP-11",
+      "context": "Draw a furry animal",
+      "question": "Which marks could suggest soft fur?",
+      "vocabulary": {
+        "word": "mark-making",
+        "meaning": "Creating marks with tools",
+        "example": "Short strokes suggest fur."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-005-05",
+      "label": "material grain",
+      "practice": "LTP-01",
+      "context": "Observe safe wood samples",
+      "question": "Which direction do the visible lines follow?",
+      "vocabulary": {
+        "word": "grain",
+        "meaning": "The arrangement of fibres in wood",
+        "example": "The grain runs along the board."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-005-06",
+      "label": "texture contrast",
+      "practice": "LTP-05",
+      "context": "Compare smooth and rough paper",
+      "question": "What difference do you notice between these surfaces?",
+      "vocabulary": {
+        "word": "contrast",
+        "meaning": "A noticeable difference",
+        "example": "Rough and smooth surfaces create contrast."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-01",
+      "label": "placement and proximity",
+      "practice": "LTP-11",
+      "context": "Arrange paper shapes",
+      "question": "What changes when you move these shapes closer?",
+      "vocabulary": {
+        "word": "proximity",
+        "meaning": "Nearness",
+        "example": "The shapes are in close proximity."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-02",
+      "label": "foreground middle ground background",
+      "practice": "LTP-01",
+      "context": "View a landscape picture",
+      "question": "Which objects appear nearest to you?",
+      "vocabulary": {
+        "word": "foreground",
+        "meaning": "The part of a picture appearing nearest",
+        "example": "A tree fills the foreground."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-04",
+      "label": "relative scale",
+      "practice": "LTP-05",
+      "context": "Compare drawn trees at different apparent distances",
+      "question": "How do their sizes compare?",
+      "vocabulary": {
+        "word": "relative scale",
+        "meaning": "Size compared with another element",
+        "example": "The small tree changes the relative scale."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-05",
+      "label": "horizon and eye level",
+      "practice": "LTP-01",
+      "context": "Observe a level open landscape safely",
+      "question": "Where does the sky appear to meet the land?",
+      "vocabulary": {
+        "word": "horizon",
+        "meaning": "The apparent boundary between sky and earth",
+        "example": "The sun appears near the horizon."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-06",
+      "label": "one-point perspective",
+      "practice": "LTP-06",
+      "context": "View a demonstrated straight corridor drawing",
+      "question": "Where do the receding parallel edges appear to meet?",
+      "vocabulary": {
+        "word": "vanishing point",
+        "meaning": "A point where projected parallel lines appear to converge",
+        "example": "The corridor edges converge toward a vanishing point."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-07",
+      "label": "two-point perspective",
+      "practice": "LTP-06",
+      "context": "View a demonstrated corner drawing",
+      "question": "Where do the two sets of receding edges appear to meet?",
+      "vocabulary": {
+        "word": "perspective",
+        "meaning": "A method of representing spatial depth",
+        "example": "The corner is drawn in two-point perspective."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-08",
+      "label": "atmospheric perspective",
+      "practice": "LTP-01",
+      "context": "Compare near and distant hills in a photo",
+      "question": "How do the distant hills differ in clarity?",
+      "vocabulary": {
+        "word": "atmospheric perspective",
+        "meaning": "Depth suggested by changes in colour and clarity with distance",
+        "example": "Distant hills look hazier."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-09",
+      "label": "non-Western spatial conventions",
+      "practice": "LTP-08",
+      "context": "Compare contextualized artworks using different spatial systems",
+      "question": "How does each artist arrange distant objects?",
+      "vocabulary": {
+        "word": "spatial convention",
+        "meaning": "A customary way to represent space",
+        "example": "The painting uses stacked spatial levels."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-01",
+      "label": "visual balance",
+      "practice": "LTP-11",
+      "context": "Arrange shapes on a page",
+      "question": "Where would you move a shape to change the balance?",
+      "vocabulary": {
+        "word": "visual balance",
+        "meaning": "Distribution of visual weight",
+        "example": "The large shape balances several smaller ones."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-03",
+      "label": "contrast",
+      "practice": "LTP-01",
+      "context": "Compare dark and light marks",
+      "question": "Which marks stand out against this background?",
+      "vocabulary": {
+        "word": "contrast",
+        "meaning": "A noticeable difference between elements",
+        "example": "White marks contrast with black paper."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-04",
+      "label": "emphasis and focal point",
+      "practice": "LTP-11",
+      "context": "Arrange a picture",
+      "question": "Which part would you like people to notice first?",
+      "vocabulary": {
+        "word": "emphasis",
+        "meaning": "Making an element stand out",
+        "example": "A bright flower creates emphasis."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-05",
+      "label": "visual hierarchy",
+      "practice": "LTP-02",
+      "context": "Look at a simple poster",
+      "question": "What do you notice after the largest heading?",
+      "vocabulary": {
+        "word": "visual hierarchy",
+        "meaning": "The order in which elements attract attention",
+        "example": "The heading leads the visual hierarchy."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-07",
+      "label": "repetition and pattern",
+      "practice": "LTP-04",
+      "context": "Arrange repeating shapes",
+      "question": "How could you change this repeating arrangement?",
+      "vocabulary": {
+        "word": "pattern",
+        "meaning": "An arrangement with recognizable repetition",
+        "example": "Circles and squares form a pattern."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-08",
+      "label": "proportion",
+      "practice": "LTP-05",
+      "context": "Compare two drawings of a leaf",
+      "question": "How does the stem length compare with the leaf length?",
+      "vocabulary": {
+        "word": "proportion",
+        "meaning": "Size relationships between parts",
+        "example": "The stem is short in proportion to the leaf."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-09",
+      "label": "scale",
+      "practice": "LTP-11",
+      "context": "Draw the same object at two sizes",
+      "question": "What changes when you enlarge the whole drawing?",
+      "vocabulary": {
+        "word": "scale",
+        "meaning": "Overall size or size relationship",
+        "example": "The second drawing is at a larger scale."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-10",
+      "label": "unity and variety",
+      "practice": "LTP-02",
+      "context": "Compare a collage with repeated and different shapes",
+      "question": "Which features make these pieces seem connected?",
+      "vocabulary": {
+        "word": "unity",
+        "meaning": "A sense that elements belong together",
+        "example": "Repeated colours create unity."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-11",
+      "label": "movement and visual path",
+      "practice": "LTP-01",
+      "context": "Look at a picture with curved lines",
+      "question": "Where do your eyes travel next?",
+      "vocabulary": {
+        "word": "visual path",
+        "meaning": "A route attention follows through an image",
+        "example": "The curves suggest a visual path."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-12",
+      "label": "cropping and framing",
+      "practice": "LTP-11",
+      "context": "Use a paper viewing frame",
+      "question": "What changes when you move the frame?",
+      "vocabulary": {
+        "word": "cropping",
+        "meaning": "Choosing which parts of an image remain visible",
+        "example": "Cropping leaves out the edge of the scene."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-01",
+      "label": "looking versus remembering",
+      "practice": "LTP-09",
+      "context": "Child chooses to compare memory sketch and object",
+      "question": "What do you notice now that you missed before?",
+      "vocabulary": {
+        "word": "observation",
+        "meaning": "Noticing something directly",
+        "example": "Observation reveals the leaf veins."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-02",
+      "label": "contour observation",
+      "practice": "LTP-01",
+      "context": "Observe a shell",
+      "question": "Where does the edge change direction?",
+      "vocabulary": {
+        "word": "contour",
+        "meaning": "The shape of an edge",
+        "example": "The contour curves inward."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-03",
+      "label": "relative proportion",
+      "practice": "LTP-05",
+      "context": "Observe a flower and stem",
+      "question": "How long is the stem compared with the flower?",
+      "vocabulary": {
+        "word": "relative proportion",
+        "meaning": "Size of one part compared with another",
+        "example": "The stem is longer than the flower."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-04",
+      "label": "angle comparison",
+      "practice": "LTP-01",
+      "context": "Compare branches in a photo",
+      "question": "Which branch makes a wider angle with the trunk?",
+      "vocabulary": {
+        "word": "angle",
+        "meaning": "The opening between two directions",
+        "example": "The branches form different angles."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-05",
+      "label": "negative-space observation",
+      "practice": "LTP-01",
+      "context": "Observe gaps between safe objects",
+      "question": "What shape does the gap make?",
+      "vocabulary": {
+        "word": "negative space",
+        "meaning": "Space around or between objects",
+        "example": "The gap between branches is negative space."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-06",
+      "label": "gesture sketching",
+      "practice": "LTP-11",
+      "context": "Observe a moving ribbon",
+      "question": "How could a quick sketch capture its movement?",
+      "vocabulary": {
+        "word": "gesture sketch",
+        "meaning": "A quick drawing emphasizing action",
+        "example": "The gesture sketch shows a sweeping motion."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-07",
+      "label": "value shading",
+      "practice": "LTP-07",
+      "context": "Compare pencil pressure on paper",
+      "question": "What changes when you press more lightly?",
+      "vocabulary": {
+        "word": "value",
+        "meaning": "Relative lightness or darkness",
+        "example": "Light pressure produces a lighter value."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-09",
+      "label": "measuring and sighting",
+      "practice": "LTP-07",
+      "context": "Compare object lengths with a paper strip",
+      "question": "How could you use this strip to compare their lengths?",
+      "vocabulary": {
+        "word": "sighting",
+        "meaning": "Using visual reference to compare proportions",
+        "example": "Sighting helps compare the two heights."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-10",
+      "label": "observational interpretation",
+      "practice": "LTP-11",
+      "context": "Choose a detail of an observed leaf",
+      "question": "Which detail would you like to emphasize?",
+      "vocabulary": {
+        "word": "interpretation",
+        "meaning": "A way of representing or understanding something",
+        "example": "The drawing emphasizes the leaf's veins."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
+      "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    }
+  ]
+}

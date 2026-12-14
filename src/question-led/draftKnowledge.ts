@@ -61,3 +61,18 @@ export function withAliasCandidates(concepts: readonly CollectionConcept[], alia
     return c.status === 'draft' && e ? { ...c, terms: [...c.terms, ...e.terms], verbs: [...(c.verbs ?? []), ...e.verbs] } : c
   })
 }
+
+export type NotionRegistry = { records: readonly { conceptId: string; label: string; practice: string; context: string; question: string;
+  vocabulary: { word: string; meaning: string; example: string }; status: string; source: string }[] }
+/** Authored Notion registry rows (LLC-90) as draft collection concepts: one per registry subkey. */
+export function registryDraftConcepts(r: NotionRegistry): CollectionConcept[] {
+  return r.records.filter(x => x.status === 'draft').map(x => ({
+    conceptId: x.conceptId, label: x.label, topic: x.label, status: 'draft' as const,
+    terms: [x.vocabulary.word], source: x.source,
+    authored: [{ text: x.question, purpose: 'Authored in the founder registry' }],
+    practices: [x.practice as PracticeId],
+    tryTogether: x.context,
+    vocabulary: [x.vocabulary.word],
+    understanding: `${x.vocabulary.word}: ${x.vocabulary.meaning}. ${x.vocabulary.example}`,
+  }))
+}
