@@ -163,3 +163,8 @@ Shipped on the integration candidate: inquiry-kind questions, starting question,
 - `tests/family-isolation-acceptance.test.mjs`: 11 tests, one per case in the 5 Dec decision, all passing.
 - The server, database and browser isolation test now runs in CI (workflow "Family isolation (server, database, browser)").
 - Requirement map and remaining gaps: `docs/FAMILY_ISOLATION_ACCEPTANCE.md`.
+
+## Hosting and Think Together (14 Dec 2026)
+
+- Think Together (#57) merged with founder approval.
+- GitHub Pages preview workflow added (founder approved). It is public but not indexed, and browser-local only. Enabling it takes two one-time repository settings (Pages source "GitHub Actions"; allow the integration branch in the github-pages environment).

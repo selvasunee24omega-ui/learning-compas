@@ -1,0 +1,44 @@
+name: Preview site (GitHub Pages)
+# Founder approved hosting on GitHub, 14 Dec 2026. Publishes the browser-local parent app from the
+# integration candidate. The site is PUBLIC to anyone with the address (GitHub Pages from a public
+# repository). Nothing leaves the visitor's browser: journals stay in that browser's storage, and there
+# is no account, family server or AI on this site. Search engines are asked not to index it.
+on:
+  push:
+    branches: [integration/unified-mvp-candidate]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-preview
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run compile:content && npx tsc --noEmit && npx vite build --base=/${{ github.event.repository.name }}/
+      - name: Ask search engines not to index the preview
+        run: |
+          sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' dist/index.html
+          printf 'User-agent: *\nDisallow: /\n' > dist/robots.txt
+          grep -q 'noindex' dist/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
