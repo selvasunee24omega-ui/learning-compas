@@ -115,3 +115,10 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 - Science already had 137 concepts with one authored draft question each; what failed was matching children's everyday words. 21 everyday-alias rows for founder review (LLC-91), plus irregular-plural and comparative handling.
 - Child-phrased science questions answered in draft preview: 29/30 on the tuned set and 11/20 on a held-out set (from 2/20). The 24-case corpus is unchanged. 309 unit tests pass.
 - Next: language 6–9, practical life, relationships and self-inquiry (the remaining LLC-45 pilot domains), then history, society, making and health.
+
+## Language 6–9 (14 Dec 2026)
+
+- 45 Atlas L2.3 language offerings staged as draft, with drafted question candidates (founder review) and 17 everyday-word aliases (rhyme, spell, poem, full stop, chatbot…).
+- 11 of 15 child-phrased language questions now get a collection, including both LLC-45 language pilot topics (story prediction, retelling). Remaining gaps: script differences, dialects, decoding long words, homographs.
+- Engine: possessives no longer echoed in prompts ("about my handwriting"); a verb is never used as the topic ("about spell"); a matched concept with no questions is reported as a gap.
+- 314 unit tests pass; the 24-case corpus is unchanged.

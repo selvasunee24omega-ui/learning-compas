@@ -90,3 +90,23 @@ export function founderEncounterConcepts(f: FounderEncounters): CollectionConcep
     tryTogether: r.tryTogether, safety: r.safety,
   }))
 }
+
+export type LanguageStaging = { records: readonly { conceptId: string; label: string; definition: string; model: string; transfer: string;
+  evidence: string; status: string; source: string }[] }
+// Keys whose offerings touch hearing, speech, decoding or handwriting: the Atlas safeguards ask that persistent
+// concerns go to a qualified professional and that the app never diagnoses.
+const languageProfessionalNote = new Set(['004', '005', '006', '007', '008', '015', '024', '035'].map(k => `language:CAND-LAN-${k}`))
+/** Atlas L2.3 language offerings (ages 6–9) as draft collection concepts, with drafted question candidates and plain topics. */
+export type LanguageQuestionCandidates = { records: readonly { conceptId: string; topic: string; questions: readonly string[]; status: string }[] }
+export function languageDraftConcepts(s: LanguageStaging, candidates?: LanguageQuestionCandidates): CollectionConcept[] {
+  const drafted = new Map((candidates?.records ?? []).filter(c => c.status === 'draft').map(c => [c.conceptId, c]))
+  return s.records.filter(r => r.status === 'draft').map(r => ({
+    conceptId: r.conceptId, label: r.label, topic: drafted.get(r.conceptId)?.topic ?? r.label.toLowerCase(), status: 'draft' as const,
+    terms: [], source: r.source,
+    authored: (drafted.get(r.conceptId)?.questions ?? []).map(text => ({ text, purpose: 'Drafted question; founder review' })),
+    understanding: r.definition, tryTogether: r.model, misconception: r.evidence,
+    safety: languageProfessionalNote.has(r.conceptId)
+      ? 'If difficulties with hearing, speech, reading or writing persist, talk to a qualified professional. Learning Compass does not assess or diagnose.'
+      : undefined,
+  }))
+}

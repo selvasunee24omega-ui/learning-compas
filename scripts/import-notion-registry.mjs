@@ -46,7 +46,8 @@ function parseSnapshot(name, text) {
   return {meta, records, notes, errors}
 }
 
-const files = readdirSync(dir).filter(f => f.endsWith('.md')).sort()
+// Registry snapshots are named after their R2.2 page; Atlas snapshots (atlas-*) have their own importers.
+const files = readdirSync(dir).filter(f => f.endsWith('.md') && f.startsWith('r2.2-')).sort()
 const parsed = files.map(f => parseSnapshot(f, readFileSync(new URL(f, dir), 'utf8')))
 const records = parsed.flatMap(p => p.records)
 const errors = parsed.flatMap(p => p.errors)

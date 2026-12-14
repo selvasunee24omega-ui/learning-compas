@@ -3,7 +3,7 @@
 // and measure how far they generalise. Diagnostics only, not approval.
 import {readFileSync} from 'node:fs'
 import {composeQuestionCollection} from '../.inquiry-test/question-led/questionCollection.js'
-import {scienceDraftConcepts,mathDraftConcepts,withAliasCandidates,registryDraftConcepts,founderEncounterConcepts} from '../.inquiry-test/question-led/draftKnowledge.js'
+import {scienceDraftConcepts,mathDraftConcepts,withAliasCandidates,registryDraftConcepts,founderEncounterConcepts,languageDraftConcepts} from '../.inquiry-test/question-led/draftKnowledge.js'
 
 const load = f => JSON.parse(readFileSync(new URL('../content/staging/' + f, import.meta.url)))
 export const scienceStaging = () => ({
@@ -27,7 +27,8 @@ export const heldOut = ['Why do flowers smell nice?','Why do frogs live near wat
   'Why does iron get rusty?','How do caterpillars turn into butterflies?','Why do we get sick from germs?','Why does a balloon go up?',
   'How far away is the Moon?']
 export const drafts = () => withAliasCandidates([...scienceDraftConcepts(scienceStaging()), ...mathDraftConcepts(load('math-v1.json')),
-  ...registryDraftConcepts(load('notion-inquiry-registry.json')), ...founderEncounterConcepts(load('founder-encounter-candidates.json'))],
+  ...registryDraftConcepts(load('notion-inquiry-registry.json')), ...founderEncounterConcepts(load('founder-encounter-candidates.json')),
+  ...languageDraftConcepts(load('notion-language-6-9.json'), load('language-question-candidates.json'))],
   load('everyday-alias-candidates.json'))
 
 if (import.meta.url === `file://${process.argv[1]}`) {

@@ -31,7 +31,13 @@ Visual arts records keep the Atlas subkey as the concept ID (`art:ART-SUB-…`, 
 
 Visual arts is complete: 135 of the Atlas's 135 ART-SUB keys across 15 parents. Music: 79 records across 17 candidate parents. Movement: 35 records across 7 candidate parents. Theatre: 33 records under CAND-MOV-005, 006, 008 and 009 (`theatre:CAND-MOV-005/character`). Craft: 36 techniques under existing anchors ART-SUB-012-02, 03, 04, 06 and 10 (`craft:ART-SUB-012-03/fold-symmetry`); the B7b correction is recorded in the snapshot (knitting and crochet keep their 04 locator for traceability only and are not weaving). 318 records in total, no duplicates. All arts registry pages (B2–B6) are imported.
 
-Next: Domain 05 history 6–9 (74 specifications) and Domain 04 language 6–9. R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. 
+## Language 6–9 (Domain 04)
+
+The Atlas holds language as teaching offerings, not inquiry registries. `scripts/import-notion-language.mjs` reads two verbatim Atlas snapshots (`atlas-d04-language-candidates.md`, 48 CAND-LAN labels; `atlas-d04-l2.3-language-6-9.md`, 45 active 6–9 offerings) and writes `content/staging/notion-language-6-9.json` (`--write`, `--check`). Each offering keeps its label, definition, modelling guidance, transfer and evidence/misconception. IDs are review-local (`language:CAND-LAN-011`).
+
+The Atlas has no authored inquiry questions for language. So the collection has something to show, Claude drafted two questions and a plain topic per offering from its modelling guidance (`content/staging/language-question-candidates.json`). They are marked as not founder-authored and need founder review (LLC-91). Reading, speech and handwriting offerings carry the Atlas safeguard: persistent concerns go to a qualified professional, and the app does not diagnose.
+
+Next, in LLC-45 pilot order: practical life, relationships and self-inquiry, then history, society, making and health. R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. 
 
 ## Word sense (R2.2-B7 finding)
 
