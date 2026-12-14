@@ -109,6 +109,249 @@
       ],
       "rationale": "Sharing a quantity equally is sharing division.",
       "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "aliases": [
+        "sprout",
+        "sprouting"
+      ],
+      "rationale": "Sprouting is germination (LLC-45 pilot: seed germination).",
+      "status": "draft",
+      "verbs": [
+        "germinate",
+        "sprout"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "aliases": [
+        "flower",
+        "plant parts",
+        "leaf shape"
+      ],
+      "rationale": "Questions about parts of a plant, including flowers and leaf shapes, are plant structure (LLC-45 pilot: leaf observation).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "aliases": [
+        "green leaves",
+        "plant food",
+        "sunlight plants"
+      ],
+      "rationale": "Why leaves are green and how plants make food is photosynthesis.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "aliases": [
+        "plants drink",
+        "plant water"
+      ],
+      "rationale": "How water moves up a plant is transport.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "aliases": [
+        "ramp",
+        "slope",
+        "push",
+        "pull"
+      ],
+      "rationale": "Toy ramps and slopes start from forces (LLC-45 pilot: toy ramp; canonical candidate SCI-FM-005).",
+      "status": "draft",
+      "verbs": [
+        "roll"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "aliases": [
+        "flask",
+        "stay hot",
+        "stay warm",
+        "keep warm",
+        "stay cold",
+        "sweater",
+        "blanket",
+        "insulation"
+      ],
+      "rationale": "Keeping things warm or cold is heat transfer and insulation (LLC-45 pilot: thermal insulation).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "aliases": [
+        "echo",
+        "ears"
+      ],
+      "rationale": "Hearing, ears and echoes start from sound.",
+      "status": "draft",
+      "verbs": [
+        "hear"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "aliases": [
+        "rainbow"
+      ],
+      "rationale": "A rainbow comes from light bending and splitting in raindrops (refraction).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "aliases": [
+        "shadow"
+      ],
+      "rationale": "Shadows are about light travelling and being blocked.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "aliases": [
+        "rain",
+        "rainfall",
+        "cloud",
+        "puddle"
+      ],
+      "rationale": "Rain, clouds and drying puddles are the water cycle.",
+      "status": "draft",
+      "verbs": [
+        "evaporate"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "aliases": [
+        "wind",
+        "storm"
+      ],
+      "rationale": "Wind and storms are weather.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "aliases": [
+        "ice"
+      ],
+      "rationale": "Melting, freezing and boiling are phase changes.",
+      "status": "draft",
+      "verbs": [
+        "melt",
+        "freeze",
+        "boil"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "aliases": [
+        "boat"
+      ],
+      "rationale": "Floating and sinking is buoyancy.",
+      "status": "draft",
+      "verbs": [
+        "float",
+        "sink"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "aliases": [
+        "caterpillar",
+        "butterfly",
+        "tadpole",
+        "life cycle"
+      ],
+      "rationale": "How a caterpillar becomes a butterfly is a life cycle (reproduction).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "aliases": [
+        "volcano",
+        "earthquake"
+      ],
+      "rationale": "Volcanoes and earthquakes are explained by plate movement.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "aliases": [
+        "dinosaur"
+      ],
+      "rationale": "What we know about dinosaurs comes from fossils (Interests doorway: Animals & Dinosaurs).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "aliases": [
+        "whiskers",
+        "fur",
+        "beak",
+        "claws"
+      ],
+      "rationale": "Body features that help an animal live where it does are adaptations.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "aliases": [
+        "earthworm",
+        "worm",
+        "build nests",
+        "build a nest"
+      ],
+      "rationale": "Where small creatures live and shelter is habitats. \"Build nests\" outranks the bird-group sense of \"birds\".",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "aliases": [
+        "bread"
+      ],
+      "rationale": "Bread rising is yeast at work (microorganisms).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "aliases": [
+        "stomach",
+        "tummy"
+      ],
+      "rationale": "What happens to food after eating is digestion.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "aliases": [
+        "germs"
+      ],
+      "rationale": "Germs and getting sick start from immunity. Health questions need qualified review before release.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
     }
   ]
 }

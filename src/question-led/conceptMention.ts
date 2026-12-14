@@ -23,7 +23,10 @@ const filler = new Set(('a an the this that these those my our your his her thei
 // Descriptive words that may sit before a term without changing what it refers to.
 const harmlessModifiers = new Set(('big small tiny little large huge old new young baby raw boiled broken cracked whole white brown black red green yellow blue ' +
   'strong weak hard soft dry wet hot cold warm cool dark bright light heavy long short tall round flat empty full first last same different ' +
-  'one two three four five six seven eight nine ten many few every each other another own real live wild tame').split(' '))
+  'one two three four five six seven eight nine ten many few every each other another own real live wild tame ' +
+  // comparatives and superlatives describe; they do not form compound nouns ('a steeper ramp')
+  'bigger smaller taller shorter longer steeper higher lower heavier lighter hotter colder warmer cooler faster slower deeper wider ' +
+  'biggest smallest tallest longest highest heaviest hottest coldest fastest').split(' '))
 // Words too general to identify a concept on their own.
 const generic = new Set(('water energy light time system change matter area group pattern result data model feature condition environment position ' +
   'direction image test trial question reason claim evidence resource function average layer age base rate product input output work power control ' +
@@ -39,7 +42,11 @@ const generic = new Set(('water energy light time system change matter area grou
   'repair flexibility coil slab tab impression firing motif seam audience script').split(' '))
 
 // Light, symmetric stemming: plurals, -ing, -ed, -ly and a final -e ("sharing", "share", "shared" -> "shar").
+// Irregular plurals children use often; regular suffix rules would mangle them ('leaves' -> 'leav').
+const irregular: Record<string, string> = { leaves: 'leaf', wolves: 'wolf', knives: 'knife', halves: 'half', shelves: 'shelf',
+  calves: 'calf', loaves: 'loaf', children: 'child', mice: 'mouse', geese: 'goose', teeth: 'tooth', feet: 'foot' }
 export function stem(w: string) {
+  if (irregular[w]) w = irregular[w]
   let s = w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y'
     : w.length > 4 && /(?:ches|shes|sses|xes)$/.test(w) ? w.slice(0, -2)
     : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') && !w.endsWith('us') ? w.slice(0, -1) : w

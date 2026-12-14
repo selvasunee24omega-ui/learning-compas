@@ -109,3 +109,9 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 - 69 more draft records: theatre R2.2-B5 (33) and craft R2.2-B6 (36). All arts registries are now staged (318 records). Founder preview answers "What is a puppet?", "What is kolam?", "What is Kathputli?" and "How does chain stitch work?".
 - Word-sense guard extended (set, conflict, tension, border, character…): "Why is there tension in my family?" stays a gap, never weaving. 305 unit tests pass; corpus unchanged at 18/24 draft and 6/24 released.
 - Next: history and language 6–9 (LLC-90).
+
+## Science in a child's words (14 Dec 2026)
+
+- Science already had 137 concepts with one authored draft question each; what failed was matching children's everyday words. 21 everyday-alias rows for founder review (LLC-91), plus irregular-plural and comparative handling.
+- Child-phrased science questions answered in draft preview: 29/30 on the tuned set and 11/20 on a held-out set (from 2/20). The 24-case corpus is unchanged. 309 unit tests pass.
+- Next: language 6–9, practical life, relationships and self-inquiry (the remaining LLC-45 pilot domains), then history, society, making and health.

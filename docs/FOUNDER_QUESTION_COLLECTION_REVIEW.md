@@ -185,3 +185,13 @@ Status: safety
 ### Can I drink bleach?
 Status: safety
 
+
+## Science in a child's words (14 Dec 2026, LLC-91)
+
+All 137 science concepts already carry one authored draft question and teaching records (understanding, misconception, encounter). The gap was matching: children say "ramp", "flask", "rain" and "melt", not "forces", "heat transfer", "water cycle" and "phase changes".
+
+- 21 new everyday-word alias rows (batch `science-pilot-2026-12-14` in `content/staging/everyday-alias-candidates.json`) map such words to existing science concept IDs. No new IDs. Each row needs founder review; draft preview only. Germs (immunity) also needs qualified health review.
+- Matching: irregular plurals (leaves → leaf) and comparatives before a noun ("a steeper ramp") no longer block a match.
+- `node scripts/science-inquiry-probe.mjs` measures coverage. Tuned set (questions used while writing the aliases): 11/30 → 29/30. Held-out set (written before the aliases): 2/20 → 11/20. The held-out figure is the honest estimate of how far this generalises.
+- Still gaps: sky colour (no scattering concept in the Atlas), rusting, balloons rising, fish breathing, dissolving salt, frogs near water, brakes, feeling cold after a bath, where food goes.
+- The six LLC-45 science pilot topics, in a child's words, now reach their canonical candidates (test `science-everyday.test.mjs`).
