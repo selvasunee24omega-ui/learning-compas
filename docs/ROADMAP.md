@@ -156,4 +156,4 @@ Shipped on the integration candidate: inquiry-kind questions, starting question,
 
 - 36 Atlas D07 explanatory seeds (materials, structures and machines, energy and control) staged as draft, with verbatim definitions, section safeguards and 3 golden inquiry questions.
 - Family machine questions: 14/16 on the set used while choosing terms; 4/10 on a fresh set. 344 unit tests pass.
-- Engine wording issues seen in probes are passed to the engine owner: "When is a nail sharp not at one end?" and "why there beams are of light".
+- Engine wording issues seen in probes ("When is a nail sharp not at one end?", "why there beams are of light") were fixed the same evening; see FOUNDER_QUESTION_COLLECTION_REVIEW.md.
