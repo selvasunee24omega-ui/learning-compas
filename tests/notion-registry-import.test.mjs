@@ -41,7 +41,10 @@ test('a snapshot with a missing row fails instead of importing silently', () => 
 
 test('registry concepts reach draft preview only, with the authored question first', () => {
   const concepts = registryDraftConcepts(registry)
-  assert.equal(composeQuestionCollection('How do I draw a silhouette?', concepts, 'released').status, 'gap')
+  // Released mode never reaches a draft concept; it may still offer general thinking questions.
+  const released = composeQuestionCollection('How do I draw a silhouette?', concepts, 'released')
+  assert.notEqual(released.status, 'collection')
+  assert.equal(released.concept, undefined)
   const r = composeQuestionCollection('How do I draw a silhouette?', concepts, 'draft-preview')
   assert.equal(r.status, 'collection')
   assert.equal(r.questions[0].origin, 'authored')

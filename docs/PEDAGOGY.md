@@ -80,3 +80,9 @@ The founder asked for questions that make the child think, for any question, not
 6. **Curated sets are the quality bar.** Question sets written for common children's questions (66 draft sets) lead when they fit; built questions fill in everywhere else.
 
 Feelings and questions about the child's own inner life are not answered with built questions; they need the founder's authored, reviewed approach.
+
+### Parsing fixes and the word-free fallback (14 Dec 2026, evening)
+
+- A word followed by a preposition is what is said about the subject, not part of it. "Why is a nail sharp at one end?" is about *a nail* being *sharp at one end*, so the question is "When is a nail not sharp at one end?", not "When is a nail sharp not at one end?". The same fix gives "buildings are built on foundations" and "the sky is blue at night".
+- Some questions are not rebuilt from the child's words: those starting "there are", those with "not" in them, and possessives typed without an apostrophe ("grandmas hair"). They now get five thinking questions that do not repeat the child's words: their own idea, what made them wonder, a clue, another explanation, and how to find out. Before, they got either broken wording or nothing.
+- Questions about how someone feels still get no questions. The engine never guesses at feelings.
