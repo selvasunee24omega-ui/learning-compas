@@ -843,6 +843,212 @@
       "rationale": "Families and who cares for whom is kinship (fictional characters, no disclosure).",
       "status": "draft",
       "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-government",
+      "aliases": [
+        "the government",
+        "minister",
+        "prime minister",
+        "chief minister",
+        "president"
+      ],
+      "rationale": "Who runs public decisions starts from government (not one person).",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-governance",
+      "aliases": [
+        "who decides",
+        "who makes the rules",
+        "make the rules",
+        "rules"
+      ],
+      "rationale": "How a group decides and sets rules is governance.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-political-participation",
+      "aliases": [
+        "election",
+        "elections"
+      ],
+      "rationale": "Voting and other ways to be heard are political participation.",
+      "status": "draft",
+      "verbs": [
+        "vote"
+      ],
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-human-rights",
+      "aliases": [
+        "rights",
+        "right to"
+      ],
+      "rationale": "Rights that apply to everyone are human rights.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-public-services",
+      "aliases": [
+        "cleans the streets",
+        "garbage truck",
+        "rubbish",
+        "waste collection",
+        "post office",
+        "public library"
+      ],
+      "rationale": "Services organised for everyone are public services.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-money-functions",
+      "aliases": [
+        "what is money",
+        "why do we need money",
+        "coins and notes",
+        "pay for things"
+      ],
+      "rationale": "What money does is money functions.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-opportunity-cost",
+      "aliases": [
+        "choose between",
+        "give up"
+      ],
+      "rationale": "What you give up when you choose is opportunity cost.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-scarcity",
+      "aliases": [
+        "not enough",
+        "run out",
+        "limited"
+      ],
+      "rationale": "Wanting more than there is starts from scarcity.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-social-roles",
+      "aliases": [
+        "boys and girls",
+        "boys jobs",
+        "girls jobs"
+      ],
+      "rationale": "Roles are not fixed by gender (social roles).",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-social-norms",
+      "aliases": [
+        "why do people say",
+        "greetings",
+        "customs"
+      ],
+      "rationale": "Shared expectations that vary by place are social norms.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-social-influence",
+      "aliases": [
+        "copy their friends",
+        "peer pressure",
+        "everyone else"
+      ],
+      "rationale": "Others shaping our choices is social influence.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-memory",
+      "aliases": [
+        "remember",
+        "forget"
+      ],
+      "rationale": "Remembering and forgetting is memory.",
+      "status": "draft",
+      "verbs": [
+        "remember",
+        "forget"
+      ],
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-perception",
+      "aliases": [
+        "optical illusion",
+        "trick my eyes"
+      ],
+      "rationale": "Seeing two ways at once is perception.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-human-development",
+      "aliases": [
+        "grow up",
+        "growing up",
+        "get older"
+      ],
+      "rationale": "How people change as they grow is human development.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-emotion",
+      "aliases": [
+        "emotions"
+      ],
+      "rationale": "What emotions are (never inferring anyone's actual feelings) is emotion.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-testimony",
+      "aliases": [
+        "telling the truth",
+        "how do they know",
+        "who told"
+      ],
+      "rationale": "Information from other people is testimony.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-moral-reasoning",
+      "aliases": [
+        "promise",
+        "promises",
+        "tell a lie",
+        "lying",
+        "right or wrong"
+      ],
+      "rationale": "Reasons about promises and lies are moral reasoning.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-justice",
+      "aliases": [
+        "fair share",
+        "punishment"
+      ],
+      "rationale": "Fairness in sharing and procedures is justice.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
     }
   ]
 }

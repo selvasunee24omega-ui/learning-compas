@@ -145,3 +145,9 @@ Shipped on the integration candidate: inquiry-kind questions, starting question,
 - 38 drafted question sets, one per Atlas REL, INR and LIF key, for founder review. 14/17 family-style questions get a collection, showing only the drafted questions with safeguards.
 - Person-struck messages ("my brother hit me") now go to safety. 336 unit tests pass; draft corpus 21/24.
 - Next: society (D11, 29 specifications), making (D07), then health with a qualified reviewer.
+
+## Society 6–9 (14 Dec 2026)
+
+- All 29 Atlas social sciences R3 specifications are staged as draft, covering politics, economics, sociology, psychology and philosophy. They supply the parent knowledge, a fictional invitation and the misconception.
+- On family questions written after the aliases, 6 of 14 reach a society concept, up from 0; the others get the engine's open questions. A first set, which was used while writing the aliases, reached 14/16, so that figure is not independent.
+- 341 unit tests pass; the 24-case corpus is unchanged.
