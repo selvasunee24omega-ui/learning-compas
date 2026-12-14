@@ -114,12 +114,15 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
   // authored questions about another facet of the concept follow the composed prompts.
   const inquiryStems = new Set([...contentStems(words), ...contentStems(mention.match.term)])
   const later: CollectionItem[] = []
+  const byLabel = !!concept.label && contentStems(concept.label).join(' ') === contentStems(mention.match.term).join(' ')
   for (const a of concept.authored) {
     if (hazard && /\b(try|test|experiment|touch|mix|heat|light|measure)\b/i.test(a.text)) continue
     // Authored questions may be longer than composed ones; check shape, not the 14-word composed limit.
     if (!/^[A-Z][^?!]*\?$/.test(a.text.trim()) || seen.has(a.text.toLowerCase())) continue
     seen.add(a.text.toLowerCase())
-    const onTopic = contentStems(a.text).some(s => inquiryStems.has(s))
+    // A match on the concept's own label means its authored questions are about exactly this; the
+    // relevance check only applies when an everyday term or alias led to the concept.
+    const onTopic = byLabel || contentStems(a.text).some(s => inquiryStems.has(s))
     const item: CollectionItem = { prompt: a.text.trim(), purpose: onTopic ? (a.purpose || 'Explore the idea') : 'A related idea from this topic', practice: a.practice ?? 'LTP-03', origin: 'authored', status: concept.status, source: concept.source }
     ;(onTopic ? items : later).push(item)
   }

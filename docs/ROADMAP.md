@@ -92,3 +92,8 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 
 - Media capture is off in the browser journal; saved photos remain removable. Browser tests `journal-review.cjs` and `adaptive-inquiry.cjs` now assert that no image input is offered.
 - Facilitation moves are gated by the Living Thinking Practices registry at runtime. Unit tests went from 284 to 287, all passing; the build passes. The browser suites still need a CI run.
+
+## Notion knowledge import (14 Dec 2026)
+
+- Merged PR #41 (question collection) into the unified candidate. Closed 22 superseded PRs.
+- Importer and visual arts: 135 authored question records (R2.2-B2a–B2e, all 135 ART-SUB keys) staged as draft and visible in founder draft preview. 299 unit tests pass. Remaining registries are listed in [NOTION_KNOWLEDGE_IMPORT.md](NOTION_KNOWLEDGE_IMPORT.md).

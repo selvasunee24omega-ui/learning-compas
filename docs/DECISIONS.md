@@ -124,6 +124,10 @@ Each authored facilitation move now maps to one approved registry branch (`facil
 
 Implements the 10 December MVP interaction: a parent inquiry returns a grounded question collection. Concept matching moves from whole-sentence equality to bounded mention resolution with abstention and ambiguity reporting. Hazard screening distinguishes knowledge questions from dangerous actions. A founder-lab draft preview mode shows what staged draft knowledge would produce; the family-facing path stays reviewed-only. Everyday-word alias candidates are draft and need founder review row by row. Consequence: coverage now depends mainly on structured, approved knowledge outside mathematics and science, and on authored concept-specific questions.
 
+## 2026-12-14 · Notion registries enter the repository as verbatim snapshots (LLC-90)
+
+Authored Notion registries are imported through committed snapshots and a validating importer, not by retyping or by live API calls from CI. Each snapshot records its source page, edit time and stated row count; the importer fails on any mismatch and the unit tests check the staged file against the snapshots. Imported records stay draft and appear only in the founder-lab draft preview. Consequence: refreshing knowledge from Notion is a reviewable diff, and the snapshot history shows what changed.
+
 ## 2026-12-14 · Founder decisions after the engineering handover; question relevance
 
 Recorded with the founder on 14 Dec: template-composed questions are approved alongside authored ones in the question collection, including the released mode; each merge is approved by the founder per PR; PRs #31–33 stay closed (their commits are in the candidate).
