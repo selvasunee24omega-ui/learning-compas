@@ -128,3 +128,10 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 - All 24 pilot encounters now reach families' questions in draft preview, using their own invitation questions verbatim. Relationship and self-inquiry encounters show only their authored invitation.
 - What Notion does not hold yet: authored inquiry questions for relationships (12 REL), self-inquiry (13 INR) and practical life (13 LIF) beyond one starter each and the pilot encounters. These need founder authorship or approval to draft, and safeguarding review for REL/INR.
 - 319 unit tests pass; the 24-case corpus is unchanged; held-out science 12/20.
+
+## History and geography 6–9 (14 Dec 2026)
+
+- All 74 Atlas H2.2 specifications are staged as draft. Each is joined with its H2.2-R corrected instruction and acceptance overlay, and its own parent prompt is its question.
+- Child-phrased history questions: 0/18 before, 13/18 after on a set written before the import. 25 everyday-word alias rows are for founder review.
+- Engine: people (Paati, Thatha, friend…) are never the topic of a question, and the shared "our" is kept.
+- The 24-case corpus now answers 19/24: "Why do people have different jobs?" reaches livelihood geography. 323 unit tests pass.

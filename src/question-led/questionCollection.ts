@@ -71,8 +71,10 @@ const verbish = /\b(fly|flies|flying|together|is|are|make|makes|build|builds|wor
 const proper = new Set(['Moon', 'Sun', 'Earth', 'Newton', 'India'])
 // 'ants', 'penguins' take 'do'; 'a hive', 'electricity', 'the Sun' take 'does'.
 const plural = (t: string) => { const w = t.split(' '); return w.length === 1 && /[^su]s$/.test(w[0]) }
-// Possessives are left out: the parent asks the child, so the family's 'my' would point at the wrong person.
-const determiners = new Set(['a', 'an', 'the', 'this', 'that', 'these', 'those'])
+// 'my' and 'your' are left out: the parent asks the child, so they would point at the wrong person. 'our' is shared.
+const determiners = new Set(['a', 'an', 'the', 'this', 'that', 'these', 'those', 'our'])
+// People are never the topic of a question ('What do you already know about Paati?').
+const people = new Set('paati patti thatha amma appa grandma grandpa grandmother grandfather grandparent mother father mom mum dad brother sister friend teacher aunt uncle cousin baby'.split(' '))
 const nounLike = (s: string) => /^[a-zA-Z]+(?: [a-zA-Z]+){0,2}$/.test(s) && !verbish.test(s)
 
 /** The family's own word for the matched term, with their determiner: "a hive", "the Sun", "ants". */
@@ -83,7 +85,7 @@ function inquiryTopic(words: string, term: string): string | null {
   const at = raw.findIndex(w => stem(w.toLowerCase().replace(/['’]s$/, '')) === parts[0])
   if (at < 0) return null
   const word = raw[at].replace(/['’]s$/, '')
-  if (!nounLike(word.toLowerCase())) return null
+  if (!nounLike(word.toLowerCase()) || people.has(stem(word.toLowerCase()))) return null
   // Keep the family's determiner, also across one describing word ('a steeper ramp' -> 'a ramp').
   const before = [raw[at - 1], raw[at - 2]].map(w => w?.toLowerCase()).find(w => w && determiners.has(w))
   const shown = proper.has(word[0].toUpperCase() + word.slice(1).toLowerCase()) ? word[0].toUpperCase() + word.slice(1).toLowerCase() : word.toLowerCase()
