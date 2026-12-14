@@ -1,7 +1,8 @@
 import type { PracticeId } from './thinking-practices.js'
 
 // Founder-approved R2 branch names; engineering metadata is provisional.
-// Registry only: not a runtime selector or approved question/content release.
+// Runtime use: facilitation.ts gates each authored move through eligiblePracticeBranches.
+// It is not a question generator or an approved question/content release.
 export type PracticeDefinition = { readonly branches: readonly {readonly id:string;readonly label:string}[]; readonly purpose:string; readonly trigger:string; readonly readiness:string; readonly nonUse:string }
 export const practiceRegistry = {
   "LTP-01": {

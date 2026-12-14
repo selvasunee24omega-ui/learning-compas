@@ -8,7 +8,7 @@ import { enrich, pilotPack, resourceKinds, sharedResources, retrieve } from './p
 import type { Pack, ResourceKind } from './pedagogy.js'
 import { reproductiveInquiry } from './inquiry.js'
 import type { Intent } from './inquiry.js'
-import { facilitationQuestions, selectFacilitation } from './facilitation.js'
+import { facilitationQuestions, practiceBranchFor, selectFacilitation } from './facilitation.js'
 
 export const routines = {
   noticing: { title: practices['LTP-01'], prompts: [
@@ -127,6 +127,12 @@ export function composeEncounter(input: InquiryInput, pack: Pack = pilotPack, ex
       if (intent === 'explain') return wrap(policyInvitation())
       if (facilitator.kind === 'explain') return composeEncounter({...input,intent:'explain'},pack)
       if (facilitator.kind === 'observe') return wrap({
+        id:'think-observe',routine:'noticing',prompt:'You can stay with what you noticed.',
+        reason:'Give it time, or share what you know if your child wants help.',
+      })
+      // The policy safety gate and blocked states returned earlier, so this point is safe;
+      // a pause was handled above, so the family is still willing to continue.
+      if (facilitator.kind === 'question' && !practiceBranchFor(facilitator.move,{safe:policy.invitation.id !== 'safety' && !blocked,willing:true})) return wrap({
         id:'think-observe',routine:'noticing',prompt:'You can stay with what you noticed.',
         reason:'Give it time, or share what you know if your child wants help.',
       })

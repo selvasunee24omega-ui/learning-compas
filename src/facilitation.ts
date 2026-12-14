@@ -1,4 +1,6 @@
 import type { PracticeId } from './thinking-practices.js'
+import { eligiblePracticeBranches } from './thinking-practice-registry.js'
+import type { PracticeBranchId } from './thinking-practice-registry.js'
 // Authored moves for the existing encounter composer. The rubric evaluates prompts, never children.
 type Anchor = 'comparison' | 'idea' | 'observation' | 'prediction' | 'changed idea' | 'puzzle' | 'unexpected reply' | 'remembered experience'
 type Question = {
@@ -73,4 +75,35 @@ export function selectFacilitation({ response, narrative, eveningSky, used, refi
     return {kind:'observe'}
   }
   return {kind:'question',move}
+}
+
+// Founder invariant (9 Dec 2026): the Living Thinking Practices framework stays active in the engine.
+// Each authored move is bound to one registry branch. The branch is internal only: it is never shown
+// to parents, written to the journal, or used to describe the child.
+export const facilitationBranches = {
+  compare:'LTP-01:comparison',
+  clarify:'LTP-02:reasons',
+  activate:'LTP-05:familiar-experience',
+  evidence:'LTP-02:evidence-versus-inference',
+  connect:'LTP-05:familiar-experience',
+  alternatives:'LTP-04:alternatives',
+  consequence:'LTP-07:prediction',
+  refine:'LTP-03:question-refinement',
+  explore:'LTP-03:investigability',
+  reflect:'LTP-09:compare-earlier-ideas',
+} as const satisfies Record<Move,PracticeBranchId>
+
+/** Runtime registry gate for a selected question move.
+ * selectFacilitation has already anchored the move in the child's own words and excluded pause,
+ * requests for explanation and "I don't know" replies; those are the context, prerequisite and
+ * non-use confirmations passed here. Safety and willingness must be stated explicitly by the caller:
+ * absence is not assent, so anything other than true fails closed.
+ */
+export function practiceBranchFor(move:Move, evidence:{safe:boolean; willing:boolean}):PracticeBranchId|null {
+  const branchId = facilitationBranches[move]
+  const [eligible] = eligiblePracticeBranches({
+    intervention:'question', safe:evidence.safe === true, willing:evidence.willing === true,
+    candidates:[{branchId,contextConfirmed:true,prerequisitesConfirmed:true,nonUseExcluded:true}],
+  })
+  return eligible ?? null
 }

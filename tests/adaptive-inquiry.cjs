@@ -97,15 +97,15 @@ async function check(browser, width) {
     await prompt('Has your thinking changed?')
     await button('Try this').click()
     await response().fill('  I touched the bumps.  ')
-    await page.locator('input[type=file]').setInputFiles(path.join(__dirname, '../public/leaves.jpg'))
-    await page.getByAltText('Selected journal attachment').waitFor()
+    // Media capture is off (founder decision, SRS-01): no image input is offered.
+    assert.equal(await page.locator('input[type=file][accept^="image"]').count(), 0)
     await button('Just observe').click()
     await page.waitForURL(new RegExp('#library/' + inquiry.id + '$'))
     await openEntry().getByText('I touched the bumps.').waitFor()
     const saved = (await read()).inquiries[0]
     assert.equal(saved.id,inquiry.id)
     assert.deepEqual(saved.moments.map(moment => moment.response), [exact, '  I touched the bumps.  '])
-    assert.match(saved.moments[1].photo, /^data:image\/jpeg/)
+    assert.equal(saved.moments[1].photo, undefined)
     assert.equal(saved.invitation, null)
     await openEntry().getByRole('link', { name:'Continue this inquiry' }).click()
     await prompt('A good place to pause.')
