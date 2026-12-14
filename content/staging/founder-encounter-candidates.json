@@ -1668,7 +1668,8 @@
         }
       ],
       "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
-      "status": "draft"
+      "status": "draft",
+      "attachTo": "history:H2.2-E13"
     },
     {
       "id": "encounter:invent-save-water",
