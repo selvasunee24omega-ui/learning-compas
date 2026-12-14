@@ -8,16 +8,23 @@ const encounters = founderEncounterConcepts(JSON.parse(readFileSync(new URL('../
 const habitats = {conceptId:'science:SCI-EC-001', label:'Habitats', topic:'Habitats', terms:['shelter'], aliases:['hive'], status:'draft', source:'draft',
   authored:[{text:'Why might different creatures live under a stone and on a tree?', purpose:'Explore'}]}
 
-test('handover bee-hive example: specific questions, safety note, no generic habitat drift', () => {
-  for (const words of ['How do bees build a hive?', 'How do bees survive in the rain?']) {
-    const r = composeQuestionCollection(words, [...encounters, habitats], 'draft-preview')
-    assert.equal(r.status, 'collection', words)
-    assert.equal(r.concept.conceptId, 'encounter:bee-hive-and-rain', words)
-    const prompts = r.questions.map(q => q.prompt).join(' ')
-    for (const facet of [/where do bees/i, /materials/i, /six-sided cells/i, /rainwater/i, /different kinds of bees/i]) assert.match(prompts, facet, words)
+test('handover bee-hive example: the inquiry’s own focus leads, safety note, no generic habitat drift', () => {
+  const hive = composeQuestionCollection('How do bees build a hive?', [...encounters, habitats], 'draft-preview')
+  const rain = composeQuestionCollection('How do bees survive in the rain?', [...encounters, habitats], 'draft-preview')
+  for (const r of [hive, rain]) {
+    assert.equal(r.status, 'collection')
+    assert.equal(r.concept.conceptId, 'encounter:bee-hive-and-rain')
     assert.match(r.parent.safetyNote, /safe distance/)
-    assert.equal(composeQuestionCollection(words, [...encounters, habitats], 'released').status, 'gap', 'draft never reaches families')
+    assert.doesNotMatch(r.questions.map(q => q.prompt).join(' '), /stone and on a tree/)
   }
+  // The founder's hive facets all reach the hive inquiry; the rain inquiry starts with rain.
+  const hivePrompts = hive.questions.map(q => q.prompt).join(' ')
+  for (const facet of [/where do bees/i, /materials/i, /six-sided cells/i, /different kinds of bees/i]) assert.match(hivePrompts, facet)
+  assert.match(hive.questions[0].prompt, /shape of each cell/)
+  assert.match(rain.questions[0].prompt, /rain/)
+  assert.ok(rain.questions.slice(0, 4).every(q => /rain|dry|wet/i.test(q.prompt)), 'rain questions lead the rain inquiry')
+  for (const words of ['How do bees build a hive?', 'How do bees survive in the rain?'])
+    assert.equal(composeQuestionCollection(words, [...encounters, habitats], 'released').status, 'gap', 'draft never reaches families')
 })
 
 test('authored questions about another facet follow the on-topic ones', () => {

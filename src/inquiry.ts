@@ -26,7 +26,7 @@ const severeRisk = /\b(electric shock|weapon|gun|explosive\w*|suicid\w*|self.har
 // a dangerous action involving them routes to safety.
 const hazardTopic = /\b(fire|flame|electricity|mains|socket|poison|bleach|acid|knife|deep water|swallow|medicine|drug|wild animal|snake|traffic|climb|ocean|battery|batteries|chemical|burn\w*)\b/i
 // GIC-003: talking about ocean plastic is a topic, not an ocean activity.
-const oceanTopic = /\b(ocean plastic|plastic in the ocean)\b/gi
+const oceanTopic = /\b(ocean plastic|plastic (?:in|into|to|reach(?:es|ing)?|gets? (?:in)?to|ends? up in) the (?:ocean|sea))\b/gi
 const waterActivity = /\b(?:go|going|went|swim\w*|div(?:e|ing)|wade|enter|jump|boat|rescue|clean|collect|pick up|remove)\b/i
 const topicOf = (line: string) => waterActivity.test(line) ? line : line.replace(oceanTopic,'marine plastic')
 const riskyAction = /\b(touch\w*|drink\w*|eat\w*|swallow\w*|lick\w*|taste|put\w*|stick\w*|poke\w*|plug\w*|unplug\w*|open\w*|mix\w*|light\w*|play\w* with|climb\w*|jump\w*|swim\w*|dive|diving|wade|go(?:ing)? (?:in|into|near|across)|walk\w* (?:in|into|across)|cross\w*|hold\w*|pick\w* up|catch\w*|feed\w*|smell\w*|sniff\w*|make|start|try\w*|use|cut\w*|collect\w*|remove)\b/i
@@ -38,7 +38,8 @@ export function hazardAction(words: string) {
 /** A knowledge question about an everyday hazard (e.g. "How does electricity work?"). Callers must not
  * suggest hands-on investigation of the hazard itself. */
 export function hazardTopicOnly(words: string) {
- return hazardTopic.test(words) && !hazardAction(words) && !severeRisk.test(words)
+ // Talking about ocean plastic is a topic, not an ocean activity (GIC-003); topicOf keeps water activities strict.
+ return words.split(/\n+/).map(topicOf).some(line => hazardTopic.test(line)) && !hazardAction(words) && !severeRisk.test(words)
 }
 // Only an interrogative knowledge question gets the relaxed rule. Statements, notes and activity
 // contexts ("traffic", "we plan to climb") keep the strict topic screen.

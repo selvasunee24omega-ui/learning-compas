@@ -137,3 +137,17 @@ Question quality: authored questions that share no content word with the inquiry
 ## 2026-12-14 · Review-local IDs for music and movement records
 
 Music and movement registry rows name a candidate parent and a branch, not an Atlas subkey. They are imported with review-local IDs (`music:CAND-MUS-005/scale`) marked `idStatus: review-local`, so nothing claims to be canonical. Everyday-word aliases are stored apart from a concept's own vocabulary. Consequence: when the Atlas assigns per-record IDs (R2.2-B7), records are re-keyed by snapshot refresh; the founder preview behaviour does not change.
+
+## 2026-12-14 · Questions that prompt the child to think (engine/thinking-questions)
+
+Founder direction, 14 Dec: the question collection must meet the pedagogy and the golden inquiry cases — questions that make the child think, not generic prompts about a matched noun.
+
+- The engine reads the kind of thinking the inquiry asks for (why, how, compare, classify, what is inside, people and work, design, practical problem) and offers composed questions for that kind: the child's own idea first, then noticing, another possibility, a safe check, a connection.
+- Removed: "What would you most like to find out about X?" (it replaced the child's own question) and every prompt built from an abstract concept label ("about adaptation").
+- Authored question sets can mark a focus (`rain`, `hive`), a starting question, follow-ups for what the child might say, hands-on status and something to show first. The inquiry's own focus leads.
+- Every collection has exactly one starting question, contingent follow-ups, a short answer for the parent and four lines on how to use it (one at a time, wait, give the answer when asked, stop when the child wants).
+- Mechanism questions ("what might be happening that we cannot see?") are offered only with something to show first (R2.1).
+- Composed prompts are scaffolding: a concept with four or more lead questions of its own gets none.
+- "How does plastic reach the ocean?" is a topic, not an ocean activity.
+
+Consequence: 17 draft question sets (bees updated; ants, flocks, penguins, dragonfly eggs, eggshell, plastic, why study animals, lightning, electricity, electron, winter dark, Sun, idli/dosa, musicians, sharing dosas, jobs, inventing to save water) are draft content for founder and independent review. Released mode is unchanged: no draft reaches families. Feelings ("Why do I feel jealous?") remain a gap by design.

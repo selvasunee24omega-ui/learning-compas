@@ -36,5 +36,6 @@ test('people are never the topic of a composed question', () => {
 
 test('everyday family questions reach history and geography', () => {
   assert.equal(collect('Why do rivers flow to the sea?').concept.conceptId, 'history:H2.2-O31')
-  assert.equal(collect('Why do people have different jobs?').concept.conceptId, 'history:H2.2-E13')
+  assert.ok(collect('Why do rivers flow to the sea?').questions.some(q => q.prompt === 'Where might this water go?'))
+  assert.equal(collect('What do farmers and fishermen do?').concept.conceptId, 'history:H2.2-E13')
 })
