@@ -213,3 +213,15 @@ export function societyDraftConcepts(s: SocietyStaging): CollectionConcept[] {
     safety: 'Use fictional examples. Never ask about or label anyone’s citizenship, beliefs or family circumstances.',
   }))
 }
+
+export type MakingStaging = { records: readonly { conceptId: string; label: string; definition: string; terms: readonly string[];
+  offering: string; safety: string; goldenInquiry?: string; status: string }[]; source: string }
+/** Atlas D07 P1–P3 explanatory seeds (practical making, ages 6–9) as draft concepts. Found only by their reviewed everyday terms;
+ * the Atlas golden inquiry, where there is one, is the authored question. */
+export function makingDraftConcepts(s: MakingStaging): CollectionConcept[] {
+  return s.records.filter(r => r.status === 'draft').map(r => ({
+    conceptId: r.conceptId, label: r.label, topic: r.label.toLowerCase(), status: 'draft' as const, source: s.source,
+    terms: [...r.terms], authored: r.goldenInquiry ? [{ text: r.goldenInquiry, purpose: 'Atlas D07 golden inquiry candidate (draft)' }] : [],
+    understanding: r.definition, tryTogether: `Age 6–9 offerings: ${r.offering}.`, safety: r.safety,
+  }))
+}

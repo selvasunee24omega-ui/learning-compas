@@ -151,3 +151,9 @@ Shipped on the integration candidate: inquiry-kind questions, starting question,
 - All 29 Atlas social sciences R3 specifications are staged as draft, covering politics, economics, sociology, psychology and philosophy. They supply the parent knowledge, a fictional invitation and the misconception.
 - On family questions written after the aliases, 6 of 14 reach a society concept, up from 0; the others get the engine's open questions. A first set, which was used while writing the aliases, reached 14/16, so that figure is not independent.
 - 341 unit tests pass; the 24-case corpus is unchanged.
+
+## Practical making 6–9 (14 Dec 2026)
+
+- 36 Atlas D07 explanatory seeds (materials, structures and machines, energy and control) staged as draft, with verbatim definitions, section safeguards and 3 golden inquiry questions.
+- Family machine questions: 14/16 on the set used while choosing terms; 4/10 on a fresh set. 344 unit tests pass.
+- Engine wording issues seen in probes are passed to the engine owner: "When is a nail sharp not at one end?" and "why there beams are of light".
