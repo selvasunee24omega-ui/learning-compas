@@ -109,7 +109,10 @@ export function attachQuestionSets(concepts: readonly (CollectionConcept & { att
   return concepts.filter(c => !(c.attachTo && ids.has(c.attachTo))).map(c => {
     const set = sets.get(c.conceptId)
     if (!set) return c
-    return { ...c, terms: [...new Set([...c.terms, ...set.terms])], authored: [...set.authored, ...c.authored],
+    // A founder-reviewed pilot question keeps the lead; otherwise the set's starting question leads.
+    const pilot = c.authored.filter(a => a.purpose.startsWith('LLC-45 pilot'))
+    const setQs = pilot.length ? set.authored.map(a => ({ ...a, start: false })) : set.authored
+    return { ...c, terms: [...new Set([...c.terms, ...set.terms])], authored: [...pilot, ...setQs, ...c.authored.filter(a => !pilot.includes(a))],
       answer: set.answer ?? c.answer, representation: set.representation ?? c.representation,
       safety: [c.safety, set.safety].filter(Boolean).join(' ') || undefined, source: `${c.source}; questions: ${set.source}` }
   })

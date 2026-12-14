@@ -42,7 +42,11 @@ test('generic words alone never resolve, and ties are reported as ambiguous', ()
 
 test('released mode never shows draft records; draft preview labels every item draft', () => {
   const draft = {conceptId:'sci:seasons', label:'Seasons', topic:'Seasons', terms:['winter'], status:'draft', source:'draft', authored:[{text:'Why might daylight last longer in some months?', purpose:'Explore'}]}
-  assert.equal(composeQuestionCollection('Why is it dark in winter?', [draft], 'released').status, 'gap')
+  // Released: no draft content; the parent gets thinking questions built from the question itself, with no answer.
+  const rel = composeQuestionCollection('Why is it dark in winter?', [draft], 'released')
+  assert.equal(rel.status, 'open')
+  assert.ok(rel.questions.every(q => q.origin === 'composed' && !/daylight last longer/.test(q.prompt)))
+  assert.equal(rel.parent.answer, undefined)
   const preview = composeQuestionCollection('Why is it dark in winter?', [draft], 'draft-preview')
   assert.equal(preview.status, 'collection')
   assert.ok(preview.questions.length >= 3)
@@ -68,15 +72,17 @@ test('hazard knowledge questions get talk-and-books questions only, with a paren
   assert.ok(r.questions.every(q => !/find out more|make or design|try|test/i.test(q.prompt)))
 })
 
-test('prompts use only reviewed terms and the family word that matched one, never other child text', () => {
-  const r = composeQuestionCollection('How do zzqx mumbles build a hive?', [approved('sci:habitats',['hive'],{label:'Habitats'})], 'released')
+test('the child’s own words are repeated only when the question parses cleanly; names, I/you and insults never', () => {
+  const hive = approved('sci:habitats',['hive'],{label:'Habitats'})
+  const r = composeQuestionCollection('How do bees build a hive?', [hive], 'released')
   assert.equal(r.status, 'collection')
-  const text = r.questions.map(q => q.prompt).join(' ')
-  assert.doesNotMatch(text, /zzqx|mumbles/)
-  assert.match(text, /a hive/)
-  assert.doesNotMatch(text, /LTP-|Living Thinking|practice/i)
+  assert.match(r.questions.map(q => q.prompt).join(' '), /bees build a hive/)
+  assert.doesNotMatch(r.questions.map(q => q.prompt).join(' '), /LTP-|Living Thinking|practice/i)
   assert.ok(r.questions.every(q => /^[A-Z][^?!]*\?$/.test(q.prompt)))
-  assert.match(composeQuestionCollection('Why do ants march?', concepts, 'released').questions.map(q=>q.prompt).join(' '), /What have you noticed about ants\?/)
+  for (const words of ['Why does Riya build a hive?', 'Why do I build a hive?', 'Why do you build a hive?', 'Why do stupid bees build a hive?', 'Why do bees build a hive #2?']) {
+    const t = composeQuestionCollection(words, [hive], 'released')
+    assert.doesNotMatch((t.questions ?? []).map(q => q.prompt).join(' '), /Riya|stupid|#|\byou build\b|\bI build\b/, words)
+  }
 })
 
 test('natural inquiry corpus: draft preview finds concepts for 18 of 24 without wrong matches', async () => {

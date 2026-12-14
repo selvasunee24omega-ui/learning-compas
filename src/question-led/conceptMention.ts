@@ -83,13 +83,16 @@ function matchTerm(words: string[], stems: string[], term: string, verb = false)
   return { score: 2 + parts.length, text: term }
 }
 
-export function resolveMention(inquiry: string, concepts: readonly ConceptTerms[]): Mention {
+/** `subject`: stems of what the question is about. A term found there counts for more than one found in
+ * the rest of the question ("Do plants sleep at night?" is about plants, not night). */
+export function resolveMention(inquiry: string, concepts: readonly ConceptTerms[], subject?: ReadonlySet<string>): Mention {
   const words = tokens(inquiry).filter(w => w !== 's')
   const stems = words.map(stem)
   const best = new Map<string, MentionMatch>()
   for (const c of concepts) {
     const found = [...[c.label ?? '', ...c.terms, ...(c.aliases ?? [])].filter(Boolean).map(t => matchTerm(words, stems, t)), ...(c.verbs ?? []).map(v => matchTerm(words, stems, v, true))].filter((m): m is { score: number; text: string } => Boolean(m))
     if (!found.length) continue
+    if (subject?.size) for (const f of found) if (content(f.text).some(p => subject.has(p))) f.score += 1.5
     const top = found.sort((a, b) => b.score - a.score)[0]
     // Each additional distinct term adds a little confidence.
     const score = top.score + 0.5 * (new Set(found.map(f => f.text)).size - 1)

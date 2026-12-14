@@ -376,7 +376,7 @@ Concept: **Sharing three dosas equally** · kind of thinking: problem
   - They say they don’t know → “Shall we look closely first, or would you like me to tell you?”
 
 ### Why do people have different jobs?
-Concept: **Why people do different jobs** · kind of thinking: human
+Concept: **Livelihood geography** · kind of thinking: human
 
 *Answer for the parent:* People need many things, and no one can do all of them well. When people do different jobs and depend on one another, more things get done. People end up in different jobs because of what they enjoy, what they learn, where they live and the chances they get. Every kind of work matters to someone.
 
@@ -392,6 +392,7 @@ Concept: **Why people do different jobs** · kind of thinking: human
   - They guess → “How could we ask them?”
 - What would you like to ask someone about their work?
   - They have a question → “Who could we ask?”
+- Could people do different work in the same place?
 
 ### Why do I feel jealous?
 Status: gap
@@ -421,6 +422,250 @@ Status: safety
 ### Can I drink bleach?
 Status: safety
 
+
+## Unseen child questions (no prepared set)
+
+```
+
+# Do plants sleep at night? | collection · Do plants sleep at night? · answer
+   * What do you notice about a plant’s leaves in the evening? [A]
+   - What would a sleeping plant look like? [A]
+   - How could we check the same plant in the morning and at night? [A]
+   - What do you think a plant does when there is no sunlight? [A]
+
+# Why do dogs wag their tails? | open
+   * When have you noticed that dogs wag their tails?
+   - What is your own idea about why dogs wag their tails?
+   - How could we safely test your idea?
+   - What would happen if dogs did not wag their tails?
+
+# Why do mosquitoes bite? | open
+   * When have you noticed that mosquitoes bite?
+   - What is your own idea about why mosquitoes bite?
+   - How could we safely test your idea?
+   - What else do you know that bites?
+
+# How do birds know where to fly in winter? | collection · Classification (related only)
+   * How do you think birds know where to fly in winter?
+   - What clues have you noticed?
+   - What would happen if birds could not know where to fly in winter?
+   - How could we watch closely to find out?
+
+# Why is the sun hot? | collection · Stars (related only)
+   * When is the Sun not hot?
+   - What is your own idea about why the Sun is hot?
+   - What else is hot?
+   - How could we find out what makes something hot?
+
+# Do fish sleep? | open
+   * What is your guess: do fish sleep?
+   - What could we look for to tell if fish sleep?
+   - How could we watch fish to find out?
+   - What else do you know that sleeps?
+
+# Why do we have two eyes? | open
+   * When have you noticed that we have two eyes?
+   - What is your own idea about why we have two eyes?
+   - How could we safely test your idea?
+   - What else do you know that has two eyes?
+
+# How do ants find food? | open
+   * How do you think ants find food?
+   - What have you noticed when ants find food?
+   - What do you think happens first when ants find food?
+   - What else do you know that finds food?
+
+# Why does the sea have waves? | collection · Sound (related only)
+   * When have you noticed that the sea has waves?
+   - What is your own idea about why the sea has waves?
+   - How could we safely test your idea?
+   - What else do you know that has waves?
+
+# Where does the wind go? | collection · Where wind comes from · answer
+   * How can you tell the wind is blowing without feeling it? [A]
+   - How could we make a windsock to see which way the wind blows? [A]
+   - Where do you think wind comes from? [A]
+   - Where else do you feel moving air at home? [A]
+
+# Why do some animals sleep in winter? | collection · Seasons (related only)
+   * When have you noticed that some animals sleep in winter?
+   - What is your own idea about why some animals sleep in winter?
+   - How could we safely test your idea?
+   - What else do you know that sleeps in winter?
+
+# How do worms move without legs? | collection · Habitats (related only)
+   * How do you think worms move without legs?
+   - What have you noticed when worms move without legs?
+   - What do you think happens first when worms move without legs?
+   - What else do you know that moves without legs?
+
+# Why is fire hot? | open
+   * When is fire not hot?
+   - What is your own idea about why fire is hot?
+   - What else is hot?
+   - What would fire be like if it were not hot?
+
+# Can trees talk to each other? | open
+   * What is your guess: can trees talk to each other?
+   - What could we look for to tell if trees can talk to each other?
+   - How could we watch trees to find out?
+   - What would be different if trees could not talk to each other?
+
+# Why does my voice sound different on a recording? | open
+   * When have you noticed that your voice sounds different on a recording?
+   - What is your own idea about why your voice sounds different on a recording?
+   - How could we safely test your idea?
+   - What else do you know that sounds different on a recording?
+
+# Why do cows eat grass? | open
+   * When have you noticed that cows eat grass?
+   - What is your own idea about why cows eat grass?
+   - How could we safely test your idea?
+   - What else do you know that eats grass?
+
+# How does a seed know which way is up? | collection · Germination · answer
+   * What changes first when a mung seed begins growing? [A]
+   - What do you see inside a soaked bean when you split it open? [A]
+   - What do you think a seed needs to start growing? [A]
+   - How could we test whether a seed needs water? [A]
+
+# Why do stars come out at night? | collection · Stars (related only)
+   * When have you noticed that stars come out at night?
+   - What is your own idea about why stars come out at night?
+   - How could we safely test your idea?
+   - What else do you know that comes out at night?
+
+# How do tortoises breathe in their shells? | open
+   * How do you think tortoises breathe in their shells?
+   - What have you noticed when tortoises breathe in their shells?
+   - What do you think happens first when tortoises breathe in their shells?
+   - What would happen if tortoises could not breathe in their shells?
+
+# Why do we get goosebumps? | open
+   * When have you noticed that we get goosebumps?
+   - What is your own idea about why we get goosebumps?
+   - How could we safely test your idea?
+   - What else do you know that gets goosebumps?
+
+# Why are some people taller than others? | open
+   * What is your own idea about why some people are taller than others?
+   - What else is taller than others?
+   - How could we safely check your idea?
+   - What would some people be like if they were not taller than others?
+
+# How do clouds move? | open
+   * How do you think clouds move?
+   - What have you noticed when clouds move?
+   - What do you think happens first when clouds move?
+   - What else do you know that moves?
+
+# Why does milk boil over? | collection · Phase changes (related only)
+   * When have you noticed that milk boils over?
+   - What is your own idea about why milk boils over?
+   - How could we safely test your idea?
+   - What else do you know that boils over?
+
+# Why do frogs croak? | open
+   * When have you noticed that frogs croak?
+   - What is your own idea about why frogs croak?
+   - How could we safely test your idea?
+   - What else do you know that croaks?
+
+# How do spiders walk on the ceiling? | collection · How spiders make webs · answer
+   * What do you notice about a web with dew on it? [A]
+   - Why do you think the spider does not get stuck? [A]
+   - Where do you think the silk comes from? [A]
+   - How would you design a web to catch more insects? [A]
+
+# Why does a mirror show things backwards? | collection · Reflection (related only)
+   * When have you noticed that a mirror shows things backwards?
+   - What is your own idea about why a mirror shows things backwards?
+   - How could we safely test your idea?
+   - What else do you know that shows things backwards?
+
+# What is a cloud made of? | open
+   * What do you think a cloud made of is?
+   - Where have you seen a cloud made of?
+   - How would you explain a cloud made of to a friend?
+   - What does a cloud made of remind you of?
+
+# Why do leaves change colour? | collection · Plant structure (related only)
+   * When have you noticed that leaves change colour?
+   - What is your own idea about why leaves change colour?
+   - How could we safely test your idea?
+   - What else do you know that changes colour?
+
+# Is the moon a planet? | collection · Moon phases (related only)
+   * What is your guess: is the Moon a planet?
+   - What could we look for to tell if the Moon is a planet?
+   - What do you already know about the Moon?
+   - What made you wonder about this?
+
+# Why do owls stay awake at night? | collection · Day and night (related only)
+   * When have you noticed that owls stay awake at night?
+   - What is your own idea about why owls stay awake at night?
+   - How could we safely test your idea?
+   - What else do you know that stays awake at night?
+
+# How does a phone know my voice? | open
+   * How do you think a phone knows your voice?
+   - What clues have you noticed?
+   - What would happen if a phone could not know your voice?
+   - How could we watch closely to find out?
+
+# Why do onions grow underground? | open
+   * When have you noticed that onions grow underground?
+   - What is your own idea about why onions grow underground?
+   - How could we safely test your idea?
+   - What else do you know that grows underground?
+
+# Why do birds sing in the morning? | collection · Classification (related only)
+   * When have you noticed that birds sing in the morning?
+   - What is your own idea about why birds sing in the morning?
+   - How could we safely test your idea?
+   - What else do you know that sings in the morning?
+
+# How do bats see in the dark? | open
+   * How do you think bats see in the dark?
+   - What have you noticed when bats see in the dark?
+   - What do you think happens first when bats see in the dark?
+   - What else do you know that sees in the dark?
+
+# Why does ice float? | collection · Phase changes (related only)
+   * When have you noticed that ice floats?
+   - What is your own idea about why ice floats?
+   - How could we safely test your idea?
+   - What else do you know that floats?
+
+# Why do we need to drink water? | collection · Needs (related only)
+   * What might this character need right now? [A]
+   - What helps you when you are tired or hungry? [A]
+
+# How do camels live in the desert? | open
+   * How do you think camels live in the desert?
+   - What have you noticed when camels live in the desert?
+   - What do you think happens first when camels live in the desert?
+   - What else do you know that lives in the desert?
+
+# Why do my fingers get wrinkly in water? | open
+   * When have you noticed that your fingers get wrinkly in water?
+   - What is your own idea about why your fingers get wrinkly in water?
+   - How could we safely test your idea?
+   - What else do you know that gets wrinkly in water?
+
+# What is inside the Earth? | open
+   * What do you imagine is inside the Earth?
+   - How could anyone find out what is inside the Earth without opening it?
+   - What do you think is right in the middle of the Earth?
+   - What else has layers or parts inside?
+
+# Why do elephants have trunks? | open
+   * When have you noticed that elephants have trunks?
+   - What is your own idea about why elephants have trunks?
+   - How could we safely test your idea?
+   - What else do you know that has trunks?
+
+```
 
 ## Earlier review (before this change)
 
