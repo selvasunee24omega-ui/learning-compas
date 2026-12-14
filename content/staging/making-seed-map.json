@@ -1,0 +1,368 @@
+{
+  "status": "draft",
+  "purpose": "Which explanatory seeds in the Atlas D07 P1–P3 prose become draft making concepts, and the everyday term each is found by. Selection and terms by Claude (engineering), 14 Dec 2026; each definition must appear verbatim in the snapshot (checked by the importer). Founder review (LLC-91).",
+  "sections": {
+    "P1": {
+      "anchor": "CAND-MAK-001",
+      "label": "Materials",
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction."
+    },
+    "P2": {
+      "anchor": "CAND-MAK-004/006",
+      "label": "Structures and machines",
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances."
+    },
+    "P3": {
+      "anchor": "CAND-MAK-007/008",
+      "label": "Energy and control",
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling."
+    }
+  },
+  "seeds": [
+    [
+      "P1",
+      "stiffness",
+      "stiffness is resistance to deformation",
+      [
+        "stiff"
+      ]
+    ],
+    [
+      "P1",
+      "material strength",
+      "strength is resistance to failure under specified loading",
+      [
+        "strong material",
+        "stronger material"
+      ]
+    ],
+    [
+      "P1",
+      "hardness",
+      "hardness is resistance to localized indentation/scratching (test-dependent)",
+      [
+        "hardness",
+        "scratch test"
+      ]
+    ],
+    [
+      "P1",
+      "elasticity",
+      "elasticity is recoverable deformation",
+      [
+        "stretchy",
+        "rubber band",
+        "elastic"
+      ]
+    ],
+    [
+      "P1",
+      "conductivity",
+      "conductivity describes transport of heat or charge (distinguish)",
+      [
+        "conduct electricity",
+        "conduct heat",
+        "conductivity"
+      ]
+    ],
+    [
+      "P1",
+      "wood grain",
+      "grain direction influences anisotropic wood behavior",
+      [
+        "wood grain"
+      ]
+    ],
+    [
+      "P1",
+      "glue and joints",
+      "adhesive joints depend on surface preparation and compatibility",
+      [
+        "glue",
+        "sticky tape",
+        "stick together"
+      ]
+    ],
+    [
+      "P1",
+      "fasteners",
+      "mechanical fasteners transfer loads through contact and geometry",
+      [
+        "nails",
+        "nuts and bolts"
+      ]
+    ],
+    [
+      "P1",
+      "density",
+      "density mass per volume",
+      [
+        "density",
+        "heavy for its size"
+      ]
+    ],
+    [
+      "P1",
+      "rust and corrosion",
+      "corrosion environmental degradation (metals commonly electrochemical)",
+      [
+        "rust",
+        "rusty",
+        "corrosion"
+      ]
+    ],
+    [
+      "P1",
+      "composites",
+      "composite combines constituents for selected properties",
+      [
+        "composite"
+      ]
+    ],
+    [
+      "P2",
+      "tension as a pulling force",
+      "tension pulling internal load",
+      [
+        "pulling force"
+      ]
+    ],
+    [
+      "P2",
+      "compression as squeezing",
+      "compression squeezing",
+      [
+        "squash",
+        "squeezing"
+      ]
+    ],
+    [
+      "P2",
+      "bending under load",
+      "bending produces tension/compression across section",
+      [
+        "bend paper",
+        "bending a ruler"
+      ]
+    ],
+    [
+      "P2",
+      "buckling",
+      "buckling instability under compression",
+      [
+        "buckle",
+        "crumple"
+      ]
+    ],
+    [
+      "P2",
+      "triangles in frames",
+      "triangulation can constrain frame shape",
+      [
+        "triangles strong",
+        "triangle frames",
+        "triangles in bridges"
+      ]
+    ],
+    [
+      "P2",
+      "beams in structures",
+      "beam resists transverse loads",
+      [
+        "wooden beam",
+        "steel beam"
+      ]
+    ],
+    [
+      "P2",
+      "columns and pillars",
+      "column supports axial load",
+      [
+        "pillar",
+        "pillars"
+      ]
+    ],
+    [
+      "P2",
+      "arches",
+      "arch transfers load largely by compression under suitable geometry/loading",
+      [
+        "arch",
+        "arches"
+      ]
+    ],
+    [
+      "P2",
+      "cantilevers",
+      "cantilever fixed at one end",
+      [
+        "cantilever",
+        "diving board",
+        "balcony"
+      ]
+    ],
+    [
+      "P2",
+      "foundations",
+      "foundation transfers loads to ground",
+      [
+        "foundation",
+        "foundations"
+      ]
+    ],
+    [
+      "P2",
+      "levers",
+      "lever rotates about fulcrum",
+      [
+        "lever",
+        "seesaw",
+        "see-saw"
+      ]
+    ],
+    [
+      "P2",
+      "pulleys",
+      "pulley redirects force or provides mechanical advantage depending arrangement",
+      [
+        "pulley",
+        "well bucket"
+      ]
+    ],
+    [
+      "P2",
+      "wheel and axle",
+      "wheel/axle couples rotation at different radii",
+      [
+        "wheel and axle",
+        "axle"
+      ]
+    ],
+    [
+      "P2",
+      "ramps as machines",
+      "inclined plane trades force for distance ideally",
+      [
+        "inclined plane"
+      ]
+    ],
+    [
+      "P2",
+      "screws",
+      "screw converts rotation to axial movement",
+      [
+        "screw",
+        "screws"
+      ]
+    ],
+    [
+      "P2",
+      "gears",
+      "gears transmit rotation and torque with ratio set by tooth counts",
+      [
+        "gear",
+        "gears",
+        "cogs"
+      ]
+    ],
+    [
+      "P2",
+      "cams",
+      "cam converts rotation to prescribed follower movement",
+      [
+        "cam"
+      ]
+    ],
+    [
+      "P2",
+      "linkages",
+      "linkage transmits/constrains motion",
+      [
+        "linkage"
+      ]
+    ],
+    [
+      "P3",
+      "energy sources",
+      "energy source supplies usable energy",
+      [
+        "energy source",
+        "where energy comes from"
+      ]
+    ],
+    [
+      "P3",
+      "batteries and storage",
+      "storage retains energy for later use",
+      [
+        "battery",
+        "batteries",
+        "store energy"
+      ]
+    ],
+    [
+      "P3",
+      "power rating",
+      "power is energy transfer rate",
+      [
+        "watts",
+        "power rating"
+      ]
+    ],
+    [
+      "P3",
+      "sensors",
+      "sensor converts measured physical quantity to usable signal",
+      [
+        "sensor",
+        "sensors"
+      ]
+    ],
+    [
+      "P3",
+      "controllers in machines",
+      "controller selects action using inputs and rules",
+      [
+        "controller"
+      ]
+    ],
+    [
+      "P3",
+      "actuators and motors",
+      "actuator converts command/energy into physical action",
+      [
+        "motor",
+        "motors",
+        "actuator"
+      ]
+    ],
+    [
+      "P3",
+      "feedback control",
+      "closed-loop control uses measured output to adjust action",
+      [
+        "thermostat",
+        "switches itself off",
+        "turn itself off"
+      ]
+    ]
+  ],
+  "goldenInquiries": {
+    "P2:gears": {
+      "atlas": "why larger gear turns slower when driven by smaller gear",
+      "question": "Why does a larger gear turn slower when a smaller gear drives it?"
+    },
+    "P3:feedback control": {
+      "atlas": "why AC switches off/on while room temperature changes",
+      "question": "Why does the AC switch off and on as the room temperature changes?"
+    },
+    "P1:stiffness": {
+      "atlas": "why does folded paper support more load than flat paper?",
+      "question": "Why does folded paper support more load than flat paper?"
+    }
+  },
+  "labelNote": "Labels also match family words, so ambiguous single words (bend, beam, strength, power, tension, controller) are given a qualifying phrase."
+}
