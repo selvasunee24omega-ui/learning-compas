@@ -20,7 +20,8 @@ test('every imported record is draft, sourced, valid and unique', () => {
   const ids = new Set()
   for (const r of registry.records) {
     assert.equal(r.status, 'draft')
-    assert.match(r.conceptId, /^art:ART-SUB-\d{3}-\d{2}$/)
+    assert.match(r.conceptId, /^(art:ART-SUB-\d{3}-\d{2}|(music|movement):CAND-(MUS|MOV)-\d{3}\/[a-z0-9-]+)$/)
+    assert.equal(r.idStatus, r.conceptId.startsWith('art:') ? 'atlas-subkey' : 'review-local')
     assert.match(r.practice, /^LTP-(0[1-9]|1[01])$/)
     assert.match(r.question, /^[A-Z][^?!]*\?$/)
     assert.match(r.source, /^https:\/\/app\.notion\.com\//)
@@ -52,4 +53,13 @@ test('everyday verbs do not resolve to an arts sense (study, process, reading)',
   const concepts = registryDraftConcepts(registry)
   for (const words of ['Why do we study insects and animals?', 'What is the process of making bread?', 'Why do we like reading stories?'])
     assert.notEqual(composeQuestionCollection(words, concepts, 'draft-preview').status, 'collection', words)
+})
+
+test('music and movement keep review-local IDs under existing parents only', () => {
+  const music = registry.records.filter(r => r.conceptId.startsWith('music:'))
+  const movement = registry.records.filter(r => r.conceptId.startsWith('movement:'))
+  assert.equal(music.length, 79)
+  assert.equal(new Set(music.map(r => r.parent)).size, 17)
+  assert.equal(movement.length, 35)
+  for (const r of [...music, ...movement]) assert.match(r.parent, /^CAND-(MUS|MOV)-\d{3}$/)
 })

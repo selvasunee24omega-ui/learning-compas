@@ -5,7 +5,7 @@ import {composeQuestionCollection} from '../.inquiry-test/question-led/questionC
 import {founderEncounterConcepts} from '../.inquiry-test/question-led/draftKnowledge.js'
 
 const encounters = founderEncounterConcepts(JSON.parse(readFileSync(new URL('../content/staging/founder-encounter-candidates.json', import.meta.url))))
-const habitats = {conceptId:'science:SCI-EC-001', label:'Habitats', topic:'Habitats', terms:['hive','shelter'], status:'draft', source:'draft',
+const habitats = {conceptId:'science:SCI-EC-001', label:'Habitats', topic:'Habitats', terms:['shelter'], aliases:['hive'], status:'draft', source:'draft',
   authored:[{text:'Why might different creatures live under a stone and on a tree?', purpose:'Explore'}]}
 
 test('handover bee-hive example: specific questions, safety note, no generic habitat drift', () => {

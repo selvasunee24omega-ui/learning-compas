@@ -17,7 +17,14 @@ function parseSnapshot(name, text) {
   const meta = Object.fromEntries(fm[1].split('\n').map(l => l.split(/:\s(.*)/s).slice(0, 2)))
   for (const k of ['page', 'source', 'expectedRows', 'status']) if (!meta[k]) throw Error(`${name}: front matter needs ${k}`)
   const body = text.slice(fm[0].length)
-  const rows = body.split('\n').filter(l => /^\|\s*[A-Z]+-SUB-\d{3}-\d{2}\s*\|/.test(l))
+  // keyFormat 'subkey' (default): first cell is an Atlas subkey such as ART-SUB-001-01.
+  // keyFormat 'parent-branch': first cell is a 3-digit suffix of an existing parent (parentPrefix, e.g.
+  // CAND-MUS) and the concept cell is a review-local branch label. The record ID combines both and is
+  // marked review-local: it is not a canonical concept ID.
+  const parentBranch = meta.keyFormat === 'parent-branch'
+  if (parentBranch && !meta.parentPrefix) throw Error(`${name}: parent-branch format needs parentPrefix`)
+  const rowKey = parentBranch ? /^\|\s*\d{3}\s*\|/ : /^\|\s*[A-Z]+-SUB-\d{3}-\d{2}\s*\|/
+  const rows = body.split('\n').filter(l => rowKey.test(l))
   const notes = body.split('\n').filter(l => l.trim() && !l.startsWith('|')).join(' ').trim()
   const errors = []
   const records = rows.map((line, i) => {
@@ -28,7 +35,11 @@ function parseSnapshot(name, text) {
     if (!/^[A-Z][^?!]*\?$/.test(question)) errors.push(`${key}: question must be one sentence ending with "?"`)
     if (question.split(/\s+/).length > 14) errors.push(`${key}: question longer than 14 words`)
     for (const [field, value] of Object.entries({label, context, word, meaning, example})) if (!value) errors.push(`${key}: empty ${field}`)
-    return {conceptId: 'art:' + key, label, practice: 'LTP-' + ltp, context, question,
+    const domain = meta.domain ?? 'art'
+    const slug = label.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+    const conceptId = parentBranch ? `${domain}:${meta.parentPrefix}-${key}/${slug}` : `${domain}:${key}`
+    return {conceptId, idStatus: parentBranch ? 'review-local' : 'atlas-subkey', parent: parentBranch ? `${meta.parentPrefix}-${key}` : undefined,
+      label, practice: 'LTP-' + ltp, context, question,
       vocabulary: {word, meaning, example}, status: 'draft', source: meta.source, page: meta.page}
   }).filter(Boolean)
   if (records.length !== Number(meta.expectedRows)) errors.push(`${name}: ${records.length} rows, page states ${meta.expectedRows}`)

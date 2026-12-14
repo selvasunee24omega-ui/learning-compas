@@ -58,7 +58,7 @@ export function withAliasCandidates(concepts: readonly CollectionConcept[], alia
   }
   return concepts.map(c => {
     const e = extra.get(c.conceptId)
-    return c.status === 'draft' && e ? { ...c, terms: [...c.terms, ...e.terms], verbs: [...(c.verbs ?? []), ...e.verbs] } : c
+    return c.status === 'draft' && e ? { ...c, aliases: [...(c.aliases ?? []), ...e.terms], verbs: [...(c.verbs ?? []), ...e.verbs] } : c
   })
 }
 
@@ -68,9 +68,9 @@ export type NotionRegistry = { records: readonly { conceptId: string; label: str
 export function registryDraftConcepts(r: NotionRegistry): CollectionConcept[] {
   return r.records.filter(x => x.status === 'draft').map(x => ({
     conceptId: x.conceptId, label: x.label, topic: x.label, status: 'draft' as const,
-    // A single-word vocabulary entry is a sense in context, not an identifier: match on the label and
-    // on multi-word vocabulary only.
-    terms: x.vocabulary.word.trim().includes(' ') ? [x.vocabulary.word] : [], source: x.source,
+    // Vocabulary identifies the concept unless it is an everyday word with several senses; those are
+    // excluded centrally in conceptMention's generic list (R2.2-B7 word-sense finding).
+    terms: x.vocabulary.word.split(';').map(w => w.trim()).filter(Boolean), source: x.source,
     authored: [{ text: x.question, purpose: 'Authored in the founder registry' }],
     practices: [x.practice as PracticeId],
     tryTogether: x.context,

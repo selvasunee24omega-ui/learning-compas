@@ -36,11 +36,47 @@
       "edited": "2026-12-04T14:46:26Z",
       "rows": 26,
       "sharedGuidance": "Shared readiness: voluntary interest, accessible reviewed artwork or historical representation, provide context before questions requiring facts; direct answer, refusal and stop override. Distinguish evidence, documented intention and personal interpretation; no assumed artist motives, universal symbols, cultural hierarchy or aesthetic scoring. Provenance records may be incomplete or contested; acknowledge uncertainty and coercion where documented, do not assume all transfers voluntary. Respect cultural restrictions and rights. Feedback and sharing only with consent; no mandatory documentation or personal data. Contingent support explain, compare evidence, listen or pause. Individual metadata, source/rights and specialist review pending."
+    },
+    {
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "edited": "2026-12-04T14:47:53Z",
+      "rows": 17,
+      "sharedGuidance": "Parents (Atlas): CAND-MUS-001 Pulse; 002 Rhythm; 003 Duration and rests; 004 Tempo; 005 Pitch; 006 Dynamics; 007 Timbre; 008 Melody; 009 Meter and tala; 010 Notation; 011 Listening; 012 Ensemble; 013 Improvisation; 014 Composition; 015 Musical traditions; 016 Harmony; 017 Musical form. Branch labels are review-local, not canonical. Shared readiness: willing child, accessible sound/tactile/visual alternative, comfortable volume, reviewed examples; demonstrate or explain unfamiliar concepts first. Non-use: discomfort, refusal, unavailable evidence, direct-answer request. No compulsory performance, scoring, loud audio or unsafe instrument handling. Distinguish frequency and perceived pitch, pulse and rhythm, tala and Western meter, raga and scale, drone and harmony; specialist review required. Use original or rights-cleared audio only. Cultural traditions require sourced contextual examples, no ranking. Follow actual response, listen/explain/pause. No observed child data."
+    },
+    {
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "edited": "2026-12-05T06:42:24Z",
+      "rows": 27,
+      "sharedGuidance": "Shared non-use: refusal, discomfort, inaccessible evidence, direct answer request or unsafe sound/materials. Comfortable volume, optional visual/tactile alternatives, no forced performance or pitch accuracy assessment. Provide reviewed representation and explanation first when unfamiliar. Use original/rights-cleared audio. Frequency differs from perceived pitch; loudness differs from physical amplitude; timbre depends on spectrum and temporal envelope, not material alone. Material comparison is observational, not proof of isolated causal effect. Swara/intonation and syncopation/polyrhythm examples need specialist review. Tempo measurement assumes steady beat and appropriate counting convention. Crosslink to existing waves/science records only after endpoint reconciliation. Contingent support: listen, explain, model, compare or pause. Per-record metadata, sources, rights, specialist and Part A reconciliation pending. No child data, no new methodology, no runtime changes."
+    },
+    {
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "edited": "2026-12-05T06:42:26Z",
+      "rows": 15,
+      "sharedGuidance": "Shared non-use: refusal, sensory discomfort, inaccessible evidence, direct answer request. Provide explanation and reviewed demonstrations first when prerequisites absent. Comfortable volume, visual or tactile alternatives, no compulsory singing, performance, notation or accuracy scoring. Raga is not merely a scale; recurring phrases alone cannot establish raga identity. Ornamentation and gamaka are not interchangeable in all contexts. Tala is not equivalent to Western meter; specify tradition and tala in examples, specialist review of avartana, gestures and subdivisions. Staff pitch comparison assumes same clef and relevant accidentals; swara notation conventions vary. Avoid universal emotional claims about ragas, cultures or music. Use original or rights-cleared recordings; cultural context sourced before use. Follow actual response, explain/listen/model/pause. Individual metadata, source/rights, specialist and Part A reconciliation pending. No child data or new methodology. No runtime changes."
+    },
+    {
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "edited": "2026-12-05T06:42:28Z",
+      "rows": 20,
+      "sharedGuidance": "Shared readiness: voluntary interest, accessible original or rights-cleared examples, comfortable volume, explain unfamiliar concepts first. Non-use: refusal, discomfort, unavailable evidence, direct answer request. No compulsory performance, evaluation of talent, forced collaboration, sharing or recording. Distinguish musical conventions from universal claims about emotions; consonance/dissonance depend on acoustic and cultural context, not good/bad sounds. No hierarchy of traditions. Use practitioner-reviewed contextual sources, preserve attribution, respect restricted practices and rights. Carnatic/Hindustani/Tamil folk are broad and diverse traditions; do not imply one representative recording exhausts them. Contingent support listen, explain, model, compare or pause. Individual metadata, source/rights, specialist and Part A reconciliation pending. No new canonical IDs, methodology or runtime changes."
+    },
+    {
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "edited": "2026-12-05T06:42:29Z",
+      "rows": 35,
+      "sharedGuidance": "Shared readiness: voluntary interest, accessible representation, safe clear space, seated/imagined alternatives. No forced poses, stretches, jumps, touch, physical correction, performance or recording. Stop on discomfort; adult manages safety; formal technique under qualified instructor, not app-directed training. Do not infer feelings from facial expressions; distinguish fictional portrayal from actual inner state. Gesture meanings depend on context and tradition; specialist review for abhinaya, adavu and tala. Respect cultural context and rights; no hierarchy of dance traditions. Direct answer, refusal and stop override. Follow response with listening, explanation, reviewed demonstration or pause. Individual metadata, sources/rights, specialist review, canonical and cross-domain links pending."
     }
   ],
   "records": [
     {
       "conceptId": "art:ART-SUB-001-04",
+      "idStatus": "atlas-subkey",
       "label": "line weight",
       "practice": "LTP-01",
       "context": "Compare two strokes made with different pressure.",
@@ -56,6 +92,7 @@
     },
     {
       "conceptId": "art:ART-SUB-001-07",
+      "idStatus": "atlas-subkey",
       "label": "hatching and cross-hatching",
       "practice": "LTP-07",
       "context": "Draw parallel and crossing pencil marks.",
@@ -71,6 +108,7 @@
     },
     {
       "conceptId": "art:ART-SUB-002-05",
+      "idStatus": "atlas-subkey",
       "label": "negative shape",
       "practice": "LTP-01",
       "context": "Arrange paper shapes with gaps.",
@@ -86,6 +124,7 @@
     },
     {
       "conceptId": "art:ART-SUB-003-04",
+      "idStatus": "atlas-subkey",
       "label": "relief versus freestanding",
       "practice": "LTP-05",
       "context": "Compare a raised clay tile with a standalone model.",
@@ -101,6 +140,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-03",
+      "idStatus": "atlas-subkey",
       "label": "value",
       "practice": "LTP-01",
       "context": "Compare light and dark versions of one colour.",
@@ -116,6 +156,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-09",
+      "idStatus": "atlas-subkey",
       "label": "subtractive pigment mixing",
       "practice": "LTP-07",
       "context": "Mix small amounts of child-safe paints.",
@@ -131,6 +172,7 @@
     },
     {
       "conceptId": "art:ART-SUB-005-02",
+      "idStatus": "atlas-subkey",
       "label": "visual texture",
       "practice": "LTP-02",
       "context": "Look at a drawing of bark.",
@@ -146,6 +188,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-03",
+      "idStatus": "atlas-subkey",
       "label": "overlap and occlusion",
       "practice": "LTP-06",
       "context": "Place one paper shape partly over another.",
@@ -161,6 +204,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-02",
+      "idStatus": "atlas-subkey",
       "label": "symmetry and asymmetry",
       "practice": "LTP-05",
       "context": "Compare folded and uneven arrangements.",
@@ -176,6 +220,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-06",
+      "idStatus": "atlas-subkey",
       "label": "visual rhythm",
       "practice": "LTP-01",
       "context": "Arrange repeating curves.",
@@ -191,6 +236,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-08",
+      "idStatus": "atlas-subkey",
       "label": "light source and cast shadow",
       "practice": "LTP-07",
       "context": "Observe a safe lamp illuminating a model.",
@@ -206,6 +252,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-05",
+      "idStatus": "atlas-subkey",
       "label": "wet-on-wet",
       "practice": "LTP-07",
       "context": "Compare paint on wet and dry paper.",
@@ -221,6 +268,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-04",
+      "idStatus": "atlas-subkey",
       "label": "armature and support",
       "practice": "LTP-11",
       "context": "Use a safe cardboard support for a soft clay model.",
@@ -236,6 +284,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-09",
+      "idStatus": "atlas-subkey",
       "label": "mirror reversal",
       "practice": "LTP-07",
       "context": "Print a simple asymmetric foam stamp.",
@@ -251,6 +300,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-03",
+      "idStatus": "atlas-subkey",
       "label": "paper construction",
       "practice": "LTP-11",
       "context": "Fold a paper wing without sharp tools.",
@@ -266,6 +316,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-04",
+      "idStatus": "atlas-subkey",
       "label": "textile weaving",
       "practice": "LTP-06",
       "context": "Interlace wide paper strips.",
@@ -281,6 +332,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-01",
+      "idStatus": "atlas-subkey",
       "label": "description versus inference",
       "practice": "LTP-02",
       "context": "Look at a reviewed picture.",
@@ -296,6 +348,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-11",
+      "idStatus": "atlas-subkey",
       "label": "attribution and uncertainty",
       "practice": "LTP-02",
       "context": "Compare two reviewed museum labels.",
@@ -311,6 +364,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-05",
+      "idStatus": "atlas-subkey",
       "label": "iteration and variants",
       "practice": "LTP-09",
       "context": "Child chooses to revisit a drawing.",
@@ -326,6 +380,7 @@
     },
     {
       "conceptId": "art:ART-SUB-001-01",
+      "idStatus": "atlas-subkey",
       "label": "mark and stroke",
       "practice": "LTP-01",
       "context": "Make marks with a crayon",
@@ -341,6 +396,7 @@
     },
     {
       "conceptId": "art:ART-SUB-001-02",
+      "idStatus": "atlas-subkey",
       "label": "contour and outline",
       "practice": "LTP-01",
       "context": "Observe a leaf",
@@ -356,6 +412,7 @@
     },
     {
       "conceptId": "art:ART-SUB-001-03",
+      "idStatus": "atlas-subkey",
       "label": "gesture and movement",
       "practice": "LTP-11",
       "context": "Watch a ribbon move",
@@ -371,6 +428,7 @@
     },
     {
       "conceptId": "art:ART-SUB-001-05",
+      "idStatus": "atlas-subkey",
       "label": "direction and orientation",
       "practice": "LTP-05",
       "context": "Compare drawn paths",
@@ -386,6 +444,7 @@
     },
     {
       "conceptId": "art:ART-SUB-001-06",
+      "idStatus": "atlas-subkey",
       "label": "continuous and broken line",
       "practice": "LTP-01",
       "context": "Compare two drawn paths",
@@ -401,6 +460,7 @@
     },
     {
       "conceptId": "art:ART-SUB-001-08",
+      "idStatus": "atlas-subkey",
       "label": "implied line",
       "practice": "LTP-02",
       "context": "Arrange dots in a curve",
@@ -416,6 +476,7 @@
     },
     {
       "conceptId": "art:ART-SUB-002-01",
+      "idStatus": "atlas-subkey",
       "label": "geometric shapes",
       "practice": "LTP-01",
       "context": "Compare paper shapes",
@@ -431,6 +492,7 @@
     },
     {
       "conceptId": "art:ART-SUB-002-02",
+      "idStatus": "atlas-subkey",
       "label": "organic shapes",
       "practice": "LTP-05",
       "context": "Compare leaf and paper outlines",
@@ -446,6 +508,7 @@
     },
     {
       "conceptId": "art:ART-SUB-002-03",
+      "idStatus": "atlas-subkey",
       "label": "silhouette",
       "practice": "LTP-01",
       "context": "Observe a dark cutout",
@@ -461,6 +524,7 @@
     },
     {
       "conceptId": "art:ART-SUB-002-04",
+      "idStatus": "atlas-subkey",
       "label": "positive shape",
       "practice": "LTP-01",
       "context": "Arrange cutouts on paper",
@@ -476,6 +540,7 @@
     },
     {
       "conceptId": "art:ART-SUB-002-06",
+      "idStatus": "atlas-subkey",
       "label": "shape overlap",
       "practice": "LTP-06",
       "context": "Layer paper circles",
@@ -491,6 +556,7 @@
     },
     {
       "conceptId": "art:ART-SUB-002-07",
+      "idStatus": "atlas-subkey",
       "label": "shape transformation",
       "practice": "LTP-11",
       "context": "Rearrange flexible paper shapes",
@@ -506,6 +572,7 @@
     },
     {
       "conceptId": "art:ART-SUB-003-01",
+      "idStatus": "atlas-subkey",
       "label": "volume and mass",
       "practice": "LTP-07",
       "context": "Compare equal-sized clay and foam blocks",
@@ -521,6 +588,7 @@
     },
     {
       "conceptId": "art:ART-SUB-003-02",
+      "idStatus": "atlas-subkey",
       "label": "geometric solids",
       "practice": "LTP-01",
       "context": "Compare cube and sphere",
@@ -536,6 +604,7 @@
     },
     {
       "conceptId": "art:ART-SUB-003-03",
+      "idStatus": "atlas-subkey",
       "label": "organic forms",
       "practice": "LTP-05",
       "context": "Compare pebble and cube",
@@ -551,6 +620,7 @@
     },
     {
       "conceptId": "art:ART-SUB-003-05",
+      "idStatus": "atlas-subkey",
       "label": "surface and structure",
       "practice": "LTP-06",
       "context": "Compare folded and flat card",
@@ -566,6 +636,7 @@
     },
     {
       "conceptId": "art:ART-SUB-003-06",
+      "idStatus": "atlas-subkey",
       "label": "represented three-dimensionality",
       "practice": "LTP-02",
       "context": "Compare shaded and unshaded circles",
@@ -581,6 +652,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-01",
+      "idStatus": "atlas-subkey",
       "label": "light and colour perception",
       "practice": "LTP-07",
       "context": "Compare same paper under two safe lamps",
@@ -596,6 +668,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-02",
+      "idStatus": "atlas-subkey",
       "label": "hue",
       "practice": "LTP-01",
       "context": "Compare colour swatches",
@@ -611,6 +684,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-04",
+      "idStatus": "atlas-subkey",
       "label": "saturation and chroma",
       "practice": "LTP-01",
       "context": "Compare vivid and muted swatches",
@@ -626,6 +700,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-05",
+      "idStatus": "atlas-subkey",
       "label": "warm and cool relationships",
       "practice": "LTP-08",
       "context": "Compare colour arrangements",
@@ -641,6 +716,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-06",
+      "idStatus": "atlas-subkey",
       "label": "analogous colours",
       "practice": "LTP-05",
       "context": "Look at a demonstrated colour wheel",
@@ -656,6 +732,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-07",
+      "idStatus": "atlas-subkey",
       "label": "complementary colours",
       "practice": "LTP-05",
       "context": "Compare pairs on a specified artist colour wheel",
@@ -671,6 +748,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-08",
+      "idStatus": "atlas-subkey",
       "label": "additive light mixing",
       "practice": "LTP-07",
       "context": "Use a reviewed simulation of coloured lights",
@@ -686,6 +764,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-10",
+      "idStatus": "atlas-subkey",
       "label": "colour interaction",
       "practice": "LTP-02",
       "context": "Place identical swatches on different backgrounds",
@@ -701,6 +780,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-11",
+      "idStatus": "atlas-subkey",
       "label": "limited palette",
       "practice": "LTP-11",
       "context": "Choose a few safe paints",
@@ -716,6 +796,7 @@
     },
     {
       "conceptId": "art:ART-SUB-004-12",
+      "idStatus": "atlas-subkey",
       "label": "colour symbolism and context",
       "practice": "LTP-08",
       "context": "Compare reviewed cultural artworks with context",
@@ -731,6 +812,7 @@
     },
     {
       "conceptId": "art:ART-SUB-005-01",
+      "idStatus": "atlas-subkey",
       "label": "tactile texture",
       "practice": "LTP-01",
       "context": "Compare safe fabric samples",
@@ -746,6 +828,7 @@
     },
     {
       "conceptId": "art:ART-SUB-005-03",
+      "idStatus": "atlas-subkey",
       "label": "surface pattern versus texture",
       "practice": "LTP-02",
       "context": "Compare printed and raised dots",
@@ -761,6 +844,7 @@
     },
     {
       "conceptId": "art:ART-SUB-005-04",
+      "idStatus": "atlas-subkey",
       "label": "mark-making for texture",
       "practice": "LTP-11",
       "context": "Draw a furry animal",
@@ -776,6 +860,7 @@
     },
     {
       "conceptId": "art:ART-SUB-005-05",
+      "idStatus": "atlas-subkey",
       "label": "material grain",
       "practice": "LTP-01",
       "context": "Observe safe wood samples",
@@ -791,6 +876,7 @@
     },
     {
       "conceptId": "art:ART-SUB-005-06",
+      "idStatus": "atlas-subkey",
       "label": "texture contrast",
       "practice": "LTP-05",
       "context": "Compare smooth and rough paper",
@@ -806,6 +892,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-01",
+      "idStatus": "atlas-subkey",
       "label": "placement and proximity",
       "practice": "LTP-11",
       "context": "Arrange paper shapes",
@@ -821,6 +908,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-02",
+      "idStatus": "atlas-subkey",
       "label": "foreground middle ground background",
       "practice": "LTP-01",
       "context": "View a landscape picture",
@@ -836,6 +924,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-04",
+      "idStatus": "atlas-subkey",
       "label": "relative scale",
       "practice": "LTP-05",
       "context": "Compare drawn trees at different apparent distances",
@@ -851,6 +940,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-05",
+      "idStatus": "atlas-subkey",
       "label": "horizon and eye level",
       "practice": "LTP-01",
       "context": "Observe a level open landscape safely",
@@ -866,6 +956,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-06",
+      "idStatus": "atlas-subkey",
       "label": "one-point perspective",
       "practice": "LTP-06",
       "context": "View a demonstrated straight corridor drawing",
@@ -881,6 +972,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-07",
+      "idStatus": "atlas-subkey",
       "label": "two-point perspective",
       "practice": "LTP-06",
       "context": "View a demonstrated corner drawing",
@@ -896,6 +988,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-08",
+      "idStatus": "atlas-subkey",
       "label": "atmospheric perspective",
       "practice": "LTP-01",
       "context": "Compare near and distant hills in a photo",
@@ -911,6 +1004,7 @@
     },
     {
       "conceptId": "art:ART-SUB-006-09",
+      "idStatus": "atlas-subkey",
       "label": "non-Western spatial conventions",
       "practice": "LTP-08",
       "context": "Compare contextualized artworks using different spatial systems",
@@ -926,6 +1020,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-01",
+      "idStatus": "atlas-subkey",
       "label": "visual balance",
       "practice": "LTP-11",
       "context": "Arrange shapes on a page",
@@ -941,6 +1036,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-03",
+      "idStatus": "atlas-subkey",
       "label": "contrast",
       "practice": "LTP-01",
       "context": "Compare dark and light marks",
@@ -956,6 +1052,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-04",
+      "idStatus": "atlas-subkey",
       "label": "emphasis and focal point",
       "practice": "LTP-11",
       "context": "Arrange a picture",
@@ -971,6 +1068,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-05",
+      "idStatus": "atlas-subkey",
       "label": "visual hierarchy",
       "practice": "LTP-02",
       "context": "Look at a simple poster",
@@ -986,6 +1084,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-07",
+      "idStatus": "atlas-subkey",
       "label": "repetition and pattern",
       "practice": "LTP-04",
       "context": "Arrange repeating shapes",
@@ -1001,6 +1100,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-08",
+      "idStatus": "atlas-subkey",
       "label": "proportion",
       "practice": "LTP-05",
       "context": "Compare two drawings of a leaf",
@@ -1016,6 +1116,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-09",
+      "idStatus": "atlas-subkey",
       "label": "scale",
       "practice": "LTP-11",
       "context": "Draw the same object at two sizes",
@@ -1031,6 +1132,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-10",
+      "idStatus": "atlas-subkey",
       "label": "unity and variety",
       "practice": "LTP-02",
       "context": "Compare a collage with repeated and different shapes",
@@ -1046,6 +1148,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-11",
+      "idStatus": "atlas-subkey",
       "label": "movement and visual path",
       "practice": "LTP-01",
       "context": "Look at a picture with curved lines",
@@ -1061,6 +1164,7 @@
     },
     {
       "conceptId": "art:ART-SUB-007-12",
+      "idStatus": "atlas-subkey",
       "label": "cropping and framing",
       "practice": "LTP-11",
       "context": "Use a paper viewing frame",
@@ -1076,6 +1180,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-01",
+      "idStatus": "atlas-subkey",
       "label": "looking versus remembering",
       "practice": "LTP-09",
       "context": "Child chooses to compare memory sketch and object",
@@ -1091,6 +1196,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-02",
+      "idStatus": "atlas-subkey",
       "label": "contour observation",
       "practice": "LTP-01",
       "context": "Observe a shell",
@@ -1106,6 +1212,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-03",
+      "idStatus": "atlas-subkey",
       "label": "relative proportion",
       "practice": "LTP-05",
       "context": "Observe a flower and stem",
@@ -1121,6 +1228,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-04",
+      "idStatus": "atlas-subkey",
       "label": "angle comparison",
       "practice": "LTP-01",
       "context": "Compare branches in a photo",
@@ -1136,6 +1244,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-05",
+      "idStatus": "atlas-subkey",
       "label": "negative-space observation",
       "practice": "LTP-01",
       "context": "Observe gaps between safe objects",
@@ -1151,6 +1260,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-06",
+      "idStatus": "atlas-subkey",
       "label": "gesture sketching",
       "practice": "LTP-11",
       "context": "Observe a moving ribbon",
@@ -1166,6 +1276,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-07",
+      "idStatus": "atlas-subkey",
       "label": "value shading",
       "practice": "LTP-07",
       "context": "Compare pencil pressure on paper",
@@ -1181,6 +1292,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-09",
+      "idStatus": "atlas-subkey",
       "label": "measuring and sighting",
       "practice": "LTP-07",
       "context": "Compare object lengths with a paper strip",
@@ -1196,6 +1308,7 @@
     },
     {
       "conceptId": "art:ART-SUB-008-10",
+      "idStatus": "atlas-subkey",
       "label": "observational interpretation",
       "practice": "LTP-11",
       "context": "Choose a detail of an observed leaf",
@@ -1211,6 +1324,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-01",
+      "idStatus": "atlas-subkey",
       "label": "pigment and binder",
       "practice": "LTP-06",
       "context": "Compare reviewed paint ingredient diagrams",
@@ -1226,6 +1340,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-02",
+      "idStatus": "atlas-subkey",
       "label": "surface and ground",
       "practice": "LTP-07",
       "context": "Paint on smooth and textured card",
@@ -1241,6 +1356,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-03",
+      "idStatus": "atlas-subkey",
       "label": "wash and dilution",
       "practice": "LTP-07",
       "context": "Add water to washable watercolour",
@@ -1256,6 +1372,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-04",
+      "idStatus": "atlas-subkey",
       "label": "opacity and transparency",
       "practice": "LTP-01",
       "context": "Compare paint samples over a dark line",
@@ -1271,6 +1388,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-06",
+      "idStatus": "atlas-subkey",
       "label": "wet-on-dry",
       "practice": "LTP-07",
       "context": "Apply paint to dry paper",
@@ -1286,6 +1404,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-07",
+      "idStatus": "atlas-subkey",
       "label": "brush mark and tool control",
       "practice": "LTP-11",
       "context": "Compare broad and narrow brushes",
@@ -1301,6 +1420,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-08",
+      "idStatus": "atlas-subkey",
       "label": "layering and glazing",
       "practice": "LTP-07",
       "context": "Apply transparent washable paint over a dry layer",
@@ -1316,6 +1436,7 @@
     },
     {
       "conceptId": "art:ART-SUB-009-09",
+      "idStatus": "atlas-subkey",
       "label": "painting conservation basics",
       "practice": "LTP-06",
       "context": "View reviewed museum display examples",
@@ -1331,6 +1452,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-01",
+      "idStatus": "atlas-subkey",
       "label": "additive modelling",
       "practice": "LTP-11",
       "context": "Build a soft clay form",
@@ -1346,6 +1468,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-02",
+      "idStatus": "atlas-subkey",
       "label": "subtractive carving as historical technique",
       "practice": "LTP-06",
       "context": "View reviewed carving demonstration",
@@ -1361,6 +1484,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-03",
+      "idStatus": "atlas-subkey",
       "label": "assemblage",
       "practice": "LTP-11",
       "context": "Arrange large safe found objects",
@@ -1376,6 +1500,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-05",
+      "idStatus": "atlas-subkey",
       "label": "relief sculpture",
       "practice": "LTP-01",
       "context": "Observe raised clay design",
@@ -1391,6 +1516,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-06",
+      "idStatus": "atlas-subkey",
       "label": "freestanding sculpture",
       "practice": "LTP-05",
       "context": "View a stable model from different sides",
@@ -1406,6 +1532,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-07",
+      "idStatus": "atlas-subkey",
       "label": "scale and site",
       "practice": "LTP-11",
       "context": "Compare model with photo of public sculpture",
@@ -1421,6 +1548,7 @@
     },
     {
       "conceptId": "art:ART-SUB-010-08",
+      "idStatus": "atlas-subkey",
       "label": "material stability",
       "practice": "LTP-07",
       "context": "Compare two small paper models",
@@ -1436,6 +1564,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-01",
+      "idStatus": "atlas-subkey",
       "label": "matrix and impression",
       "practice": "LTP-06",
       "context": "Use a foam stamp",
@@ -1451,6 +1580,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-02",
+      "idStatus": "atlas-subkey",
       "label": "relief printing",
       "practice": "LTP-07",
       "context": "Print with a raised foam design",
@@ -1466,6 +1596,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-03",
+      "idStatus": "atlas-subkey",
       "label": "intaglio overview",
       "practice": "LTP-06",
       "context": "View a reviewed cross-section diagram",
@@ -1481,6 +1612,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-04",
+      "idStatus": "atlas-subkey",
       "label": "planographic overview",
       "practice": "LTP-06",
       "context": "View reviewed lithography diagram",
@@ -1496,6 +1628,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-05",
+      "idStatus": "atlas-subkey",
       "label": "screen printing overview",
       "practice": "LTP-06",
       "context": "View reviewed mesh and stencil diagram",
@@ -1511,6 +1644,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-06",
+      "idStatus": "atlas-subkey",
       "label": "monotype",
       "practice": "LTP-07",
       "context": "Transfer washable paint from a smooth tray to paper",
@@ -1526,6 +1660,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-07",
+      "idStatus": "atlas-subkey",
       "label": "registration",
       "practice": "LTP-11",
       "context": "Align two paper stamps",
@@ -1541,6 +1676,7 @@
     },
     {
       "conceptId": "art:ART-SUB-011-08",
+      "idStatus": "atlas-subkey",
       "label": "edition and variation",
       "practice": "LTP-09",
       "context": "Compare prints from the same foam stamp",
@@ -1556,6 +1692,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-01",
+      "idStatus": "atlas-subkey",
       "label": "material properties",
       "practice": "LTP-05",
       "context": "Compare cloth and card",
@@ -1571,6 +1708,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-02",
+      "idStatus": "atlas-subkey",
       "label": "joining and fastening",
       "practice": "LTP-11",
       "context": "Join paper with safe tape or tabs",
@@ -1586,6 +1724,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-05",
+      "idStatus": "atlas-subkey",
       "label": "textile dyeing overview",
       "practice": "LTP-06",
       "context": "View reviewed dyeing demonstration",
@@ -1601,6 +1740,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-06",
+      "idStatus": "atlas-subkey",
       "label": "ceramic forming overview",
       "practice": "LTP-11",
       "context": "Shape child-safe modelling clay",
@@ -1616,6 +1756,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-07",
+      "idStatus": "atlas-subkey",
       "label": "woodworking overview",
       "practice": "LTP-06",
       "context": "View reviewed wooden joint diagram",
@@ -1631,6 +1772,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-08",
+      "idStatus": "atlas-subkey",
       "label": "metal craft overview",
       "practice": "LTP-01",
       "context": "View reviewed examples of hammered metal craft",
@@ -1646,6 +1788,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-09",
+      "idStatus": "atlas-subkey",
       "label": "tool and material safety",
       "practice": "LTP-06",
       "context": "Adult demonstrates safe paper tools",
@@ -1661,6 +1804,7 @@
     },
     {
       "conceptId": "art:ART-SUB-012-10",
+      "idStatus": "atlas-subkey",
       "label": "craft labour and cultural attribution",
       "practice": "LTP-08",
       "context": "View a reviewed artisan story",
@@ -1676,6 +1820,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-02",
+      "idStatus": "atlas-subkey",
       "label": "formal analysis",
       "practice": "LTP-01",
       "context": "View an accessible artwork",
@@ -1691,6 +1836,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-03",
+      "idStatus": "atlas-subkey",
       "label": "subject and iconography",
       "practice": "LTP-02",
       "context": "View artwork with reviewed contextual notes",
@@ -1706,6 +1852,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-04",
+      "idStatus": "atlas-subkey",
       "label": "symbol and metaphor",
       "practice": "LTP-04",
       "context": "View a contextualized symbolic image",
@@ -1721,6 +1868,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-05",
+      "idStatus": "atlas-subkey",
       "label": "artist intention versus audience reading",
       "practice": "LTP-08",
       "context": "Compare an artist statement with own response",
@@ -1736,6 +1884,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-06",
+      "idStatus": "atlas-subkey",
       "label": "historical context",
       "practice": "LTP-05",
       "context": "Read a short reviewed account of an artwork's time",
@@ -1751,6 +1900,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-07",
+      "idStatus": "atlas-subkey",
       "label": "evidence-based interpretation",
       "practice": "LTP-02",
       "context": "Child offers an interpretation of a picture",
@@ -1766,6 +1916,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-08",
+      "idStatus": "atlas-subkey",
       "label": "multiple readings",
       "practice": "LTP-08",
       "context": "Two people voluntarily share interpretations",
@@ -1781,6 +1932,7 @@
     },
     {
       "conceptId": "art:ART-SUB-013-09",
+      "idStatus": "atlas-subkey",
       "label": "ethical interpretation",
       "practice": "LTP-08",
       "context": "View a reviewed portrayal of a community",
@@ -1796,6 +1948,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-01",
+      "idStatus": "atlas-subkey",
       "label": "chronology and periodization",
       "practice": "LTP-05",
       "context": "Compare two dated artworks",
@@ -1811,6 +1964,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-02",
+      "idStatus": "atlas-subkey",
       "label": "artist and workshop",
       "practice": "LTP-06",
       "context": "View reviewed account of a workshop",
@@ -1826,6 +1980,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-03",
+      "idStatus": "atlas-subkey",
       "label": "community and tradition",
       "practice": "LTP-08",
       "context": "View a reviewed artisan interview",
@@ -1841,6 +1996,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-04",
+      "idStatus": "atlas-subkey",
       "label": "patronage and institutions",
       "practice": "LTP-06",
       "context": "Read a reviewed account of a commissioned artwork",
@@ -1856,6 +2012,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-05",
+      "idStatus": "atlas-subkey",
       "label": "materials and trade",
       "practice": "LTP-05",
       "context": "View a sourced map of material origins",
@@ -1871,6 +2028,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-06",
+      "idStatus": "atlas-subkey",
       "label": "style and movement",
       "practice": "LTP-01",
       "context": "Compare contextualized works from two artistic movements",
@@ -1886,6 +2044,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-07",
+      "idStatus": "atlas-subkey",
       "label": "cultural transmission",
       "practice": "LTP-05",
       "context": "Read a reviewed account of a craft taught across generations",
@@ -1901,6 +2060,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-08",
+      "idStatus": "atlas-subkey",
       "label": "colonial collecting and provenance",
       "practice": "LTP-02",
       "context": "Read age-accessible documented ownership history",
@@ -1916,6 +2076,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-09",
+      "idStatus": "atlas-subkey",
       "label": "conservation and restoration",
       "practice": "LTP-06",
       "context": "Compare reviewed before-and-after conservation images",
@@ -1931,6 +2092,7 @@
     },
     {
       "conceptId": "art:ART-SUB-014-10",
+      "idStatus": "atlas-subkey",
       "label": "contemporary living traditions",
       "practice": "LTP-09",
       "context": "Compare sourced historical and present-day craft examples",
@@ -1946,6 +2108,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-01",
+      "idStatus": "atlas-subkey",
       "label": "exploratory studies",
       "practice": "LTP-11",
       "context": "Child wants to try a new drawing idea",
@@ -1961,6 +2124,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-02",
+      "idStatus": "atlas-subkey",
       "label": "idea generation",
       "practice": "LTP-04",
       "context": "Child seeks ideas for a picture",
@@ -1976,6 +2140,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-03",
+      "idStatus": "atlas-subkey",
       "label": "material experimentation",
       "practice": "LTP-07",
       "context": "Compare safe crayons on two papers",
@@ -1991,6 +2156,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-04",
+      "idStatus": "atlas-subkey",
       "label": "feedback and critique",
       "practice": "LTP-08",
       "context": "Child requests feedback on own work",
@@ -2006,6 +2172,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-06",
+      "idStatus": "atlas-subkey",
       "label": "artistic intention",
       "practice": "LTP-02",
       "context": "Child voluntarily discusses a creation",
@@ -2021,6 +2188,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-07",
+      "idStatus": "atlas-subkey",
       "label": "selection and curation",
       "practice": "LTP-11",
       "context": "Child chooses whether to display creations",
@@ -2036,6 +2204,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-08",
+      "idStatus": "atlas-subkey",
       "label": "process documentation",
       "practice": "LTP-09",
       "context": "Child opts to keep a record of making",
@@ -2051,6 +2220,7 @@
     },
     {
       "conceptId": "art:ART-SUB-015-09",
+      "idStatus": "atlas-subkey",
       "label": "presentation and reflection",
       "practice": "LTP-09",
       "context": "Child voluntarily revisits a completed or unfinished creation",
@@ -2063,6 +2233,1944 @@
       "status": "draft",
       "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
       "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-001/pulse-versus-rhythm",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-001",
+      "label": "pulse versus rhythm",
+      "practice": "LTP-05",
+      "context": "Tap steady beats while adult claps a varied pattern",
+      "question": "Which pattern stays steady?",
+      "vocabulary": {
+        "word": "pulse",
+        "meaning": "A recurring underlying beat",
+        "example": "The pulse continues while the rhythm changes."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-002/rhythmic-variation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-002",
+      "label": "rhythmic variation",
+      "practice": "LTP-04",
+      "context": "Child chooses a clapping pattern",
+      "question": "How could you change the pattern?",
+      "vocabulary": {
+        "word": "variation",
+        "meaning": "A changed version of an idea",
+        "example": "This rhythm is a variation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-003/silence",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-003",
+      "label": "silence",
+      "practice": "LTP-01",
+      "context": "Listen to a short original phrase with pauses",
+      "question": "Where do you hear a pause?",
+      "vocabulary": {
+        "word": "rest",
+        "meaning": "A period of silence in a musical part",
+        "example": "A rest separates the sounds."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-004/relative-speed",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-004",
+      "label": "relative speed",
+      "practice": "LTP-05",
+      "context": "Hear the same original phrase at two speeds",
+      "question": "Which version moves more slowly?",
+      "vocabulary": {
+        "word": "tempo",
+        "meaning": "Speed of the musical beat",
+        "example": "The second version has a slower tempo."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-005/frequency",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-005",
+      "label": "frequency",
+      "practice": "LTP-06",
+      "context": "Compare two reviewed wave animations with audio",
+      "question": "Which wave repeats more times in the same interval?",
+      "vocabulary": {
+        "word": "frequency",
+        "meaning": "Number of cycles per unit time",
+        "example": "A higher frequency usually produces a higher pitch."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-006/dynamic-contrast",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-006",
+      "label": "dynamic contrast",
+      "practice": "LTP-01",
+      "context": "Listen at comfortable volume to soft and louder notes",
+      "question": "Which note sounds softer?",
+      "vocabulary": {
+        "word": "dynamics",
+        "meaning": "Relative loudness and softness in music",
+        "example": "The phrase has changing dynamics."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-007/sound-source",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-007",
+      "label": "sound source",
+      "practice": "LTP-02",
+      "context": "Compare two instruments playing same pitch",
+      "question": "What difference do you hear between the sounds?",
+      "vocabulary": {
+        "word": "timbre",
+        "meaning": "Distinctive quality of a sound",
+        "example": "Flute and violin have different timbres."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-008/melodic-contour",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-008",
+      "label": "melodic contour",
+      "practice": "LTP-01",
+      "context": "Hear an original rising and falling tune",
+      "question": "Where does the tune begin to move downward?",
+      "vocabulary": {
+        "word": "contour",
+        "meaning": "Overall shape of pitch movement",
+        "example": "The melody has a rising contour."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-009/cyclic-organization",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-009",
+      "label": "cyclic organization",
+      "practice": "LTP-05",
+      "context": "Adult demonstrates a reviewed tala cycle",
+      "question": "Where does the cycle begin again?",
+      "vocabulary": {
+        "word": "cycle",
+        "meaning": "A sequence that returns to its beginning",
+        "example": "The rhythmic cycle repeats."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-010/graphic-notation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-010",
+      "label": "graphic notation",
+      "practice": "LTP-11",
+      "context": "Child invents a short sound sequence",
+      "question": "What marks could help you remember the sounds?",
+      "vocabulary": {
+        "word": "notation",
+        "meaning": "Symbols used to record music",
+        "example": "Dots can represent sounds in your own notation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-011/layered-listening",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-011",
+      "label": "layered listening",
+      "practice": "LTP-01",
+      "context": "Hear two accessible simultaneous sound parts",
+      "question": "Which sound would you like to follow?",
+      "vocabulary": {
+        "word": "layer",
+        "meaning": "One part among several simultaneous sounds",
+        "example": "The drum forms one sound layer."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-012/coordination",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-012",
+      "label": "coordination",
+      "practice": "LTP-08",
+      "context": "Two willing people make sounds together",
+      "question": "How could you help your sounds fit together?",
+      "vocabulary": {
+        "word": "coordination",
+        "meaning": "Organizing actions together",
+        "example": "The players coordinate their entries."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-013/rhythmic-invention",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-013",
+      "label": "rhythmic invention",
+      "practice": "LTP-04",
+      "context": "Child wants to invent a response to a clap",
+      "question": "What rhythm would you try in reply?",
+      "vocabulary": {
+        "word": "improvisation",
+        "meaning": "Creating music while performing",
+        "example": "She improvises a short rhythm."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-014/musical-storytelling",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-014",
+      "label": "musical storytelling",
+      "practice": "LTP-11",
+      "context": "Child imagines a dragonfly journey",
+      "question": "What sound could represent its landing?",
+      "vocabulary": {
+        "word": "motif",
+        "meaning": "A short recognizable musical idea",
+        "example": "A soft motif represents the landing."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-015/oral-transmission",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-015",
+      "label": "oral transmission",
+      "practice": "LTP-05",
+      "context": "View reviewed musician interview",
+      "question": "How does the musician describe learning the song?",
+      "vocabulary": {
+        "word": "oral transmission",
+        "meaning": "Passing knowledge through spoken or performed practice",
+        "example": "Songs may be learned through oral transmission."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-016/drone-versus-chordal-accompaniment",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-016",
+      "label": "drone versus chordal accompaniment",
+      "practice": "LTP-05",
+      "context": "Hear reviewed examples with sustained drone and changing chords",
+      "question": "Which accompaniment stays on the same pitch or pitches?",
+      "vocabulary": {
+        "word": "drone",
+        "meaning": "A sustained or repeated supporting pitch or pitches",
+        "example": "A drone supports the melody."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-017/repetition-and-contrast",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-017",
+      "label": "repetition and contrast",
+      "practice": "LTP-02",
+      "context": "Hear short original ABA example",
+      "question": "Which section sounds familiar when it returns?",
+      "vocabulary": {
+        "word": "section",
+        "meaning": "A distinct part of a musical work",
+        "example": "The opening section returns."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18815687aad5d22f491965",
+      "page": "R2.2-B3a — Music branch reconciliation and inquiry starter registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-001/steady-pulse",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-001",
+      "label": "steady pulse",
+      "practice": "LTP-01",
+      "context": "Hear a short original steady beat",
+      "question": "Which taps arrive at equal intervals?",
+      "vocabulary": {
+        "word": "steady pulse",
+        "meaning": "Regular underlying beat",
+        "example": "The taps keep a steady pulse."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-001/internal-pulse",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-001",
+      "label": "internal pulse",
+      "practice": "LTP-07",
+      "context": "Tap along then pause the adult beat briefly",
+      "question": "Where would the next beat fall?",
+      "vocabulary": {
+        "word": "internal pulse",
+        "meaning": "A mentally maintained sense of beat",
+        "example": "She continues the beat during silence."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-001/pulse-grouping",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-001",
+      "label": "pulse grouping",
+      "practice": "LTP-05",
+      "context": "Hear repeating groups of three taps",
+      "question": "How many beats are in each group?",
+      "vocabulary": {
+        "word": "grouping",
+        "meaning": "Organizing beats into sets",
+        "example": "The beats form groups of three."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-002/repetition",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-002",
+      "label": "repetition",
+      "practice": "LTP-01",
+      "context": "Hear an original repeating clap sequence",
+      "question": "Which part returns?",
+      "vocabulary": {
+        "word": "repetition",
+        "meaning": "Recurrence of an idea",
+        "example": "The clap pattern repeats."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-002/syncopation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-002",
+      "label": "syncopation",
+      "practice": "LTP-02",
+      "context": "Hear a demonstrated steady pulse with offbeat accents",
+      "question": "Where does the accent fall relative to the beat?",
+      "vocabulary": {
+        "word": "syncopation",
+        "meaning": "Emphasis that disrupts expected metric accents",
+        "example": "An offbeat accent can create syncopation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-002/rhythmic-motifs",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-002",
+      "label": "rhythmic motifs",
+      "practice": "LTP-11",
+      "context": "Child invents a short tap pattern",
+      "question": "Which short pattern would you bring back?",
+      "vocabulary": {
+        "word": "rhythmic motif",
+        "meaning": "A recognizable short rhythmic idea",
+        "example": "The same tap motif returns."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-002/polyrhythm",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-002",
+      "label": "polyrhythm",
+      "practice": "LTP-05",
+      "context": "Hear a reviewed two-against-three demonstration",
+      "question": "How do the two patterns fit within the same interval?",
+      "vocabulary": {
+        "word": "polyrhythm",
+        "meaning": "Simultaneous contrasting rhythmic patterns",
+        "example": "Two and three evenly spaced taps can form a polyrhythm."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-003/relative-duration",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-003",
+      "label": "relative duration",
+      "practice": "LTP-01",
+      "context": "Compare two comfortable tones",
+      "question": "Which sound lasts longer?",
+      "vocabulary": {
+        "word": "duration",
+        "meaning": "Length of time a sound or silence lasts",
+        "example": "The second note has a longer duration."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-003/sustained-sound",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-003",
+      "label": "sustained sound",
+      "practice": "LTP-06",
+      "context": "Hear a held note and a short note",
+      "question": "What happens to the sound while the note is held?",
+      "vocabulary": {
+        "word": "sustain",
+        "meaning": "Continuing a sound over time",
+        "example": "The singer sustains the note."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-003/subdivision",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-003",
+      "label": "subdivision",
+      "practice": "LTP-05",
+      "context": "Hear one beat divided into two equal taps",
+      "question": "How many smaller taps fit inside one beat?",
+      "vocabulary": {
+        "word": "subdivision",
+        "meaning": "Division of a beat into smaller time units",
+        "example": "Two equal taps subdivide the beat."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-003/duration-notation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-003",
+      "label": "duration notation",
+      "practice": "LTP-11",
+      "context": "Compare demonstrated long and short note symbols",
+      "question": "Which symbol could record the longer sound?",
+      "vocabulary": {
+        "word": "note value",
+        "meaning": "Relative duration represented by a musical symbol",
+        "example": "A half note lasts twice a quarter note in standard notation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-004/tempo-measurement",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-004",
+      "label": "tempo measurement",
+      "practice": "LTP-07",
+      "context": "Count steady beats in a measured interval",
+      "question": "How many beats occur in fifteen seconds?",
+      "vocabulary": {
+        "word": "BPM",
+        "meaning": "Beats per minute",
+        "example": "Fifteen beats in fifteen seconds equal sixty BPM."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-004/accelerando",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-004",
+      "label": "accelerando",
+      "practice": "LTP-01",
+      "context": "Hear a phrase gradually speeding up",
+      "question": "How does the beat speed change?",
+      "vocabulary": {
+        "word": "accelerando",
+        "meaning": "Gradually increasing tempo",
+        "example": "The music speeds up in an accelerando."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-004/ritardando",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-004",
+      "label": "ritardando",
+      "practice": "LTP-01",
+      "context": "Hear a phrase gradually slowing",
+      "question": "How does the beat change near the end?",
+      "vocabulary": {
+        "word": "ritardando",
+        "meaning": "Gradually decreasing tempo",
+        "example": "The ending slows in a ritardando."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-005/high-and-low",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-005",
+      "label": "high and low",
+      "practice": "LTP-01",
+      "context": "Hear two notes of similar loudness",
+      "question": "Which note sounds higher?",
+      "vocabulary": {
+        "word": "pitch",
+        "meaning": "Perceived highness or lowness of a sound",
+        "example": "The second note has a higher pitch."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-005/intervals",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-005",
+      "label": "intervals",
+      "practice": "LTP-05",
+      "context": "Hear two pairs of notes with different pitch distances",
+      "question": "Which pair sounds farther apart in pitch?",
+      "vocabulary": {
+        "word": "interval",
+        "meaning": "Pitch distance between notes",
+        "example": "An octave is an interval."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-005/octaves",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-005",
+      "label": "octaves",
+      "practice": "LTP-06",
+      "context": "Compare reviewed tones at 220 and 440 Hz",
+      "question": "How do the two frequencies compare?",
+      "vocabulary": {
+        "word": "octave",
+        "meaning": "Interval corresponding to a doubling of frequency",
+        "example": "440 Hz is an octave above 220 Hz."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-005/scales",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-005",
+      "label": "scales",
+      "practice": "LTP-01",
+      "context": "Hear a demonstrated ascending scale",
+      "question": "Which pitches return when the scale is repeated?",
+      "vocabulary": {
+        "word": "scale",
+        "meaning": "Ordered collection of pitches",
+        "example": "The musician plays an ascending scale."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-005/swara",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-005",
+      "label": "swara",
+      "practice": "LTP-05",
+      "context": "Hear specialist-reviewed Sa and Pa relative to a chosen tonic",
+      "question": "Which sound is used as the reference Sa?",
+      "vocabulary": {
+        "word": "swara",
+        "meaning": "A musical pitch or note in Indian musical practice",
+        "example": "Sa serves as the tonic reference."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-005/intonation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-005",
+      "label": "intonation",
+      "practice": "LTP-07",
+      "context": "Compare reviewed recordings of a target note and a slightly shifted note",
+      "question": "Which sound is closer to the reference pitch?",
+      "vocabulary": {
+        "word": "intonation",
+        "meaning": "Accuracy or shaping of pitch in musical context",
+        "example": "The musician adjusts intonation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-006/relative-loudness",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-006",
+      "label": "relative loudness",
+      "practice": "LTP-01",
+      "context": "Hear two safe-volume versions of same note",
+      "question": "Which version sounds quieter?",
+      "vocabulary": {
+        "word": "loudness",
+        "meaning": "Perceived strength of sound",
+        "example": "The quieter note has lower perceived loudness."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-006/crescendo",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-006",
+      "label": "crescendo",
+      "practice": "LTP-01",
+      "context": "Hear a gradual increase within safe volume",
+      "question": "How does the loudness change?",
+      "vocabulary": {
+        "word": "crescendo",
+        "meaning": "Gradual increase in musical loudness",
+        "example": "The phrase grows louder in a crescendo."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-006/decrescendo",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-006",
+      "label": "decrescendo",
+      "practice": "LTP-01",
+      "context": "Hear a gradual decrease in loudness",
+      "question": "What happens to the loudness near the end?",
+      "vocabulary": {
+        "word": "decrescendo",
+        "meaning": "Gradual decrease in musical loudness",
+        "example": "The phrase becomes softer."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-007/vibration",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-007",
+      "label": "vibration",
+      "practice": "LTP-06",
+      "context": "Observe a safely plucked string in a reviewed slow-motion clip",
+      "question": "What moves when the string makes a sound?",
+      "vocabulary": {
+        "word": "vibration",
+        "meaning": "Repeated movement around a resting position",
+        "example": "The string vibrates."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-007/instrument-materials",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-007",
+      "label": "instrument materials",
+      "practice": "LTP-07",
+      "context": "Compare reviewed instrument recordings with construction details; explain that multiple properties affect sound",
+      "question": "What differences can you hear between these instruments?",
+      "vocabulary": {
+        "word": "timbre",
+        "meaning": "Sound quality that helps distinguish sounds of similar pitch and loudness",
+        "example": "Two instruments playing the same note can have different timbres."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-007/harmonic-spectrum",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-007",
+      "label": "harmonic spectrum",
+      "practice": "LTP-06",
+      "context": "Compare reviewed spectra of same-pitch instrument sounds",
+      "question": "Which frequency components differ between the two sounds?",
+      "vocabulary": {
+        "word": "harmonic",
+        "meaning": "Frequency component at an integer multiple of a fundamental",
+        "example": "A tone may contain several harmonics."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-007/articulation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-007",
+      "label": "articulation",
+      "practice": "LTP-11",
+      "context": "Hear detached and connected versions of an original phrase",
+      "question": "How would you describe the difference between the notes?",
+      "vocabulary": {
+        "word": "articulation",
+        "meaning": "How notes are started, connected and ended",
+        "example": "Detached notes have a different articulation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881339859f9010555cc3b",
+      "page": "R2.2-B3b — Musical foundations and acoustics inquiry registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-008/phrase",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-008",
+      "label": "phrase",
+      "practice": "LTP-01",
+      "context": "Hear an original tune with two clear phrases",
+      "question": "Where does the first musical idea seem to end?",
+      "vocabulary": {
+        "word": "phrase",
+        "meaning": "A coherent musical unit",
+        "example": "The second phrase answers the first."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-008/motif",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-008",
+      "label": "motif",
+      "practice": "LTP-02",
+      "context": "Hear an original tune with a recurring short idea",
+      "question": "Which short tune keeps returning?",
+      "vocabulary": {
+        "word": "motif",
+        "meaning": "A short recognizable musical idea",
+        "example": "The opening motif returns."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-008/ornamentation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-008",
+      "label": "ornamentation",
+      "practice": "LTP-05",
+      "context": "Hear a specialist-reviewed plain and ornamented phrase",
+      "question": "How does the movement between notes differ?",
+      "vocabulary": {
+        "word": "ornamentation",
+        "meaning": "Musical elaboration of notes or phrases",
+        "example": "An ornament changes how a note is approached."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-008/raga-as-melodic-framework",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-008",
+      "label": "raga as melodic framework",
+      "practice": "LTP-06",
+      "context": "Hear reviewed characteristic phrases of one raga after explanation",
+      "question": "Which melodic movements recur in these examples?",
+      "vocabulary": {
+        "word": "raga",
+        "meaning": "A melodic framework with characteristic pitches, movements and conventions",
+        "example": "A raga guides melodic invention."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-009/beat-grouping",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-009",
+      "label": "beat grouping",
+      "practice": "LTP-05",
+      "context": "Hear demonstrated groups of two and three beats",
+      "question": "How many beats occur before each group begins again?",
+      "vocabulary": {
+        "word": "meter",
+        "meaning": "Organization of beats into recurring metric patterns",
+        "example": "A waltz commonly has triple meter."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-009/accent",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-009",
+      "label": "accent",
+      "practice": "LTP-01",
+      "context": "Hear a pattern with a comfortably emphasized beat",
+      "question": "Which beat stands out?",
+      "vocabulary": {
+        "word": "accent",
+        "meaning": "Emphasis on a musical event",
+        "example": "The first beat has an accent."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-009/avartana",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-009",
+      "label": "avartana",
+      "practice": "LTP-05",
+      "context": "Observe a reviewed Carnatic tala demonstration",
+      "question": "Where does one complete tala cycle end?",
+      "vocabulary": {
+        "word": "avartana",
+        "meaning": "One complete cycle of a tala",
+        "example": "The phrase spans an avartana."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-009/tala-gestures",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-009",
+      "label": "tala gestures",
+      "practice": "LTP-01",
+      "context": "Observe a reviewed demonstration of a specified tala",
+      "question": "Which gesture follows the first clap?",
+      "vocabulary": {
+        "word": "tala gesture",
+        "meaning": "A hand action marking a tala's organization",
+        "example": "The performer marks the tala with hand gestures."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-009/subdivision",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-009",
+      "label": "subdivision",
+      "practice": "LTP-07",
+      "context": "Hear a reviewed example of equal subdivisions of a beat",
+      "question": "How many smaller pulses fit within this beat?",
+      "vocabulary": {
+        "word": "subdivision",
+        "meaning": "Division of a beat into smaller time units",
+        "example": "Four equal subdivisions fit within one beat."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-010/staff-notation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-010",
+      "label": "staff notation",
+      "practice": "LTP-05",
+      "context": "Explain the clef first; compare ascending adjacent natural notes in the same clef without accidentals or key-signature alterations",
+      "question": "How do these note positions change as the pitches rise?",
+      "vocabulary": {
+        "word": "staff",
+        "meaning": "Five lines and four spaces used in standard Western notation",
+        "example": "The notes are written on a staff."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-010/swara-notation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-010",
+      "label": "swara notation",
+      "practice": "LTP-05",
+      "context": "Hear a reviewed phrase with matching swara labels",
+      "question": "Which swara label corresponds to the returning sound?",
+      "vocabulary": {
+        "word": "swara notation",
+        "meaning": "Written representation of swaras in a musical system",
+        "example": "The notation records the phrase as swaras."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-010/rhythm-symbols",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-010",
+      "label": "rhythm symbols",
+      "practice": "LTP-11",
+      "context": "Use a demonstrated simple symbol key for sounds and rests",
+      "question": "Which symbol would record this silence?",
+      "vocabulary": {
+        "word": "rest symbol",
+        "meaning": "A sign representing a specified duration of silence",
+        "example": "A rest symbol marks the pause."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-011/sound-identification",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-011",
+      "label": "sound identification",
+      "practice": "LTP-02",
+      "context": "Hear an accessible original or cleared recording",
+      "question": "What feature helps you recognize the sound?",
+      "vocabulary": {
+        "word": "sound source",
+        "meaning": "Object or event producing a sound",
+        "example": "The vibrating string is a sound source."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-011/focused-listening",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-011",
+      "label": "focused listening",
+      "practice": "LTP-01",
+      "context": "Child chooses one part of a short recording",
+      "question": "What detail do you notice when you listen again?",
+      "vocabulary": {
+        "word": "focused listening",
+        "meaning": "Directing attention toward a chosen sound or feature",
+        "example": "She listens for the returning drum pattern."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-011/musical-context",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-011",
+      "label": "musical context",
+      "practice": "LTP-08",
+      "context": "Read a reviewed account of a performance setting",
+      "question": "What does the source tell us about the occasion for this music?",
+      "vocabulary": {
+        "word": "context",
+        "meaning": "Circumstances in which music is made or heard",
+        "example": "The festival is part of the performance context."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881e7898bdebb00608801",
+      "page": "R2.2-B3c — Melody, raga, tala, notation and listening registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-012/musical-roles",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-012",
+      "label": "musical roles",
+      "practice": "LTP-05",
+      "context": "Hear reviewed ensemble with identifiable parts",
+      "question": "Which part keeps the beat while another plays the tune?",
+      "vocabulary": {
+        "word": "accompaniment",
+        "meaning": "Musical part supporting another part",
+        "example": "The drum provides rhythmic accompaniment."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-012/call-and-response",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-012",
+      "label": "call and response",
+      "practice": "LTP-11",
+      "context": "Adult offers an original short sound phrase; child wants to reply",
+      "question": "What sound would you make in response?",
+      "vocabulary": {
+        "word": "call and response",
+        "meaning": "Alternating musical phrases between participants",
+        "example": "The second player answers the first."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-012/balance",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-012",
+      "label": "balance",
+      "practice": "LTP-07",
+      "context": "Two willing players compare comfortable relative volumes",
+      "question": "What change would help both parts be heard?",
+      "vocabulary": {
+        "word": "balance",
+        "meaning": "Relative prominence of musical parts",
+        "example": "The players adjust their balance."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-013/melodic-invention",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-013",
+      "label": "melodic invention",
+      "practice": "LTP-04",
+      "context": "Child wants to invent a tune using familiar notes",
+      "question": "What tune would you try with these notes?",
+      "vocabulary": {
+        "word": "melodic improvisation",
+        "meaning": "Inventing melodic ideas during performance",
+        "example": "She invents a short melody."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-013/constraints",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-013",
+      "label": "constraints",
+      "practice": "LTP-11",
+      "context": "Child voluntarily chooses a three-note palette",
+      "question": "What different tune could you make using those notes?",
+      "vocabulary": {
+        "word": "constraint",
+        "meaning": "A chosen or given limit",
+        "example": "Three notes form a creative constraint."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-013/responsive-improvisation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-013",
+      "label": "responsive improvisation",
+      "practice": "LTP-08",
+      "context": "Two willing participants exchange original phrases",
+      "question": "How might your next phrase respond to that sound?",
+      "vocabulary": {
+        "word": "response",
+        "meaning": "A musical answer to another musical event",
+        "example": "The flute phrase responds to the drum."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-014/motif-development",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-014",
+      "label": "motif development",
+      "practice": "LTP-11",
+      "context": "Child has invented a short original motif",
+      "question": "How could you change this idea while keeping it recognizable?",
+      "vocabulary": {
+        "word": "development",
+        "meaning": "Transformation of a musical idea",
+        "example": "The motif changes rhythm during development."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-014/arrangement",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-014",
+      "label": "arrangement",
+      "practice": "LTP-11",
+      "context": "Child chooses instruments or safe sound sources for original tune",
+      "question": "Which sound would you like to carry the melody?",
+      "vocabulary": {
+        "word": "arrangement",
+        "meaning": "Organization of musical material for particular parts or instruments",
+        "example": "The arrangement gives the tune to the flute."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-014/revision",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-014",
+      "label": "revision",
+      "practice": "LTP-09",
+      "context": "Child voluntarily revisits own composition",
+      "question": "What part would you like to change, if any?",
+      "vocabulary": {
+        "word": "revision",
+        "meaning": "Reconsidering and changing a work",
+        "example": "The composer revises the ending."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-015/carnatic",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-015",
+      "label": "Carnatic",
+      "practice": "LTP-05",
+      "context": "Hear rights-cleared specialist-contextualized Carnatic performance",
+      "question": "Which musical features does the musician describe using?",
+      "vocabulary": {
+        "word": "Carnatic music",
+        "meaning": "A South Indian classical musical tradition",
+        "example": "The performance belongs to the Carnatic tradition."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-015/hindustani",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-015",
+      "label": "Hindustani",
+      "practice": "LTP-05",
+      "context": "Hear rights-cleared specialist-contextualized Hindustani performance",
+      "question": "What does the musician describe about the unfolding melody?",
+      "vocabulary": {
+        "word": "Hindustani music",
+        "meaning": "A North Indian classical musical tradition",
+        "example": "The musician performs in the Hindustani tradition."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-015/tamil-folk-traditions",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-015",
+      "label": "Tamil folk traditions",
+      "practice": "LTP-08",
+      "context": "Hear reviewed Tamil folk practitioner account",
+      "question": "What occasion does the performer describe for this music?",
+      "vocabulary": {
+        "word": "folk tradition",
+        "meaning": "Musical practice transmitted within communities",
+        "example": "The song belongs to a local folk tradition."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-015/global-traditions",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-015",
+      "label": "global traditions",
+      "practice": "LTP-08",
+      "context": "Compare two sourced musical practices in context",
+      "question": "What differences do you notice in how these musicians perform?",
+      "vocabulary": {
+        "word": "musical tradition",
+        "meaning": "Shared and evolving musical practices",
+        "example": "Different communities maintain different musical traditions."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-015/cultural-context",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-015",
+      "label": "cultural context",
+      "practice": "LTP-02",
+      "context": "Read reviewed account of a song's social setting",
+      "question": "What does the account tell us about why this music is performed?",
+      "vocabulary": {
+        "word": "performance context",
+        "meaning": "Circumstances surrounding a musical performance",
+        "example": "The ceremony shapes the performance context."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-016/simultaneous-pitches",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-016",
+      "label": "simultaneous pitches",
+      "practice": "LTP-01",
+      "context": "Hear two comfortable pitches separately and together",
+      "question": "What changes when the two notes sound together?",
+      "vocabulary": {
+        "word": "simultaneous",
+        "meaning": "Occurring at the same time",
+        "example": "Two pitches sound simultaneously."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-016/chords",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-016",
+      "label": "chords",
+      "practice": "LTP-06",
+      "context": "Hear a demonstrated three-note chord and its notes separately",
+      "question": "Which notes make up the demonstrated chord?",
+      "vocabulary": {
+        "word": "chord",
+        "meaning": "A group of pitches treated as a harmonic unit",
+        "example": "The musician plays a three-note chord."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-016/consonance-and-dissonance",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-016",
+      "label": "consonance and dissonance",
+      "practice": "LTP-02",
+      "context": "Hear reviewed contrasting intervals at comfortable volume; explain that musical context and familiarity affect perception",
+      "question": "How would you describe the difference between these combinations?",
+      "vocabulary": {
+        "word": "consonance; dissonance",
+        "meaning": "Consonance: a pitch relationship often perceived as relatively stable or blended in a musical context. Dissonance: a relationship often perceived as relatively tense or less blended in that context.",
+        "example": "A musical phrase may contrast consonance and dissonance without either being inherently better."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-017/sections",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-017",
+      "label": "sections",
+      "practice": "LTP-01",
+      "context": "Hear original contrasting A and B sections",
+      "question": "Where does the musical idea change?",
+      "vocabulary": {
+        "word": "section",
+        "meaning": "A distinct portion of a musical work",
+        "example": "The second section introduces a new idea."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-017/variation",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-017",
+      "label": "variation",
+      "practice": "LTP-09",
+      "context": "Hear original theme and modified version",
+      "question": "Which features remain recognizable in the changed version?",
+      "vocabulary": {
+        "word": "theme",
+        "meaning": "A recognizable musical idea used in a work",
+        "example": "The theme returns with a different rhythm."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "music:CAND-MUS-017/tradition-specific-forms",
+      "idStatus": "review-local",
+      "parent": "CAND-MUS-017",
+      "label": "tradition-specific forms",
+      "practice": "LTP-05",
+      "context": "Hear reviewed explanation and example of a specified musical form",
+      "question": "Which parts does the musician identify in this performance?",
+      "vocabulary": {
+        "word": "musical form",
+        "meaning": "Organization of musical material over time",
+        "example": "The form organizes the composition's sections."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881a99bb1e182571c92cb",
+      "page": "R2.2-B3d — Ensemble, improvisation, composition, traditions, harmony and form registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-001/body-awareness",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-001",
+      "label": "body awareness",
+      "practice": "LTP-01",
+      "context": "Observe a comfortable seated arm movement",
+      "question": "Which parts of your arm move?",
+      "vocabulary": {
+        "word": "joint",
+        "meaning": "Place where bones meet",
+        "example": "The elbow is a joint."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-001/balance",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-001",
+      "label": "balance",
+      "practice": "LTP-07",
+      "context": "Observe a stable toy with broad and narrow bases",
+      "question": "Which base keeps the toy steadier?",
+      "vocabulary": {
+        "word": "base of support",
+        "meaning": "Area beneath supporting contact points",
+        "example": "A wider stance can enlarge the base of support."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-001/weight-transfer",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-001",
+      "label": "weight transfer",
+      "practice": "LTP-06",
+      "context": "Watch a reviewed slow dance demonstration",
+      "question": "Which foot supports the dancer after the shift?",
+      "vocabulary": {
+        "word": "weight transfer",
+        "meaning": "Shifting body support between contact points",
+        "example": "The dancer transfers weight to the other foot."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-001/coordination",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-001",
+      "label": "coordination",
+      "practice": "LTP-11",
+      "context": "Choose comfortable hand movements",
+      "question": "How could you move both hands together?",
+      "vocabulary": {
+        "word": "coordination",
+        "meaning": "Organizing movements together",
+        "example": "The hands move in coordination."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-001/movement-quality",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-001",
+      "label": "movement quality",
+      "practice": "LTP-05",
+      "context": "Compare two gentle arm gestures",
+      "question": "How do these movements differ?",
+      "vocabulary": {
+        "word": "flow",
+        "meaning": "Continuity of movement",
+        "example": "The gesture has a continuous flow."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-001/stillness",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-001",
+      "label": "stillness",
+      "practice": "LTP-01",
+      "context": "Observe a performance with pauses",
+      "question": "Where does the dancer become still?",
+      "vocabulary": {
+        "word": "stillness",
+        "meaning": "Absence of visible movement",
+        "example": "Stillness separates two gestures."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-002/direction",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-002",
+      "label": "direction",
+      "practice": "LTP-01",
+      "context": "Observe a dancer changing direction",
+      "question": "Which way does the dancer turn?",
+      "vocabulary": {
+        "word": "direction",
+        "meaning": "Way in which movement proceeds",
+        "example": "The dancer moves sideways."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-002/levels",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-002",
+      "label": "levels",
+      "practice": "LTP-05",
+      "context": "Observe reviewed high and low gestures",
+      "question": "How do the heights of these gestures differ?",
+      "vocabulary": {
+        "word": "level",
+        "meaning": "Relative height in space",
+        "example": "The hand moves to a higher level."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-002/pathways",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-002",
+      "label": "pathways",
+      "practice": "LTP-11",
+      "context": "Trace a safe imagined movement on paper",
+      "question": "What path would you choose?",
+      "vocabulary": {
+        "word": "pathway",
+        "meaning": "Route followed through space",
+        "example": "The dancer follows a curved pathway."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-002/personal-space",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-002",
+      "label": "personal space",
+      "practice": "LTP-08",
+      "context": "Use fictional figures; explain that people can choose different comfortable distances and boundaries",
+      "question": "How could these characters respect each other's preferred distance?",
+      "vocabulary": {
+        "word": "personal space",
+        "meaning": "Space around a person in which proximity can affect comfort; preferences vary",
+        "example": "One character asks for more space and the other respects that request."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-002/formations",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-002",
+      "label": "formations",
+      "practice": "LTP-05",
+      "context": "Arrange paper figures",
+      "question": "How does the arrangement change when the figures form a circle?",
+      "vocabulary": {
+        "word": "formation",
+        "meaning": "Spatial arrangement of performers",
+        "example": "The dancers form a circle."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-002/symmetry",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-002",
+      "label": "symmetry",
+      "practice": "LTP-01",
+      "context": "Observe a reviewed symmetrical pose",
+      "question": "Which features match on both sides?",
+      "vocabulary": {
+        "word": "symmetry",
+        "meaning": "Correspondence of parts around an axis",
+        "example": "The pose shows approximate symmetry."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-003/hand-gestures",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-003",
+      "label": "hand gestures",
+      "practice": "LTP-01",
+      "context": "Observe a reviewed gesture demonstration",
+      "question": "What shape do the fingers make?",
+      "vocabulary": {
+        "word": "gesture",
+        "meaning": "Movement used to communicate or express",
+        "example": "The hand gesture suggests a flower."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-003/facial-expression",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-003",
+      "label": "facial expression",
+      "practice": "LTP-08",
+      "context": "Compare two fictional character portrayals",
+      "question": "What difference do you notice in their expressions?",
+      "vocabulary": {
+        "word": "expression",
+        "meaning": "Visible or audible communication of an idea or feeling",
+        "example": "The actor changes facial expression."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-003/gaze",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-003",
+      "label": "gaze",
+      "practice": "LTP-01",
+      "context": "Observe a dancer in a reviewed clip",
+      "question": "Where does the dancer look?",
+      "vocabulary": {
+        "word": "gaze",
+        "meaning": "Direction of looking",
+        "example": "The gaze follows the hand."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-003/symbolic-meaning",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-003",
+      "label": "symbolic meaning",
+      "practice": "LTP-02",
+      "context": "Read practitioner explanation of a gesture",
+      "question": "What meaning does the practitioner give this gesture?",
+      "vocabulary": {
+        "word": "symbol",
+        "meaning": "Something representing an idea",
+        "example": "A gesture may serve as a symbol."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-003/abhinaya",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-003",
+      "label": "abhinaya",
+      "practice": "LTP-05",
+      "context": "View specialist-reviewed Bharatanatyam storytelling excerpt",
+      "question": "How does the performer communicate the story?",
+      "vocabulary": {
+        "word": "abhinaya",
+        "meaning": "Expressive communication in Indian performance traditions",
+        "example": "The performer uses abhinaya to convey the story."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-004/beat-alignment",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-004",
+      "label": "beat alignment",
+      "practice": "LTP-07",
+      "context": "Choose a gentle seated tap with a steady beat",
+      "question": "Where do your taps meet the beat?",
+      "vocabulary": {
+        "word": "beat",
+        "meaning": "Recurring unit of musical time",
+        "example": "The tap aligns with the beat."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-004/movement-duration",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-004",
+      "label": "movement duration",
+      "practice": "LTP-05",
+      "context": "Observe short and sustained gestures",
+      "question": "Which gesture lasts longer?",
+      "vocabulary": {
+        "word": "duration",
+        "meaning": "Length of time an action lasts",
+        "example": "The second gesture has longer duration."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-004/tempo-changes",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-004",
+      "label": "tempo changes",
+      "practice": "LTP-01",
+      "context": "Watch a reviewed movement sequence at changing speeds",
+      "question": "Where does the movement become slower?",
+      "vocabulary": {
+        "word": "tempo",
+        "meaning": "Speed of the musical beat",
+        "example": "The movement follows a slower tempo."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-004/rhythmic-phrases",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-004",
+      "label": "rhythmic phrases",
+      "practice": "LTP-11",
+      "context": "Child invents a short movement pattern",
+      "question": "Which movement pattern would you repeat?",
+      "vocabulary": {
+        "word": "phrase",
+        "meaning": "Coherent unit of movement or music",
+        "example": "The phrase ends with stillness."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-004/tala-relationship",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-004",
+      "label": "tala relationship",
+      "practice": "LTP-06",
+      "context": "View reviewed dance and tala demonstration",
+      "question": "Where does the movement phrase end within the demonstrated cycle?",
+      "vocabulary": {
+        "word": "tala",
+        "meaning": "Organized rhythmic framework in Indian music",
+        "example": "The dancer coordinates a phrase with tala."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-006/movement-invention",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-006",
+      "label": "movement invention",
+      "practice": "LTP-04",
+      "context": "Child wants to represent wind with a comfortable gesture",
+      "question": "What movement could represent the wind?",
+      "vocabulary": {
+        "word": "improvisation",
+        "meaning": "Creating movement in the moment",
+        "example": "She improvises a hand movement."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-006/movement-variation",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-006",
+      "label": "movement variation",
+      "practice": "LTP-11",
+      "context": "Child chooses an original gesture",
+      "question": "How could you change its direction?",
+      "vocabulary": {
+        "word": "variation",
+        "meaning": "Changed version of an idea",
+        "example": "The second gesture is a variation."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-006/responsive-movement",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-006",
+      "label": "responsive movement",
+      "practice": "LTP-08",
+      "context": "Two willing participants exchange seated gestures",
+      "question": "How might your gesture respond to the other one?",
+      "vocabulary": {
+        "word": "response",
+        "meaning": "Action in reply to another action",
+        "example": "The second gesture responds to the first."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-007/movement-motif",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-007",
+      "label": "movement motif",
+      "practice": "LTP-11",
+      "context": "Child chooses a recurring gesture",
+      "question": "Which movement would you bring back?",
+      "vocabulary": {
+        "word": "motif",
+        "meaning": "Short recognizable movement idea",
+        "example": "The wing gesture is a motif."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-007/sequence",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-007",
+      "label": "sequence",
+      "practice": "LTP-11",
+      "context": "Arrange drawings of movements",
+      "question": "What order would you choose?",
+      "vocabulary": {
+        "word": "sequence",
+        "meaning": "Ordered arrangement of actions",
+        "example": "The sequence begins with a pause."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-007/transition",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-007",
+      "label": "transition",
+      "practice": "LTP-04",
+      "context": "Child wants to link two safe gestures",
+      "question": "How could you connect these movements?",
+      "vocabulary": {
+        "word": "transition",
+        "meaning": "Connection between parts",
+        "example": "A gentle turn connects the phrases."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-007/group-composition",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-007",
+      "label": "group composition",
+      "practice": "LTP-08",
+      "context": "Willing participants plan movements with paper figures",
+      "question": "How could each person contribute a movement?",
+      "vocabulary": {
+        "word": "choreography",
+        "meaning": "Organization of movement into a dance",
+        "example": "The group plans its choreography."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-007/revision",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-007",
+      "label": "revision",
+      "practice": "LTP-09",
+      "context": "Child voluntarily revisits a movement idea",
+      "question": "What would you change, if anything?",
+      "vocabulary": {
+        "word": "revision",
+        "meaning": "Reconsidering and changing a creation",
+        "example": "She revises the ending."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-009/bharatanatyam",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-009",
+      "label": "Bharatanatyam",
+      "practice": "LTP-05",
+      "context": "View practitioner-reviewed excerpt",
+      "question": "Which movement features does the practitioner identify?",
+      "vocabulary": {
+        "word": "adavu",
+        "meaning": "A foundational movement unit in Bharatanatyam training",
+        "example": "The teacher demonstrates an adavu."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-009/other-indian-classical-traditions",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-009",
+      "label": "other Indian classical traditions",
+      "practice": "LTP-08",
+      "context": "Compare contextualized reviewed excerpts",
+      "question": "What differences do you observe in the movements?",
+      "vocabulary": {
+        "word": "classical dance",
+        "meaning": "Dance traditions with established artistic conventions",
+        "example": "The performances follow distinct classical traditions."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-009/tamil-folk-dance",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-009",
+      "label": "Tamil folk dance",
+      "practice": "LTP-08",
+      "context": "View a reviewed practitioner account",
+      "question": "What occasion does the dancer describe?",
+      "vocabulary": {
+        "word": "folk dance",
+        "meaning": "Dance practices transmitted within communities",
+        "example": "The community performs a folk dance."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-009/global-dance-traditions",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-009",
+      "label": "global dance traditions",
+      "practice": "LTP-08",
+      "context": "Compare sourced performances in context",
+      "question": "How do the performers use space differently?",
+      "vocabulary": {
+        "word": "dance tradition",
+        "meaning": "Shared and evolving movement practices",
+        "example": "Each performance belongs to a particular tradition."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-009/transmission-and-history",
+      "idStatus": "review-local",
+      "parent": "CAND-MOV-009",
+      "label": "transmission and history",
+      "practice": "LTP-05",
+      "context": "Read a reviewed account of a dance teacher",
+      "question": "How does the teacher describe learning the dance?",
+      "vocabulary": {
+        "word": "transmission",
+        "meaning": "Passing knowledge and practices between people",
+        "example": "Teaching supports transmission."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881198bf4e3897d6ebe56",
+      "page": "R2.2-B4 — Dance and movement branch inventory and inquiry registry"
     }
   ]
 }
