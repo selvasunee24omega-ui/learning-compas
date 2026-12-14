@@ -12,7 +12,8 @@
     "validate:toolkit": "npm run compile:content && node scripts/validate-toolkit.mjs",
     "import:notion": "node scripts/import-notion-registry.mjs",
     "import:language": "node scripts/import-notion-language.mjs",
-    "import:history": "node scripts/import-notion-history.mjs"
+    "import:history": "node scripts/import-notion-history.mjs",
+    "import:society": "node scripts/import-notion-society.mjs"
   },
   "dependencies": {
     "@types/react": "^19.1.0",
