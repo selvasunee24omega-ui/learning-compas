@@ -1041,9 +1041,9 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
         <details className="today-inspiration today-fold"><summary>I’d love a little inspiration <ChevronRight size={17}/></summary>
         <section className="hero" aria-labelledby="daily-title">
           <MomentToNotice/>
-          <img src="/meadow.jpg" alt="Soft morning light across a grassy meadow"/>
+          <img src={import.meta.env.BASE_URL + "meadow.jpg"} alt="Soft morning light across a grassy meadow"/>
         </section>
-          <aside className="activity"><img src="/leaves.jpg" alt="Green leaves in soft light"/><div><p className="eyebrow"><Leaf size={14}/> A small thing to try</p><h2>A leaf’s hidden lines</h2><p>Place a fallen leaf under paper and rub gently with the side of a crayon. Look closely at the pattern that appears.</p><a className="text-link" href="#observe">Record what you notice</a></div></aside>
+          <aside className="activity"><img src={import.meta.env.BASE_URL + "leaves.jpg"} alt="Green leaves in soft light"/><div><p className="eyebrow"><Leaf size={14}/> A small thing to try</p><h2>A leaf’s hidden lines</h2><p>Place a fallen leaf under paper and rub gently with the side of a crayon. Look closely at the pattern that appears.</p><a className="text-link" href="#observe">Record what you notice</a></div></aside>
         </details>
         <a className="today-journal" href="#library"><span>Our living wonders</span><ChevronRight size={17}/></a>
         <details className="today-fold"><summary>Return to a wonder <ChevronRight size={17}/></summary>

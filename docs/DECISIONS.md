@@ -176,3 +176,7 @@ The server, database and browser isolation test had only run by hand. It now run
 ## 2026-12-14 · Think Together (engine/think-together)
 
 Founder go-ahead after #56. `thinkTogether.ts` reads the parent's paraphrase of the child's reply (idea, observation, plan, changed mind, don't know, wants the answer, new question, stop, unsafe, yes/no, unclear) and returns one next move, never repeating one, at most seven questions. The answer is given at once when asked; a new question becomes a new wonder; unsafe replies go to safety. `thinkingTrace` shows the child's ideas, observations, new questions and how an idea changed, in the parent's words. Consequence: the founder lab runs whole conversations. The family-facing screen and journal saving are not built yet; text paraphrase only, no voice, per the October decision.
+
+## 2026-12-14 · Preview hosted on GitHub Pages (founder approved)
+
+The founder chose GitHub for hosting. `pages-preview.yml` publishes the browser-local parent app from the integration candidate on every push. GitHub Pages from a public repository is public to anyone with the address, so the site asks search engines not to index it. It holds no accounts, family server, AI or shared storage: journals stay in each visitor's browser. Consequence: the family server, consent and isolation stack are not part of this preview. A private, server-backed preview needs hosting that supports a server and access control, and a security review.
