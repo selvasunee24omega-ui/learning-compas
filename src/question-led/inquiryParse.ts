@@ -34,7 +34,7 @@ const determiners = new Set(['a', 'an', 'the', 'this', 'that', 'these', 'those',
 const proper = new Map(['moon', 'sun', 'earth', 'india', 'mars', 'jupiter', 'venus', 'saturn', 'mercury', 'neptune', 'uranus', 'pluto', 'ganga', 'himalayas'].map(w => [w, w[0].toUpperCase() + w.slice(1)]))
 // Words after which the subject cannot continue.
 const stopAfterSubject = new Set(['so', 'very', 'too', 'always', 'never', 'not', 'at', 'in', 'on', 'when', 'if', 'than', 'only', 'really', 'still', 'all', 'more', 'less'])
-const people = new Set(('i me mine myself you yours yourself he him his she her hers they them their ' +
+const people = new Set(('they them this that these those there here i me mine myself you yours yourself he him his she her hers they them their ' +
   'paati patti thatha amma appa mummy daddy mama papa grandma grandpa grandmother grandfather mother father mom mum dad ' +
   'brother sister friend teacher aunt uncle cousin baby akka anna didi bhaiya nani nana dadi dada').split(' '))
 // Common verbs in children's questions. A word here ends the subject: "do honey bees sleep" -> "honey bees".

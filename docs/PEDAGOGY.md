@@ -80,3 +80,20 @@ The founder asked for questions that make the child think, for any question, not
 6. **Curated sets are the quality bar.** Question sets written for common children's questions (66 draft sets) lead when they fit; built questions fill in everywhere else.
 
 Feelings and questions about the child's own inner life are not answered with built questions; they need the founder's authored, reviewed approach.
+
+## Think Together (founder go-ahead, 14 Dec 2026)
+
+After the starting question, the parent writes what the child said, in their own words, and gets one next move. The purpose is to make the child's thinking visible to the child and the parent.
+
+| The child… | Next move |
+| --- | --- |
+| shares an idea | What makes you think that? → If your idea is right, what would we see? → how could we check it → what else could explain it → a connection |
+| notices something | What else do you notice? → What do you think caused that? → a connection |
+| has a plan to find out | What do you think we will find? → try it together |
+| changes their mind | What made you change your idea? → Which idea fits best now? |
+| doesn't know | a noticing question, then: look closely together, or hear the answer |
+| asks for the answer | the answer at once (or an honest "no checked answer yet"), then: What do you make of that? |
+| asks a new question | a new wonder to follow now or keep for later |
+| wants to stop, or after seven questions | stop gently; the thinking so far is kept |
+
+No move repeats. The child's ideas, what they noticed and their new questions are shown back in the parent's words, with how an idea changed; nothing is interpreted or scored. Only the parent's paraphrase is used: no recording and no child voice (October 2026 decision).
