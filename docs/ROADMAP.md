@@ -157,3 +157,9 @@ Shipped on the integration candidate: inquiry-kind questions, starting question,
 - 36 Atlas D07 explanatory seeds (materials, structures and machines, energy and control) staged as draft, with verbatim definitions, section safeguards and 3 golden inquiry questions.
 - Family machine questions: 14/16 on the set used while choosing terms; 4/10 on a fresh set. 344 unit tests pass.
 - Engine wording issues seen in probes ("When is a nail sharp not at one end?", "why there beams are of light") were fixed the same evening; see FOUNDER_QUESTION_COLLECTION_REVIEW.md.
+
+## Family isolation acceptance (14 Dec 2026)
+
+- `tests/family-isolation-acceptance.test.mjs`: 11 tests, one per case in the 5 Dec decision, all passing.
+- The server, database and browser isolation test now runs in CI (workflow "Family isolation (server, database, browser)").
+- Requirement map and remaining gaps: `docs/FAMILY_ISOLATION_ACCEPTANCE.md`.

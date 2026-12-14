@@ -168,3 +168,7 @@ Founder direction: the engine must answer the way the pedagogy wants for any que
 - New status `open`: no checked knowledge, but thinking questions and an honest note. Ties between concepts are broken by curated sets, then by the phenomenon; an unbroken tie becomes `open` with the related ideas named.
 - 48 more draft question sets (66 in all). Some attach to science concepts (germination, Moon phases, gravity, magnetism, breathing, digestion, water cycle, fossils) with focus tags, so they lead only for their own phenomenon; LLC-45 pilot questions keep the lead.
 - Consequence: 40 held-out child questions (`scripts/unseen-inquiry-probe.mjs`): before, 18 got questions and none started from the child's question; now 40 do, 35 with a starting question on the child's own question. Released mode now returns `open` thinking questions (no facts) instead of a bare gap. Feelings remain a gap.
+
+## 2026-12-14 · Family isolation is verified in CI at every layer
+
+The server, database and browser isolation test had only run by hand. It now runs in its own workflow against an isolated stack (Postgres, GoTrue and the local family API) on every pull request. A new acceptance suite checks each case in the 5 Dec decision against the authorization policy and the family adapters. Consequence: a change that weakens isolation fails CI. The remaining pre-pilot gaps (hosted service, durable deletion, reviewed consent) are listed in `docs/FAMILY_ISOLATION_ACCEPTANCE.md`.
