@@ -1,0 +1,114 @@
+{
+  "status": "draft",
+  "purpose": "Everyday words children and parents use, mapped to existing concept IDs so a natural inquiry can find its concept. Founder review required for each row; draft-preview mode only. No new concept IDs.",
+  "created": "2026-12-14",
+  "records": [
+    {
+      "conceptId": "science:SCI-ES-013",
+      "aliases": [
+        "winter",
+        "summer",
+        "dark earlier",
+        "longer days",
+        "shorter days"
+      ],
+      "rationale": "Day length changing across the year is the seasons concept (tilt and orbit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "aliases": [
+        "night",
+        "sunrise",
+        "sunset"
+      ],
+      "rationale": "Everyday words for day and night caused by rotation.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "aliases": [
+        "sun",
+        "stars"
+      ],
+      "rationale": "The Sun is a star; its light and energy belong to the stars concept.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "aliases": [
+        "electricity"
+      ],
+      "rationale": "Children's 'electricity' questions map first to circuits; current and voltage are deeper follow-ons.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "aliases": [
+        "survival"
+      ],
+      "rationale": "How living things survive conditions is the adaptation concept.",
+      "status": "draft",
+      "verbs": [
+        "survive"
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "aliases": [
+        "hive",
+        "nest",
+        "burrow"
+      ],
+      "rationale": "Animal homes and shelters belong to habitats.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "aliases": [
+        "idli",
+        "dosa batter",
+        "fermentation",
+        "curd",
+        "dough"
+      ],
+      "rationale": "Idli, curd and dough change through microorganisms (fermentation); India-first everyday anchor.",
+      "status": "draft",
+      "verbs": [
+        "ferment"
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "aliases": [
+        "penguin",
+        "bird",
+        "mammal",
+        "reptile",
+        "amphibian"
+      ],
+      "rationale": "Questions about which group an animal belongs to are classification.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "aliases": [
+        "save water",
+        "waste",
+        "litter"
+      ],
+      "rationale": "Saving resources and reducing waste belong to conservation and human impacts.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N48",
+      "aliases": [
+        "share equally",
+        "equal shares",
+        "sharing"
+      ],
+      "rationale": "Sharing a quantity equally is sharing division.",
+      "status": "draft"
+    }
+  ]
+}

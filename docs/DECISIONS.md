@@ -111,3 +111,15 @@ Mount the existing learning app behind an explicit local server entry point. Ver
 ## 2026-12-09 · Keep editorial evidence outside publication inputs
 
 Attach passage evidence, contextual suitability and clearance decisions to existing encounter, route, matrix and resource identifiers. Keep the review overlays documentation-only. Identifiers and factual support do not establish editorial approval, rights or signing. Retain unresolved rows in quarantine and treat cross-disciplinary relationships as optional encounter context.
+
+## 2026-12-14 · Turn off new media capture in the browser journal
+
+New photo and image uploads are no longer offered. This follows the October 2026 founder decision that Compass never captures photos of the child, and SRS-01: media capture stays off until a reviewed consent flow exists. Photos already saved still display and can be removed. Expression remains possible offline or as typed notes. Re-enabling capture requires a new decision, consent design and privacy review, not just flipping `MEDIA_CAPTURE_ENABLED`.
+
+## 2026-12-14 · Living Thinking Practices registry gates facilitation at runtime
+
+Each authored facilitation move now maps to one approved registry branch (`facilitationBranches`). Before a question is offered, the composer checks that branch through `eligiblePracticeBranches`, with explicit safety and willingness. This makes the framework active in the engine, per the founder invariant of 9 December 2026, rather than only preserved in tests. Branch IDs stay internal. They are never shown to parents, written to the journal, or used to describe a child. Parent-facing wording is unchanged, and no questions are generated.
+
+## 2026-12-14 · Question collection pipeline and draft preview mode (engine/question-collection)
+
+Implements the 10 December MVP interaction: a parent inquiry returns a grounded question collection. Concept matching moves from whole-sentence equality to bounded mention resolution with abstention and ambiguity reporting. Hazard screening distinguishes knowledge questions from dangerous actions. A founder-lab draft preview mode shows what staged draft knowledge would produce; the family-facing path stays reviewed-only. Everyday-word alias candidates are draft and need founder review row by row. Consequence: coverage now depends mainly on structured, approved knowledge outside mathematics and science, and on authored concept-specific questions.

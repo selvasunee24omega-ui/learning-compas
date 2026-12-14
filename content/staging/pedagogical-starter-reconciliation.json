@@ -1,0 +1,214 @@
+{
+  "source": "https://app.notion.com/p/42cff1fabf188121a40bd791327bbe31",
+  "status": "draft index only; full source context required; not runtime eligible",
+  "records": [
+    {
+      "questionId": "Q-D001",
+      "sourceConceptRef": "SCI-LS-003",
+      "practiceId": "LTP-02",
+      "prompt": "What difference can you find between these two pictures of plant tissue?",
+      "editorialStatus": "draft",
+      "conceptResolution": "exact-source-key-unverified",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D002",
+      "sourceConceptRef": "SCI-SI-007",
+      "practiceId": "LTP-07",
+      "prompt": "What could we keep the same in both containers?",
+      "editorialStatus": "draft",
+      "conceptResolution": "exact-source-key-unverified",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D003",
+      "sourceConceptRef": "N41",
+      "practiceId": "LTP-07",
+      "prompt": "How could you check that each group has the same number?",
+      "editorialStatus": "draft",
+      "conceptResolution": "exact-source-key-unverified",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D004",
+      "sourceConceptRef": "CAND-LAN-011",
+      "practiceId": "LTP-02",
+      "prompt": "Which detail in the story helped you form that idea?",
+      "editorialStatus": "draft",
+      "conceptResolution": "provisional",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D005",
+      "sourceConceptRef": "M36/R32",
+      "practiceId": "LTP-05",
+      "prompt": "Which path looks longer on this map?",
+      "editorialStatus": "draft",
+      "conceptResolution": "multi-reference",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D006",
+      "sourceConceptRef": "CAND-MUS-002",
+      "practiceId": "LTP-01",
+      "prompt": "Which sound pattern keeps coming back?",
+      "editorialStatus": "draft",
+      "conceptResolution": "provisional",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D007",
+      "sourceConceptRef": "CAND-ART-007",
+      "practiceId": "LTP-11",
+      "prompt": "Where would you like someone's eyes to go first?",
+      "editorialStatus": "draft",
+      "conceptResolution": "provisional",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D008",
+      "sourceConceptRef": "CAND-MAK-004",
+      "practiceId": "LTP-07",
+      "prompt": "What changes when you widen the base?",
+      "editorialStatus": "draft",
+      "conceptResolution": "provisional",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D009",
+      "sourceConceptRef": "SCI-HB-003/011",
+      "practiceId": "LTP-05",
+      "prompt": "What different foods can you find in this meal?",
+      "editorialStatus": "draft",
+      "conceptResolution": "multi-reference",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D010",
+      "sourceConceptRef": "CAND-REL-005",
+      "practiceId": "LTP-08",
+      "prompt": "What might your friend find comforting?",
+      "editorialStatus": "draft",
+      "conceptResolution": "provisional",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D011",
+      "sourceConceptRef": "CAND-LIF-008",
+      "practiceId": "LTP-04",
+      "prompt": "What could you change to stay within this pretend budget?",
+      "editorialStatus": "draft",
+      "conceptResolution": "provisional",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D012",
+      "sourceConceptRef": "Public services",
+      "practiceId": "LTP-05",
+      "prompt": "Who helps move waste from homes to collection points?",
+      "editorialStatus": "draft",
+      "conceptResolution": "label-only",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    },
+    {
+      "questionId": "Q-D013",
+      "sourceConceptRef": "CAND-INR-003",
+      "practiceId": "LTP-10",
+      "prompt": "What helped you notice the sound again?",
+      "editorialStatus": "draft",
+      "conceptResolution": "provisional",
+      "branchKeys": [],
+      "reviewRequired": [
+        "concept endpoint",
+        "branch purpose",
+        "prerequisites",
+        "safety",
+        "editorial"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {toolkitFixture,signToolkit} from '../tests/toolkit-fixture.mjs';
+import {verifiedCandidate} from './editorial-release.mjs';
+import {buildReleaseIndex} from '../.inquiry-test/retrieval/releaseIndex.js';
+const matrix=JSON.parse(readFileSync(new URL('../content/staging/science-matrix-reconciliation.json',import.meta.url),'utf8'));
+const {snapshot,ids,evidence}=toolkitFixture({allCases:true});
+const {candidate:pack}=verifiedCandidate(...signToolkit(snapshot,ids,evidence));
+const index=buildReleaseIndex(pack,'en',new Date().toISOString().slice(0,10));
+const known=new Set(index.entries.filter(e=>e.band==='6-9').map(e=>e.conceptId));
+const rows=matrix.cross.map(row=>({ ...row,eligible:false,blockers:[...(matrix.status!=='approved'||row.status!=='approved'?['draft relationship']:[]),...(!known.has(row.from)||!known.has(row.to)?['endpoints not in authenticated fixture']:[]),'no authenticated edge release or verified relationship semantics']}));
+assert.equal(rows.length,matrix.report.cross);
+assert.ok(rows.every(r=>!r.eligible&&r.blockers.length));
+console.log(JSON.stringify({mode:'actual staged matrix versus synthetic authenticated index; audit only',reportedCounts:matrix.report,rows,runtimeEdges:0},null,2));

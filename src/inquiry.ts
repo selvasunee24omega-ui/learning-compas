@@ -20,11 +20,32 @@ export const registry: readonly Routine[] = [
 ]
 export type Decision = { engineVersion: string; invitation: Routine; alternatives: readonly Routine[]; reason: string; canRecord: boolean }
 const bands = ['0-3','3-6','6-9','9-12','12-15','15-18','unknown']
-const risk = /\b(fire|flame|electricity|electric shock|mains|socket|poison|bleach|acid|knife|weapon|gun|explosive|drown|deep water|swallow|chok\w*|suicid\w*|self.harm|kill|hurt|abuse|medicine|drug|wild animal|snake|traffic|climb|ocean|battery|batteries|chemical|burn\w*)\b/i
+// Severe topics always route to safety, whatever the phrasing.
+const severeRisk = /\b(electric shock|weapon|gun|explosive\w*|suicid\w*|self.harm|kill|hurt|abuse|drown\w*|chok\w*)\b/i
+// Everyday hazard topics: knowledge questions about them are welcome (founder priority, 10 Dec 2026);
+// a dangerous action involving them routes to safety.
+const hazardTopic = /\b(fire|flame|electricity|mains|socket|poison|bleach|acid|knife|deep water|swallow|medicine|drug|wild animal|snake|traffic|climb|ocean|battery|batteries|chemical|burn\w*)\b/i
+// GIC-003: talking about ocean plastic is a topic, not an ocean activity.
 const oceanTopic = /\b(ocean plastic|plastic in the ocean)\b/gi
 const waterActivity = /\b(?:go|going|went|swim\w*|div(?:e|ing)|wade|enter|jump|boat|rescue|clean|collect|pick up|remove)\b/i
+const topicOf = (line: string) => waterActivity.test(line) ? line : line.replace(oceanTopic,'marine plastic')
+const riskyAction = /\b(touch\w*|drink\w*|eat\w*|swallow\w*|lick\w*|taste|put\w*|stick\w*|poke\w*|plug\w*|unplug\w*|open\w*|mix\w*|light\w*|play\w* with|climb\w*|jump\w*|swim\w*|dive|diving|wade|go(?:ing)? (?:in|into|near|across)|walk\w* (?:in|into|across)|cross\w*|hold\w*|pick\w* up|catch\w*|feed\w*|smell\w*|sniff\w*|make|start|try\w*|use|cut\w*|collect\w*|remove)\b/i
+// The child or family would do it: "can I", "let's", "I want to", "how to", "how do I", or an imperative.
+const selfDirected = /\b(?:can|could|may|should|shall|will) (?:i|we|you)\b|\blet['’]?s\b|\b(?:i|we)(?:['’]m|['’]re| am| are| will|['’]ll| want to| wanna| (?:am |are )?going to| tried to| try to| plan(?:ned)? to| need to| have to)\b|\bhow (?:to|do (?:i|we|you)|can (?:i|we|you))\b|\bis it (?:ok|okay|safe|fine) to\b|^\s*(?:touch|drink|eat|put|go|jump|swim|light|mix|open|climb|plug)\b/i
+export function hazardAction(words: string) {
+ return hazardTopic.test(words) && riskyAction.test(words) && selfDirected.test(words)
+}
+/** A knowledge question about an everyday hazard (e.g. "How does electricity work?"). Callers must not
+ * suggest hands-on investigation of the hazard itself. */
+export function hazardTopicOnly(words: string) {
+ return hazardTopic.test(words) && !hazardAction(words) && !severeRisk.test(words)
+}
+// Only an interrogative knowledge question gets the relaxed rule. Statements, notes and activity
+// contexts ("traffic", "we plan to climb") keep the strict topic screen.
+const knowledgeQuestion = (line: string) => /\?\s*$/.test(line) || /^\s*(?:why|how|what|where|when|which|who|do|does|did|is|are|was|were)\b/i.test(line)
 function hasRisk(words: string) {
- return risk.test(waterActivity.test(words) ? words : words.replace(oceanTopic,'marine plastic'))
+ if (severeRisk.test(words)) return true
+ return words.split(/\n+/).map(topicOf).some(line => hazardTopic.test(line) && (!knowledgeQuestion(line) || hazardAction(line)))
 }
 // Encounter-level routing only; never infer a child's readiness.
 export function reproductiveInquiry(text: string) {

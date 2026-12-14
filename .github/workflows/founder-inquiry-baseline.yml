@@ -1,0 +1,73 @@
+name: Founder inquiry baseline
+on:
+  push:
+    branches: [audit/founder-inquiry-lab, engine/question-collection]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run compile:content
+      - run: npx tsc src/contextual-questions.ts src/question-led/reviewedConcept.ts src/question-led/conceptualComposer.ts src/question-led/relationshipComposer.ts src/question-led/graphInquiry.ts src/question-led/founderInquiry.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict
+      - name: Execute real engine fallback baseline
+        run: |
+          set -o pipefail
+          node scripts/founder-inquiry-baseline.mjs | tee founder-inquiry-baseline.json
+      - name: Execute signed synthetic controls
+        run: |
+          set -o pipefail
+          node scripts/founder-signed-controls.mjs | tee founder-signed-controls.json
+      - name: Verify pedagogical registry and grounding metadata
+        run: node scripts/audit-pedagogical-registry.mjs
+      - name: Interpretation boundary controls
+        run: node scripts/inquiry-interpretation-contract.mjs
+      - name: Branch-grounded composition controls
+        run: node scripts/branch-grounded-composer.mjs
+      - name: Grounded inquiry pipeline controls
+        run: node scripts/grounded-inquiry-pipeline.mjs
+      - name: Authenticated release grounding controls
+        run: node scripts/grounded-release-controls.mjs
+      - name: Audit staged matrix grounding eligibility
+        run: node scripts/matrix-grounding-audit.mjs
+      - name: Natural inquiry acceptance baseline
+        run: |
+          set -o pipefail
+          node scripts/founder-natural-inquiries.mjs | tee founder-natural-inquiries.json
+      - name: MVP question collection (released and draft preview)
+        run: |
+          set -o pipefail
+          node scripts/founder-question-collection.mjs | tee founder-question-collection.json
+      - name: Verify local browser lab HTTP boundaries
+        run: |
+          set -euo pipefail
+          node scripts/founder-inquiry-http.mjs > founder-http.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4179/ > founder-http.html; then break; fi
+            sleep 1
+          done
+          grep -q 'Run actual engine' founder-http.html
+          curl -fsS -H 'Origin: http://127.0.0.1:4179' -H 'Content-Type: application/json' -d '{"words":"How do bees build a hive?"}' http://127.0.0.1:4179/inquiry > founder-http.json
+          node -e "const a=require('./founder-http.json'); if(a.status!=='gap')process.exit(1)"
+          test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Origin: https://example.org' -H 'Content-Type: application/json' -d '{"words":"bee"}' http://127.0.0.1:4179/inquiry)" = 403
+          test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: example.org' http://127.0.0.1:4179/)" = 403
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: founder-inquiry-baseline
+          path: |
+            founder-inquiry-baseline.json
+            founder-signed-controls.json
+            founder-http.log
+            founder-http.json
+            founder-natural-inquiries.json
+            founder-question-collection.json

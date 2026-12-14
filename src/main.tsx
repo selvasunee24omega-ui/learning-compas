@@ -85,6 +85,17 @@ function PageHeading({ label, title, children }: {label: string; title: string; 
 function Field({ name, label, placeholder, multiline, required, type = 'text', value }: {name: string; label: string; placeholder?: string; multiline?: boolean; required?: boolean; type?: string; value?: string}) {
   return <label className="field"><span>{label}</span>{multiline ? <textarea name={name} placeholder={placeholder} required={required} defaultValue={value} rows={3}/> : <input name={name} type={type} defaultValue={value} placeholder={placeholder} required={required}/>}</label>
 }
+// Founder decision (Oct 2026) and SRS-01: no photos of the child; media capture stays off until a
+// reviewed consent flow exists. Photos already saved remain visible and can still be removed.
+const MEDIA_CAPTURE_ENABLED = false
+function SavedPhoto({ photo, onRemove }: {photo: string; onRemove: () => void}) {
+  const [kept, setKept] = useState(photo)
+  if (!kept) return null
+  return <div className="photo-field">
+    <img className="entry-photo" src={kept} alt="Saved journal attachment"/>
+    <button type="button" className="text-link" onClick={() => {setKept(''); onRemove()}}>Remove image</button>
+  </div>
+}
 function PhotoField({ initialPhoto = '', onChange }: {initialPhoto?: string; onChange: (photo: string, pending: boolean) => void}) {
   const [photo, setPhoto] = useState(initialPhoto)
   const [error, setError] = useState('')
@@ -145,7 +156,9 @@ function Form({ children, action, save, attachments = false, initialPhoto, extra
     }
   }
   return <form className="journal-form" onSubmit={submit}>{children}
-    {attachments && !selectedChild && <PhotoField initialPhoto={initialPhoto} onChange={(photo, pending) => setImage({photo, pending})}/>}
+    {attachments && !selectedChild && (MEDIA_CAPTURE_ENABLED
+      ? <PhotoField initialPhoto={initialPhoto} onChange={(photo, pending) => setImage({photo, pending})}/>
+      : initialPhoto ? <SavedPhoto photo={initialPhoto} onRemove={() => setImage({photo:'', pending:false})}/> : null)}
     {image.pending && <p role="status">Preparing image…</p>}
     {error && <p className="error" role="alert">{error}</p>}
     <div className="form-actions">

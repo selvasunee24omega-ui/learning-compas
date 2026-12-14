@@ -69,23 +69,11 @@ async function check(browser, width) {
     await go(other, 'explore/q')
     await prompt(editor).fill('We traced it on paper.')
     await prompt(other).fill('An unsaved note in the other tab.')
-    await editor.evaluate(() => {
-      const decode = window.createImageBitmap.bind(window)
-      window.createImageBitmap = async (...args) => {
-        await new Promise(resolve => { window.releaseImageForTest = resolve })
-        return decode(...args)
-      }
-    })
-    await editor.locator('input[type=file]').setInputFiles(path.join(__dirname, '../public/leaves.jpg'))
-    await notice(editor, 'Preparing image')
-    assert.equal(await button(editor, 'Finish').isDisabled(), true)
-    assert.equal(await button(editor, 'Save for later').isDisabled(), true)
+    // Media capture is off (founder decision, SRS-01): no image input, and moving between steps saves nothing.
+    assert.equal(await editor.locator('input[type=file][accept^="image"]').count(), 0)
     await button(editor, 'Back').click()
-    assert.equal(await button(editor, 'Save for later').isDisabled(), true)
     await button(editor, 'Next').click()
     assert.deepEqual(await record('draft'), seed.explorations[1])
-    await editor.evaluate(() => window.releaseImageForTest())
-    await editor.getByAltText('Selected journal attachment').waitFor()
 
     // Hold both submits at the lock so each tab attempts to finish the same draft.
     await editor.evaluate(key => {
@@ -109,11 +97,10 @@ async function check(browser, width) {
     const finished = await record('draft')
     assert.equal(finished.resumeStep, undefined)
     assert.equal(finished.notes[7], 'We traced it on paper.')
-    assert.match(finished.photo, /^data:image\/jpeg/)
+    assert.equal(finished.photo, undefined)
 
     await editor.bringToFront()
     await go(editor, 'explore/q/draft')
-    await button(editor, 'Remove image').click()
     await editor.evaluate(key => {
       const setItem = Storage.prototype.setItem
       Storage.prototype.setItem = function (name, value) {

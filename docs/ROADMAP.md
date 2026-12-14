@@ -87,3 +87,8 @@ The synthetic local preview connects parent sign-in, Family, Journal and Living 
 ## Knowledge and editorial readiness
 
 The review packet reconciles the existing 24 pilot encounters, 123 Atlas candidates, 262 Science Matrix rows and resource clearance inventory. Independent subject, pedagogy, safeguarding and rights approval remain pending. Use the [editorial readiness report and founder queue](EDITORIAL_READINESS_REPORT.md).
+
+## Founder-alignment fixes (14 Dec 2026)
+
+- Media capture is off in the browser journal; saved photos remain removable. Browser tests `journal-review.cjs` and `adaptive-inquiry.cjs` now assert that no image input is offered.
+- Facilitation moves are gated by the Living Thinking Practices registry at runtime. Unit tests went from 284 to 287, all passing; the build passes. The browser suites still need a CI run.
