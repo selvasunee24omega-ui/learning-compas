@@ -63,3 +63,20 @@ The eleven practice families are no longer a separate pedagogical or parent-faci
 
 ## Superseding founder clarification — 2026-12-09
 Preserve Living Thinking Practices as active internal pedagogical architecture, including stable IDs and branches. Only separate parent-facing labels are retired. Translate relevant practices into contextual inquiry questions; verify coverage, do not delete internal selectors. Future Parent & Educator educational layer may explicitly teach the framework, subject to IP/publication review; no MVP expansion. This supersedes earlier migration-away language. No implementation change in this documentation commit.
+
+## How the engine thinks with a child's question (founder direction, 14 Dec 2026)
+
+The founder asked for questions that make the child think, for any question, not only those with prepared content. The engine now works like this.
+
+1. **Hear the actual question.** It finds what the question is about (the subject: *plants*) and what puzzles the child (the phenomenon: *sleep at night*). "Do plants sleep at night?" is about plants sleeping, not about night.
+2. **Stay on the phenomenon.** Knowledge is used only when it is about what puzzles the child. A nearby concept ("Day and night") becomes a *related idea*; its answer is not given as if it answered the question.
+3. **Answer honestly.** With checked knowledge, the parent gets a short answer first. Without it, the parent is told plainly that there is no checked answer yet, and the questions help them think it through together and look it up afterwards.
+4. **Think with the child's own words.** Questions repeat the child's subject and phenomenon where safe (never names, never I/you, never insults). The pattern follows the golden cases, chosen for the kind of question:
+   - *why*: when have you noticed it → your own idea about why → how could we test your idea → what else does this → what if it did not → what might be happening that we cannot see (only with something to show);
+   - *is it so?* (yes/no): your guess → what could we look for to tell → how could we watch → what else does this → what would be different → what made you wonder;
+   - *how*: how do you think it happens → what have you noticed when → what happens first → what else → what if it could not;
+   - *where/when*, *what is*, *what is inside*: an own idea first, then clues, how to find out, other possibilities.
+5. **One starting question, follow-ups, permission to stop.** Every collection names one starting question and offers follow-ups for what the child might say; the parent gives the answer when asked and stops when the child wants.
+6. **Curated sets are the quality bar.** Question sets written for common children's questions (66 draft sets) lead when they fit; built questions fill in everywhere else.
+
+Feelings and questions about the child's own inner life are not answered with built questions; they need the founder's authored, reviewed approach.

@@ -11,6 +11,7 @@ import type { Pack } from '../pedagogy.js'
 import type { PracticeId } from '../thinking-practices.js'
 import { decide, hazardTopicOnly } from '../inquiry.js'
 import { validateFacilitationQuestion } from '../facilitation.js'
+import { parseInquiry, type ParsedInquiry } from './inquiryParse.js'
 import { resolveMention, stem, tokens, contentStems, type ConceptTerms } from './conceptMention.js'
 
 export type ContentMode = 'released' | 'draft-preview'
@@ -65,11 +66,15 @@ export type QuestionCollection =
   | { status: 'safety'; mode: ContentMode; message: string }
   | { status: 'gap'; mode: ContentMode; message: string }
   | { status: 'ambiguous'; mode: ContentMode; message: string; choices: { conceptId: string; label: string }[] }
+  /** No checked knowledge for this inquiry: thinking questions built from the child's own question, no answer. */
+  | { status: 'open'; mode: ContentMode; kind: InquiryKind; questions: CollectionItem[]; parent: { note: string; safetyNote?: string; howToUse: readonly string[] } }
   | {
       status: 'collection'; mode: ContentMode; kind: InquiryKind
+      /** False when the matched concept is near the inquiry but not about what puzzles the child. */
+      onPhenomenon: boolean
       concept: { conceptId: string; label: string; matchedTerm: string; status: RecordStatus; source: string }
       questions: CollectionItem[]
-      parent: { answer?: string; showFirst?: string; understanding?: string; commonIdea?: string; tryTogether?: string; vocabulary?: readonly string[]; conversationExample?: string; safetyNote?: string; howToUse: readonly string[] }
+      parent: { answer?: string; note?: string; showFirst?: string; understanding?: string; commonIdea?: string; tryTogether?: string; vocabulary?: readonly string[]; conversationExample?: string; safetyNote?: string; howToUse: readonly string[] }
       related: { conceptId: string; label: string }[]
     }
 
@@ -179,6 +184,86 @@ const composedMoves: Record<InquiryKind, readonly Move[]> = {
   open: [M.idea('What is your own idea about it?'), M.noticeTopic, M.connect, M.test],
 }
 
+
+// Questions built from the child's own question (founder direction, 14 Dec 2026). They repeat only the
+// parsed subject and phenomenon, which parseInquiry has already screened (no names, no I/you, letters only).
+// They assert no facts, so they are safe without checked knowledge; the golden cases are the style:
+// notice, give your own idea, look for evidence, connect, imagine it otherwise, wonder.
+type Built = { key: string; practice: PracticeId; purpose: string; prompt: string | null; handsOn?: boolean; mechanism?: boolean; followUps: FollowUp[] }
+const wonderFollow: FollowUp[] = [{ when: 'They tell you', ask: 'What would you like to find out first?' }]
+export function phenomenonQuestions(p: ParsedInquiry, kind: InquiryKind): Built[] {
+  const S = p.subject, P = p.predicate, C = p.clause
+  // 'What else do you know that knows your voice?' and '…that wags their tails?' do not work.
+  const mind = /^(know|think|remember|understand|learn|decide|feel|mean)\b/.test(P)
+  const PS = mind || /\b(their|them|they|its|itself|themselves)\b/.test(P) ? null : p.predicateS
+  const isAre = p.plural ? 'are' : 'is'
+  const neg = p.be ? `${p.subject} ${p.plural ? 'were' : 'was'} not ${P}` : p.modal ? `${S} could not ${P}` : `${S} did not ${P}`
+  const b = (key: string, practice: PracticeId, purpose: string, prompt: string | null, followUps: FollowUp[], extra: Partial<Built> = {}): Built => ({ key, practice, purpose, prompt, followUps, ...extra })
+  if (p.form === 'what') return [
+    b('idea', 'LTP-02', 'Invite your child’s own idea first', `What do you think ${S} ${isAre}?`, F.idea),
+    b('where', 'LTP-01', 'Notice it in the world', `Where have you seen ${S}?`, F.notice),
+    b('explain', 'LTP-09', 'Put the idea into words', `How would you explain ${S} to a friend?`, F.idea),
+    b('remind', 'LTP-05', 'Connect to something familiar', `What ${p.plural ? 'do' : 'does'} ${S} remind you of?`, F.connect),
+    b('find', 'LTP-07', 'Find out together', `How could we find out more about ${S}?`, F.test),
+  ]
+  if (p.form === 'inside') return [
+    b('idea', 'LTP-02', 'Invite your child’s own idea first', `What do you imagine is inside ${S}?`, F.idea),
+    b('find', 'LTP-07', 'Think about how anyone could find out', `How could anyone find out what is inside ${S} without opening it?`, F.idea),
+    b('middle', 'LTP-06', 'Look beneath the surface', `What do you think is right in the middle of ${S}?`, F.beneath),
+    b('layers', 'LTP-05', 'Connect to things with insides', 'What else has layers or parts inside?', F.connect),
+    b('wonder', 'LTP-03', 'Find where the wonder came from', 'What made you wonder about this?', wonderFollow),
+  ]
+  if (!C) return []
+  if (p.form === 'yesno') return [
+    b('guess', 'LTP-02', 'Invite your child’s own guess first', `What is your guess: ${p.aux} ${S} ${P}?`, F.idea),
+    b('evidence', 'LTP-01', 'Decide what would count as evidence', `What could we look for to tell if ${C}?`, F.notice),
+    p.be ? b('know', 'LTP-02', 'Start from what your child already knows', `What do you already know about ${S}?`, F.idea)
+      : b('watch', 'LTP-07', 'Find out through safe observation', `How could we watch ${S} to find out?`, F.test, { handsOn: true }),
+    PS ? b('connect', 'LTP-05', 'Connect to other examples', `What else do you know that ${PS}?`, F.connect) : b('connect', 'LTP-05', 'Connect to other examples', null, F.connect),
+    p.be ? b('counter', 'LTP-04', 'Imagine it the other way', null, F.alternatives) : b('counter', 'LTP-04', 'Imagine it the other way', `What would be different if ${neg}?`, F.alternatives),
+    b('wonder', 'LTP-03', 'Find where the wonder came from', 'What made you wonder about this?', wonderFollow),
+  ]
+  if (p.form === 'where' || p.form === 'when') return [
+    b('idea', 'LTP-02', 'Invite your child’s own idea first', `${p.form === 'where' ? 'Where' : 'When'} do you think ${C}?`, F.idea),
+    b('clues', 'LTP-01', 'Look for clues', 'What clues have you noticed?', F.notice),
+    b('find', 'LTP-07', 'Plan how to find out', `How could we find out ${p.form} ${C}?`, F.test),
+    b('other', 'LTP-04', 'Consider other possibilities', p.form === 'where' ? 'What other places could it be?' : 'What other times could it be?', F.alternatives),
+    b('wonder', 'LTP-03', 'Find where the wonder came from', 'What made you wonder about this?', wonderFollow),
+  ]
+  if (p.form === 'how') {
+    if (p.be) return []
+    return [
+      b('idea', 'LTP-02', 'Invite your child’s own idea first', `How do you think ${C}?`, F.idea),
+      b('notice', 'LTP-01', 'Look closely for clues', mind ? 'What clues have you noticed?' : `What have you noticed when ${C}?`, F.notice),
+      b('first', 'LTP-06', 'Think about the steps', mind ? null : `What do you think happens first when ${C}?`, F.beneath),
+      PS ? b('connect', 'LTP-05', 'Connect to other examples', `What else do you know that ${PS}?`, F.connect) : b('connect', 'LTP-05', '', null, F.connect),
+      b('counter', 'LTP-04', 'Imagine it the other way', `What would happen if ${S} could not ${P}?`, F.alternatives),
+      b('watch', 'LTP-07', 'Find out through safe evidence', 'How could we watch closely to find out?', F.test, { handsOn: true }),
+    ]
+  }
+  // why
+  if (p.be && kind === 'classify') return []
+  if (p.be) return [
+    b('when-not', 'LTP-01', 'Look for when it is not so', /\bthan\b/.test(P) ? null : `When ${isAre} ${S} not ${P}?`, F.notice),
+    b('idea', 'LTP-02', 'Invite your child’s own idea', `What is your own idea about why ${C}?`, F.idea),
+    b('connect', 'LTP-05', 'Connect to other examples', `What else is ${P}?`, F.connect),
+    b('test', 'LTP-07', 'Find out through safe evidence', P.split(' ').length <= 2 ? `How could we find out what makes something ${P}?` : 'How could we safely check your idea?', F.test, { handsOn: true }),
+    b('counter', 'LTP-04', 'Imagine it the other way', `What would ${S} be like if ${p.plural ? 'they were' : 'it were'} not ${P}?`, F.alternatives),
+    b('beneath', 'LTP-06', 'Look beneath the surface', 'What might be happening that we cannot see?', F.beneath, { mechanism: true }),
+  ]
+  return [
+    b('notice', 'LTP-01', 'Start from what your child has seen', `When have you noticed that ${C}?`, F.notice),
+    b('idea', 'LTP-02', 'Invite your child’s own idea', `What is your own idea about why ${C}?`, F.idea),
+    b('check', 'LTP-07', 'Find out through safe evidence', 'How could we safely test your idea?', F.test, { handsOn: true }),
+    PS ? b('connect', 'LTP-05', 'Connect to other examples', `What else do you know that ${PS}?`, F.connect) : b('connect', 'LTP-05', '', null, F.connect),
+    b('counter', 'LTP-04', 'Imagine it the other way', `What would happen if ${neg}?`, F.alternatives),
+    b('beneath', 'LTP-06', 'Look beneath the surface', 'What might be happening that we cannot see?', F.beneath, { mechanism: true }),
+  ]
+}
+const builtOk = (prompt: string) => prompt.split(/\s+/).length <= 18 && questionQualityIssues(prompt).every(i => i === 'yes/no question' || i === 'long')
+// Words too common to show that a concept is about the child's phenomenon.
+const weakStems = new Set(['thing', 'way', 'time', 'lot', 'really', 'look', 'like', 'come', 'go', 'get', 'happen', 'make', 'day', 'need', 'know', 'want', 'out', 'use', 'keep', 'other', 'one'].map(stem))
+
 const verbish = /\b(fly|flies|flying|together|is|are|make|makes|build|builds|work|works|go|goes|grow|grows|carry|carries|live|lives|survive|share|save|earlier|dark)\b/i
 const proper = new Set(['Moon', 'Sun', 'Earth', 'Newton', 'India'])
 // 'my' and 'your' are left out: the parent asks the child, so they would point at the wrong person. 'our' is shared.
@@ -222,15 +307,63 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
   if (safety.invitation.id === 'safety') return { status: 'safety', mode, message: safety.invitation.prompt }
   if (!words.trim()) return { status: 'gap', mode, message: 'Write what your child noticed, asked or wondered.' }
   const eligible = concepts.filter(c => c.status === 'approved' || (mode === 'draft-preview' && c.status === 'draft'))
-  const mention = resolveMention(words, eligible)
-  if (mention.kind === 'none') return { status: 'gap', mode, message: 'There is no reviewed knowledge for this yet. You can still listen, wonder together, or look it up with your child.' }
+  const parsed = parseInquiry(words)
+  const kind = inquiryKind(words)
+  const hazard = hazardTopicOnly(words)
+  const mention = resolveMention(words, eligible, parsed ? new Set(parsed.subjectStems) : undefined)
+  // Built questions in their final shape; hands-on ones are dropped on hazard topics.
+  const built = (mechanismOk: boolean, showFirst?: string): CollectionItem[] => !parsed ? [] : phenomenonQuestions(parsed, kind)
+    .filter(m => m.prompt && builtOk(m.prompt) && !(hazard && m.handsOn) && (!m.mechanism || mechanismOk))
+    .map(m => ({ prompt: m.prompt!, purpose: m.purpose, practice: m.practice, origin: 'composed' as const, status: 'approved' as const, source: 'Built from your child’s question',
+      followUps: [...m.followUps], ...(m.mechanism && showFirst ? { before: showFirst } : {}) }))
+  const hazardNote = hazard ? 'Explore this through talk, books and pictures only. Keep hands-on trials away from the hazard itself.' : undefined
+  if (mention.kind === 'none') {
+    const questions = built(false).slice(0, limit)
+    if (!questions.length) return { status: 'gap', mode, message: 'There is no reviewed knowledge for this yet. You can still listen, wonder together, or look it up with your child.' }
+    questions[0] = { ...questions[0], start: true }
+    return { status: 'open', mode, kind, questions, parent: { howToUse,
+      note: 'There is no checked answer for this exact question yet. These questions help you think it through together. If your child wants the answer, look it up together afterwards and compare it with their ideas.',
+      ...(hazardNote ? { safetyNote: hazardNote } : {}) } }
+  }
+  // A tie between concepts is broken by which one is about the child's phenomenon, when exactly one is.
+  // In a tie, a curated question set written for children's questions wins over a broad concept, when only one is curated.
+  if (mention.kind === 'ambiguous') {
+    const curated = mention.candidates.filter(m => eligible.find(c => c.conceptId === m.conceptId)?.answer !== undefined)
+    if (curated.length === 1) return composeQuestionCollection(words, eligible.filter(c => c.conceptId === curated[0].conceptId || !mention.candidates.some(m => m.conceptId === c.conceptId)), mode, limit)
+  }
+  if (mention.kind === 'ambiguous' && parsed) {
+    const about = (id: string) => { const c = eligible.find(x => x.conceptId === id)!; const t = new Set(contentStems([c.label, c.topic, ...c.terms, ...(c.aliases ?? []), ...c.authored.map(a => a.text), c.answer].filter(Boolean).join(' ')))
+      return parsed.predicateStems.filter(x => !weakStems.has(x) && t.has(x)).length }
+    const scored = mention.candidates.map(c => ({ c, n: about(c.conceptId) })).sort((a, b) => b.n - a.n)
+    if (scored[0].n > 0 && (scored.length < 2 || scored[0].n > scored[1].n))
+      return composeQuestionCollection(words, eligible.filter(c => c.conceptId === scored[0].c.conceptId || !mention.candidates.some(m => m.conceptId === c.conceptId)), mode, limit)
+  }
+  // Still tied: when the question parses, think with the child's own question and name the related ideas.
+  if (mention.kind === 'ambiguous' && parsed) {
+    const questions = built(false).slice(0, limit)
+    if (questions.length) {
+      questions[0] = { ...questions[0], start: true }
+      return { status: 'open', mode, kind, questions, parent: { howToUse,
+        note: `There is no checked answer for this exact question yet. Related ideas we do have: ${mention.candidates.map(c => c.label ?? c.term).join(', ')}.`,
+        ...(hazardNote ? { safetyNote: hazardNote } : {}) } }
+    }
+  }
   if (mention.kind === 'ambiguous') return {
     status: 'ambiguous', mode, message: 'This could be about more than one idea. Choose the one that fits.',
     choices: mention.candidates.map(c => ({ conceptId: c.conceptId, label: c.label ?? c.term })),
   }
   const concept = eligible.find(c => c.conceptId === mention.match.conceptId)!
-  const kind = inquiryKind(words)
-  const hazard = hazardTopicOnly(words)
+  // Is the concept about what puzzles the child? Its own words must reach the question's subject and its
+  // phenomenon. "Do plants sleep at night?" matching 'night' (Day and night) is not; the concept becomes a
+  // related idea and its answer is withheld.
+  const conceptStems = new Set(contentStems([concept.label, concept.topic, ...concept.terms, ...(concept.aliases ?? []), ...(concept.verbs ?? []),
+    ...concept.authored.map(a => a.text), concept.answer, concept.understanding, concept.misconception].filter(Boolean).join(' ')))
+  const touches = (stems: readonly string[]) => { const strong = stems.filter(x => !weakStems.has(x)); return !strong.length || strong.some(x => conceptStems.has(x)) }
+  // The phenomenon is what matters most: a concept that shares a phenomenon word beyond the matched term is
+  // on topic ("a car goes faster down a steeper ramp" -> forces); otherwise it must reach both subject and phenomenon.
+  const matchedStems = new Set(contentStems(mention.match.term))
+  const phenomenonHit = parsed ? parsed.predicateStems.some(x => !weakStems.has(x) && !matchedStems.has(x) && conceptStems.has(x)) : true
+  const onPhenomenon = !parsed || phenomenonHit || (touches(parsed.subjectStems) && touches(parsed.predicateStems))
   const seen = new Set<string>()
   const fresh = (p: string) => { const k = p.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true }
   const handsOnWords = /\b(try|test|experiment|touch|mix|heat|light|measure|squeeze|build|cut)\b/i
@@ -252,15 +385,19 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
     const focusHit = a.focus?.some(f => contentStems(f).some(s => focusStems.has(s))) ?? false
     // Tagged sets: questions for another focus of this inquiry follow. Untagged: a label match means the
     // questions are about exactly this; an everyday alias must earn relevance by a shared content word.
-    const onTopic = tagged ? (focusHit || !a.focus?.length) : (byLabel || contentStems(text).some(s => inquiryStems.has(s)))
+    const own = new Set(contentStems(text))
+    // A curated question set (it carries its own answer) is about this inquiry as a whole; broad concepts' questions must touch it.
+    const touchesQuestion = !parsed || concept.answer !== undefined || [...parsed.subjectStems, ...parsed.predicateStems].some(x => !weakStems.has(x) && own.has(x))
+    const onTopic = tagged ? (focusHit || !a.focus?.length) : ((byLabel && touchesQuestion) || contentStems(text).some(s => inquiryStems.has(s) && !weakStems.has(s)))
     authored.push({
-      rank: !onTopic ? 3 : tagged && !focusHit ? 1 : 0,
+      rank: !onTopic ? 3 : a.focus?.length && !focusHit ? 1 : 0,
       start: Boolean(a.start && onTopic && (!tagged || focusHit || !a.focus?.length)),
       closed: closed.test(text),
       item: { prompt: text, purpose: onTopic ? (a.purpose || 'Explore the idea') : 'A related idea from this topic', practice: a.practice ?? 'LTP-03', origin: 'authored', status: concept.status, source: concept.source,
         followUps: [...(a.followUps ?? [])], ...(a.before ? { before: a.before } : {}) },
     })
   }
+  if (!onPhenomenon) for (const a of authored) { a.rank = 3; a.start = false; a.item.purpose = 'A related idea from this topic' }
   const lead = authored.filter(a => a.rank === 0)
   const covered = new Set(lead.map(a => a.item.practice))
 
@@ -271,7 +408,14 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
   const showFirst = concept.representation ?? (concept.answer || concept.understanding ? 'Share the short explanation or a picture first, if your child wants it.' : undefined)
   const composed: CollectionItem[] = []
   // Relationship and self-inquiry encounters show only their own invitation (composedPrompts: false).
-  for (const move of concept.composedPrompts === false ? [] : composedMoves[kind]) {
+  // Questions built from the child's own question come first; the generic moves are the fallback.
+  const own = concept.composedPrompts === false ? [] : built(onPhenomenon && Boolean(showFirst), showFirst).map(i => ({ ...i, status: concept.status }))
+  for (const item of own) {
+    if (lead.length >= 4) break
+    if (covered.has(item.practice) && lead.length >= 2) continue
+    if (fresh(item.prompt)) composed.push(item)
+  }
+  for (const move of concept.composedPrompts === false || own.length ? [] : composedMoves[kind]) {
     if (hazard && move.handsOn) continue
     // Composed prompts are scaffolding: a concept with its own lead questions does not need them.
     if (lead.length >= 4) break
@@ -286,7 +430,8 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
 
   // 3. Order: authored lead (start first, closed questions last), composed, authored for another focus, off-topic.
   const leadItems = [...lead].sort((a, b) => Number(b.start) - Number(a.start) || Number(a.closed) - Number(b.closed)).map(a => a.item)
-  const items = [...leadItems, ...composed, ...authored.filter(a => a.rank === 1).map(a => a.item), ...authored.filter(a => a.rank === 3).map(a => a.item)]
+  const related = authored.filter(a => a.rank === 3).map(a => a.item)
+  const items = [...leadItems, ...composed, ...authored.filter(a => a.rank === 1).map(a => a.item), ...(onPhenomenon ? related : related.slice(0, 2))]
   const questions = items.slice(0, limit)
   // Reviewed or authored content outranks scaffolding: keep at least one authored question in view.
   const firstAuthored = items.find(i => i.origin === 'authored')
@@ -294,11 +439,12 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
   if (!questions.length) return { status: 'gap', mode, message: `We found ${concept.label ?? mention.match.term}, but there are no questions for it yet.` }
   if (questions.length) questions[0] = { ...questions[0], start: true }
   return {
-    status: 'collection', mode, kind,
+    status: 'collection', mode, kind, onPhenomenon,
     concept: { conceptId: concept.conceptId, label: concept.label ?? mention.match.term, matchedTerm: mention.match.term, status: concept.status, source: concept.source },
     questions,
     parent: {
-      answer: concept.answer ?? concept.understanding,
+      answer: onPhenomenon ? concept.answer ?? concept.understanding : undefined,
+      ...(onPhenomenon ? {} : { note: `There is no checked answer for this exact question yet. A related idea we do have: ${concept.label ?? mention.match.term}.` }),
       showFirst: concept.representation,
       understanding: concept.understanding,
       commonIdea: concept.misconception,

@@ -158,3 +158,13 @@ The founder chose to have Claude draft questions for her to review, since Notion
 ## 2026-12-14 · Question sets attach to staged concepts (follow-up to #52)
 
 A draft question set can name `attachTo`, a staged concept it belongs to. `attachQuestionSets` merges the set into that concept (its questions lead, then the concept's own Atlas prompts) instead of adding a rival concept that wins the match. First use: the jobs set attaches to history H2.2-E13 (Livelihood geography). Hands-on status is now read per question, so Atlas prompts merged into a set keep the word screen on hazard topics.
+
+## 2026-12-14 · The engine hears the child's question (engine/understand-inquiry)
+
+Founder direction: the engine must answer the way the pedagogy wants for any question, not only for authored ones ("Do plants sleep at night?" was answered with day-and-night questions). Founder gave Claude latitude to shape the pedagogy; it is written up in PEDAGOGY.md.
+
+- `parseInquiry` finds the subject and the phenomenon. Concept matching weights the subject. A concept counts as on topic only when it reaches the phenomenon; otherwise it is shown as a related idea and its answer is withheld.
+- Questions are built from the child's own subject and phenomenon, by form of question, in the golden-case pattern. Only clean questions are repeated: letters only, no names (capitalised words), no I/you, no listed insults.
+- New status `open`: no checked knowledge, but thinking questions and an honest note. Ties between concepts are broken by curated sets, then by the phenomenon; an unbroken tie becomes `open` with the related ideas named.
+- 48 more draft question sets (66 in all). Some attach to science concepts (germination, Moon phases, gravity, magnetism, breathing, digestion, water cycle, fossils) with focus tags, so they lead only for their own phenomenon; LLC-45 pilot questions keep the lead.
+- Consequence: 40 held-out child questions (`scripts/unseen-inquiry-probe.mjs`): before, 18 got questions and none started from the child's question; now 40 do, 35 with a starting question on the child's own question. Released mode now returns `open` thinking questions (no facts) instead of a bare gap. Feelings remain a gap.

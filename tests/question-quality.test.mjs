@@ -24,7 +24,7 @@ test('handover bee-hive example: the inquiry’s own focus leads, safety note, n
   assert.match(rain.questions[0].prompt, /rain/)
   assert.ok(rain.questions.slice(0, 4).every(q => /rain|dry|wet/i.test(q.prompt)), 'rain questions lead the rain inquiry')
   for (const words of ['How do bees build a hive?', 'How do bees survive in the rain?'])
-    assert.equal(composeQuestionCollection(words, [...encounters, habitats], 'released').status, 'gap', 'draft never reaches families')
+    assert.ok(!composeQuestionCollection(words, [...encounters, habitats], 'released').questions?.some(q => q.origin === 'authored'), 'draft never reaches families')
 })
 
 test('authored questions about another facet follow the on-topic ones', () => {

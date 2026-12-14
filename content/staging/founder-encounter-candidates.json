@@ -1760,6 +1760,4199 @@
       ],
       "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
       "status": "draft"
+    },
+    {
+      "id": "encounter:plants-sleep",
+      "label": "Do plants sleep at night?",
+      "terms": [
+        "plants sleep",
+        "plant sleep",
+        "plants night",
+        "plants rest"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Plants do not sleep the way animals do, but they do have a daily rhythm. Without sunlight they stop making food, though they keep breathing day and night. Some plants, like tamarind, rain tree and touch-me-not, fold their leaves in the evening and open them in the morning, and many flowers close at night. Scientists call these ‘sleep movements’.",
+      "questions": [
+        {
+          "text": "What do you notice about a plant’s leaves in the evening?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What would a sleeping plant look like?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we check the same plant in the morning and at night?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What do you think a plant does when there is no sunlight?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        },
+        {
+          "text": "What else changes between day and night?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "vocabulary": [
+        "rhythm",
+        "fold",
+        "sunlight"
+      ],
+      "tryTogether": "Draw or photograph one leafy plant at breakfast and again after dark for a few days."
+    },
+    {
+      "id": "encounter:moon-follows",
+      "label": "Why the Moon seems to follow us",
+      "terms": [
+        "moon follow",
+        "moon follows",
+        "moon following",
+        "moon moves with"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "The Moon does not really follow the car. It is so far away (about 3,84,000 km) that its direction hardly changes as we travel, while nearby trees and poles quickly slide past. Because the near things move and the Moon stays in the same place in the sky, it looks as if the Moon is keeping up with us. Faraway mountains do the same.",
+      "questions": [
+        {
+          "text": "What do the trees by the road seem to do when the car moves?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think the Moon stays with us but the trees do not?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What happens to a near pencil and a far wall as you walk past?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What else far away seems to move with us?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "If the Moon were very close, what do you think it would do?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "misconception": "The Moon is not moving with the car; distance makes it look that way."
+    },
+    {
+      "id": "encounter:sky-blue",
+      "label": "Why the sky is blue",
+      "terms": [
+        "sky blue",
+        "blue sky",
+        "sky colour",
+        "sky color",
+        "sunset orange",
+        "sky red"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Sunlight looks white but is a mix of all colours. When it passes through the air, the tiny bits of air scatter blue light much more than red, so blue light reaches our eyes from every part of the sky. At sunrise and sunset, light travels through much more air, most of the blue is scattered away, and the reds and oranges are left.",
+      "questions": [
+        {
+          "text": "What colours have you seen the sky turn?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Where do you think the blue comes from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What happens when we shine a torch through water with a few drops of milk?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think sunsets look orange?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "Where else have you seen sunlight split into colours?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "tryTogether": "In a dark room, shine a torch through a glass of water with a few drops of milk. Look from the side (bluish) and from the end (orange)."
+    },
+    {
+      "id": "encounter:cats-purr",
+      "label": "Why cats purr",
+      "terms": [
+        "cats purr",
+        "cat purr",
+        "cat purrs",
+        "purring"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A cat purrs by twitching muscles in its voice box very fast while it breathes in and out. Cats often purr when they are relaxed, but also when they are hungry, scared or hurt, and mother cats purr to their kittens. Scientists are still studying all the reasons; some think purring may even help a cat’s body heal.",
+      "questions": [
+        {
+          "text": "When have you heard a cat purr?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think a cat is telling us when it purrs?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What can you feel if you rest a hand gently on a purring cat?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ]
+        },
+        {
+          "text": "How might purring help a mother cat and her kittens?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        },
+        {
+          "text": "What sounds do you make when you feel happy?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Only touch a cat you know is friendly, and stop if it moves away."
+    },
+    {
+      "id": "encounter:sun-night",
+      "label": "Where the Sun goes at night",
+      "terms": [
+        "sun at night",
+        "sun night",
+        "sun disappear",
+        "sun hide",
+        "sun go down"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "The Sun does not go anywhere. The Earth spins once a day, and at night our side of the Earth has turned away from the Sun. The Sun is still shining on the other side of the world, where it is daytime, for example in America while we sleep in India.",
+      "questions": [
+        {
+          "text": "Where do you think the Sun goes at night?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What could a torch and a spinning ball show us?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Who might be having daytime while we sleep?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        },
+        {
+          "text": "Where does the Sun go down when we look from our home?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ]
+        },
+        {
+          "text": "What would it be like if the Earth stopped spinning?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "representation": "A torch for the Sun and a ball with a sticker for home, in a dark room.",
+      "misconception": "Many children think the Sun goes behind the hills or under the ground."
+    },
+    {
+      "id": "encounter:leaves-fall",
+      "label": "Why leaves fall",
+      "terms": [
+        "leaves fall",
+        "leaf fall",
+        "leaves falling",
+        "trees lose leaves",
+        "leaves drop"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Old or damaged leaves fall all year, but many trees drop lots of leaves in the dry or cold season to save water. Before a leaf falls, the tree takes back useful materials and grows a thin layer where the leaf stalk joins the twig, so the leaf comes away cleanly. In much of India, many trees shed leaves before summer and grow fresh ones soon after.",
+      "questions": [
+        {
+          "text": "What do you notice about a leaf that has just fallen?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you see where a fallen leaf was joined to the twig?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think a tree might let its leaves go?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we keep track of one tree’s leaves over a few weeks?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What else lets go of old parts to grow new ones?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:rain",
+      "label": "Where rain comes from",
+      "terms": [
+        "rain come",
+        "rain comes",
+        "why rain",
+        "rain fall",
+        "why does it rain"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "The Sun warms water in seas, rivers and puddles, and it slowly turns into invisible water vapour in the air. High up, the air is cooler, so the vapour turns into tiny droplets that make clouds. The droplets bump together and grow, and when they are too heavy for the air to hold up, they fall as rain.",
+      "questions": [
+        {
+          "text": "What do you notice about the sky just before it rains?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "rain",
+            "cloud",
+            "puddle"
+          ]
+        },
+        {
+          "text": "Where do you think the water in rain comes from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "rain",
+            "cloud",
+            "puddle"
+          ]
+        },
+        {
+          "text": "What collects on the outside of a cold glass of water?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "rain",
+            "cloud",
+            "puddle"
+          ]
+        },
+        {
+          "text": "What do you think happens inside a cloud before it rains?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ],
+          "focus": [
+            "rain",
+            "cloud",
+            "puddle"
+          ]
+        },
+        {
+          "text": "Where does a puddle go after the rain stops?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "focus": [
+            "rain",
+            "cloud",
+            "puddle"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-ES-005"
+    },
+    {
+      "id": "encounter:clouds-float",
+      "label": "Why clouds float",
+      "terms": [
+        "clouds float",
+        "cloud float",
+        "clouds stay up",
+        "clouds made"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Clouds are made of billions of tiny water droplets or ice bits, so small and light that rising air keeps them up. When droplets join together and get bigger and heavier, they fall as rain.",
+      "questions": [
+        {
+          "text": "What do you notice when you walk through fog or mist?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think clouds are made of?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think tiny drops stay up but big drops fall?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        },
+        {
+          "text": "What else is so light that the air keeps it up?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What happens to the steam above a cup of hot tea?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        }
+      ],
+      "status": "draft",
+      "safety": "An adult handles hot tea and steam."
+    },
+    {
+      "id": "encounter:sea-salty",
+      "label": "Why the sea is salty",
+      "terms": [
+        "sea salty",
+        "sea water salty",
+        "ocean salty",
+        "salt sea",
+        "seawater salty"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Rain and rivers slowly wash tiny amounts of salt out of rocks and carry it to the sea. When sea water dries up into the air, the salt stays behind, so over millions of years the sea has become salty. River water carries salt too, but so little that we cannot taste it.",
+      "questions": [
+        {
+          "text": "What have you noticed about your skin after sea water dries on it?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Where do you think the salt comes from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What is left when a saucer of salty water dries in the sun?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think rivers do not taste salty?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "Where else have you seen salt left behind?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:boats-float",
+      "label": "Why boats float",
+      "terms": [
+        "boats float",
+        "boat float",
+        "ship float",
+        "ships float",
+        "things float",
+        "why float"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A boat pushes water out of the way, and the water pushes back up on it. If the boat’s shape pushes aside enough water to match its weight before it goes under, it floats. That is why a lump of clay sinks but the same clay shaped like a bowl floats, and why huge steel ships float.",
+      "questions": [
+        {
+          "text": "What do you feel when you push a ball down into water?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think a big ship floats but a small stone sinks?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we make a lump of clay float?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What would happen if we kept adding coins to a foil boat?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What else floats even though it is heavy?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Water play with an adult nearby."
+    },
+    {
+      "id": "encounter:ice-melt",
+      "label": "Why ice melts",
+      "terms": [
+        "ice melt",
+        "ice melts",
+        "ice cube",
+        "ice melting"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Ice is water frozen into a solid. Warmth from the air, our hands or the sun makes its tiny particles move faster until they break free and become liquid water. Ice melts at 0 °C, so in a warm room it melts quickly, and in a cool, covered place it lasts longer.",
+      "questions": [
+        {
+          "text": "Where in our home does an ice cube melt fastest?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think the ice needs in order to melt?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we make an ice cube last as long as possible?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What happens if we put the water back in the freezer?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "What else melts when it gets warm?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:why-sleep",
+      "label": "Why we sleep",
+      "terms": [
+        "we sleep",
+        "why sleep",
+        "people sleep",
+        "need sleep",
+        "go to sleep"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Sleep lets the body rest, repair itself and grow, and it helps the brain sort and keep what we learned during the day. Children aged 6 to 12 usually need about 9 to 12 hours of sleep a night. Without enough sleep it is harder to think, remember and feel calm.",
+      "questions": [
+        {
+          "text": "How do you feel in the morning after a good night’s sleep?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think your body does while you sleep?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How do other animals you know sleep?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think would happen if nobody slept?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "What did you learn yesterday that you still remember today?",
+          "practice": "LTP-09",
+          "purpose": "Notice how ideas change",
+          "followUps": [
+            {
+              "when": "They remember something",
+              "ask": "What has changed in what you think?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:dreams",
+      "label": "Where dreams come from",
+      "terms": [
+        "dream",
+        "dreams",
+        "we dream",
+        "why dream"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Dreams are pictures, stories and feelings the brain makes during sleep, mostly in a stage when the brain is very busy. Scientists do not fully know why we dream; one idea is that dreaming helps the brain sort memories and feelings. Everyone dreams, even if they do not remember it.",
+      "questions": [
+        {
+          "text": "Where do you think dreams come from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How are dreams different from real life?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "What kinds of things happen in dreams?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ]
+        },
+        {
+          "text": "What would you like to find out about dreams?",
+          "practice": "LTP-03",
+          "purpose": "Find your child’s own question",
+          "followUps": [
+            {
+              "when": "They tell you",
+              "ask": "How could we find out?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Sharing a dream is the child’s choice. Listen without explaining what it means."
+    },
+    {
+      "id": "encounter:heartbeat",
+      "label": "Why our heart beats",
+      "terms": [
+        "heart beat",
+        "heart beats",
+        "heartbeat",
+        "heart pump",
+        "heart faster"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Your heart is a strong muscle about the size of your fist. Each beat squeezes blood out to every part of your body, carrying oxygen and food. When you run, your muscles need more oxygen, so your heart beats faster.",
+      "questions": [
+        {
+          "text": "What do you feel when you put your hand on your chest?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How does your heartbeat change after you jump ten times?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think your heart beats faster when you run?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where do you think the blood goes after it leaves the heart?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        },
+        {
+          "text": "Where else on your body can you feel a beat?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:breathe",
+      "label": "Why we breathe",
+      "terms": [
+        "we breathe",
+        "why breathe",
+        "breathing",
+        "lungs"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Every part of your body needs oxygen, which is in the air. When you breathe in, air fills your lungs, and oxygen passes into your blood, which carries it everywhere. When you breathe out, you get rid of a gas called carbon dioxide that your body made.",
+      "questions": [
+        {
+          "text": "What do you feel in your chest when you breathe in deeply?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "breathe",
+            "breath",
+            "air",
+            "lung"
+          ]
+        },
+        {
+          "text": "How many breaths do you take in a minute, sitting and after running?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "breathe",
+            "breath",
+            "air",
+            "lung"
+          ]
+        },
+        {
+          "text": "Why do you think we cannot go long without breathing?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "breathe",
+            "breath",
+            "air",
+            "lung"
+          ]
+        },
+        {
+          "text": "Where do you think the air goes after you breathe in?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ],
+          "focus": [
+            "breathe",
+            "breath",
+            "air",
+            "lung"
+          ]
+        },
+        {
+          "text": "How do you think fish breathe under water?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ],
+          "focus": [
+            "breathe",
+            "breath",
+            "air",
+            "lung"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-HB-004",
+      "safety": "No breath-holding games, especially in water."
+    },
+    {
+      "id": "encounter:food-goes",
+      "label": "Where food goes",
+      "terms": [
+        "food go",
+        "food goes",
+        "where food",
+        "swallow food",
+        "eat food"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "When you swallow, food goes down a tube to your stomach, which squeezes and mixes it with juices. Then it moves into the long, coiled intestines, where the useful parts pass into your blood. What your body cannot use leaves as poo, often a day or more later.",
+      "questions": [
+        {
+          "text": "What do you feel when you swallow a sip of water?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "food",
+            "swallow",
+            "eat",
+            "tummy",
+            "stomach",
+            "chew"
+          ]
+        },
+        {
+          "text": "Where do you think food goes after you swallow?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "food",
+            "swallow",
+            "eat",
+            "tummy",
+            "stomach",
+            "chew"
+          ]
+        },
+        {
+          "text": "Why do you think we chew before we swallow?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ],
+          "focus": [
+            "food",
+            "swallow",
+            "eat",
+            "tummy",
+            "stomach",
+            "chew"
+          ]
+        },
+        {
+          "text": "How is your tummy a bit like a kitchen?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ],
+          "focus": [
+            "food",
+            "swallow",
+            "eat",
+            "tummy",
+            "stomach",
+            "chew"
+          ]
+        },
+        {
+          "text": "What would happen if we did not chew at all?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "focus": [
+            "food",
+            "swallow",
+            "eat",
+            "tummy",
+            "stomach",
+            "chew"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-HB-003"
+    },
+    {
+      "id": "encounter:sweat",
+      "label": "Why we sweat",
+      "terms": [
+        "we sweat",
+        "why sweat",
+        "sweating",
+        "sweaty"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "When you get hot, your skin makes sweat. As the sweat dries off your skin into the air, it takes heat with it and cools you down. That is why you sweat more when you run or on a hot day, and why a breeze feels cool on wet skin.",
+      "questions": [
+        {
+          "text": "When do you notice yourself sweating?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What does your arm feel like when you blow on a wet patch?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think sweat might help when you are hot?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do dogs do to cool down?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What would happen if we could not sweat on a hot day?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:shiver",
+      "label": "Why we shiver",
+      "terms": [
+        "we shiver",
+        "why shiver",
+        "shivering",
+        "feel cold"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "When you are cold, your muscles tighten and relax very quickly, over and over. This shaking makes heat and helps warm you up. Goosebumps come at the same time; in furry animals they make the fur stand up to trap warm air.",
+      "questions": [
+        {
+          "text": "When have you shivered?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think shivering does for your body?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What happens to your hands after you rub them together fast?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What else do people do to warm up?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What could we wear to stop shivering?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:seeds-grow",
+      "label": "How seeds grow",
+      "terms": [
+        "seeds grow",
+        "seed grow",
+        "seed grows",
+        "seeds sprout",
+        "plant a seed"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A seed holds a tiny baby plant and a store of food. When it gets water, air and the right warmth, it swells and splits: a root grows down and a shoot grows up. Once its first leaves open, the young plant makes its own food using sunlight.",
+      "questions": [
+        {
+          "text": "What do you see inside a soaked bean when you split it open?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "handsOn": true,
+          "focus": [
+            "seed",
+            "sprout",
+            "grow",
+            "germinate"
+          ]
+        },
+        {
+          "text": "What do you think a seed needs to start growing?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "seed",
+            "sprout",
+            "grow",
+            "germinate"
+          ]
+        },
+        {
+          "text": "How could we test whether a seed needs water?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "seed",
+            "sprout",
+            "grow",
+            "germinate"
+          ]
+        },
+        {
+          "text": "Which way do you think the root grows if we turn the seed upside down?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "focus": [
+            "seed",
+            "sprout",
+            "grow",
+            "germinate"
+          ]
+        },
+        {
+          "text": "What else starts small and grows?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ],
+          "focus": [
+            "seed",
+            "sprout",
+            "grow",
+            "germinate"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-LS-006"
+    },
+    {
+      "id": "encounter:flowers-smell",
+      "label": "Why flowers smell and are colourful",
+      "terms": [
+        "flowers smell",
+        "flower smell",
+        "flowers colourful",
+        "flowers colorful",
+        "flowers bright"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Colours, scents and sweet nectar bring bees, butterflies, birds and other animals to the flower. As they feed, they carry pollen from flower to flower, which the plant needs to make seeds. The animal gets food and the plant gets help.",
+      "questions": [
+        {
+          "text": "Which flowers near us have the strongest smell?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Who do you think the smell is for?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we watch which flowers bees visit most?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What would happen to the plant if no insect visited it?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "How do the flower and the bee help each other?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Watch bees from a safe distance."
+    },
+    {
+      "id": "encounter:bees-honey",
+      "label": "How bees make honey",
+      "terms": [
+        "bees honey",
+        "bee honey",
+        "make honey",
+        "honey come",
+        "honey made"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Bees suck sweet nectar from flowers and carry it home in a special honey stomach. In the hive they pass it from bee to bee and spread it in wax cells, then fan it with their wings until most of the water dries off. The thick result is honey, which they seal with wax and eat when there are few flowers.",
+      "questions": [
+        {
+          "text": "What do you notice about the taste and thickness of honey?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Where do you think the sweetness in honey comes from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think bees fan the honey with their wings?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        },
+        {
+          "text": "Why might bees need to store food?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        },
+        {
+          "text": "What other foods do we make by drying something?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Watch bees only from a safe distance."
+    },
+    {
+      "id": "encounter:butterfly",
+      "label": "How a caterpillar becomes a butterfly",
+      "terms": [
+        "caterpillar butterfly",
+        "caterpillars butterflies",
+        "caterpillar become",
+        "butterfly come",
+        "chrysalis",
+        "cocoon"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A caterpillar eats and grows, shedding its skin several times. Then it makes a hard case called a chrysalis. Inside, its body breaks down and rebuilds into a completely new shape, and after days or weeks a butterfly comes out. This complete change is called metamorphosis.",
+      "questions": [
+        {
+          "text": "What do you notice about how a caterpillar eats?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think happens inside the chrysalis?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we watch a caterpillar change without harming it?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What else changes completely as it grows?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "Why might a caterpillar and a butterfly need different bodies?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "vocabulary": [
+        "chrysalis",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "encounter:fish-breathe",
+      "label": "How fish breathe",
+      "terms": [
+        "fish breathe",
+        "fish breath",
+        "fish water",
+        "fish air",
+        "gills"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Fish breathe with gills, the feathery parts under the flaps on the sides of their head. Water goes in through the mouth and out over the gills, which take in the oxygen dissolved in the water. Out of water, the gills collapse and cannot work.",
+      "questions": [
+        {
+          "text": "What do you notice about a fish’s mouth as it swims?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How do you think a fish gets air under water?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think the flaps on a fish’s head are for?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        },
+        {
+          "text": "How is breathing in water different from breathing air?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think a fish needs to stay in water?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:spider-web",
+      "label": "How spiders make webs",
+      "terms": [
+        "spider web",
+        "spiders web",
+        "spider webs",
+        "spiders make",
+        "cobweb"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Spiders make silk inside their bodies and pull it out from small parts at the back called spinnerets. It comes out liquid and hardens into a thread. Some threads are sticky to catch insects and some are dry; the spider walks on the dry ones and has oily feet that help.",
+      "questions": [
+        {
+          "text": "What do you notice about a web with dew on it?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think the spider does not get stuck?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where do you think the silk comes from?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        },
+        {
+          "text": "How would you design a web to catch more insects?",
+          "practice": "LTP-11",
+          "purpose": "Imagine, make and test",
+          "followUps": [
+            {
+              "when": "They describe an idea",
+              "ask": "What would you try first?"
+            },
+            {
+              "when": "Their first try does not work",
+              "ask": "What could you change and try again?"
+            }
+          ]
+        },
+        {
+          "text": "How might a web feel to an insect?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Watch spiders without touching them."
+    },
+    {
+      "id": "encounter:stars-twinkle",
+      "label": "Why stars twinkle",
+      "terms": [
+        "stars twinkle",
+        "star twinkle",
+        "twinkle"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Starlight travels a very long way and then passes through our moving, wobbling air, which bends it a little this way and that. So the light reaching your eye flickers, and the star seems to twinkle. Stars low in the sky twinkle more because their light passes through more air; in space, stars do not twinkle.",
+      "questions": [
+        {
+          "text": "What do you notice about stars low in the sky compared with those high up?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think stars seem to twinkle?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How does a coin look under a bowl of rippling water?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What do you think stars look like from space?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "Where else does moving air make things look wobbly?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:moon-shape",
+      "label": "Why the Moon changes shape",
+      "terms": [
+        "moon change shape",
+        "moon shape",
+        "moon changes",
+        "half moon",
+        "full moon",
+        "new moon"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "The Moon does not really change. Half of it is always lit by the Sun. As the Moon travels around the Earth, about once a month, we see different amounts of its lit half: a thin crescent, a half, a full Moon, and then less again. The whole cycle takes about 29 and a half days.",
+      "questions": [
+        {
+          "text": "What shape was the Moon the last time you saw it?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "moon",
+            "shape",
+            "phase",
+            "full",
+            "half",
+            "crescent"
+          ]
+        },
+        {
+          "text": "How could we draw the Moon each night for a month?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "moon",
+            "shape",
+            "phase",
+            "full",
+            "half",
+            "crescent"
+          ]
+        },
+        {
+          "text": "What could a lamp and a ball show us about the Moon?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "moon",
+            "shape",
+            "phase",
+            "full",
+            "half",
+            "crescent"
+          ]
+        },
+        {
+          "text": "Where do you think the missing part of the Moon goes?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "moon",
+            "shape",
+            "phase",
+            "full",
+            "half",
+            "crescent"
+          ]
+        },
+        {
+          "text": "What do you think the Moon looks like from the side facing the Sun?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "focus": [
+            "moon",
+            "shape",
+            "phase",
+            "full",
+            "half",
+            "crescent"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-ES-014",
+      "representation": "A lamp for the Sun and a ball on a stick for the Moon, in a dark room."
+    },
+    {
+      "id": "encounter:shadows",
+      "label": "How shadows are made",
+      "terms": [
+        "shadow",
+        "shadows",
+        "shadow longer",
+        "shadow change"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A shadow forms when something blocks light. The shape matches the object, and its size and length change with where the light is: when the Sun is low in the morning and evening, shadows are long; at midday they are short. Moving a torch closer to a toy makes its shadow bigger.",
+      "questions": [
+        {
+          "text": "When is your shadow longest?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How could we make a shadow bigger without moving the toy?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think there is a dark shape behind you?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What would happen to shadows if there were light from every side?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "What shadow puppet could you make?",
+          "practice": "LTP-11",
+          "purpose": "Imagine, make and test",
+          "followUps": [
+            {
+              "when": "They describe an idea",
+              "ask": "What would you try first?"
+            },
+            {
+              "when": "Their first try does not work",
+              "ask": "What could you change and try again?"
+            }
+          ],
+          "handsOn": true
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:echo",
+      "label": "Why we hear echoes",
+      "terms": [
+        "echo",
+        "echoes",
+        "voice come back"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Sound travels through the air and bounces off hard surfaces like walls, wells and hills. If the surface is far enough away, the bounced sound comes back a moment later and we hear an echo. Soft things like cushions and curtains soak sound up, so rooms full of them hardly echo. Bats and dolphins use echoes to find their way.",
+      "questions": [
+        {
+          "text": "Where have you heard an echo?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think your voice comes back?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where near our home could we test for an echo?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think a room full of cushions has no echo?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "Which animals do you think use echoes?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:magnets",
+      "label": "How magnets work",
+      "terms": [
+        "magnet",
+        "magnets",
+        "magnet pull",
+        "magnets stick"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A magnet pulls things made of iron or steel, like pins and spoons, but not most other materials. Every magnet has two ends called poles: two different poles pull together, and two of the same push apart. A magnet can even pull through paper or a thin table.",
+      "questions": [
+        {
+          "text": "What do you notice when you bring a magnet near a spoon?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "magnet",
+            "pull",
+            "stick",
+            "pole"
+          ]
+        },
+        {
+          "text": "How could we sort the things a magnet picks up from the things it does not?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "magnet",
+            "pull",
+            "stick",
+            "pole"
+          ]
+        },
+        {
+          "text": "Why do you think two magnets sometimes push each other away?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "magnet",
+            "pull",
+            "stick",
+            "pole"
+          ]
+        },
+        {
+          "text": "What do you think happens if we put paper between a magnet and a pin?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "focus": [
+            "magnet",
+            "pull",
+            "stick",
+            "pole"
+          ]
+        },
+        {
+          "text": "Where are magnets used in our home?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ],
+          "focus": [
+            "magnet",
+            "pull",
+            "stick",
+            "pole"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-WE-014",
+      "safety": "Keep small magnets away from babies and toddlers: swallowing them is dangerous. Keep magnets away from phones and cards."
+    },
+    {
+      "id": "encounter:things-fall",
+      "label": "Why things fall down",
+      "terms": [
+        "things fall",
+        "drop things",
+        "gravity",
+        "objects fall"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "The Earth pulls everything towards its middle; this pull is called gravity. That is why things fall down and not up. Without air, a feather and a ball would fall at the same speed; here the air slows light, spread-out things like paper and feathers.",
+      "questions": [
+        {
+          "text": "What do you notice when you drop a ball and a sheet of paper together?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "handsOn": true,
+          "focus": [
+            "fall",
+            "drop",
+            "gravity",
+            "down"
+          ]
+        },
+        {
+          "text": "What happens if we scrunch the paper into a ball and drop them again?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "fall",
+            "drop",
+            "gravity",
+            "down"
+          ]
+        },
+        {
+          "text": "Why do you think things fall down and not up?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "fall",
+            "drop",
+            "gravity",
+            "down"
+          ]
+        },
+        {
+          "text": "What would happen if there were no pull at all?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "focus": [
+            "fall",
+            "drop",
+            "gravity",
+            "down"
+          ]
+        },
+        {
+          "text": "What happens to a ball thrown up high?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ],
+          "focus": [
+            "fall",
+            "drop",
+            "gravity",
+            "down"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-FM-006"
+    },
+    {
+      "id": "encounter:bounce",
+      "label": "Why balls bounce",
+      "terms": [
+        "ball bounce",
+        "balls bounce",
+        "bounces",
+        "bouncy"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "When a ball hits the ground it squashes a little, like a spring, and then springs back into shape, pushing itself up. Each bounce loses some energy as sound and a little warmth, so the next bounce is lower. Balls with lots of air and springy rubber bounce best.",
+      "questions": [
+        {
+          "text": "What do you notice about how high a ball bounces each time?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How could we test which ball bounces highest?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think each bounce gets lower?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think happens to the ball when it hits the floor?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        },
+        {
+          "text": "What would a ball that never stopped bouncing be like?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:rust",
+      "label": "Why iron rusts",
+      "terms": [
+        "rust",
+        "rusty",
+        "iron rust",
+        "rusts"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Rust forms when iron meets both oxygen from the air and water. Together they slowly change the iron into a flaky reddish-brown material that is weak and crumbly. Salty water makes it happen faster. Paint, oil and keeping iron dry protect it.",
+      "questions": [
+        {
+          "text": "Where have you seen rust around our home?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think rust needs to form?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What happens to iron nails kept dry, in water and in salty water for a week?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "How could we protect a bicycle from rust?",
+          "practice": "LTP-11",
+          "purpose": "Imagine, make and test",
+          "followUps": [
+            {
+              "when": "They describe an idea",
+              "ask": "What would you try first?"
+            },
+            {
+              "when": "Their first try does not work",
+              "ask": "What could you change and try again?"
+            }
+          ]
+        },
+        {
+          "text": "What else changes colour when it is left out?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:balloon-rise",
+      "label": "Why some balloons float up",
+      "terms": [
+        "balloon float",
+        "balloons float",
+        "balloon rise",
+        "balloon go up",
+        "helium"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Balloons sold at fairs are filled with helium, a gas much lighter than air, so the air around pushes them up, like water pushes a cork up. A balloon we blow up holds our breath, which is about as heavy as air, and the rubber adds weight, so it falls. Hot-air balloons rise because hot air is lighter than cool air.",
+      "questions": [
+        {
+          "text": "What is different about a balloon you blow up and one from a fair?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think some balloons float up?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What floats up in water the way a balloon floats up in air?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think happens to a balloon that floats away?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think is inside the floating balloon?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Burst balloons are a choking risk for young children; never put balloon pieces in the mouth."
+    },
+    {
+      "id": "encounter:salt-dissolve",
+      "label": "Where salt goes in water",
+      "terms": [
+        "salt dissolve",
+        "salt disappear",
+        "salt water",
+        "sugar dissolve",
+        "dissolve"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "When you stir salt or sugar into water, it breaks into pieces far too small to see and spreads all through the water. It has not gone: you can still taste it, and if the water dries up the salt is left behind. If you keep adding salt, the water eventually cannot hold any more.",
+      "questions": [
+        {
+          "text": "Where do you think the salt goes when you stir it into water?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How could we tell the salt is still there?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we get the salt back out?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What happens if we keep adding salt?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What else seems to disappear into water?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:brush-teeth",
+      "label": "Why we brush our teeth",
+      "terms": [
+        "brush teeth",
+        "brush our teeth",
+        "tooth decay",
+        "teeth clean",
+        "cavity"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Tiny living things called bacteria live in everyone’s mouth. They feed on sugar left on our teeth and make acid, which can slowly make holes called cavities. Brushing twice a day removes the sticky layer where they live, and less sugar between meals helps too.",
+      "questions": [
+        {
+          "text": "What do your teeth feel like before and after brushing?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think is on teeth that we brush away?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What might happen to teeth that are never brushed?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think sweets and teeth are often talked about together?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:wind",
+      "label": "Where wind comes from",
+      "terms": [
+        "wind come",
+        "wind blow",
+        "wind blows",
+        "windy",
+        "why wind"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Wind is moving air. The Sun warms some places more than others; warm air rises and cooler air moves in to take its place, and that moving air is wind. Near the sea, a cool breeze often blows from the sea in the afternoon because the land warms up faster.",
+      "questions": [
+        {
+          "text": "How can you tell the wind is blowing without feeling it?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How could we make a windsock to see which way the wind blows?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Where do you think wind comes from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where else do you feel moving air at home?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What would a day with no wind at all be like?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:volcano",
+      "label": "Why volcanoes erupt",
+      "terms": [
+        "volcano",
+        "volcanoes",
+        "erupt",
+        "lava"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Deep under the ground it is so hot that some rock melts into magma. Gas in the magma pushes it up through cracks, and when it bursts out it is called lava. India has an active volcano on Barren Island in the Andaman Sea. Scientists watch volcanoes closely to warn people.",
+      "questions": [
+        {
+          "text": "What do you imagine is deep under the ground?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think melted rock comes out of a mountain?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What happens when a shaken bottle of fizzy drink is opened?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "How might people who live near a volcano stay safe?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        },
+        {
+          "text": "How could we find out where volcanoes are in the world?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:dinosaurs",
+      "label": "What happened to the dinosaurs",
+      "terms": [
+        "dinosaur",
+        "dinosaurs",
+        "dinosaurs die",
+        "dinosaurs disappear",
+        "dinosaurs extinct"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "About 66 million years ago a huge rock from space, an asteroid, crashed into the Earth near today’s Mexico. Together with giant volcano eruptions, it changed the climate, and most dinosaurs died out. One group survived: birds are living dinosaurs. We know about dinosaurs from fossils of their bones, footprints and eggs.",
+      "questions": [
+        {
+          "text": "How do we know dinosaurs were real?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "dinosaur",
+            "fossil",
+            "extinct"
+          ]
+        },
+        {
+          "text": "What do you think happened to the dinosaurs?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "focus": [
+            "dinosaur",
+            "fossil",
+            "extinct"
+          ]
+        },
+        {
+          "text": "Which animals today look a little like dinosaurs?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ],
+          "focus": [
+            "dinosaur",
+            "fossil",
+            "extinct"
+          ]
+        },
+        {
+          "text": "What might the world be like if dinosaurs still lived?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ],
+          "focus": [
+            "dinosaur",
+            "fossil",
+            "extinct"
+          ]
+        },
+        {
+          "text": "What clues could a fossil give us?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They describe a hidden process",
+              "ask": "What could we look at to check that?"
+            }
+          ],
+          "focus": [
+            "dinosaur",
+            "fossil",
+            "extinct"
+          ]
+        }
+      ],
+      "status": "draft",
+      "attachTo": "science:SCI-ES-011"
+    },
+    {
+      "id": "encounter:grass-green",
+      "label": "Why grass and leaves are green",
+      "terms": [
+        "grass green",
+        "leaves green",
+        "plants green",
+        "why green"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Leaves and grass contain a green substance called chlorophyll. It soaks up the red and blue parts of sunlight to help the plant make food, and bounces back the green part, which is what we see. Grass kept in the dark for days turns pale yellow because it stops making chlorophyll.",
+      "questions": [
+        {
+          "text": "What happens to grass kept under a brick for a week?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think so many plants are green?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What other colours have you seen leaves turn?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What would a plant without green be like?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:onion-tears",
+      "label": "Why onions make us cry",
+      "terms": [
+        "onion cry",
+        "onions cry",
+        "cutting onion",
+        "onion tears",
+        "onions tears"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Cutting an onion breaks its tiny cells and releases a substance that turns into a gas. When the gas reaches your eyes it stings, and your eyes make tears to wash it away. A cold onion and a sharp knife release less of it.",
+      "questions": [
+        {
+          "text": "What do you notice when someone cuts an onion near you?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think onions make eyes water but tomatoes do not?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think would happen with a cold onion from the fridge?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "How do your tears help your eyes?",
+          "practice": "LTP-08",
+          "purpose": "Think from another side",
+          "followUps": [
+            {
+              "when": "They name someone",
+              "ask": "How do you think they would feel about it?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Adults do the cutting."
+    },
+    {
+      "id": "encounter:bread-rise",
+      "label": "Why bread dough rises",
+      "terms": [
+        "bread rise",
+        "dough rise",
+        "bread holes",
+        "yeast"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Bread dough has yeast, a tiny living thing. Yeast feeds on sugar in the dough and makes gas bubbles, and the stretchy dough traps them, so it puffs up. Baking sets the bubbles in place, which is why bread has little holes inside. Idli batter rises in a similar way through fermentation.",
+      "questions": [
+        {
+          "text": "What do you notice about dough after it rests in a warm place?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Where do you think the bubbles in bread come from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What happens to a balloon on a bottle of warm water, sugar and yeast?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "What other foods have tiny holes like bread?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What would happen if we left out the yeast?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "An adult handles hot water and the oven."
+    },
+    {
+      "id": "encounter:wash-hands",
+      "label": "Why we wash our hands",
+      "terms": [
+        "wash hands",
+        "wash our hands",
+        "washing hands",
+        "germs on hands",
+        "germs"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Germs are living things too small to see. Some can make us ill, and hands pick them up from everything we touch. Soap loosens grease, dirt and germs from the skin so water can rinse them away; scrubbing for about 20 seconds works best, especially before eating and after the toilet.",
+      "questions": [
+        {
+          "text": "What might be on your hands that you cannot see?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What happens to glitter on your hands with only water, and then with soap?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Why do you think soap works better than water alone?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "When do you think washing hands matters most?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "General hygiene only. For health concerns, ask a doctor."
+    },
+    {
+      "id": "encounter:snake-skin",
+      "label": "Why snakes shed their skin",
+      "terms": [
+        "snake skin",
+        "snakes shed",
+        "snake shed",
+        "shed skin",
+        "snakes skin"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A snake grows, but its outer skin does not stretch with it. So every so often the snake grows a new skin underneath and wriggles out of the old one, often in one piece, inside out. Shedding also gets rid of tiny pests on the skin.",
+      "questions": [
+        {
+          "text": "What do you think a snake leaves behind when it grows?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think a snake needs a new skin?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What else grows out of its old covering?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "What would happen if your skin could not grow with you?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft",
+      "safety": "Never go near a snake. Look at pictures or books instead."
+    },
+    {
+      "id": "encounter:zebra-stripes",
+      "label": "Why zebras have stripes",
+      "terms": [
+        "zebra stripes",
+        "zebras stripes",
+        "zebra striped",
+        "zebra"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Scientists are still finding out. The best evidence so far is that stripes make it hard for biting flies to land, so zebras get fewer bites. Other ideas are that stripes help zebras stay cool or confuse lions in a running herd, but these have less support.",
+      "questions": [
+        {
+          "text": "What do you notice about a zebra’s stripes up close?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true,
+          "before": "Show a clear picture of a zebra first."
+        },
+        {
+          "text": "Why do you think a zebra has stripes?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What other reasons could there be?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "How could scientists test whether stripes keep flies away?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ]
+        },
+        {
+          "text": "What other animals have stripes or spots?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:rainbow",
+      "label": "How rainbows are made",
+      "terms": [
+        "rainbow",
+        "rainbows"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Sunlight is a mix of all colours. When it shines into raindrops, each drop bends the light and spreads it into its colours, and sends it back out. You see a rainbow when the Sun is behind you and rain is in front of you. You can never reach its end, because it moves as you move.",
+      "questions": [
+        {
+          "text": "Where was the Sun when you last saw a rainbow?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "How could we make a rainbow with a hose or a glass of water?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ],
+          "handsOn": true
+        },
+        {
+          "text": "Where do you think the colours come from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where else have you seen rainbow colours?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think nobody can reach the end of a rainbow?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:why-eat",
+      "label": "Why we need to eat",
+      "terms": [
+        "need eat",
+        "need to eat",
+        "why eat",
+        "need food",
+        "we eat"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Food gives your body energy to move, think and keep warm, and the materials to grow and repair itself. Different foods help in different ways, which is why we eat many kinds: grains, dal, vegetables, fruit, milk and more.",
+      "questions": [
+        {
+          "text": "How do you feel when you are very hungry?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think food does inside you?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How is what a car needs like what you need?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think we need many kinds of food?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:hiccups",
+      "label": "Why we hiccup",
+      "terms": [
+        "hiccup",
+        "hiccups"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "A hiccup happens when the big muscle under your lungs, the diaphragm, suddenly tightens by itself. You gulp air, and the space where your voice comes from snaps shut, making the ‘hic’ sound. Eating fast or fizzy drinks can start hiccups; they usually stop on their own.",
+      "questions": [
+        {
+          "text": "What do you feel in your chest when you hiccup?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "What do you think starts hiccups?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Which ways to stop hiccups have you heard of?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They offer an idea",
+              "ask": "How could we tell which idea fits better?"
+            }
+          ]
+        },
+        {
+          "text": "How could we find out which way works best?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "encounter:yawn",
+      "label": "Why we yawn",
+      "terms": [
+        "yawn",
+        "yawns",
+        "yawning"
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 golden-style sets, batch 2)",
+      "answer": "Scientists are still not sure why we yawn. We yawn more when tired, bored or waking up, and one idea is that yawning helps cool the brain or wake us up. Yawns are catching: seeing or even reading about a yawn can make you yawn.",
+      "questions": [
+        {
+          "text": "What happens when you see someone else yawn?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "followUps": [
+            {
+              "when": "They describe something",
+              "ask": "What else do you notice?"
+            },
+            {
+              "when": "They notice a change",
+              "ask": "What do you think caused that?"
+            }
+          ],
+          "start": true
+        },
+        {
+          "text": "Why do you think we yawn?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we test whether yawns are catching?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe evidence",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think will happen?"
+            },
+            {
+              "when": "The result surprises them",
+              "ask": "What might explain the surprise?"
+            }
+          ]
+        },
+        {
+          "text": "Which animals have you seen yawn?",
+          "practice": "LTP-05",
+          "purpose": "Connect to something familiar",
+          "followUps": [
+            {
+              "when": "They name something similar",
+              "ask": "What is the same about them?"
+            }
+          ]
+        }
+      ],
+      "status": "draft"
     }
   ]
 }

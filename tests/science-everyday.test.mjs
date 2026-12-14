@@ -24,9 +24,9 @@ test('irregular plurals stem to their singular', () => {
   assert.equal(stem('teeth'), stem('tooth'))
 })
 
-test('a describing word keeps the family\'s determiner in composed prompts', () => {
+test('the family\'s own phrasing is kept in built questions', () => {
   const r = composeQuestionCollection('Why does the car go faster down a steeper ramp?', concepts, 'draft-preview')
-  assert.ok(r.questions.some(q => q.prompt.includes('about a ramp')))
+  assert.ok(r.questions.some(q => q.prompt.includes('down a steeper ramp')))
 })
 
 test('nest building is about habitats, not bird classification', () => {
