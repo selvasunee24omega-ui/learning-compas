@@ -1,6 +1,6 @@
 {
   "status": "draft",
-  "purpose": "Founder-described encounter guidance turned into draft question records for evaluation. Not canonical concept IDs; not approved.",
+  "purpose": "Founder-described and draft-authored encounter guidance as draft question records with focus, starting question, follow-ups and a short parent answer. Not canonical concept IDs; not approved. Authored questions need founder and independent review.",
   "records": [
     {
       "id": "encounter:bee-hive-and-rain",
@@ -14,31 +14,1750 @@
         "bees rain",
         "beehive"
       ],
-      "source": "Founder engineering handover, 14 Dec 2026, section 7 (bee hive and rain example)",
+      "source": "Founder engineering handover, 14 Dec 2026, section 7 (bee hive and rain example); focus tags, thinking questions and answer added in draft (Claude, 14 Dec 2026)",
       "questions": [
         {
+          "text": "What do you notice about the shape of each cell?",
+          "practice": "LTP-01",
+          "purpose": "Look closely at the honeycomb",
+          "focus": [
+            "hive",
+            "build",
+            "cell",
+            "honeycomb"
+          ],
+          "start": true,
+          "before": "Show a clear photo or drawing of honeycomb first.",
+          "followUps": [
+            {
+              "when": "They say six sides or hexagon",
+              "ask": "Why do you think the cells are that shape?"
+            },
+            {
+              "when": "They describe something else",
+              "ask": "What else do you notice?"
+            }
+          ]
+        },
+        {
           "text": "Where do bees choose to build their hive?",
-          "practice": "LTP-01"
+          "practice": "LTP-01",
+          "focus": [
+            "hive",
+            "build",
+            "nest"
+          ],
+          "purpose": "Notice where bees choose to live"
         },
         {
           "text": "What materials do bees use to build a hive?",
-          "practice": "LTP-06"
+          "practice": "LTP-06",
+          "focus": [
+            "hive",
+            "build",
+            "wax"
+          ],
+          "purpose": "Think about what a hive is made of",
+          "followUps": [
+            {
+              "when": "They say bees collect wax from flowers",
+              "ask": "What makes you think that? How could we find out?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think the cells have no gaps between them?",
+          "practice": "LTP-06",
+          "purpose": "Think about why the shape helps",
+          "focus": [
+            "hive",
+            "build",
+            "cell",
+            "honeycomb"
+          ],
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
         },
         {
           "text": "How do the six-sided cells fit together?",
-          "practice": "LTP-06"
+          "practice": "LTP-06",
+          "focus": [
+            "hive",
+            "build",
+            "cell",
+            "honeycomb"
+          ],
+          "purpose": "Look closely at structure",
+          "before": "Show a clear photo or drawing of honeycomb first."
+        },
+        {
+          "text": "What do you think bees do when it starts to rain?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea first",
+          "focus": [
+            "rain",
+            "wet",
+            "water",
+            "survive"
+          ],
+          "start": true,
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
         },
         {
           "text": "What might happen when rainwater reaches the nest?",
-          "practice": "LTP-04"
+          "practice": "LTP-04",
+          "focus": [
+            "rain",
+            "wet",
+            "water"
+          ],
+          "purpose": "Imagine what rain would do"
+        },
+        {
+          "text": "Where would you build a home to keep it dry?",
+          "practice": "LTP-05",
+          "purpose": "Connect to your child’s own experience",
+          "focus": [
+            "rain",
+            "wet",
+            "water",
+            "survive"
+          ],
+          "followUps": [
+            {
+              "when": "They choose a place",
+              "ask": "What makes that place a good choice?"
+            }
+          ]
+        },
+        {
+          "text": "How could we watch what bees do after rain, from a safe distance?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe observation",
+          "focus": [
+            "rain",
+            "wet",
+            "water",
+            "survive"
+          ],
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "You see bees return",
+              "ask": "What do you think changed for them?"
+            }
+          ]
         },
         {
           "text": "How do different kinds of bees make their shelters?",
-          "practice": "LTP-05"
+          "practice": "LTP-05",
+          "focus": [
+            "hive",
+            "build",
+            "nest",
+            "shelter"
+          ],
+          "purpose": "Connect to other kinds of bees"
         }
       ],
       "tryTogether": "Watch bees from a safe distance, make paper hexagon models, draw what you notice, and look for verified reading about bees.",
       "safety": "Watch bees only from a safe distance. Never approach, touch or disturb a nest.",
+      "status": "draft",
+      "answer": "Worker bees make wax from small glands on their own bodies; they do not collect it from flowers. They shape the wax into six-sided cells. Six-sided cells fit together with no gaps, so the comb is strong and uses little wax. Honeybees choose sheltered, hollow places for their nest. When heavy rain comes, most bees stay inside or head home: raindrops can knock a bee down and wet wings make flying hard.",
+      "representation": "A clear photo or drawing of honeycomb, or a sheet of paper hexagons to fit together.",
+      "misconception": "Many children think bees collect wax from flowers. They collect nectar and pollen; wax comes from their own bodies."
+    },
+    {
+      "id": "encounter:ants-carry",
+      "label": "Ants carrying heavy loads",
+      "topic": "ants",
+      "terms": [
+        "ants carry",
+        "ant carry",
+        "ants heavy",
+        "ants lift",
+        "ant strong",
+        "ants strong"
+      ],
+      "relatedConcepts": [
+        "gic-004:ant-load"
+      ],
+      "answer": "Small animals are strong for their size. As an animal gets bigger, its weight grows much faster than the strength of its muscles. So an ant can carry things many times heavier than itself, while a person cannot. Ants also grip firmly with their jaws and spread the load over six legs.",
+      "misconception": "A giant ant would not be super-strong: at a big size its own weight would be far too much for its muscles.",
+      "vocabulary": [
+        "load",
+        "grip",
+        "strength"
+      ],
+      "questions": [
+        {
+          "text": "What do you notice about how an ant holds what it carries?",
+          "practice": "LTP-01",
+          "purpose": "Look closely for clues",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They mention the jaws or legs",
+              "ask": "How do you think that helps?"
+            },
+            {
+              "when": "They describe something else",
+              "ask": "What else do you notice?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think a tiny ant can lift so much?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What is the heaviest thing you can carry?",
+          "practice": "LTP-05",
+          "purpose": "Compare with your child’s own body",
+          "followUps": [
+            {
+              "when": "They name something",
+              "ask": "Is it heavier than you, or lighter?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think would happen if an ant grew as big as a dog?",
+          "practice": "LTP-04",
+          "purpose": "Imagine it another way",
+          "followUps": [
+            {
+              "when": "They say it would be super strong",
+              "ask": "What makes you think so? Shall I tell you what scientists found?"
+            }
+          ]
+        },
+        {
+          "text": "How do ants manage a crumb too big for one ant?",
+          "practice": "LTP-08",
+          "purpose": "Notice how ants work together",
+          "followUps": [
+            {
+              "when": "They say ants help each other",
+              "ask": "What do you think each ant does?"
+            }
+          ]
+        },
+        {
+          "text": "How could we watch ants carry crumbs without disturbing them?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe observation",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "You watch together",
+              "ask": "What surprised you?"
+            }
+          ]
+        }
+      ],
+      "tryTogether": "Put a few crumbs of different sizes near an ant trail and watch from a little distance. Compare which crumbs one ant carries alone.",
+      "safety": "Watch ants without touching them; some ants bite or sting.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:birds-flock",
+      "label": "Birds flying together",
+      "topic": "birds flying together",
+      "terms": [
+        "birds fly together",
+        "birds flying together",
+        "bird flock",
+        "birds together"
+      ],
+      "relatedConcepts": [
+        "gic-005:flocks"
+      ],
+      "answer": "Birds fly together for several reasons. Many eyes spot danger sooner, and a moving crowd confuses a hunter. Groups find food more easily. Big birds such as geese fly in a V, and each bird behind saves energy by riding on the air lifted by the wing in front. Each bird mostly watches its nearest neighbours: stay close, match their direction, do not bump.",
+      "vocabulary": [
+        "flock",
+        "formation",
+        "neighbour"
+      ],
+      "questions": [
+        {
+          "text": "What shapes do you notice when birds fly together?",
+          "practice": "LTP-01",
+          "purpose": "Look closely at the flock",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They describe a shape",
+              "ask": "Why do you think they keep that shape?"
+            },
+            {
+              "when": "They say it keeps changing",
+              "ask": "What do you think makes it change?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think birds might be safer in a group?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How do you think each bird knows where to fly next?",
+          "practice": "LTP-06",
+          "purpose": "Think about what we cannot see",
+          "followUps": [
+            {
+              "when": "They say a leader decides",
+              "ask": "How could we check whether there is a leader?"
+            }
+          ]
+        },
+        {
+          "text": "What happens when we walk as a group and each copies the nearest person?",
+          "practice": "LTP-07",
+          "purpose": "Try a safe model of a flock",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "You have tried it",
+              "ask": "What was it like to follow your neighbour?"
+            }
+          ]
+        },
+        {
+          "text": "How might flying in a V help the birds at the back?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Why might some birds fly alone?",
+          "practice": "LTP-04",
+          "purpose": "Consider other possibilities",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "tryTogether": "Watch birds at dusk from a safe place. Play the copy-your-neighbour walking game in an open, safe space.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:penguin-bird",
+      "label": "Penguins are birds",
+      "topic": "penguins",
+      "terms": [
+        "penguins birds",
+        "penguin bird",
+        "penguins bird"
+      ],
+      "answer": "Scientists call an animal a bird when it has feathers, a beak, wings, and lays eggs with hard shells. Penguins have all of these. Flying is not the rule: penguins use their wings as flippers to ‘fly’ through water, and ostriches and kiwis cannot fly either.",
+      "misconception": "Many children think all birds must fly.",
+      "vocabulary": [
+        "feathers",
+        "flipper",
+        "group"
+      ],
+      "questions": [
+        {
+          "text": "What do penguins have that a pigeon also has?",
+          "practice": "LTP-01",
+          "purpose": "Compare closely",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They name something",
+              "ask": "What else do they share?"
+            },
+            {
+              "when": "They say penguins cannot fly",
+              "ask": "What do you think makes something a bird, then?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think makes an animal a bird?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "If penguins cannot fly, what could their wings be for?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They suggest swimming",
+              "ask": "How could we find out how penguins swim?"
+            }
+          ]
+        },
+        {
+          "text": "How might a penguin’s body help it swim?",
+          "practice": "LTP-06",
+          "purpose": "Look at shape and purpose",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What other birds do you know that cannot fly?",
+          "practice": "LTP-05",
+          "purpose": "Connect to other examples",
+          "followUps": [
+            {
+              "when": "They are not sure",
+              "ask": "Shall we look up ostriches and kiwis together?"
+            }
+          ]
+        }
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:dragonfly-egg-heat",
+      "label": "Dragonfly eggs and heat",
+      "topic": "dragonfly eggs",
+      "terms": [
+        "dragonfly egg",
+        "dragonfly eggs"
+      ],
+      "answer": "Dragonflies lay their eggs in or near water: some drop them into ponds, others push them inside plant stems or onto wet mud. Water and plant tissue keep the tiny eggs moist and away from the hottest sun. In some kinds of dragonfly that live by ponds that dry up, the eggs can pause their growth and wait for rain. Scientists are still learning how different kinds cope; not every kind survives drying out.",
+      "representation": "A picture of a dragonfly laying eggs on water or a plant stem.",
+      "vocabulary": [
+        "moisture",
+        "protect",
+        "evaporation"
+      ],
+      "questions": [
+        {
+          "text": "Where do you think a dragonfly lays its eggs?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How might water or a plant stem protect a tiny egg?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "before": "Show a picture of a dragonfly laying eggs first.",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we compare a wet cloth and a dry cloth in the sun?",
+          "practice": "LTP-07",
+          "purpose": "Try a safe model",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "You have tried it",
+              "ask": "How is a cloth different from a real egg?"
+            }
+          ]
+        },
+        {
+          "text": "What might an egg do if its pond dried up?",
+          "practice": "LTP-04",
+          "purpose": "Imagine what could happen",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do you do to stay cool on a hot day?",
+          "practice": "LTP-05",
+          "purpose": "Connect to your child’s own experience",
+          "followUps": [
+            {
+              "when": "They name something",
+              "ask": "Could an egg do anything like that?"
+            }
+          ]
+        }
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:eggshell-strength",
+      "label": "Why an eggshell is strong",
+      "topic": "an eggshell",
+      "terms": [
+        "eggshell",
+        "egg shell",
+        "egg strong",
+        "eggshells"
+      ],
+      "relatedConcepts": [
+        "gic-002:egg-structure"
+      ],
+      "answer": "An eggshell is thin, but its curved dome shape spreads a push across the whole shell, like an arch in a bridge. That is why it is hard to crush by pressing on its ends. A sharp tap at one point, or a push from inside, breaks it much more easily, which helps a chick hatch.",
+      "vocabulary": [
+        "curve",
+        "arch",
+        "dome"
+      ],
+      "questions": [
+        {
+          "text": "What do you notice about the shape of the egg?",
+          "practice": "LTP-01",
+          "purpose": "Look closely (founder GIC-002 wording)",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They say it is curved or round",
+              "ask": "What makes you think that shape might help?"
+            }
+          ]
+        },
+        {
+          "text": "What makes you think that shape might help?",
+          "practice": "LTP-02",
+          "purpose": "Ask for reasons (founder GIC-002 wording)",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where do you think the egg is strongest?",
+          "practice": "LTP-07",
+          "purpose": "Make a prediction to test",
+          "followUps": [
+            {
+              "when": "They make a guess",
+              "ask": "How could we test that safely?"
+            }
+          ]
+        },
+        {
+          "text": "If the shell is so strong, how does a chick break out?",
+          "practice": "LTP-04",
+          "purpose": "Puzzle over a contradiction",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where else do you see curved shapes holding weight?",
+          "practice": "LTP-05",
+          "purpose": "Connect to buildings and bridges",
+          "followUps": [
+            {
+              "when": "They name an arch or dome",
+              "ask": "What is the same about it and the egg?"
+            }
+          ]
+        },
+        {
+          "text": "What could you invent using a curved shape?",
+          "practice": "LTP-11",
+          "purpose": "Imagine and make (founder GIC-002 wording)",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "They describe an idea",
+              "ask": "How could you test if it holds weight?"
+            }
+          ]
+        }
+      ],
+      "tryTogether": "Hold an egg end to end over a bowl and squeeze gently with the whole hand, with an adult. Then compare a light tap at one point.",
+      "safety": "Do this over a bowl with an adult. Remove rings first. Wash hands after handling raw eggs.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:plastic-ocean",
+      "label": "How plastic reaches the ocean",
+      "topic": "plastic",
+      "terms": [
+        "plastic ocean",
+        "plastic sea",
+        "ocean plastic",
+        "plastic river"
+      ],
+      "relatedConcepts": [
+        "gic-003:ocean-plastic"
+      ],
+      "answer": "Most plastic in the sea starts on land. Wind blows litter, and rain washes it into drains, streams and rivers, which carry it to the sea. Some comes from fishing nets and boats. In the sea, sunlight and waves break plastic into smaller and smaller pieces, but it does not disappear.",
+      "vocabulary": [
+        "litter",
+        "drain",
+        "microplastic"
+      ],
+      "questions": [
+        {
+          "text": "Where have you seen plastic lying outside?",
+          "practice": "LTP-01",
+          "purpose": "Notice it close to home",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They name a place",
+              "ask": "Where do you think it goes after that?"
+            }
+          ]
+        },
+        {
+          "text": "Where do you think rainwater takes that plastic?",
+          "practice": "LTP-06",
+          "purpose": "Trace the path",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we follow where water flows after rain near our home?",
+          "practice": "LTP-07",
+          "purpose": "Find out through safe observation",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "You have watched",
+              "ask": "Where do you think that water ends up?"
+            }
+          ]
+        },
+        {
+          "text": "Who in the sea might be harmed by plastic?",
+          "practice": "LTP-08",
+          "purpose": "Think about others affected",
+          "followUps": [
+            {
+              "when": "They name an animal",
+              "ask": "How do you think the plastic harms it?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think happens to plastic after years in the sea?",
+          "practice": "LTP-04",
+          "purpose": "Imagine over time",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What could stop plastic before it reaches a drain?",
+          "practice": "LTP-11",
+          "purpose": "Imagine a solution",
+          "followUps": [
+            {
+              "when": "They suggest something",
+              "ask": "What might go wrong with that idea?"
+            }
+          ]
+        }
+      ],
+      "safety": "Watch water flow from a safe spot. Never go into drains, canals or fast-moving water.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:why-study-animals",
+      "label": "Why we study insects and animals",
+      "topic": "insects and animals",
+      "terms": [
+        "study insects",
+        "study animals",
+        "why study insects",
+        "learn about insects"
+      ],
+      "answer": "People study insects and animals to understand how life works, to take care of them, and because we depend on them. Bees and other insects pollinate many fruits and vegetables, and earthworms keep soil healthy. Some medicines and inventions came from studying animals. Many scientists also study them simply because they are curious.",
+      "questions": [
+        {
+          "text": "What do you think we could learn from watching an ant?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What might happen to flowers if there were no insects?",
+          "practice": "LTP-04",
+          "purpose": "Imagine it the other way",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How might studying an animal help that animal?",
+          "practice": "LTP-08",
+          "purpose": "Think about the animal’s side",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What would you like to find out by watching an animal?",
+          "practice": "LTP-03",
+          "purpose": "Find your own question",
+          "followUps": [
+            {
+              "when": "They name something",
+              "ask": "How could we watch for it safely?"
+            }
+          ]
+        },
+        {
+          "text": "What invention might have come from watching an animal?",
+          "practice": "LTP-05",
+          "purpose": "Connect animals and human ideas",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:lightning-thunder",
+      "label": "Lightning before thunder",
+      "topic": "lightning",
+      "terms": [
+        "lightning thunder",
+        "thunder lightning",
+        "lightning before thunder"
+      ],
+      "relatedConcepts": [
+        "gic-006:thunder"
+      ],
+      "answer": "Lightning and thunder happen at the same moment. Light travels so fast that the flash reaches us almost at once. Sound is much slower: it takes about three seconds to travel one kilometre. Counting the seconds between the flash and the thunder, and dividing by three, tells you roughly how many kilometres away the storm is.",
+      "vocabulary": [
+        "flash",
+        "rumble",
+        "distance"
+      ],
+      "questions": [
+        {
+          "text": "What do you notice between the flash and the rumble?",
+          "practice": "LTP-01",
+          "purpose": "Notice the gap",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They notice a gap",
+              "ask": "Why do you think there is a wait?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think the flash reaches us first?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where else do you see something before you hear it?",
+          "practice": "LTP-05",
+          "purpose": "Connect to everyday life",
+          "followUps": [
+            {
+              "when": "They give an example",
+              "ask": "Is the gap longer when it is far away?"
+            }
+          ]
+        },
+        {
+          "text": "How could we count the gap during the next storm?",
+          "practice": "LTP-07",
+          "purpose": "Plan a safe investigation",
+          "followUps": [
+            {
+              "when": "You have counted",
+              "ask": "What do you think a shorter gap means?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think it means if the gap gets shorter?",
+          "practice": "LTP-04",
+          "purpose": "Predict",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "safety": "Watch storms from indoors. If you can hear thunder, stay inside.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:electricity",
+      "label": "How electricity works",
+      "topic": "electricity",
+      "terms": [
+        "electricity work",
+        "electricity works",
+        "how electricity"
+      ],
+      "relatedConcepts": [
+        "science:circuits"
+      ],
+      "answer": "Electricity is a flow of energy carried by tiny charged particles called electrons. It only flows around a complete loop, called a circuit: from a battery or power station, along wires, through a lamp, and back. A switch opens a gap in the loop, so the flow stops and the light goes off. Mains electricity at home is strong enough to hurt or kill, so only adults deal with plugs and wires.",
+      "representation": "A drawing of a battery, wires and a bulb in a loop, or a battery-free circuit simulation.",
+      "misconception": "Electricity is not used up in the bulb; the loop has to be complete for anything to flow.",
+      "vocabulary": [
+        "circuit",
+        "switch",
+        "current"
+      ],
+      "questions": [
+        {
+          "text": "What happens to a light when we press its switch?",
+          "practice": "LTP-01",
+          "purpose": "Notice cause and effect",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They say it turns on or off",
+              "ask": "What do you think the switch changes?"
+            }
+          ]
+        },
+        {
+          "text": "Where do you think electricity comes from before it reaches our home?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think a switch can stop the light?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "before": "Show a drawing of a simple loop circuit first.",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What could a circle of people passing a ball show us about electricity?",
+          "practice": "LTP-05",
+          "purpose": "Try a safe model",
+          "followUps": [
+            {
+              "when": "You have played it",
+              "ask": "How is the game different from real electricity?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think sockets and plugs are covered?",
+          "practice": "LTP-08",
+          "purpose": "Think about keeping people safe",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "safety": "Explore through talk, pictures and battery-free simulations. Never touch sockets, plugs, wires, or anything electrical near water.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:inside-electron",
+      "label": "What is inside an electron",
+      "topic": "an electron",
+      "terms": [
+        "inside electron",
+        "electron"
+      ],
+      "answer": "As far as scientists can tell today, an electron has no smaller parts inside: it is one of the most basic building blocks of matter. Atoms do have parts: electrons around a centre called the nucleus, and the nucleus is made of protons and neutrons, which are made of even tinier particles called quarks. Scientists learn this by smashing particles together in huge machines and studying what comes out. They keep testing, so this answer could change.",
+      "representation": "A simple picture of an atom: a nucleus in the middle and electrons around it.",
+      "vocabulary": [
+        "atom",
+        "nucleus",
+        "particle"
+      ],
+      "questions": [
+        {
+          "text": "What do you imagine might be inside something so tiny?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could anyone find out what is inside something too small to see?",
+          "practice": "LTP-07",
+          "purpose": "Think about how scientists find out",
+          "followUps": [
+            {
+              "when": "They suggest breaking it",
+              "ask": "What would you look for in the pieces?"
+            }
+          ]
+        },
+        {
+          "text": "What things around us can be split into smaller parts?",
+          "practice": "LTP-05",
+          "purpose": "Connect to familiar things",
+          "followUps": [
+            {
+              "when": "They name something",
+              "ask": "Can those parts be split again?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think it means if something has no smaller parts?",
+          "practice": "LTP-04",
+          "purpose": "Puzzle over an idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:winter-dark",
+      "label": "Darker earlier in winter",
+      "topic": "the evening",
+      "terms": [
+        "dark earlier",
+        "dark winter",
+        "days shorter",
+        "sunset earlier",
+        "gets dark earlier"
+      ],
+      "relatedConcepts": [
+        "science:seasons",
+        "GIC-001"
+      ],
+      "answer": "The Earth spins on a tilted axis. For part of the year our half of the Earth leans away from the Sun, so the Sun travels a lower, shorter path across our sky and sets earlier: that is winter. It is not because the Earth is farther from the Sun; in fact the Earth is closest to the Sun in early January. In India the change is smaller than in countries far to the north.",
+      "representation": "A torch for the Sun and a tilted ball for the Earth, in a darkened room.",
+      "misconception": "Many people think winter happens because the Earth is farther from the Sun.",
+      "vocabulary": [
+        "tilt",
+        "axis",
+        "daylight"
+      ],
+      "questions": [
+        {
+          "text": "What time does it get dark now, compared with a few months ago?",
+          "practice": "LTP-01",
+          "purpose": "Notice the change (GIC-001)",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They notice it is earlier",
+              "ask": "What makes you connect it with winter?"
+            }
+          ]
+        },
+        {
+          "text": "What makes you connect the early dark with winter?",
+          "practice": "LTP-02",
+          "purpose": "Ask for reasons (GIC-001)",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How could we track when the Sun sets for a few weeks?",
+          "practice": "LTP-07",
+          "purpose": "Plan a safe observation",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "You have tracked it",
+              "ask": "What changed?"
+            }
+          ]
+        },
+        {
+          "text": "What might a torch and a tilted ball show us?",
+          "practice": "LTP-06",
+          "purpose": "Try a safe model",
+          "before": "Set up the torch and tilted ball first.",
+          "followUps": [
+            {
+              "when": "You have tried it",
+              "ask": "How is the model different from the real Earth?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think the evenings are like in summer?",
+          "practice": "LTP-04",
+          "purpose": "Compare across the year",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "safety": "Never look directly at the Sun. Note the time and a landmark instead.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:sun-light",
+      "label": "How the Sun makes light",
+      "topic": "the Sun",
+      "terms": [
+        "sun light",
+        "sun make light",
+        "sun shine",
+        "sun shines",
+        "sunlight come"
+      ],
+      "relatedConcepts": [
+        "science:stars",
+        "sun-fusion-reference-case"
+      ],
+      "answer": "The Sun is not a fire. Deep in its centre it is so hot and squeezed that the centres (nuclei) of hydrogen atoms are pushed together to make helium. This is called fusion, and it releases a huge amount of energy. The energy slowly works its way out and leaves the Sun as light and heat, reaching us about eight minutes later.",
+      "representation": "Simple pictures of a hydrogen and a helium nucleus (the Sun’s inside is not made of whole, neutral atoms).",
+      "misconception": "Many children think the Sun is burning like a giant fire.",
+      "vocabulary": [
+        "energy",
+        "fusion",
+        "star"
+      ],
+      "questions": [
+        {
+          "text": "What do you notice when sunlight falls on your skin?",
+          "practice": "LTP-01",
+          "purpose": "Notice through the senses",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They say it feels warm",
+              "ask": "Where do you think that warmth comes from?"
+            }
+          ]
+        },
+        {
+          "text": "Where do you think the Sun’s light comes from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "How might the Sun be different from a candle flame?",
+          "practice": "LTP-05",
+          "purpose": "Compare with something familiar",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think happens deep inside the Sun?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "before": "Share the hydrogen and helium pictures first, if your child wants to reason it out.",
+          "followUps": [
+            {
+              "when": "They suggest the pieces join",
+              "ask": "What do you think joining could make?"
+            }
+          ]
+        },
+        {
+          "text": "What would happen to us if the Sun stopped shining?",
+          "practice": "LTP-04",
+          "purpose": "Imagine it the other way",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "safety": "Never look directly at the Sun, even with sunglasses.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:idli-dosa",
+      "label": "Soft idli and crispy dosa",
+      "topic": "idli and dosa",
+      "terms": [
+        "idli dosa",
+        "idli soft",
+        "dosa crispy"
+      ],
+      "relatedConcepts": [
+        "LLC-63 food-texture reference case"
+      ],
+      "answer": "The batter is the same, but the cooking is different. Fermentation fills the batter with tiny gas bubbles. A thick idli is steamed in a moist pot, so the bubbles set into a soft, spongy inside. A thin dosa spread on a hot tawa loses its water quickly, so it browns and turns crisp. Thickness, heat and time all matter: uthappam cooks on a tawa but stays soft because it is thick.",
+      "vocabulary": [
+        "ferment",
+        "steam",
+        "crisp"
+      ],
+      "questions": [
+        {
+          "text": "What do you notice when you break an idli and a dosa?",
+          "practice": "LTP-01",
+          "purpose": "Look and feel closely",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They describe holes or crunch",
+              "ask": "What do you think made that?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think makes the difference, if the batter is the same?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think the tiny holes in an idli are?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the surface",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Why might uthappam be soft, even though it cooks on a tawa?",
+          "practice": "LTP-04",
+          "purpose": "Test the idea with a surprise",
+          "followUps": [
+            {
+              "when": "They mention thickness",
+              "ask": "How could we check that with one batch of batter?"
+            }
+          ]
+        },
+        {
+          "text": "What could we watch while one is steamed and one is on the tawa?",
+          "practice": "LTP-07",
+          "purpose": "Observe safely",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "You have watched",
+              "ask": "What changed most?"
+            }
+          ]
+        },
+        {
+          "text": "How would you make a dosa even crispier?",
+          "practice": "LTP-11",
+          "purpose": "Imagine and test",
+          "followUps": [
+            {
+              "when": "They suggest something",
+              "ask": "What do you think will happen?"
+            }
+          ]
+        }
+      ],
+      "tryTogether": "Make idli, dosa and uthappam from one batch of batter, let them cool, and compare by breaking, pressing and listening.",
+      "safety": "An adult handles all heat and steam. Do not taste raw batter.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:musician-earn",
+      "label": "How musicians earn money",
+      "topic": "musicians",
+      "terms": [
+        "musician earn",
+        "musician money",
+        "musicians paid",
+        "musicians earn",
+        "earn music"
+      ],
+      "answer": "Musicians earn in many ways: people buy tickets to concerts; families and temples pay them to play at weddings, festivals and functions; they teach students; and they are paid when their songs are recorded, used in films, or played on radio and streaming. Some work for an orchestra or a radio station and get a regular salary. Many do several of these at once.",
+      "questions": [
+        {
+          "text": "Where do you think a musician’s money comes from?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "Where have you seen or heard musicians playing?",
+          "practice": "LTP-01",
+          "purpose": "Notice it in your own life",
+          "followUps": [
+            {
+              "when": "They name a place",
+              "ask": "Who do you think paid them there?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think people pay to hear music?",
+          "practice": "LTP-08",
+          "purpose": "Think about the listeners",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What else could a musician do with their skill to earn?",
+          "practice": "LTP-04",
+          "purpose": "Imagine other possibilities",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What would you like to ask a musician about their work?",
+          "practice": "LTP-03",
+          "purpose": "Turn the wonder into a question",
+          "followUps": [
+            {
+              "when": "They have a question",
+              "ask": "Who could we ask?"
+            }
+          ]
+        }
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:share-dosas",
+      "label": "Sharing three dosas equally",
+      "topic": "dosas",
+      "terms": [
+        "share dosas",
+        "share dosa",
+        "sharing dosas"
+      ],
+      "relatedConcepts": [
+        "math:sharing-division"
+      ],
+      "answer": "Equal sharing means every person gets the same amount. With two people, each gets one whole dosa and half of the third. With four people, cut each dosa into four pieces: that makes twelve pieces, three each, which is three-quarters of a dosa for everyone. Laying pieces side by side, or folding, is a good way to check.",
+      "vocabulary": [
+        "equal",
+        "half",
+        "quarter"
+      ],
+      "questions": [
+        {
+          "text": "What is one way we could start sharing them?",
+          "practice": "LTP-04",
+          "purpose": "Invite your child’s own way first",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They find a way",
+              "ask": "How could we check that it is fair?"
+            }
+          ]
+        },
+        {
+          "text": "How could we check that everyone got the same amount?",
+          "practice": "LTP-07",
+          "purpose": "Check the result",
+          "followUps": [
+            {
+              "when": "They compare pieces",
+              "ask": "What do you notice?"
+            }
+          ]
+        },
+        {
+          "text": "What do you notice about the dosa that is left over?",
+          "practice": "LTP-01",
+          "purpose": "Notice the remainder",
+          "followUps": [
+            {
+              "when": "They say it cannot be shared",
+              "ask": "What could we do with it?"
+            }
+          ]
+        },
+        {
+          "text": "What other way of cutting would also be fair?",
+          "practice": "LTP-04",
+          "purpose": "Look for more than one way",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What would feel fair if someone was extra hungry?",
+          "practice": "LTP-08",
+          "purpose": "Think about fairness and people",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        }
+      ],
+      "tryTogether": "Try it first with paper circles, then with real dosas.",
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:different-jobs",
+      "label": "Why people do different jobs",
+      "topic": "jobs",
+      "terms": [
+        "different jobs",
+        "people jobs",
+        "different work"
+      ],
+      "answer": "People need many things, and no one can do all of them well. When people do different jobs and depend on one another, more things get done. People end up in different jobs because of what they enjoy, what they learn, where they live and the chances they get. Every kind of work matters to someone.",
+      "questions": [
+        {
+          "text": "Which jobs did people do to bring us our breakfast today?",
+          "practice": "LTP-01",
+          "purpose": "Notice it in your own life",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They name a job",
+              "ask": "Who do you think did the step before that?"
+            }
+          ]
+        },
+        {
+          "text": "Why do you think one person cannot do every job?",
+          "practice": "LTP-02",
+          "purpose": "Invite your child’s own idea",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What would happen if everyone did the same job?",
+          "practice": "LTP-04",
+          "purpose": "Imagine it the other way",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What do you think someone might enjoy about their job?",
+          "practice": "LTP-08",
+          "purpose": "Think from another person’s side",
+          "followUps": [
+            {
+              "when": "They guess",
+              "ask": "How could we ask them?"
+            }
+          ]
+        },
+        {
+          "text": "What would you like to ask someone about their work?",
+          "practice": "LTP-03",
+          "purpose": "Turn the wonder into a question",
+          "followUps": [
+            {
+              "when": "They have a question",
+              "ask": "Who could we ask?"
+            }
+          ]
+        }
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
+      "status": "draft"
+    },
+    {
+      "id": "encounter:invent-save-water",
+      "label": "Inventing to save water",
+      "topic": "water",
+      "terms": [
+        "invent save water",
+        "invention save water",
+        "save water"
+      ],
+      "relatedConcepts": [
+        "science:conservation-human-impacts"
+      ],
+      "answer": "There is no single right invention. Good water-saving ideas start from a real problem (a dripping tap, water poured away after washing) and are tested by measuring how much water they save.",
+      "questions": [
+        {
+          "text": "Where do you see water being wasted at home?",
+          "practice": "LTP-01",
+          "purpose": "Notice the problem around you",
+          "start": true,
+          "followUps": [
+            {
+              "when": "They name a place",
+              "ask": "Why do you think the water is wasted there?"
+            }
+          ]
+        },
+        {
+          "text": "What problem should your invention solve first?",
+          "practice": "LTP-11",
+          "purpose": "Start from the problem",
+          "followUps": [
+            {
+              "when": "They choose one",
+              "ask": "What could you try first?"
+            }
+          ]
+        },
+        {
+          "text": "What could you sketch or build to try your idea?",
+          "practice": "LTP-11",
+          "purpose": "Imagine, make and refine",
+          "handsOn": true,
+          "followUps": [
+            {
+              "when": "Their first try does not work",
+              "ask": "What could you change and try again?"
+            }
+          ]
+        },
+        {
+          "text": "How could we measure how much water your idea saves?",
+          "practice": "LTP-07",
+          "purpose": "Decide how to judge it",
+          "followUps": [
+            {
+              "when": "They suggest a way",
+              "ask": "What do you think you will find?"
+            }
+          ]
+        },
+        {
+          "text": "Who else might your invention affect?",
+          "practice": "LTP-08",
+          "purpose": "Think about who else it touches",
+          "followUps": [
+            {
+              "when": "They share an idea",
+              "ask": "What makes you think that?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we look closely first, or would you like me to tell you?"
+            }
+          ]
+        },
+        {
+          "text": "What might go wrong with it?",
+          "practice": "LTP-04",
+          "purpose": "Think ahead",
+          "followUps": [
+            {
+              "when": "They spot a problem",
+              "ask": "How could you fix it?"
+            }
+          ]
+        }
+      ],
+      "source": "Draft authored by Claude for founder review, 14 Dec 2026 (LLC-91 question quality); golden-case style",
       "status": "draft"
     }
   ]

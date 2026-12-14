@@ -116,6 +116,10 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 - Child-phrased science questions answered in draft preview: 29/30 on the tuned set and 11/20 on a held-out set (from 2/20). The 24-case corpus is unchanged. 309 unit tests pass.
 - Next: language 6–9, practical life, relationships and self-inquiry (the remaining LLC-45 pilot domains), then history, society, making and health.
 
+## Thinking questions (14 Dec 2026)
+
+Shipped on the integration candidate: inquiry-kind questions, starting question, follow-ups, parent answer first, draft question sets for 17 corpus inquiries. Draft preview: 21 of 24 inquiries return questions (was 18), every one with a starting question. Remaining: founder and independent review of the draft sets; author sets for the remaining science and maths concepts in the same style; self and relationship inquiries need a founder decision and qualified review; the parent-facing screen for the collection.
+
 ## Language 6–9 (14 Dec 2026)
 
 - 45 Atlas L2.3 language offerings staged as draft, with drafted question candidates (founder review) and 17 everyday-word aliases (rhyme, spell, poem, full stop, chatbot…).
