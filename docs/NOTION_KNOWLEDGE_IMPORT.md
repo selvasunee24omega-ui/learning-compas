@@ -26,10 +26,12 @@ Visual arts records keep the Atlas subkey as the concept ID (`art:ART-SUB-…`, 
 | R2.2-B3c — Melody, raga, tala, notation and listening | 15 | draft |
 | R2.2-B3d — Ensemble, improvisation, composition and traditions | 20 | draft |
 | R2.2-B4 — Dance and movement | 35 | draft |
+| R2.2-B5 — Theatre and dramatic expression | 33 | draft |
+| R2.2-B6 — Craft technique | 36 | draft |
 
-Visual arts is complete: 135 of the Atlas's 135 ART-SUB keys across 15 parents. Music: 79 records across 17 candidate parents. Movement: 35 records across 7 candidate parents. 249 records in total, no duplicates.
+Visual arts is complete: 135 of the Atlas's 135 ART-SUB keys across 15 parents. Music: 79 records across 17 candidate parents. Movement: 35 records across 7 candidate parents. Theatre: 33 records under CAND-MOV-005, 006, 008 and 009 (`theatre:CAND-MOV-005/character`). Craft: 36 techniques under existing anchors ART-SUB-012-02, 03, 04, 06 and 10 (`craft:ART-SUB-012-03/fold-symmetry`); the B7b correction is recorded in the snapshot (knitting and crochet keep their 04 locator for traceability only and are not weaving). 318 records in total, no duplicates. All arts registry pages (B2–B6) are imported.
 
-Remaining arts pages: B5 (theatre, 33 rows); B6 (craft, 36 rows). R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. After arts come Domain 05 history 6–9 (74 specifications) and Domain 04 language 6–9.
+Next: Domain 05 history 6–9 (74 specifications) and Domain 04 language 6–9. R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. 
 
 ## Word sense (R2.2-B7 finding)
 

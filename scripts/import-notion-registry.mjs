@@ -18,12 +18,12 @@ function parseSnapshot(name, text) {
   for (const k of ['page', 'source', 'expectedRows', 'status']) if (!meta[k]) throw Error(`${name}: front matter needs ${k}`)
   const body = text.slice(fm[0].length)
   // keyFormat 'subkey' (default): first cell is an Atlas subkey such as ART-SUB-001-01.
-  // keyFormat 'parent-branch': first cell is a 3-digit suffix of an existing parent (parentPrefix, e.g.
+  // keyFormat 'parent-branch': first cell is a 2- or 3-digit suffix of an existing parent (parentPrefix, e.g.
   // CAND-MUS) and the concept cell is a review-local branch label. The record ID combines both and is
   // marked review-local: it is not a canonical concept ID.
   const parentBranch = meta.keyFormat === 'parent-branch'
   if (parentBranch && !meta.parentPrefix) throw Error(`${name}: parent-branch format needs parentPrefix`)
-  const rowKey = parentBranch ? /^\|\s*\d{3}\s*\|/ : /^\|\s*[A-Z]+-SUB-\d{3}-\d{2}\s*\|/
+  const rowKey = parentBranch ? /^\|\s*\d{2,3}\s*\|/ : /^\|\s*[A-Z]+-SUB-\d{3}-\d{2}\s*\|/
   const rows = body.split('\n').filter(l => rowKey.test(l))
   const notes = body.split('\n').filter(l => l.trim() && !l.startsWith('|')).join(' ').trim()
   const errors = []

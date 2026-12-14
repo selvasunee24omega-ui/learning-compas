@@ -34,7 +34,9 @@ const generic = new Set(('water energy light time system change matter area grou
   'rest direction level response section beat pitch balance sequence transition layer cycle phrase theme interval ' +
   'expression gesture duration variation grouping accent crease hazard form forming observation contour mass ' +
   'reading revision development arrangement constraint flow stillness pathway formation tradition transmission ' +
-  'workshop patron study site process value support ground').split(' '))
+  'workshop patron study site process value support ground ' +
+  'set conflict tension border character prop motivation perspective delivery alternative collaboration pattern ' +
+  'repair flexibility coil slab tab impression firing motif seam audience script').split(' '))
 
 // Light, symmetric stemming: plurals, -ing, -ed, -ly and a final -e ("sharing", "share", "shared" -> "shar").
 export function stem(w: string) {
