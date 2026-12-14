@@ -15,10 +15,15 @@ Records keep the registry subkey as the concept ID (`art:ART-SUB-…`). No new c
 
 | Page | Rows | Status |
 | --- | --- | --- |
+| R2.2-B2a — Visual arts and craft | 19 | draft |
 | R2.2-B2b — Line, shape, form and colour | 27 | draft |
 | R2.2-B2c — Texture, space, composition and observational drawing | 32 | draft |
+| R2.2-B2d — Painting, sculpture, printmaking and craft | 31 | draft |
+| R2.2-B2e — Visual interpretation, art history and creative revision | 26 | draft |
 
-Remaining arts pages, in order: B2a, B2d and B2e (visual arts); B3a–B3d (music); B4 (movement); B5 (theatre); B6 (craft). R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. After arts come Domain 05 history 6–9 (74 specifications) and Domain 04 language 6–9.
+Visual arts is complete: 135 of the Atlas's 135 ART-SUB keys across 15 parents, with no duplicates.
+
+Remaining arts pages, in order: B3a–B3d (music); B4 (movement); B5 (theatre); B6 (craft). R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. After arts come Domain 05 history 6–9 (74 specifications) and Domain 04 language 6–9.
 
 ## Known limitation
 

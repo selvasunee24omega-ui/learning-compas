@@ -96,4 +96,4 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 ## Notion knowledge import (14 Dec 2026)
 
 - Merged PR #41 (question collection) into the unified candidate. Closed 22 superseded PRs.
-- Importer and first arts tranche: 59 authored question records (R2.2-B2b, B2c) staged as draft and visible in founder draft preview. 299 unit tests pass. Remaining registries are listed in [NOTION_KNOWLEDGE_IMPORT.md](NOTION_KNOWLEDGE_IMPORT.md).
+- Importer and visual arts: 135 authored question records (R2.2-B2a–B2e, all 135 ART-SUB keys) staged as draft and visible in founder draft preview. 299 unit tests pass. Remaining registries are listed in [NOTION_KNOWLEDGE_IMPORT.md](NOTION_KNOWLEDGE_IMPORT.md).

@@ -3,6 +3,13 @@
   "purpose": "Authored inquiry questions imported from Notion registries for founder draft preview. Not approved; no new canonical IDs.",
   "pages": [
     {
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "edited": "2026-12-04T14:40:26Z",
+      "rows": 19,
+      "sharedGuidance": "Shared conditions: voluntary interest, accessible safe materials, representation before unfamiliar questions, direct answer and stop override. Contingent response: demonstrate or explain if needed; compare actual evidence if desired; accept unexpected answers; optional expression. No aesthetic scoring. Use child-safe paint, adult-managed lamp, no sharp tools or hot materials. Historical labels and artwork rights require review. No observed child data."
+    },
+    {
       "page": "R2.2-B2b — Line, shape, form and colour sub-concept registry",
       "source": "https://app.notion.com/p/42cff1fabf1881058a0cdd2d30354b4f",
       "edited": "2026-12-04T14:42:07Z",
@@ -15,9 +22,308 @@
       "edited": "2026-12-04T14:43:27Z",
       "rows": 32,
       "sharedGuidance": "Shared readiness: voluntary interest, safe accessible representation, offer demonstration before unfamiliar concepts; direct answer and stop override. Non-use: discomfort, inaccessible evidence, unsafe materials, no consent. No forced touch, aesthetic ranking or compulsory drawing. Perspective conventions are not a hierarchy of cultural sophistication; use reviewed contextualized artworks and rights. Sighting example is a simple length comparison, not full instruction in artist sighting; refine in editorial review. Horizon example applies to open landscape; distinguish apparent horizon from eye level in perspective. Contingent response: explain, model, compare or pause based on child response. Row-specific non-use, category, misconception and source review pending. No observed child data."
+    },
+    {
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "edited": "2026-12-04T14:45:02Z",
+      "rows": 31,
+      "sharedGuidance": "Shared readiness: voluntary interest, safe accessible materials, adult support and prerequisite demonstration. Direct answer, refusal and stop override. No child handling sharp carving tools, solvents, acids, hot metal, kilns, powered tools or hazardous dyes; overview records use reviewed representations only. Modelling clay is not fired ceramic; explain difference. Adult manages tool safety, never test hazardous materials. Cultural attribution requires verified sources and respectful treatment of labour. No aesthetic ranking. Contingent support explain, demonstrate safely, compare or pause. Row-level non-use, categories, misconceptions, source/rights and specialist review pending. No observed child data."
+    },
+    {
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "edited": "2026-12-04T14:46:26Z",
+      "rows": 26,
+      "sharedGuidance": "Shared readiness: voluntary interest, accessible reviewed artwork or historical representation, provide context before questions requiring facts; direct answer, refusal and stop override. Distinguish evidence, documented intention and personal interpretation; no assumed artist motives, universal symbols, cultural hierarchy or aesthetic scoring. Provenance records may be incomplete or contested; acknowledge uncertainty and coercion where documented, do not assume all transfers voluntary. Respect cultural restrictions and rights. Feedback and sharing only with consent; no mandatory documentation or personal data. Contingent support explain, compare evidence, listen or pause. Individual metadata, source/rights and specialist review pending."
     }
   ],
   "records": [
+    {
+      "conceptId": "art:ART-SUB-001-04",
+      "label": "line weight",
+      "practice": "LTP-01",
+      "context": "Compare two strokes made with different pressure.",
+      "question": "Which line looks thicker?",
+      "vocabulary": {
+        "word": "line weight",
+        "meaning": "The apparent thickness of a line",
+        "example": "The outline has a heavier line weight."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-001-07",
+      "label": "hatching and cross-hatching",
+      "practice": "LTP-07",
+      "context": "Draw parallel and crossing pencil marks.",
+      "question": "What changes when the lines cross?",
+      "vocabulary": {
+        "word": "hatching",
+        "meaning": "Shading using repeated lines",
+        "example": "Hatching makes this area look darker."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-002-05",
+      "label": "negative shape",
+      "practice": "LTP-01",
+      "context": "Arrange paper shapes with gaps.",
+      "question": "What shape can you see in the gap?",
+      "vocabulary": {
+        "word": "negative space",
+        "meaning": "Space around or between depicted objects",
+        "example": "The gap between wings forms negative space."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-003-04",
+      "label": "relief versus freestanding",
+      "practice": "LTP-05",
+      "context": "Compare a raised clay tile with a standalone model.",
+      "question": "Which model can you view from all sides?",
+      "vocabulary": {
+        "word": "relief",
+        "meaning": "Sculpture projecting from a background",
+        "example": "The flower rises from the clay tile in relief."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-03",
+      "label": "value",
+      "practice": "LTP-01",
+      "context": "Compare light and dark versions of one colour.",
+      "question": "Which patch looks lighter?",
+      "vocabulary": {
+        "word": "value",
+        "meaning": "Relative lightness or darkness",
+        "example": "This blue has a lighter value."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-09",
+      "label": "subtractive pigment mixing",
+      "practice": "LTP-07",
+      "context": "Mix small amounts of child-safe paints.",
+      "question": "What colour appears when these paints mix?",
+      "vocabulary": {
+        "word": "pigment",
+        "meaning": "Material that gives paint its colour",
+        "example": "The pigment makes the paint blue."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-005-02",
+      "label": "visual texture",
+      "practice": "LTP-02",
+      "context": "Look at a drawing of bark.",
+      "question": "Which marks make the bark look rough?",
+      "vocabulary": {
+        "word": "visual texture",
+        "meaning": "The appearance of surface character",
+        "example": "The drawing suggests rough bark."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-03",
+      "label": "overlap and occlusion",
+      "practice": "LTP-06",
+      "context": "Place one paper shape partly over another.",
+      "question": "Which part of the lower shape is hidden?",
+      "vocabulary": {
+        "word": "occlusion",
+        "meaning": "Blocking something from view",
+        "example": "The leaf hides part of the flower."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-02",
+      "label": "symmetry and asymmetry",
+      "practice": "LTP-05",
+      "context": "Compare folded and uneven arrangements.",
+      "question": "What changes across the middle line?",
+      "vocabulary": {
+        "word": "symmetry",
+        "meaning": "Matching arrangement under a transformation",
+        "example": "The folded paper has mirror symmetry."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-007-06",
+      "label": "visual rhythm",
+      "practice": "LTP-01",
+      "context": "Arrange repeating curves.",
+      "question": "Which visual pattern returns?",
+      "vocabulary": {
+        "word": "repetition",
+        "meaning": "Using an element again",
+        "example": "Repeated curves create a visual rhythm."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-08",
+      "label": "light source and cast shadow",
+      "practice": "LTP-07",
+      "context": "Observe a safe lamp illuminating a model.",
+      "question": "Where does the shadow move when the light moves?",
+      "vocabulary": {
+        "word": "cast shadow",
+        "meaning": "Dark area where an object blocks light",
+        "example": "The model casts a shadow on the table."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-05",
+      "label": "wet-on-wet",
+      "practice": "LTP-07",
+      "context": "Compare paint on wet and dry paper.",
+      "question": "What happens to the edge on wet paper?",
+      "vocabulary": {
+        "word": "wet-on-wet",
+        "meaning": "Applying wet paint to a wet surface",
+        "example": "The wet-on-wet colours spread together."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-04",
+      "label": "armature and support",
+      "practice": "LTP-11",
+      "context": "Use a safe cardboard support for a soft clay model.",
+      "question": "What could help the clay wing stay upright?",
+      "vocabulary": {
+        "word": "support",
+        "meaning": "Something that holds another object in position",
+        "example": "Cardboard supports the model."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-09",
+      "label": "mirror reversal",
+      "practice": "LTP-07",
+      "context": "Print a simple asymmetric foam stamp.",
+      "question": "How does the printed shape differ from the stamp?",
+      "vocabulary": {
+        "word": "reversal",
+        "meaning": "A change to the opposite orientation",
+        "example": "The print shows a mirror reversal."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-03",
+      "label": "paper construction",
+      "practice": "LTP-11",
+      "context": "Fold a paper wing without sharp tools.",
+      "question": "How could a fold help the wing keep its shape?",
+      "vocabulary": {
+        "word": "crease",
+        "meaning": "A line made by folding",
+        "example": "A crease runs along the wing."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-04",
+      "label": "textile weaving",
+      "practice": "LTP-06",
+      "context": "Interlace wide paper strips.",
+      "question": "How do the strips hold together?",
+      "vocabulary": {
+        "word": "weft",
+        "meaning": "Threads or strips passing across the warp",
+        "example": "The weft passes over and under the warp."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-01",
+      "label": "description versus inference",
+      "practice": "LTP-02",
+      "context": "Look at a reviewed picture.",
+      "question": "Which detail can you actually see?",
+      "vocabulary": {
+        "word": "inference",
+        "meaning": "An idea drawn from clues or evidence",
+        "example": "The wet road suggests rain, but that is an inference."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-11",
+      "label": "attribution and uncertainty",
+      "practice": "LTP-02",
+      "context": "Compare two reviewed museum labels.",
+      "question": "What does the label say about who made this object?",
+      "vocabulary": {
+        "word": "attribution",
+        "meaning": "Identifying or proposing who made a work",
+        "example": "The label gives a possible attribution."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-05",
+      "label": "iteration and variants",
+      "practice": "LTP-09",
+      "context": "Child chooses to revisit a drawing.",
+      "question": "What would you like to try differently?",
+      "vocabulary": {
+        "word": "variant",
+        "meaning": "A different version of something",
+        "example": "This wing design is another variant."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf1881daa0c2c8ba8312ece4",
+      "page": "R2.2-B2a — Visual arts and craft sub-concept inquiry registry"
+    },
     {
       "conceptId": "art:ART-SUB-001-01",
       "label": "mark and stroke",
@@ -902,6 +1208,861 @@
       "status": "draft",
       "source": "https://app.notion.com/p/42cff1fabf1881faa41cf27aaf747472",
       "page": "R2.2-B2c — Texture, space, composition and observational drawing registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-01",
+      "label": "pigment and binder",
+      "practice": "LTP-06",
+      "context": "Compare reviewed paint ingredient diagrams",
+      "question": "What helps the coloured particles stay on the paper?",
+      "vocabulary": {
+        "word": "binder",
+        "meaning": "Material holding pigment together and attaching it to a surface",
+        "example": "A binder helps paint adhere."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-02",
+      "label": "surface and ground",
+      "practice": "LTP-07",
+      "context": "Paint on smooth and textured card",
+      "question": "How does the brush mark change on each surface?",
+      "vocabulary": {
+        "word": "ground",
+        "meaning": "Prepared surface layer for painting",
+        "example": "The ground supports the paint."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-03",
+      "label": "wash and dilution",
+      "practice": "LTP-07",
+      "context": "Add water to washable watercolour",
+      "question": "How does the mark change as you add water?",
+      "vocabulary": {
+        "word": "dilution",
+        "meaning": "Reducing concentration by adding liquid",
+        "example": "Water dilutes the paint."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-04",
+      "label": "opacity and transparency",
+      "practice": "LTP-01",
+      "context": "Compare paint samples over a dark line",
+      "question": "Through which sample can you still see the line?",
+      "vocabulary": {
+        "word": "opacity",
+        "meaning": "Degree to which material blocks light",
+        "example": "Opaque paint hides the line."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-06",
+      "label": "wet-on-dry",
+      "practice": "LTP-07",
+      "context": "Apply paint to dry paper",
+      "question": "How does the edge differ from a mark on wet paper?",
+      "vocabulary": {
+        "word": "wet-on-dry",
+        "meaning": "Wet paint applied to a dry surface",
+        "example": "Wet-on-dry can produce defined edges."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-07",
+      "label": "brush mark and tool control",
+      "practice": "LTP-11",
+      "context": "Compare broad and narrow brushes",
+      "question": "Which brush makes the mark you want?",
+      "vocabulary": {
+        "word": "brushstroke",
+        "meaning": "A mark made with a brush",
+        "example": "A broad brushstroke fills the space."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-08",
+      "label": "layering and glazing",
+      "practice": "LTP-07",
+      "context": "Apply transparent washable paint over a dry layer",
+      "question": "How does the lower colour look through the new layer?",
+      "vocabulary": {
+        "word": "glaze",
+        "meaning": "A thin transparent or translucent paint layer",
+        "example": "A glaze changes the appearance below."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-009-09",
+      "label": "painting conservation basics",
+      "practice": "LTP-06",
+      "context": "View reviewed museum display examples",
+      "question": "What might the display protect the painting from?",
+      "vocabulary": {
+        "word": "conservation",
+        "meaning": "Care that preserves objects and limits deterioration",
+        "example": "Conservation helps protect paintings."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-01",
+      "label": "additive modelling",
+      "practice": "LTP-11",
+      "context": "Build a soft clay form",
+      "question": "Where could you add clay to change its shape?",
+      "vocabulary": {
+        "word": "additive modelling",
+        "meaning": "Building form by adding material",
+        "example": "Adding clay builds the wing."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-02",
+      "label": "subtractive carving as historical technique",
+      "practice": "LTP-06",
+      "context": "View reviewed carving demonstration",
+      "question": "Which parts of the original block were removed?",
+      "vocabulary": {
+        "word": "carving",
+        "meaning": "Shaping material by removing portions",
+        "example": "The sculptor carved a stone figure."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-03",
+      "label": "assemblage",
+      "practice": "LTP-11",
+      "context": "Arrange large safe found objects",
+      "question": "How could these pieces become one sculpture?",
+      "vocabulary": {
+        "word": "assemblage",
+        "meaning": "Artwork made by combining objects",
+        "example": "Cardboard pieces form an assemblage."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-05",
+      "label": "relief sculpture",
+      "practice": "LTP-01",
+      "context": "Observe raised clay design",
+      "question": "Which parts project from the background?",
+      "vocabulary": {
+        "word": "relief",
+        "meaning": "Sculpture projecting from a supporting surface",
+        "example": "The leaf stands out in relief."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-06",
+      "label": "freestanding sculpture",
+      "practice": "LTP-05",
+      "context": "View a stable model from different sides",
+      "question": "What new detail appears when you walk around it?",
+      "vocabulary": {
+        "word": "freestanding",
+        "meaning": "Standing independently of a background",
+        "example": "The model is freestanding."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-07",
+      "label": "scale and site",
+      "practice": "LTP-11",
+      "context": "Compare model with photo of public sculpture",
+      "question": "Where might your sculpture fit?",
+      "vocabulary": {
+        "word": "site",
+        "meaning": "Place where an artwork is located",
+        "example": "The garden is the sculpture's site."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-010-08",
+      "label": "material stability",
+      "practice": "LTP-07",
+      "context": "Compare two small paper models",
+      "question": "Which model stays upright on the table?",
+      "vocabulary": {
+        "word": "stability",
+        "meaning": "Ability to remain steady",
+        "example": "A broad base can improve stability."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-01",
+      "label": "matrix and impression",
+      "practice": "LTP-06",
+      "context": "Use a foam stamp",
+      "question": "Which part of the stamp leaves this mark?",
+      "vocabulary": {
+        "word": "matrix",
+        "meaning": "Surface from which a print is transferred",
+        "example": "The foam stamp is a printing matrix."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-02",
+      "label": "relief printing",
+      "practice": "LTP-07",
+      "context": "Print with a raised foam design",
+      "question": "Which raised areas transfer colour?",
+      "vocabulary": {
+        "word": "relief printing",
+        "meaning": "Printing from raised areas of a surface",
+        "example": "The raised design leaves a print."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-03",
+      "label": "intaglio overview",
+      "practice": "LTP-06",
+      "context": "View a reviewed cross-section diagram",
+      "question": "Where is the ink held before printing?",
+      "vocabulary": {
+        "word": "intaglio",
+        "meaning": "Printing from recessed marks",
+        "example": "Ink sits in recessed lines in intaglio."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-04",
+      "label": "planographic overview",
+      "practice": "LTP-06",
+      "context": "View reviewed lithography diagram",
+      "question": "How does this flat printing surface differ from a raised stamp?",
+      "vocabulary": {
+        "word": "planographic",
+        "meaning": "Printing from a substantially flat surface",
+        "example": "Lithography is planographic printing."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-05",
+      "label": "screen printing overview",
+      "practice": "LTP-06",
+      "context": "View reviewed mesh and stencil diagram",
+      "question": "Where can ink pass through the screen?",
+      "vocabulary": {
+        "word": "stencil",
+        "meaning": "A barrier that allows selected areas to be marked",
+        "example": "The stencil blocks some openings."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-06",
+      "label": "monotype",
+      "practice": "LTP-07",
+      "context": "Transfer washable paint from a smooth tray to paper",
+      "question": "How does the transferred image differ from the tray painting?",
+      "vocabulary": {
+        "word": "monotype",
+        "meaning": "A print usually made as a unique impression",
+        "example": "The monotype has a distinct pattern."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-07",
+      "label": "registration",
+      "practice": "LTP-11",
+      "context": "Align two paper stamps",
+      "question": "How could you line up the second colour?",
+      "vocabulary": {
+        "word": "registration",
+        "meaning": "Alignment of successive printed elements",
+        "example": "Registration keeps the colours aligned."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-011-08",
+      "label": "edition and variation",
+      "practice": "LTP-09",
+      "context": "Compare prints from the same foam stamp",
+      "question": "What differences do you notice between these prints?",
+      "vocabulary": {
+        "word": "edition",
+        "meaning": "A defined group of prints from a matrix",
+        "example": "The artist produced an edition of ten prints."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-01",
+      "label": "material properties",
+      "practice": "LTP-05",
+      "context": "Compare cloth and card",
+      "question": "Which material bends more easily?",
+      "vocabulary": {
+        "word": "flexibility",
+        "meaning": "Ability to bend without breaking",
+        "example": "Cloth has flexibility."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-02",
+      "label": "joining and fastening",
+      "practice": "LTP-11",
+      "context": "Join paper with safe tape or tabs",
+      "question": "Which join holds your paper pieces together?",
+      "vocabulary": {
+        "word": "fastener",
+        "meaning": "Something used to hold parts together",
+        "example": "A paper tab acts as a fastener."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-05",
+      "label": "textile dyeing overview",
+      "practice": "LTP-06",
+      "context": "View reviewed dyeing demonstration",
+      "question": "What changes in the cloth during dyeing?",
+      "vocabulary": {
+        "word": "dye",
+        "meaning": "A colourant that colours a material",
+        "example": "Dye gives the cloth its colour."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-06",
+      "label": "ceramic forming overview",
+      "practice": "LTP-11",
+      "context": "Shape child-safe modelling clay",
+      "question": "How could you make a hollow bowl shape?",
+      "vocabulary": {
+        "word": "forming",
+        "meaning": "Shaping a material into a desired form",
+        "example": "Pinching is one forming technique."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-07",
+      "label": "woodworking overview",
+      "practice": "LTP-06",
+      "context": "View reviewed wooden joint diagram",
+      "question": "How do these wooden parts fit together?",
+      "vocabulary": {
+        "word": "joint",
+        "meaning": "Connection between parts",
+        "example": "The joint connects two pieces of wood."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-08",
+      "label": "metal craft overview",
+      "practice": "LTP-01",
+      "context": "View reviewed examples of hammered metal craft",
+      "question": "What marks do you notice on the metal surface?",
+      "vocabulary": {
+        "word": "metalwork",
+        "meaning": "Craft involving shaping or working metal",
+        "example": "The vessel is an example of metalwork."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-09",
+      "label": "tool and material safety",
+      "practice": "LTP-06",
+      "context": "Adult demonstrates safe paper tools",
+      "question": "Which part of this tool needs careful handling?",
+      "vocabulary": {
+        "word": "hazard",
+        "meaning": "Something that can cause harm",
+        "example": "A sharp edge is a hazard."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-012-10",
+      "label": "craft labour and cultural attribution",
+      "practice": "LTP-08",
+      "context": "View a reviewed artisan story",
+      "question": "What work does the maker describe doing?",
+      "vocabulary": {
+        "word": "artisan",
+        "meaning": "A skilled craft worker",
+        "example": "The artisan weaves cloth."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18811b9614cbfc25356674",
+      "page": "R2.2-B2d — Painting, sculpture, printmaking and craft registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-02",
+      "label": "formal analysis",
+      "practice": "LTP-01",
+      "context": "View an accessible artwork",
+      "question": "Which shapes stand out against the background?",
+      "vocabulary": {
+        "word": "formal analysis",
+        "meaning": "Examining visual elements and their relationships",
+        "example": "We compare the lines and colours."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-03",
+      "label": "subject and iconography",
+      "practice": "LTP-02",
+      "context": "View artwork with reviewed contextual notes",
+      "question": "Which pictured objects does the source identify?",
+      "vocabulary": {
+        "word": "iconography",
+        "meaning": "Study of subjects and conventional images in art",
+        "example": "The notes explain the iconography of the painting."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-04",
+      "label": "symbol and metaphor",
+      "practice": "LTP-04",
+      "context": "View a contextualized symbolic image",
+      "question": "What idea might this image represent?",
+      "vocabulary": {
+        "word": "symbol",
+        "meaning": "Something used to represent an idea",
+        "example": "A dove may symbolize peace in some contexts."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-05",
+      "label": "artist intention versus audience reading",
+      "practice": "LTP-08",
+      "context": "Compare an artist statement with own response",
+      "question": "How does your reading differ from the artist's explanation?",
+      "vocabulary": {
+        "word": "intention",
+        "meaning": "What someone aims to do",
+        "example": "The artist describes her intention."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-06",
+      "label": "historical context",
+      "practice": "LTP-05",
+      "context": "Read a short reviewed account of an artwork's time",
+      "question": "Which detail connects the artwork to its time?",
+      "vocabulary": {
+        "word": "context",
+        "meaning": "Circumstances surrounding something",
+        "example": "The historical context helps explain the clothing."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-07",
+      "label": "evidence-based interpretation",
+      "practice": "LTP-02",
+      "context": "Child offers an interpretation of a picture",
+      "question": "Which detail supports your idea?",
+      "vocabulary": {
+        "word": "evidence",
+        "meaning": "Information that helps support or challenge an idea",
+        "example": "The visible footprints are evidence."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-08",
+      "label": "multiple readings",
+      "practice": "LTP-08",
+      "context": "Two people voluntarily share interpretations",
+      "question": "What difference do you notice between your readings?",
+      "vocabulary": {
+        "word": "reading",
+        "meaning": "A way of interpreting a work",
+        "example": "Two viewers offer different readings."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-013-09",
+      "label": "ethical interpretation",
+      "practice": "LTP-08",
+      "context": "View a reviewed portrayal of a community",
+      "question": "Whose viewpoint is represented in this picture?",
+      "vocabulary": {
+        "word": "representation",
+        "meaning": "How people or things are depicted",
+        "example": "The portrait is one representation of the community."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-01",
+      "label": "chronology and periodization",
+      "practice": "LTP-05",
+      "context": "Compare two dated artworks",
+      "question": "Which work was made earlier?",
+      "vocabulary": {
+        "word": "chronology",
+        "meaning": "Arrangement of events in time order",
+        "example": "The timeline shows their chronology."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-02",
+      "label": "artist and workshop",
+      "practice": "LTP-06",
+      "context": "View reviewed account of a workshop",
+      "question": "What work did the different makers contribute?",
+      "vocabulary": {
+        "word": "workshop",
+        "meaning": "Place or group where skilled making happens",
+        "example": "Several makers worked in the workshop."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-03",
+      "label": "community and tradition",
+      "practice": "LTP-08",
+      "context": "View a reviewed artisan interview",
+      "question": "How does the maker describe learning this craft?",
+      "vocabulary": {
+        "word": "tradition",
+        "meaning": "Practices passed on within communities",
+        "example": "The maker learned a weaving tradition."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-04",
+      "label": "patronage and institutions",
+      "practice": "LTP-06",
+      "context": "Read a reviewed account of a commissioned artwork",
+      "question": "Who supported the making of this work?",
+      "vocabulary": {
+        "word": "patron",
+        "meaning": "Someone who supports or commissions creative work",
+        "example": "A patron commissioned the sculpture."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-05",
+      "label": "materials and trade",
+      "practice": "LTP-05",
+      "context": "View a sourced map of material origins",
+      "question": "Where did the material come from according to the source?",
+      "vocabulary": {
+        "word": "trade",
+        "meaning": "Exchange of goods or services",
+        "example": "Trade brought materials to the workshop."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-06",
+      "label": "style and movement",
+      "practice": "LTP-01",
+      "context": "Compare contextualized works from two artistic movements",
+      "question": "Which visual features recur in these works?",
+      "vocabulary": {
+        "word": "style",
+        "meaning": "Characteristic ways of making or representing",
+        "example": "The works share some features of style."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-07",
+      "label": "cultural transmission",
+      "practice": "LTP-05",
+      "context": "Read a reviewed account of a craft taught across generations",
+      "question": "How was this technique passed on?",
+      "vocabulary": {
+        "word": "transmission",
+        "meaning": "Passing knowledge or practices between people",
+        "example": "Teaching supports cultural transmission."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-08",
+      "label": "colonial collecting and provenance",
+      "practice": "LTP-02",
+      "context": "Read age-accessible documented ownership history",
+      "question": "What does the record tell us about how this object changed hands?",
+      "vocabulary": {
+        "word": "provenance",
+        "meaning": "Documented history of an object's origin and ownership",
+        "example": "The museum is researching the object's provenance."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-09",
+      "label": "conservation and restoration",
+      "practice": "LTP-06",
+      "context": "Compare reviewed before-and-after conservation images",
+      "question": "Which changes can you observe after the treatment?",
+      "vocabulary": {
+        "word": "restoration",
+        "meaning": "Treatment intended to recover aspects of an object's appearance or function",
+        "example": "Restoration repaired damaged areas."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-014-10",
+      "label": "contemporary living traditions",
+      "practice": "LTP-09",
+      "context": "Compare sourced historical and present-day craft examples",
+      "question": "What has changed in how this craft is practised?",
+      "vocabulary": {
+        "word": "living tradition",
+        "meaning": "A tradition actively practised and developed today",
+        "example": "Weaving continues as a living tradition."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-01",
+      "label": "exploratory studies",
+      "practice": "LTP-11",
+      "context": "Child wants to try a new drawing idea",
+      "question": "Which small sketch would you like to try first?",
+      "vocabulary": {
+        "word": "study",
+        "meaning": "An exploratory artwork or investigation",
+        "example": "The sketch is a study of wing shapes."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-02",
+      "label": "idea generation",
+      "practice": "LTP-04",
+      "context": "Child seeks ideas for a picture",
+      "question": "What other way could you show this scene?",
+      "vocabulary": {
+        "word": "possibility",
+        "meaning": "Something that could happen or be tried",
+        "example": "A collage is another possibility."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-03",
+      "label": "material experimentation",
+      "practice": "LTP-07",
+      "context": "Compare safe crayons on two papers",
+      "question": "What difference appears in the marks?",
+      "vocabulary": {
+        "word": "experiment",
+        "meaning": "A planned exploration to find something out",
+        "example": "We compared marks on two papers."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-04",
+      "label": "feedback and critique",
+      "practice": "LTP-08",
+      "context": "Child requests feedback on own work",
+      "question": "What would you like me to comment on?",
+      "vocabulary": {
+        "word": "feedback",
+        "meaning": "Information offered in response to someone's work",
+        "example": "She asked for feedback on the colours."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-06",
+      "label": "artistic intention",
+      "practice": "LTP-02",
+      "context": "Child voluntarily discusses a creation",
+      "question": "What did you want your picture to express?",
+      "vocabulary": {
+        "word": "intention",
+        "meaning": "An aim or purpose",
+        "example": "My intention was to show movement."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-07",
+      "label": "selection and curation",
+      "practice": "LTP-11",
+      "context": "Child chooses whether to display creations",
+      "question": "Which piece would you like to share?",
+      "vocabulary": {
+        "word": "curation",
+        "meaning": "Selecting and organizing things for presentation",
+        "example": "She chose three drawings for her display."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-08",
+      "label": "process documentation",
+      "practice": "LTP-09",
+      "context": "Child opts to keep a record of making",
+      "question": "Which part of making this would you like to remember?",
+      "vocabulary": {
+        "word": "process",
+        "meaning": "Actions involved in making or doing something",
+        "example": "A sketch records part of the process."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
+    },
+    {
+      "conceptId": "art:ART-SUB-015-09",
+      "label": "presentation and reflection",
+      "practice": "LTP-09",
+      "context": "Child voluntarily revisits a completed or unfinished creation",
+      "question": "What would you like to tell someone about making this?",
+      "vocabulary": {
+        "word": "reflection",
+        "meaning": "Considering an experience or idea again",
+        "example": "He reflected on how the sculpture changed."
+      },
+      "status": "draft",
+      "source": "https://app.notion.com/p/42cff1fabf18813fb3c5d8e86eeb6ba8",
+      "page": "R2.2-B2e — Visual interpretation, art history and creative revision registry"
     }
   ]
 }
