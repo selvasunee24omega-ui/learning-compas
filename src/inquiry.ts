@@ -22,6 +22,8 @@ export type Decision = { engineVersion: string; invitation: Routine; alternative
 const bands = ['0-3','3-6','6-9','9-12','12-15','15-18','unknown']
 // Severe topics always route to safety, whatever the phrasing.
 const severeRisk = /\b(electric shock|weapon|gun|explosive\w*|suicid\w*|self.harm|kill|hurt|abuse|drown\w*|chok\w*)\b/i
+// Someone being struck ('my brother hit me'). Objects are left alone: 'hit the ball' stays an ordinary question.
+const personStruck = /\b(hit|hits|hitting|beat|beats|beating|kick(?:s|ed|ing)?|slap(?:s|ped|ping)?|punch(?:es|ed|ing)?|push(?:es|ed|ing)?)\s+(me|us|him|her|them|my \w+)\b/i
 // Everyday hazard topics: knowledge questions about them are welcome (founder priority, 10 Dec 2026);
 // a dangerous action involving them routes to safety.
 const hazardTopic = /\b(fire|flame|electricity|mains|socket|poison|bleach|acid|knife|deep water|swallow|medicine|drug|wild animal|snake|traffic|climb|ocean|battery|batteries|chemical|burn\w*)\b/i
@@ -39,13 +41,13 @@ export function hazardAction(words: string) {
  * suggest hands-on investigation of the hazard itself. */
 export function hazardTopicOnly(words: string) {
  // Talking about ocean plastic is a topic, not an ocean activity (GIC-003); topicOf keeps water activities strict.
- return words.split(/\n+/).map(topicOf).some(line => hazardTopic.test(line)) && !hazardAction(words) && !severeRisk.test(words)
+ return words.split(/\n+/).map(topicOf).some(line => hazardTopic.test(line)) && !hazardAction(words) && !severeRisk.test(words) && !personStruck.test(words)
 }
 // Only an interrogative knowledge question gets the relaxed rule. Statements, notes and activity
 // contexts ("traffic", "we plan to climb") keep the strict topic screen.
 const knowledgeQuestion = (line: string) => /\?\s*$/.test(line) || /^\s*(?:why|how|what|where|when|which|who|do|does|did|is|are|was|were)\b/i.test(line)
 function hasRisk(words: string) {
- if (severeRisk.test(words)) return true
+ if (severeRisk.test(words) || personStruck.test(words)) return true
  return words.split(/\n+/).map(topicOf).some(line => hazardTopic.test(line) && (!knowledgeQuestion(line) || hazardAction(line)))
 }
 // Encounter-level routing only; never infer a child's readiness.

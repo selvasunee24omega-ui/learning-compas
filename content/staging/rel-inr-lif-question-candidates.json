@@ -1,0 +1,724 @@
+{
+  "status": "draft",
+  "provenance": "Drafted by Claude (engineering) on 14 Dec 2026 at the founder's request (LLC-91), because Notion holds labels and safeguards but no authored inquiry questions for these domains. Labels and keys are the Atlas A3.6 / candidate register entries; questions, topics and everyday words are Claude's drafts. Not founder-authored. Founder review is required for every row; relationships and self-inquiry also need independent safeguarding review before any release. Draft preview only.",
+  "safeguards": "Atlas D09/D12/D10: no compulsory disclosure, forgiveness, apology, meditation, belief, scores or inferred inner states; private reflection is never captured; safeguarding and trusted-adult support override secrecy; fictional money only, no real family finances. All three domains show only these questions (no composed prompts) until reviewed. Heartfulness non-commercial directive: these are original general prompts, not Heartfulness or NVC instruction.",
+  "records": [
+    {
+      "conceptId": "relationships:CAND-REL-001",
+      "atlasKey": "CAND-REL-001",
+      "label": "Belonging",
+      "topic": "feeling part of a group",
+      "questions": [
+        "What helps someone feel welcome when they join a group?",
+        "How could we make space for someone new in our game?"
+      ],
+      "aliases": [
+        "feel left out",
+        "left out",
+        "new friend"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-002",
+      "atlasKey": "CAND-REL-002",
+      "label": "Expressing feelings",
+      "topic": "putting feelings into words",
+      "questions": [
+        "Which way would you like to share it: words, a drawing or quiet?",
+        "What word might fit how the character in the story feels?"
+      ],
+      "aliases": [
+        "talk about feelings",
+        "name feelings",
+        "feelings words"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-003",
+      "atlasKey": "CAND-REL-003",
+      "label": "Needs",
+      "topic": "what people need",
+      "questions": [
+        "What might this character need right now?",
+        "What helps you when you are tired or hungry?"
+      ],
+      "aliases": [
+        "what my child needs",
+        "needs and wants"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-004",
+      "atlasKey": "CAND-REL-004",
+      "label": "Reflective listening",
+      "topic": "listening well",
+      "questions": [
+        "How can we show someone that we heard them?",
+        "What could you say back so I know I understood you?"
+      ],
+      "aliases": [
+        "listen properly",
+        "good listener"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-005",
+      "atlasKey": "CAND-REL-005",
+      "label": "Perspective taking",
+      "topic": "seeing it another way",
+      "questions": [
+        "How might this look from your friend’s side?",
+        "What might the other character notice that we missed?"
+      ],
+      "aliases": [
+        "other side",
+        "other person"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-006",
+      "atlasKey": "CAND-REL-006",
+      "label": "Boundaries",
+      "topic": "personal boundaries",
+      "questions": [
+        "What could you say when you want someone to stop?",
+        "How can we tell when someone wants more space?"
+      ],
+      "aliases": [
+        "personal space",
+        "boundaries",
+        "says stop"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-007",
+      "atlasKey": "CAND-REL-007",
+      "label": "Consent",
+      "topic": "asking first",
+      "questions": [
+        "When should we ask before we hug or borrow something?",
+        "What could we do if someone says no to our idea?"
+      ],
+      "aliases": [
+        "ask before",
+        "asking permission",
+        "consent"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-008",
+      "atlasKey": "CAND-REL-008",
+      "label": "Cooperation",
+      "topic": "working together",
+      "questions": [
+        "How could we share the jobs so everyone can help?",
+        "What could each person add to the plan?"
+      ],
+      "aliases": [
+        "work together",
+        "teamwork",
+        "share toys",
+        "sharing toys"
+      ],
+      "verbs": [
+        "cooperate"
+      ],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-009",
+      "atlasKey": "CAND-REL-009",
+      "label": "Conflict and voluntary repair",
+      "topic": "after a disagreement",
+      "questions": [
+        "What might help now, if you would like to fix it?",
+        "What could each person do differently next time?"
+      ],
+      "aliases": [
+        "fell out",
+        "falling out",
+        "stopped playing"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-010",
+      "atlasKey": "CAND-REL-010",
+      "label": "Help seeking",
+      "topic": "asking for help",
+      "questions": [
+        "Who could you go to if something feels wrong?",
+        "How could you ask a grown-up for help?"
+      ],
+      "aliases": [
+        "ask for help",
+        "need help",
+        "trusted adult"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-011",
+      "atlasKey": "CAND-REL-011",
+      "label": "Fairness",
+      "topic": "what is fair",
+      "questions": [
+        "What would make this fair for everyone?",
+        "When might fair mean not exactly the same?"
+      ],
+      "aliases": [
+        "not fair",
+        "unfair",
+        "fairness"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-012",
+      "atlasKey": "CAND-REL-012",
+      "label": "Social context",
+      "topic": "how groups do things",
+      "questions": [
+        "How do people do this differently at home and at school?",
+        "What rule does this group follow, and why might it have it?"
+      ],
+      "aliases": [
+        "manners",
+        "good manners"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Stop any activity and protect first if there is harm, bullying or pressure. If a child tells you something that worries you about their safety, listen calmly, do not promise secrecy, and contact local child protection or emergency services (112 in India).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-001",
+      "atlasKey": "CAND-INR-001",
+      "label": "Sensory noticing",
+      "topic": "noticing with our senses",
+      "questions": [
+        "Would you like to notice one sound, colour or texture?",
+        "What is one thing you can hear right now?"
+      ],
+      "aliases": [
+        "notice around us",
+        "noticing walk"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-002",
+      "atlasKey": "CAND-INR-002",
+      "label": "Bodily noticing",
+      "topic": "noticing our body",
+      "questions": [
+        "Where in your body do you notice that, if you want to say?",
+        "What helps your body when it feels wiggly or tired?"
+      ],
+      "aliases": [
+        "wiggly",
+        "body feels"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-003",
+      "atlasKey": "CAND-INR-003",
+      "label": "Attention",
+      "topic": "noticing attention",
+      "questions": [
+        "What helped you notice the sound again?",
+        "What pulls your attention away when you are busy?"
+      ],
+      "aliases": [
+        "pay attention",
+        "distracted"
+      ],
+      "verbs": [
+        "concentrate",
+        "focus"
+      ],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-004",
+      "atlasKey": "CAND-INR-004",
+      "label": "Emotional awareness",
+      "topic": "noticing feelings",
+      "questions": [
+        "What might help when a big feeling comes?",
+        "How does the character in the story show a big feeling?"
+      ],
+      "aliases": [
+        "big feelings",
+        "meltdown",
+        "tantrum"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-005",
+      "atlasKey": "CAND-INR-005",
+      "label": "Voluntary private reflection",
+      "topic": "quiet reflection",
+      "questions": [
+        "What would you like to think about on your own, if anything?",
+        "Which would suit you now: quiet time, telling someone, or neither?"
+      ],
+      "aliases": [
+        "reflect",
+        "reflection"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-006",
+      "atlasKey": "CAND-INR-006",
+      "label": "Metacognition",
+      "topic": "thinking about thinking",
+      "questions": [
+        "How did you work that out?",
+        "What could you try when you feel stuck?"
+      ],
+      "aliases": [
+        "how they learn",
+        "how i learn",
+        "stuck on"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-007",
+      "atlasKey": "CAND-INR-007",
+      "label": "Motivation",
+      "topic": "what makes us want to",
+      "questions": [
+        "What makes you want to keep going with this?",
+        "What would make this more interesting to you?"
+      ],
+      "aliases": [
+        "motivation",
+        "motivated",
+        "does not want to"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-008",
+      "atlasKey": "CAND-INR-008",
+      "label": "Habits",
+      "topic": "habits",
+      "questions": [
+        "Which small thing do we do every day without thinking?",
+        "How could we make a new habit easier to remember?"
+      ],
+      "aliases": [
+        "habit",
+        "habits",
+        "routine"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-009",
+      "atlasKey": "CAND-INR-009",
+      "label": "Values",
+      "topic": "what matters to us",
+      "questions": [
+        "What matters most to you in this choice?",
+        "Why might two people care about different things?"
+      ],
+      "aliases": [
+        "values",
+        "what matters"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-010",
+      "atlasKey": "CAND-INR-010",
+      "label": "Identity",
+      "topic": "who we are",
+      "questions": [
+        "What is something you like about who you are?",
+        "How might someone describe themselves in more than one way?"
+      ],
+      "aliases": [
+        "who am i",
+        "identity"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-011",
+      "atlasKey": "CAND-INR-011",
+      "label": "Meaning and purpose",
+      "topic": "what gives meaning",
+      "questions": [
+        "What would you like to do that helps others?",
+        "What makes something feel worth doing to you?"
+      ],
+      "aliases": [
+        "purpose",
+        "meaning of life"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-012",
+      "atlasKey": "CAND-INR-012",
+      "label": "Philosophical inquiry",
+      "topic": "big questions",
+      "questions": [
+        "What do you think, and what makes you think so?",
+        "Can a thought be mistaken even when we feel sure?"
+      ],
+      "aliases": [
+        "big questions",
+        "what is real",
+        "why are we here"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-013",
+      "atlasKey": "CAND-INR-013",
+      "label": "Inner stillness",
+      "topic": "quiet and stillness",
+      "questions": [
+        "What do you notice when everything is quiet for a moment?",
+        "Where is a calm spot you like to be?"
+      ],
+      "aliases": [
+        "quiet time",
+        "stillness",
+        "calm down"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Always optional and private. Your child may stay quiet, move, draw for themselves or stop. Do not ask to see or hear what they noticed, and do not score attention, calm or feelings.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-001",
+      "atlasKey": "CAND-LIF-001",
+      "label": "Self care",
+      "topic": "looking after ourselves",
+      "questions": [
+        "What helps you get ready in the morning?",
+        "Which step would you like to do by yourself next?"
+      ],
+      "aliases": [
+        "brush teeth",
+        "get dressed",
+        "tie shoelaces",
+        "morning routine"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-002",
+      "atlasKey": "CAND-LIF-002",
+      "label": "Household participation",
+      "topic": "helping at home",
+      "questions": [
+        "Which job at home would you like to try?",
+        "How could we share the jobs so they are fair?"
+      ],
+      "aliases": [
+        "chores",
+        "housework",
+        "help at home"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-003",
+      "atlasKey": "CAND-LIF-003",
+      "label": "Food preparation",
+      "topic": "preparing food",
+      "questions": [
+        "What happens to the dough when we knead it?",
+        "Which step of making this would you like to do?"
+      ],
+      "aliases": [
+        "cooking",
+        "kitchen",
+        "knead dough"
+      ],
+      "verbs": [
+        "cook"
+      ],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-004",
+      "atlasKey": "CAND-LIF-004",
+      "label": "Recipe adaptation",
+      "topic": "changing a recipe",
+      "questions": [
+        "What could we change if we have no tomatoes?",
+        "How might the taste change if we add less salt?"
+      ],
+      "aliases": [
+        "change the recipe",
+        "instead of"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-005",
+      "atlasKey": "CAND-LIF-005",
+      "label": "Planning and sequencing",
+      "topic": "planning steps",
+      "questions": [
+        "What needs to happen first, and what comes next?",
+        "How could we check we have everything before we start?"
+      ],
+      "aliases": [
+        "plan the day",
+        "make a plan",
+        "to do list"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-006",
+      "atlasKey": "CAND-LIF-006",
+      "label": "Resource stewardship",
+      "topic": "using things carefully",
+      "questions": [
+        "How could we use less water while washing?",
+        "What could we reuse instead of throwing away?"
+      ],
+      "aliases": [
+        "waste food",
+        "turn off the tap",
+        "reuse"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-007",
+      "atlasKey": "CAND-LIF-007",
+      "label": "Money choices",
+      "topic": "choosing with money",
+      "questions": [
+        "Which would you choose, and what would you give up?",
+        "What is the difference between something we need and something we want?"
+      ],
+      "aliases": [
+        "want to buy",
+        "need or want"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-008",
+      "atlasKey": "CAND-LIF-008",
+      "label": "Budgeting",
+      "topic": "pretend budget",
+      "questions": [
+        "What could you change to stay within this pretend budget?",
+        "How could we plan what to spend first?"
+      ],
+      "aliases": [
+        "budget",
+        "pocket money"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-009",
+      "atlasKey": "CAND-LIF-009",
+      "label": "Saving",
+      "topic": "saving",
+      "questions": [
+        "What would you like to save up for?",
+        "How could we keep track of what we have saved?"
+      ],
+      "aliases": [
+        "save money",
+        "piggy bank",
+        "saving"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-010",
+      "atlasKey": "CAND-LIF-010",
+      "label": "Consumer awareness",
+      "topic": "smart shopping",
+      "questions": [
+        "What does this label tell us before we buy?",
+        "Why might an advert make something look better than it is?"
+      ],
+      "aliases": [
+        "label says",
+        "offer",
+        "free gift"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-011",
+      "atlasKey": "CAND-LIF-011",
+      "label": "Banking",
+      "topic": "how banks work",
+      "questions": [
+        "Where do you think money goes when people put it in a bank?",
+        "Why might people keep money in a bank rather than at home?"
+      ],
+      "aliases": [
+        "bank",
+        "atm"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-012",
+      "atlasKey": "CAND-LIF-012",
+      "label": "Entrepreneurship",
+      "topic": "making and selling",
+      "questions": [
+        "Why might a handmade item cost more than its materials?",
+        "What would people need to know about what you are selling?"
+      ],
+      "aliases": [
+        "lemonade stall",
+        "sell things",
+        "start a shop",
+        "business"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-013",
+      "atlasKey": "CAND-LIF-013",
+      "label": "Financial risk",
+      "topic": "money and risk",
+      "questions": [
+        "What could go wrong if a deal sounds too good to be true?",
+        "Why should we ask a grown-up before sharing a code or number?"
+      ],
+      "aliases": [
+        "scam",
+        "otp",
+        "fraud"
+      ],
+      "verbs": [],
+      "composedPrompts": false,
+      "safety": "Use pretend money and fictional prices only; no real family finances. An adult handles knives, heat and anything hazardous.",
+      "status": "draft"
+    }
+  ]
+}

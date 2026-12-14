@@ -151,3 +151,7 @@ Founder direction, 14 Dec: the question collection must meet the pedagogy and th
 - "How does plastic reach the ocean?" is a topic, not an ocean activity.
 
 Consequence: 17 draft question sets (bees updated; ants, flocks, penguins, dragonfly eggs, eggshell, plastic, why study animals, lightning, electricity, electron, winter dark, Sun, idli/dosa, musicians, sharing dosas, jobs, inventing to save water) are draft content for founder and independent review. Released mode is unchanged: no draft reaches families. Feelings ("Why do I feel jealous?") remain a gap by design.
+
+## 2026-12-14 · Drafted questions for relationships, self-inquiry and practical life; person-struck safety
+
+The founder chose to have Claude draft questions for her to review, since Notion holds no authored questions for D09, D10 or D12. The 38 drafts are marked as not founder-authored and show only their own questions, each with its domain safeguard. Separately, a message describing a person being struck now gets the safety response. Consequences: nothing here is released. Relationships and self-inquiry need independent safeguarding review, and the safety pattern is a deterministic screen, not a classifier.
