@@ -45,6 +45,8 @@ export function tokens(text: string): string[] {
   return text.normalize('NFKC').toLowerCase().replace(/['’]s\b/g, '').replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(Boolean)
 }
 const genericStems = new Set([...generic].map(w => stem(w)))
+/** Content-word stems of a text (filler words removed). */
+export const contentStems = (text: string) => content(text)
 const content = (text: string) => tokens(text).filter(w => !filler.has(w)).map(stem)
 
 function matchTerm(words: string[], stems: string[], term: string, verb = false): { score: number; text: string } | null {

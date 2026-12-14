@@ -1,0 +1,45 @@
+{
+  "status": "draft",
+  "purpose": "Founder-described encounter guidance turned into draft question records for evaluation. Not canonical concept IDs; not approved.",
+  "records": [
+    {
+      "id": "encounter:bee-hive-and-rain",
+      "label": "Bees, hives and rain",
+      "topic": "bees and their hive",
+      "terms": [
+        "bees hive",
+        "bees build",
+        "honeycomb",
+        "bee nest",
+        "bees rain",
+        "beehive"
+      ],
+      "source": "Founder engineering handover, 14 Dec 2026, section 7 (bee hive and rain example)",
+      "questions": [
+        {
+          "text": "Where do bees choose to build their hive?",
+          "practice": "LTP-01"
+        },
+        {
+          "text": "What materials do bees use to build a hive?",
+          "practice": "LTP-06"
+        },
+        {
+          "text": "How do the six-sided cells fit together?",
+          "practice": "LTP-06"
+        },
+        {
+          "text": "What might happen when rainwater reaches the nest?",
+          "practice": "LTP-04"
+        },
+        {
+          "text": "How do different kinds of bees make their shelters?",
+          "practice": "LTP-05"
+        }
+      ],
+      "tryTogether": "Watch bees from a safe distance, make paper hexagon models, draw what you notice, and look for verified reading about bees.",
+      "safety": "Watch bees only from a safe distance. Never approach, touch or disturb a nest.",
+      "status": "draft"
+    }
+  ]
+}

@@ -78,3 +78,15 @@ export function registryDraftConcepts(r: NotionRegistry): CollectionConcept[] {
     understanding: `${x.vocabulary.word}: ${x.vocabulary.meaning}. ${x.vocabulary.example}`,
   }))
 }
+
+export type FounderEncounters = { records: readonly { id: string; label: string; topic?: string; terms: readonly string[]; source: string;
+  questions: readonly { text: string; practice: string }[]; tryTogether?: string; safety?: string; status: string }[] }
+/** Founder-described encounter guidance (e.g. the handover's bee-hive example) as draft concepts. */
+export function founderEncounterConcepts(f: FounderEncounters): CollectionConcept[] {
+  return f.records.filter(r => r.status === 'draft').map(r => ({
+    conceptId: r.id, label: r.label, topic: r.topic, status: 'draft' as const, terms: r.terms, source: r.source,
+    authored: r.questions.map(q => ({ text: q.text, purpose: 'From founder encounter guidance', practice: q.practice as PracticeId })),
+    practices: [...new Set(r.questions.map(q => q.practice as PracticeId))],
+    tryTogether: r.tryTogether, safety: r.safety,
+  }))
+}

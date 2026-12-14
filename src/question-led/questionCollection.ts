@@ -11,7 +11,7 @@ import type { Pack } from '../pedagogy.js'
 import type { PracticeId } from '../thinking-practices.js'
 import { decide, hazardTopicOnly } from '../inquiry.js'
 import { validateFacilitationQuestion } from '../facilitation.js'
-import { resolveMention, stem, tokens, type ConceptTerms } from './conceptMention.js'
+import { resolveMention, stem, tokens, contentStems, type ConceptTerms } from './conceptMention.js'
 
 export type ContentMode = 'released' | 'draft-preview'
 export type RecordStatus = 'approved' | 'draft'
@@ -19,7 +19,9 @@ export type CollectionConcept = ConceptTerms & {
   readonly status: RecordStatus
   readonly source: string
   readonly topic?: string
-  readonly authored: readonly { readonly text: string; readonly purpose: string }[]
+  readonly authored: readonly { readonly text: string; readonly purpose: string; readonly practice?: PracticeId }[]
+  /** Concept-specific safety guidance for the parent, shown with the collection. */
+  readonly safety?: string
   readonly practices?: readonly PracticeId[]
   readonly understanding?: string
   readonly misconception?: string
@@ -108,12 +110,21 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
     if (seen.has(key) || !validateFacilitationQuestion({ prompt: item.prompt, anchor: 'puzzle', reason: item.purpose })) return
     seen.add(key); items.push(item)
   }
+  // Authored questions that share a content word with the inquiry (or its matched term) come first;
+  // authored questions about another facet of the concept follow the composed prompts.
+  const inquiryStems = new Set([...contentStems(words), ...contentStems(mention.match.term)])
+  const later: CollectionItem[] = []
+  const byLabel = !!concept.label && contentStems(concept.label).join(' ') === contentStems(mention.match.term).join(' ')
   for (const a of concept.authored) {
     if (hazard && /\b(try|test|experiment|touch|mix|heat|light|measure)\b/i.test(a.text)) continue
     // Authored questions may be longer than composed ones; check shape, not the 14-word composed limit.
     if (!/^[A-Z][^?!]*\?$/.test(a.text.trim()) || seen.has(a.text.toLowerCase())) continue
     seen.add(a.text.toLowerCase())
-    items.push({ prompt: a.text.trim(), purpose: a.purpose || 'Explore the idea', practice: 'LTP-03', origin: 'authored', status: concept.status, source: concept.source })
+    // A match on the concept's own label means its authored questions are about exactly this; the
+    // relevance check only applies when an everyday term or alias led to the concept.
+    const onTopic = byLabel || contentStems(a.text).some(s => inquiryStems.has(s))
+    const item: CollectionItem = { prompt: a.text.trim(), purpose: onTopic ? (a.purpose || 'Explore the idea') : 'A related idea from this topic', practice: a.practice ?? 'LTP-03', origin: 'authored', status: concept.status, source: concept.source }
+    ;(onTopic ? items : later).push(item)
   }
   const concrete = inquiryTopic(words, mention.match.term)
   const topic = concrete ?? labelTopic(concept)
@@ -126,6 +137,7 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
       add({ prompt: tpl.prompt(topic), purpose: tpl.purpose, practice: tpl.practice, origin: 'composed', status: concept.status, source: concept.source })
     }
   }
+  items.push(...later.filter(l => !items.some(i => i.prompt === l.prompt)))
   return {
     status: 'collection', mode,
     concept: { conceptId: concept.conceptId, label: concept.label ?? mention.match.term, matchedTerm: mention.match.term, status: concept.status, source: concept.source },
@@ -136,7 +148,7 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
       tryTogether: hazard ? undefined : concept.tryTogether,
       vocabulary: concept.vocabulary,
       conversationExample: concept.conversationExample,
-      safetyNote: hazard ? 'Explore this through talk, books and pictures only. Keep hands-on trials away from the hazard itself.' : undefined,
+      safetyNote: [hazard ? 'Explore this through talk, books and pictures only. Keep hands-on trials away from the hazard itself.' : '', concept.safety ?? ''].filter(Boolean).join(' ') || undefined,
     },
     related: mention.alternatives.map(a => ({ conceptId: a.conceptId, label: a.label ?? a.term })),
   }

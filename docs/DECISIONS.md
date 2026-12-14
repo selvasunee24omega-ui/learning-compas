@@ -127,3 +127,9 @@ Implements the 10 December MVP interaction: a parent inquiry returns a grounded 
 ## 2026-12-14 · Notion registries enter the repository as verbatim snapshots (LLC-90)
 
 Authored Notion registries are imported through committed snapshots and a validating importer, not by retyping or by live API calls from CI. Each snapshot records its source page, edit time and stated row count; the importer fails on any mismatch and the unit tests check the staged file against the snapshots. Imported records stay draft and appear only in the founder-lab draft preview. Consequence: refreshing knowledge from Notion is a reviewable diff, and the snapshot history shows what changed.
+
+## 2026-12-14 · Founder decisions after the engineering handover; question relevance
+
+Recorded with the founder on 14 Dec: template-composed questions are approved alongside authored ones in the question collection, including the released mode; each merge is approved by the founder per PR; PRs #31–33 stay closed (their commits are in the candidate).
+
+Question quality: authored questions that share no content word with the inquiry now follow the composed prompts and are labelled as a related idea, so an off-topic authored question never leads. Concepts can carry their own safety guidance for the parent. The handover's bee-hive example is a draft founder encounter record and a regression test.
