@@ -1,7 +1,7 @@
 name: Founder inquiry baseline
 on:
   push:
-    branches: [audit/founder-inquiry-lab]
+    branches: [audit/founder-inquiry-lab, engine/question-collection]
   workflow_dispatch:
 permissions:
   contents: read
@@ -41,6 +41,10 @@ jobs:
         run: |
           set -o pipefail
           node scripts/founder-natural-inquiries.mjs | tee founder-natural-inquiries.json
+      - name: MVP question collection (released and draft preview)
+        run: |
+          set -o pipefail
+          node scripts/founder-question-collection.mjs | tee founder-question-collection.json
       - name: Verify local browser lab HTTP boundaries
         run: |
           set -euo pipefail
@@ -66,3 +70,4 @@ jobs:
             founder-http.log
             founder-http.json
             founder-natural-inquiries.json
+            founder-question-collection.json

@@ -119,3 +119,7 @@ New photo and image uploads are no longer offered. This follows the October 2026
 ## 2026-12-14 · Living Thinking Practices registry gates facilitation at runtime
 
 Each authored facilitation move now maps to one approved registry branch (`facilitationBranches`). Before a question is offered, the composer checks that branch through `eligiblePracticeBranches`, with explicit safety and willingness. This makes the framework active in the engine, per the founder invariant of 9 December 2026, rather than only preserved in tests. Branch IDs stay internal. They are never shown to parents, written to the journal, or used to describe a child. Parent-facing wording is unchanged, and no questions are generated.
+
+## 2026-12-14 · Question collection pipeline and draft preview mode (engine/question-collection)
+
+Implements the 10 December MVP interaction: a parent inquiry returns a grounded question collection. Concept matching moves from whole-sentence equality to bounded mention resolution with abstention and ambiguity reporting. Hazard screening distinguishes knowledge questions from dangerous actions. A founder-lab draft preview mode shows what staged draft knowledge would produce; the family-facing path stays reviewed-only. Everyday-word alias candidates are draft and need founder review row by row. Consequence: coverage now depends mainly on structured, approved knowledge outside mathematics and science, and on authored concept-specific questions.

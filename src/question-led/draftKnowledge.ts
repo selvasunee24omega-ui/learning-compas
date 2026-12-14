@@ -1,0 +1,63 @@
+// Founder-lab adapter: builds draft collection concepts from staged science records.
+// Draft content only. Callers must use ContentMode 'draft-preview'; the 'released' mode filters every
+// record produced here out. Not imported by the family-facing app.
+import type { PracticeId } from '../thinking-practices.js'
+import type { CollectionConcept } from './questionCollection.js'
+
+type Records<T> = { records: readonly T[] }
+export type ScienceStaging = {
+  concepts: { concepts: readonly { id: string; label: string; status: string }[] }
+  inquiry: Records<{ conceptId: string; questions: readonly { text: string; purpose: string }[]; source: string }>
+  vocabulary: Records<{ conceptId: string; disciplinary: readonly string[]; conversationExample?: string }>
+  teaching: Records<{ conceptId: string; fields: Record<string, string> }>
+  pedagogy: Records<{ conceptId: string; practiceBranchCandidates: readonly string[] }>
+}
+
+export function scienceDraftConcepts(s: ScienceStaging): CollectionConcept[] {
+  const by = <T extends { conceptId: string }>(r: Records<T>) => new Map(r.records.map(x => [x.conceptId, x]))
+  const inquiry = by(s.inquiry), vocab = by(s.vocabulary), teaching = by(s.teaching), pedagogy = by(s.pedagogy)
+  return s.concepts.concepts.map(c => {
+    const q = inquiry.get(c.id), v = vocab.get(c.id), t = teaching.get(c.id)?.fields ?? {}
+    const practices = [...new Set((pedagogy.get(c.id)?.practiceBranchCandidates ?? []).map(b => b.split(':')[0] as PracticeId))]
+    return {
+      conceptId: c.id, label: c.label, topic: c.label, status: 'draft' as const,
+      terms: v?.disciplinary ?? [],
+      source: q?.source ?? 'Notion science teaching records (draft)',
+      authored: (q?.questions ?? []).map(x => ({ text: x.text, purpose: x.purpose })),
+      practices,
+      understanding: t['Understanding'],
+      misconception: t['Misconception'],
+      tryTogether: t['Encounter'],
+      vocabulary: v?.disciplinary,
+      conversationExample: v?.conversationExample,
+    }
+  })
+}
+
+export type MathStaging = {
+  concepts: readonly { id: string; label: string; status: string }[]
+  offerings: readonly { conceptId: string; band: string; triage: string; target: string }[]
+}
+/** Maths concepts with an essential, core or discovery 6–9 offering, as draft collection concepts. */
+export function mathDraftConcepts(m: MathStaging): CollectionConcept[] {
+  const focus = new Map(m.offerings.filter(o => o.band === '6-9' && ['E', 'C', 'D'].includes(o.triage)).map(o => [o.conceptId, o.target]))
+  return m.concepts.filter(c => focus.has(c.id) && /^[A-Z]/.test(c.label)).map(c => ({
+    conceptId: c.id, label: c.label, topic: c.label, status: 'draft' as const, terms: [],
+    source: 'Notion Mathematics Essential Foundations Map (draft)', authored: [],
+    understanding: `Ages 6–9 focus: ${focus.get(c.id)}.`,
+  }))
+}
+
+export type AliasCandidates = { records: readonly { conceptId: string; aliases: readonly string[]; verbs?: readonly string[]; status: string }[] }
+/** Adds founder-review alias candidates as extra matching terms. Draft concepts only. */
+export function withAliasCandidates(concepts: readonly CollectionConcept[], aliases: AliasCandidates): CollectionConcept[] {
+  const extra = new Map<string, { terms: string[]; verbs: string[] }>()
+  for (const r of aliases.records) if (r.status === 'draft') {
+    const e = extra.get(r.conceptId) ?? { terms: [], verbs: [] }
+    e.terms.push(...r.aliases); e.verbs.push(...(r.verbs ?? [])); extra.set(r.conceptId, e)
+  }
+  return concepts.map(c => {
+    const e = extra.get(c.conceptId)
+    return c.status === 'draft' && e ? { ...c, terms: [...c.terms, ...e.terms], verbs: [...(c.verbs ?? []), ...e.verbs] } : c
+  })
+}

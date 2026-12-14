@@ -4,6 +4,7 @@ import {reviewedResourceQuestions,reviewedContextualQuestions} from '../contextu
 import {composeConceptualQuestions} from './conceptualComposer.js'
 import {composeRelationshipQuestions,type InquiryRelationship} from './relationshipComposer.js'
 import {graphInquiry} from './graphInquiry.js'
+import {composeQuestionCollection,packConcepts} from './questionCollection.js'
 import type {ReviewedEdge} from '../retrieval/graph.js'
 // Isolated founder diagnostics only. Caller must authenticate all released inputs.
 export function founderInquiry(input:{words:string;response?:string;willing:boolean;resourceId?:string;asOf:string},pack:Pack,relationships:readonly InquiryRelationship[]=[],edges:readonly ReviewedEdge[]=[]){
@@ -20,5 +21,7 @@ export function founderInquiry(input:{words:string;response?:string;willing:bool
  const connections=graphInquiry(input.words,pack,edges,true,input.asOf)
  const resource=input.resourceId?reviewedResourceQuestions(initial.matches,pack,input.resourceId):[]
  const reviewed=reviewedContextualQuestions(input.words,'',initial.matches,pack)
- return {status:initial.matches.length?'candidate' as const:'gap' as const,conceptual,relationships:related,connections,resource,reviewed}
+ // MVP question collection (founder scope decision, 10 Dec 2026): released records only on this path.
+ const collection=composeQuestionCollection(input.words,packConcepts(pack),'released')
+ return {status:initial.matches.length||collection.status==='collection'?'candidate' as const:'gap' as const,conceptual,relationships:related,connections,resource,reviewed,collection}
 }
