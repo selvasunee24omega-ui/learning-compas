@@ -172,3 +172,7 @@ Founder direction: the engine must answer the way the pedagogy wants for any que
 ## 2026-12-14 · Family isolation is verified in CI at every layer
 
 The server, database and browser isolation test had only run by hand. It now runs in its own workflow against an isolated stack (Postgres, GoTrue and the local family API) on every pull request. A new acceptance suite checks each case in the 5 Dec decision against the authorization policy and the family adapters. Consequence: a change that weakens isolation fails CI. The remaining pre-pilot gaps (hosted service, durable deletion, reviewed consent) are listed in `docs/FAMILY_ISOLATION_ACCEPTANCE.md`.
+
+## 2026-12-14 · Think Together (engine/think-together)
+
+Founder go-ahead after #56. `thinkTogether.ts` reads the parent's paraphrase of the child's reply (idea, observation, plan, changed mind, don't know, wants the answer, new question, stop, unsafe, yes/no, unclear) and returns one next move, never repeating one, at most seven questions. The answer is given at once when asked; a new question becomes a new wonder; unsafe replies go to safety. `thinkingTrace` shows the child's ideas, observations, new questions and how an idea changed, in the parent's words. Consequence: the founder lab runs whole conversations. The family-facing screen and journal saving are not built yet; text paraphrase only, no voice, per the October decision.

@@ -37,7 +37,7 @@ const proper = new Map(['moon', 'sun', 'earth', 'india', 'mars', 'jupiter', 'ven
 const prepositions = new Set(['at', 'in', 'on', 'of', 'for', 'to', 'from', 'with', 'by', 'near', 'under', 'over', 'into', 'onto', 'during', 'after', 'before'])
 // Words after which the subject cannot continue.
 const stopAfterSubject = new Set(['so', 'very', 'too', 'always', 'never', 'not', 'at', 'in', 'on', 'when', 'if', 'than', 'only', 'really', 'still', 'all', 'more', 'less'])
-const people = new Set(('i me mine myself you yours yourself he him his she her hers they them their ' +
+const people = new Set(('they them this that these those there here i me mine myself you yours yourself he him his she her hers they them their ' +
   'paati patti thatha amma appa mummy daddy mama papa grandma grandpa grandmother grandfather mother father mom mum dad ' +
   'brother sister friend teacher aunt uncle cousin baby akka anna didi bhaiya nani nana dadi dada').split(' '))
 // Common verbs in children's questions. A word here ends the subject: "do honey bees sleep" -> "honey bees".
