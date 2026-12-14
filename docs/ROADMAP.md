@@ -97,3 +97,9 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 
 - Merged PR #41 (question collection) into the unified candidate. Closed 22 superseded PRs.
 - Importer and visual arts: 135 authored question records (R2.2-B2a–B2e, all 135 ART-SUB keys) staged as draft and visible in founder draft preview. 299 unit tests pass. Remaining registries are listed in [NOTION_KNOWLEDGE_IMPORT.md](NOTION_KNOWLEDGE_IMPORT.md).
+
+## Music and movement registries (14 Dec 2026)
+
+- 114 more authored records staged as draft: music R2.2-B3a–B3d (79) and movement R2.2-B4 (35), with review-local IDs under existing candidate parents. Founder draft preview now answers "What is a raga?", "What is a chord?" and "What is Bharatanatyam?".
+- Word-sense guard widened for music and movement vocabulary; aliases separated from vocabulary. 303 unit tests pass; the natural corpus stays at 18/24 draft and 6/24 released with no wrong matches.
+- Next: B5 theatre and B6 craft, then history and language 6–9 (LLC-90).

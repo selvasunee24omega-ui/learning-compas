@@ -7,7 +7,9 @@
 //  - a tie between different concepts is reported as ambiguous, never guessed.
 // It returns IDs and matched vocabulary only; it never interprets the child or asserts facts.
 
-export type ConceptTerms = { readonly conceptId: string; readonly label?: string; readonly terms: readonly string[]; readonly verbs?: readonly string[] }
+export type ConceptTerms = { readonly conceptId: string; readonly label?: string; readonly terms: readonly string[]; readonly verbs?: readonly string[]
+  /** Everyday-word candidates (founder review). They resolve the concept but are not its own vocabulary. */
+  readonly aliases?: readonly string[] }
 export type MentionMatch = { conceptId: string; label?: string; term: string; score: number }
 export type Mention =
   | { kind: 'resolved'; match: MentionMatch; alternatives: MentionMatch[] }
@@ -28,7 +30,11 @@ const generic = new Set(('water energy light time system change matter area grou
   'sample sense unit symbol type thing things part parts way ways people place shape size colour color food air heat ' +
   // Everyday words with several senses (R2.2-B7 word-sense finding): 'study' is a sketch in art, a verb elsewhere.
   'study process context reading reflection value contrast scale support ground site joint style experiment feedback ' +
-  'intention possibility trade matrix edition solid structure transformation overlap variant registration record').split(' '))
+  'intention possibility trade matrix edition solid structure transformation overlap variant registration record ' +
+  'rest direction level response section beat pitch balance sequence transition layer cycle phrase theme interval ' +
+  'expression gesture duration variation grouping accent crease hazard form forming observation contour mass ' +
+  'reading revision development arrangement constraint flow stillness pathway formation tradition transmission ' +
+  'workshop patron study site process value support ground').split(' '))
 
 // Light, symmetric stemming: plurals, -ing, -ed, -ly and a final -e ("sharing", "share", "shared" -> "shar").
 export function stem(w: string) {
@@ -72,7 +78,7 @@ export function resolveMention(inquiry: string, concepts: readonly ConceptTerms[
   const stems = words.map(stem)
   const best = new Map<string, MentionMatch>()
   for (const c of concepts) {
-    const found = [...[c.label ?? '', ...c.terms].filter(Boolean).map(t => matchTerm(words, stems, t)), ...(c.verbs ?? []).map(v => matchTerm(words, stems, v, true))].filter((m): m is { score: number; text: string } => Boolean(m))
+    const found = [...[c.label ?? '', ...c.terms, ...(c.aliases ?? [])].filter(Boolean).map(t => matchTerm(words, stems, t)), ...(c.verbs ?? []).map(v => matchTerm(words, stems, v, true))].filter((m): m is { score: number; text: string } => Boolean(m))
     if (!found.length) continue
     const top = found.sort((a, b) => b.score - a.score)[0]
     // Each additional distinct term adds a little confidence.

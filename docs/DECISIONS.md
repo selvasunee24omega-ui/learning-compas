@@ -133,3 +133,7 @@ Authored Notion registries are imported through committed snapshots and a valida
 Recorded with the founder on 14 Dec: template-composed questions are approved alongside authored ones in the question collection, including the released mode; each merge is approved by the founder per PR; PRs #31–33 stay closed (their commits are in the candidate).
 
 Question quality: authored questions that share no content word with the inquiry now follow the composed prompts and are labelled as a related idea, so an off-topic authored question never leads. Concepts can carry their own safety guidance for the parent. The handover's bee-hive example is a draft founder encounter record and a regression test.
+
+## 2026-12-14 · Review-local IDs for music and movement records
+
+Music and movement registry rows name a candidate parent and a branch, not an Atlas subkey. They are imported with review-local IDs (`music:CAND-MUS-005/scale`) marked `idStatus: review-local`, so nothing claims to be canonical. Everyday-word aliases are stored apart from a concept's own vocabulary. Consequence: when the Atlas assigns per-record IDs (R2.2-B7), records are re-keyed by snapshot refresh; the founder preview behaviour does not change.

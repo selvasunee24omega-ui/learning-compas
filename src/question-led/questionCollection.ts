@@ -114,7 +114,10 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
   // authored questions about another facet of the concept follow the composed prompts.
   const inquiryStems = new Set([...contentStems(words), ...contentStems(mention.match.term)])
   const later: CollectionItem[] = []
-  const byLabel = !!concept.label && contentStems(concept.label).join(' ') === contentStems(mention.match.term).join(' ')
+  // Direct match: the concept's own label or vocabulary. Indirect: an everyday-word alias or verb led here,
+  // so its authored questions may be about another facet and must earn their place by relevance.
+  const same = (a: string) => contentStems(a).join(' ') === contentStems(mention.match.term).join(' ')
+  const byLabel = !(concept.aliases ?? []).some(same) && !(concept.verbs ?? []).some(same)
   for (const a of concept.authored) {
     if (hazard && /\b(try|test|experiment|touch|mix|heat|light|measure)\b/i.test(a.text)) continue
     // Authored questions may be longer than composed ones; check shape, not the 14-word composed limit.
