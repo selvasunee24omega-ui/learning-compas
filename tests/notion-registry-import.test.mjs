@@ -20,7 +20,7 @@ test('every imported record is draft, sourced, valid and unique', () => {
   const ids = new Set()
   for (const r of registry.records) {
     assert.equal(r.status, 'draft')
-    assert.match(r.conceptId, /^(art:ART-SUB-\d{3}-\d{2}|(music|movement):CAND-(MUS|MOV)-\d{3}\/[a-z0-9-]+)$/)
+    assert.match(r.conceptId, /^(art:ART-SUB-\d{3}-\d{2}|(music|movement|theatre):CAND-(MUS|MOV)-\d{3}\/[a-z0-9-]+|craft:ART-SUB-012-\d{2}\/[a-z0-9-]+)$/)
     assert.equal(r.idStatus, r.conceptId.startsWith('art:') ? 'atlas-subkey' : 'review-local')
     assert.match(r.practice, /^LTP-(0[1-9]|1[01])$/)
     assert.match(r.question, /^[A-Z][^?!]*\?$/)
@@ -62,4 +62,20 @@ test('music and movement keep review-local IDs under existing parents only', () 
   assert.equal(new Set(music.map(r => r.parent)).size, 17)
   assert.equal(movement.length, 35)
   for (const r of [...music, ...movement]) assert.match(r.parent, /^CAND-(MUS|MOV)-\d{3}$/)
+})
+
+test('theatre and craft hang under existing parents with review-local IDs', () => {
+  const theatre = registry.records.filter(r => r.conceptId.startsWith('theatre:'))
+  const craft = registry.records.filter(r => r.conceptId.startsWith('craft:'))
+  assert.equal(theatre.length, 33)
+  assert.equal(craft.length, 36)
+  for (const r of theatre) assert.match(r.parent, /^CAND-MOV-00[5689]$/)
+  for (const r of craft) assert.match(r.parent, /^ART-SUB-012-(02|03|04|06|10)$/)
+  for (const r of [...theatre, ...craft]) assert.equal(r.idStatus, 'review-local')
+})
+
+test('everyday theatre and craft words do not resolve to arts concepts', () => {
+  for (const words of ['Why do we set the table?', 'Why do I get into conflict with my friend?',
+    'Why is there tension in my family?', 'What is a border between countries?'])
+    assert.notEqual(composeQuestionCollection(words, registryDraftConcepts(registry), 'draft-preview').status, 'collection', words)
 })

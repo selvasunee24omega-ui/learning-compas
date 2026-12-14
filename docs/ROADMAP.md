@@ -103,3 +103,9 @@ The review packet reconciles the existing 24 pilot encounters, 123 Atlas candida
 - 114 more authored records staged as draft: music R2.2-B3a–B3d (79) and movement R2.2-B4 (35), with review-local IDs under existing candidate parents. Founder draft preview now answers "What is a raga?", "What is a chord?" and "What is Bharatanatyam?".
 - Word-sense guard widened for music and movement vocabulary; aliases separated from vocabulary. 303 unit tests pass; the natural corpus stays at 18/24 draft and 6/24 released with no wrong matches.
 - Next: B5 theatre and B6 craft, then history and language 6–9 (LLC-90).
+
+## Theatre and craft registries (14 Dec 2026)
+
+- 69 more draft records: theatre R2.2-B5 (33) and craft R2.2-B6 (36). All arts registries are now staged (318 records). Founder preview answers "What is a puppet?", "What is kolam?", "What is Kathputli?" and "How does chain stitch work?".
+- Word-sense guard extended (set, conflict, tension, border, character…): "Why is there tension in my family?" stays a gap, never weaving. 305 unit tests pass; corpus unchanged at 18/24 draft and 6/24 released.
+- Next: history and language 6–9 (LLC-90).
