@@ -198,3 +198,30 @@ export function candidateQuestionConcepts(s: QuestionCandidates): CollectionConc
     composedPrompts: r.composedPrompts ? undefined : false, safety: r.safety,
   }))
 }
+
+export type SocietyStaging = { records: readonly { conceptId: string; label: string; knowledge: string; invitation: string;
+  misconception: string; status: string }[]; source: string; safeguards: string }
+// Attention and motivation are owned by self-inquiry (CAND-INR-003, -007); their society rows stay as knowledge without labels to match.
+const sharedWithSelfInquiry = new Set(['society:R3-attention', 'society:R3-motivation'])
+/** Atlas social sciences R3 (ages 6–9) as draft concepts: parent knowledge, a fictional invitation and the misconception.
+ * No authored questions: the engine builds them from the family's own words. */
+export function societyDraftConcepts(s: SocietyStaging): CollectionConcept[] {
+  return s.records.filter(r => r.status === 'draft').map(r => ({
+    conceptId: r.conceptId, label: r.label, topic: r.label.toLowerCase(), status: 'draft' as const, source: s.source,
+    terms: sharedWithSelfInquiry.has(r.conceptId) ? [] : [r.label], authored: [],
+    understanding: r.knowledge, tryTogether: r.invitation, misconception: r.misconception,
+    safety: 'Use fictional examples. Never ask about or label anyone’s citizenship, beliefs or family circumstances.',
+  }))
+}
+
+export type MakingStaging = { records: readonly { conceptId: string; label: string; definition: string; terms: readonly string[];
+  offering: string; safety: string; goldenInquiry?: string; status: string }[]; source: string }
+/** Atlas D07 P1–P3 explanatory seeds (practical making, ages 6–9) as draft concepts. Found only by their reviewed everyday terms;
+ * the Atlas golden inquiry, where there is one, is the authored question. */
+export function makingDraftConcepts(s: MakingStaging): CollectionConcept[] {
+  return s.records.filter(r => r.status === 'draft').map(r => ({
+    conceptId: r.conceptId, label: r.label, topic: r.label.toLowerCase(), status: 'draft' as const, source: s.source,
+    terms: [...r.terms], authored: r.goldenInquiry ? [{ text: r.goldenInquiry, purpose: 'Atlas D07 golden inquiry candidate (draft)' }] : [],
+    understanding: r.definition, tryTogether: `Age 6–9 offerings: ${r.offering}.`, safety: r.safety,
+  }))
+}

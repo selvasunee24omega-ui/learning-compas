@@ -32,6 +32,9 @@ const doAux = new Set(['do', 'does'])
 const modals = new Set(['can', 'could', 'will', 'would', 'should', 'might', 'may'])
 const determiners = new Set(['a', 'an', 'the', 'this', 'that', 'these', 'those', 'some', 'all', 'our', 'your', 'my', 'every', 'many', 'most'])
 const proper = new Map(['moon', 'sun', 'earth', 'india', 'mars', 'jupiter', 'venus', 'saturn', 'mercury', 'neptune', 'uranus', 'pluto', 'ganga', 'himalayas'].map(w => [w, w[0].toUpperCase() + w.slice(1)]))
+// A preposition after the second word means that word is what is said of the subject, not part of it:
+// "a nail sharp at one end" -> "a nail" + "sharp at one end"; "buildings built on foundations" -> "buildings" + "built on foundations".
+const prepositions = new Set(['at', 'in', 'on', 'of', 'for', 'to', 'from', 'with', 'by', 'near', 'under', 'over', 'into', 'onto', 'during', 'after', 'before'])
 // Words after which the subject cannot continue.
 const stopAfterSubject = new Set(['so', 'very', 'too', 'always', 'never', 'not', 'at', 'in', 'on', 'when', 'if', 'than', 'only', 'really', 'still', 'all', 'more', 'less'])
 const people = new Set(('they them this that these those there here i me mine myself you yours yourself he him his she her hers they them their ' +
@@ -93,6 +96,8 @@ export function parseInquiry(text: string): ParsedInquiry | null {
   if (!aux || !(doAux.has(aux) || be.has(aux) || modals.has(aux))) return null
   const rest = w.slice(i + 1), restOrig = original.slice(i + 1)
   if (!rest.length) return null
+  // "Why are there beams of light?" has no subject to repeat; "Why do children not go?" would need its negation rebuilt.
+  if (rest[0] === 'there' || rest.includes('not')) return null
   const isBe = be.has(aux), isModal = modals.has(aux)
 
   // Subject: optional determiner, then nouns up to a verb (do/modal) or one noun, possibly two (be).
@@ -102,7 +107,7 @@ export function parseInquiry(text: string): ParsedInquiry | null {
   if (!isBe) {
     const v = rest.findIndex((x, k) => k >= s + 1 && k <= s + 3 && verbs.has(x))
     if (v > 0) end = v
-  } else if (form !== 'what' && rest.length > s + 2 && rest[s + 2] !== 'than' && !stopAfterSubject.has(rest[s + 1]) && !determiners.has(rest[s + 1]) && !/(?:y|ful|ous|ish|ive|al|ic|less|est)$/.test(rest[s + 1])) {
+  } else if (form !== 'what' && rest.length > s + 2 && rest[s + 2] !== 'than' && !prepositions.has(rest[s + 2]) && !stopAfterSubject.has(rest[s + 2]) && !stopAfterSubject.has(rest[s + 1]) && !determiners.has(rest[s + 1]) && !/(?:y|ful|ous|ish|ive|al|ic|less|est)$/.test(rest[s + 1])) {
     end = s + 2 // "sea water salty" -> "sea water"
   }
   if (form === 'what' && rest[0] === 'inside') {
@@ -115,7 +120,8 @@ export function parseInquiry(text: string): ParsedInquiry | null {
   }
   if (form === 'what') { if (/^(in|under|on|at|behind|beyond)$/.test(rest[0])) return null; end = rest.length }
   const subjectWords = rest.slice(0, end)
-  if (!subjectWords.length || subjectWords.length > 4 || subjectWords.some(x => people.has(x))) return null
+  // People are never repeated back, including a possessive typed without its apostrophe ('grandmas hair').
+  if (!subjectWords.length || subjectWords.length > 4 || subjectWords.some(x => people.has(x) || people.has(x.replace(/s$/, '')))) return null
   if (subjectWords.length === 1 && determiners.has(subjectWords[0])) return null
   const predicateWords = rest.slice(end)
   if (form !== 'what' && (!predicateWords.length || predicateWords.length > 7)) return null

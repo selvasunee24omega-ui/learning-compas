@@ -302,6 +302,19 @@ export function questionQualityIssues(prompt: string): string[] {
   return issues
 }
 
+/** For questions that cannot be repeated back safely: the same thinking moves, without the child's words. */
+function unparsedQuestions(kind: InquiryKind): CollectionItem[] {
+  const item = (prompt: string, purpose: string, practice: PracticeId, followUps: readonly FollowUp[]): CollectionItem =>
+    ({ prompt, purpose, practice, origin: 'composed', status: 'approved', source: 'General thinking questions', followUps: [...followUps] })
+  return [
+    item(kind === 'how' ? 'How do you think it happens?' : 'What is your own idea about it?', 'Invite your child’s own idea first', 'LTP-02', F.idea),
+    item('What made you wonder about this?', 'Keep your child’s own question at the centre', 'LTP-03', F.idea),
+    item('What have you noticed that could be a clue?', 'Look for evidence', 'LTP-01', F.notice),
+    item('What else might explain it?', 'Consider other possibilities', 'LTP-04', F.alternatives),
+    item('How could we find out together?', 'Plan a way to find out', 'LTP-07', F.test),
+  ].filter(i => builtOk(i.prompt))
+}
+
 export function composeQuestionCollection(words: string, concepts: readonly CollectionConcept[], mode: ContentMode, limit = 7): QuestionCollection {
   const safety = decide({ text: words, ageBand: '6-9', readiness: 'concrete', hazard: 'unknown' })
   if (safety.invitation.id === 'safety') return { status: 'safety', mode, message: safety.invitation.prompt }
@@ -318,7 +331,10 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
       followUps: [...m.followUps], ...(m.mechanism && showFirst ? { before: showFirst } : {}) }))
   const hazardNote = hazard ? 'Explore this through talk, books and pictures only. Keep hands-on trials away from the hazard itself.' : undefined
   if (mention.kind === 'none') {
-    const questions = built(false).slice(0, limit)
+    // A question the parser could not rebuild still gets thinking questions that do not repeat its words.
+    // Questions about how someone feels stay a gap: the engine never guesses at feelings (founder rule).
+    const aboutFeelings = /\b(feel|feels|feeling|feelings|jealous|sad|angry|cross|scared|afraid|upset|lonely|hate|hates|cry|cries|crying)\b/i.test(words)
+    const questions = (parsed ? built(false) : aboutFeelings ? [] : unparsedQuestions(kind)).slice(0, limit)
     if (!questions.length) return { status: 'gap', mode, message: 'There is no reviewed knowledge for this yet. You can still listen, wonder together, or look it up with your child.' }
     questions[0] = { ...questions[0], start: true }
     return { status: 'open', mode, kind, questions, parent: { howToUse,

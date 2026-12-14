@@ -39,7 +39,7 @@ const generic = new Set(('water energy light time system change matter area grou
   'reading revision development arrangement constraint flow stillness pathway formation tradition transmission ' +
   'workshop patron study site process value support ground ' +
   'set conflict tension border character prop motivation perspective delivery alternative collaboration pattern ' +
-  'repair flexibility coil slab tab impression firing motif seam audience script').split(' '))
+  'repair flexibility coil slab tab impression firing motif seam audience script blocking block').split(' '))
 
 // Light, symmetric stemming: plurals, -ing, -ed, -ly and a final -e ("sharing", "share", "shared" -> "shar").
 // Irregular plurals children use often; regular suffix rules would mangle them ('leaves' -> 'leav').

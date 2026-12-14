@@ -1,0 +1,554 @@
+{
+  "status": "draft",
+  "purpose": "Domain 07 practical making for ages 6–9: Atlas D07 P1–P3 explanatory seeds as draft concepts (review-local IDs, not canonical; founder-lab draft preview only).",
+  "edited": "2026-12-09T14:28:10Z",
+  "source": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+  "records": [
+    {
+      "conceptId": "making:P1-stiffness",
+      "idStatus": "review-local",
+      "label": "Stiffness",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "stiffness is resistance to deformation",
+      "terms": [
+        "stiff"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "goldenInquiry": "Why does folded paper support more load than flat paper?",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-material-strength",
+      "idStatus": "review-local",
+      "label": "Material strength",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "strength is resistance to failure under specified loading",
+      "terms": [
+        "strong material",
+        "stronger material"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-hardness",
+      "idStatus": "review-local",
+      "label": "Hardness",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "hardness is resistance to localized indentation/scratching (test-dependent)",
+      "terms": [
+        "hardness",
+        "scratch test"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-elasticity",
+      "idStatus": "review-local",
+      "label": "Elasticity",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "elasticity is recoverable deformation",
+      "terms": [
+        "stretchy",
+        "rubber band",
+        "elastic"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-conductivity",
+      "idStatus": "review-local",
+      "label": "Conductivity",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "conductivity describes transport of heat or charge (distinguish)",
+      "terms": [
+        "conduct electricity",
+        "conduct heat",
+        "conductivity"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-wood-grain",
+      "idStatus": "review-local",
+      "label": "Wood grain",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "grain direction influences anisotropic wood behavior",
+      "terms": [
+        "wood grain"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-glue-and-joints",
+      "idStatus": "review-local",
+      "label": "Glue and joints",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "adhesive joints depend on surface preparation and compatibility",
+      "terms": [
+        "glue",
+        "sticky tape",
+        "stick together"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-fasteners",
+      "idStatus": "review-local",
+      "label": "Fasteners",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "mechanical fasteners transfer loads through contact and geometry",
+      "terms": [
+        "nails",
+        "nuts and bolts"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-density",
+      "idStatus": "review-local",
+      "label": "Density",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "density mass per volume",
+      "terms": [
+        "density",
+        "heavy for its size"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-rust-and-corrosion",
+      "idStatus": "review-local",
+      "label": "Rust and corrosion",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "corrosion environmental degradation (metals commonly electrochemical)",
+      "terms": [
+        "rust",
+        "rusty",
+        "corrosion"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P1-composites",
+      "idStatus": "review-local",
+      "label": "Composites",
+      "section": "P1",
+      "anchor": "CAND-MAK-001",
+      "definition": "composite combines constituents for selected properties",
+      "terms": [
+        "composite"
+      ],
+      "offering": "voluntary texture exploration, paper folding",
+      "safety": "Safe child-led paper/cardboard/soft craft with adult oversight; no hazardous power tools, mains electricity, heat, solvents or load-bearing construction.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-tension-as-a-pulling-force",
+      "idStatus": "review-local",
+      "label": "Tension as a pulling force",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "tension pulling internal load",
+      "terms": [
+        "pulling force"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-compression-as-squeezing",
+      "idStatus": "review-local",
+      "label": "Compression as squeezing",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "compression squeezing",
+      "terms": [
+        "squash",
+        "squeezing"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-bending-under-load",
+      "idStatus": "review-local",
+      "label": "Bending under load",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "bending produces tension/compression across section",
+      "terms": [
+        "bend paper",
+        "bending a ruler"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-buckling",
+      "idStatus": "review-local",
+      "label": "Buckling",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "buckling instability under compression",
+      "terms": [
+        "buckle",
+        "crumple"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-triangles-in-frames",
+      "idStatus": "review-local",
+      "label": "Triangles in frames",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "triangulation can constrain frame shape",
+      "terms": [
+        "triangles strong",
+        "triangle frames",
+        "triangles in bridges"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-beams-in-structures",
+      "idStatus": "review-local",
+      "label": "Beams in structures",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "beam resists transverse loads",
+      "terms": [
+        "wooden beam",
+        "steel beam"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-columns-and-pillars",
+      "idStatus": "review-local",
+      "label": "Columns and pillars",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "column supports axial load",
+      "terms": [
+        "pillar",
+        "pillars"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-arches",
+      "idStatus": "review-local",
+      "label": "Arches",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "arch transfers load largely by compression under suitable geometry/loading",
+      "terms": [
+        "arch",
+        "arches"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-cantilevers",
+      "idStatus": "review-local",
+      "label": "Cantilevers",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "cantilever fixed at one end",
+      "terms": [
+        "cantilever",
+        "diving board",
+        "balcony"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-foundations",
+      "idStatus": "review-local",
+      "label": "Foundations",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "foundation transfers loads to ground",
+      "terms": [
+        "foundation",
+        "foundations"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-levers",
+      "idStatus": "review-local",
+      "label": "Levers",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "lever rotates about fulcrum",
+      "terms": [
+        "lever",
+        "seesaw",
+        "see-saw"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-pulleys",
+      "idStatus": "review-local",
+      "label": "Pulleys",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "pulley redirects force or provides mechanical advantage depending arrangement",
+      "terms": [
+        "pulley",
+        "well bucket"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-wheel-and-axle",
+      "idStatus": "review-local",
+      "label": "Wheel and axle",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "wheel/axle couples rotation at different radii",
+      "terms": [
+        "wheel and axle",
+        "axle"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-ramps-as-machines",
+      "idStatus": "review-local",
+      "label": "Ramps as machines",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "inclined plane trades force for distance ideally",
+      "terms": [
+        "inclined plane"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-screws",
+      "idStatus": "review-local",
+      "label": "Screws",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "screw converts rotation to axial movement",
+      "terms": [
+        "screw",
+        "screws"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-gears",
+      "idStatus": "review-local",
+      "label": "Gears",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "gears transmit rotation and torque with ratio set by tooth counts",
+      "terms": [
+        "gear",
+        "gears",
+        "cogs"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "goldenInquiry": "Why does a larger gear turn slower when a smaller gear drives it?",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-cams",
+      "idStatus": "review-local",
+      "label": "Cams",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "cam converts rotation to prescribed follower movement",
+      "terms": [
+        "cam"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P2-linkages",
+      "idStatus": "review-local",
+      "label": "Linkages",
+      "section": "P2",
+      "anchor": "CAND-MAK-004/006",
+      "definition": "linkage transmits/constrains motion",
+      "terms": [
+        "linkage"
+      ],
+      "offering": "safe paper bridge comparison, measure deflection and lever ratios",
+      "safety": "Safe light loads and low supports, paper models; no structural construction, power tools, pinch points, mains, heat or hazardous substances.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-energy-sources",
+      "idStatus": "review-local",
+      "label": "Energy sources",
+      "section": "P3",
+      "anchor": "CAND-MAK-007/008",
+      "definition": "energy source supplies usable energy",
+      "terms": [
+        "energy source",
+        "where energy comes from"
+      ],
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-batteries-and-storage",
+      "idStatus": "review-local",
+      "label": "Batteries and storage",
+      "section": "P3",
+      "anchor": "CAND-MAK-007/008",
+      "definition": "storage retains energy for later use",
+      "terms": [
+        "battery",
+        "batteries",
+        "store energy"
+      ],
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-power-rating",
+      "idStatus": "review-local",
+      "label": "Power rating",
+      "section": "P3",
+      "anchor": "CAND-MAK-007/008",
+      "definition": "power is energy transfer rate",
+      "terms": [
+        "watts",
+        "power rating"
+      ],
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-sensors",
+      "idStatus": "review-local",
+      "label": "Sensors",
+      "section": "P3",
+      "anchor": "CAND-MAK-007/008",
+      "definition": "sensor converts measured physical quantity to usable signal",
+      "terms": [
+        "sensor",
+        "sensors"
+      ],
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-controllers-in-machines",
+      "idStatus": "review-local",
+      "label": "Controllers in machines",
+      "section": "P3",
+      "anchor": "CAND-MAK-007/008",
+      "definition": "controller selects action using inputs and rules",
+      "terms": [
+        "controller"
+      ],
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-actuators-and-motors",
+      "idStatus": "review-local",
+      "label": "Actuators and motors",
+      "section": "P3",
+      "anchor": "CAND-MAK-007/008",
+      "definition": "actuator converts command/energy into physical action",
+      "terms": [
+        "motor",
+        "motors",
+        "actuator"
+      ],
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-feedback-control",
+      "idStatus": "review-local",
+      "label": "Feedback control",
+      "section": "P3",
+      "anchor": "CAND-MAK-007/008",
+      "definition": "closed-loop control uses measured output to adjust action",
+      "terms": [
+        "thermostat",
+        "switches itself off",
+        "turn itself off"
+      ],
+      "offering": "enclosed cause-effect, switches, supervised age-appropriate low-voltage kits or paper simulation",
+      "safety": "Observe intact appliances only; no dismantling, mains wiring, lithium battery experiments, high-current circuits or refrigerant handling.",
+      "goldenInquiry": "Why does the AC switch off and on as the room temperature changes?",
+      "status": "draft"
+    }
+  ]
+}

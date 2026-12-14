@@ -70,4 +70,12 @@ npm run build
 LLC_PORT="$app_port" LLC_DATABASE_URL="$database_url" LLC_LOCAL_AUTH_ORIGIN="$auth_origin" LLC_AUTH_DIRECT=1 \
  LLC_SYNTHETIC_TIMELINE=1 node server/local-family.mjs &
 pid=$!
+if [[ -n "${LLC_RUN_ISOLATION_TEST:-}" ]]; then
+ # CI: run the server, database and browser isolation test against this stack, then tear it down.
+ for ((i=0;i<60;i++)); do curl -fsS "http://127.0.0.1:$app_port/founder.html" >/dev/null 2>&1 && break; sleep 1; done
+ curl -fsS "http://127.0.0.1:$app_port/founder.html" >/dev/null
+ LLC_FIXTURE_OUTPUT="$fixture_dir/accounts.json" LLC_TEST_DATABASE_URL="$database_url" LLC_LOCAL_AUTH_ORIGIN="$auth_origin" \
+  LLC_TEST_ORIGIN="http://127.0.0.1:$app_port" LLC_SCREENSHOTS="${LLC_SCREENSHOTS:-}" node tests/local-family-integration.mjs
+ exit $?
+fi
 wait "$pid"

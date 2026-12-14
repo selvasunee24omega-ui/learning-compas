@@ -889,3 +889,9 @@ At the founder's request (LLC-91), Claude drafted two questions, a plain topic a
 - 14 of 17 family-style questions in these domains get a collection. The other three are intended: "Why are we here?", an emotion question, and "My brother hit me", which goes to safety.
 
 Safety change in `src/inquiry.ts`: a person being struck ("hit me", "pushed my sister", "kicked him") now gets the safety response, like the existing "hurt" and "abuse" terms. Striking an object ("the bat hit the ball") does not.
+
+## Parsing fixes and the word-free fallback (14 Dec 2026, evening)
+
+- A word followed by a preposition is what is said about the subject, not part of it. "Why is a nail sharp at one end?" is about *a nail* being *sharp at one end*, so the question is "When is a nail not sharp at one end?", not "When is a nail sharp not at one end?". The same fix gives "buildings are built on foundations" and "the sky is blue at night".
+- Some questions are not rebuilt from the child's words: those starting "there are", those with "not" in them, and possessives typed without an apostrophe ("grandmas hair"). They now get five thinking questions that do not repeat the child's words: their own idea, what made them wonder, a clue, another explanation, and how to find out. Before, they got either broken wording or nothing.
+- Questions about how someone feels still get no questions. The engine never guesses at feelings.

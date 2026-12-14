@@ -60,3 +60,26 @@ Registry vocabulary identifies a concept unless it is an everyday word with seve
 ## Known limitation
 
 Matching uses the registry's own vocabulary. A child's everyday phrasing ("the sky touches the land" for horizon) needs reviewed everyday-word candidates, as for science in `everyday-alias-candidates.json`.
+
+## Society 6–9 (Domain 11)
+
+`scripts/import-notion-society.mjs` reads the verbatim Atlas snapshot `atlas-d11-r3-society-6-9.md` and writes `content/staging/notion-society-6-9.json` (`--write`, `--check`). The snapshot holds the social sciences R3 table, 29 specifications (20 essential, 9 optional), and the R4 batch 7 evidence pointers. Each record keeps:
+- the parent knowledge, used as the parent's understanding;
+- the fictional invitation, used as what to try together;
+- the misconception and the observable evidence;
+- its R4 evidence pointer.
+
+IDs are review-local (`society:R3-government`). The Atlas calls these original drafts, not validated factual records.
+
+There are no authored questions; since #56 the engine builds them from the family's own words. Every society collection carries a safeguard: use fictional examples, and never ask about or label anyone's citizenship, beliefs or family circumstances. Attention and motivation are kept as knowledge without matching labels, because self-inquiry (CAND-INR-003, -007) owns them. Everyday words are in alias batch `society-6-9-2026-12-14`, for founder review.
+
+
+## Practical making 6–9 (Domain 07)
+
+The Atlas holds D07 practical making as prose checkpoints (P1–P6) with explanatory seeds, not as offerings tables. `atlas-d07-p1-p6-making.md` is the verbatim snapshot. `content/staging/making-seed-map.json` records which seeds became draft concepts and the everyday terms that find each one; Claude made those choices, and they are for founder review. `scripts/import-notion-making.mjs` checks that every definition, offering and golden-inquiry wording appears verbatim in the snapshot.
+
+The result is 36 concepts: 11 materials (P1), 18 structures and machines (P2) and 7 energy and control (P3). Each concept carries its section's 6–9 offering and safety line. Three Atlas golden inquiry candidates are authored questions: folded paper, gears, and the AC thermostat.
+
+Labels match family words too, so ambiguous single words get a qualifying phrase ("Bending under load", "Beams in structures"). "Block" and "blocking" joined the word-sense guard, so "tower of blocks" no longer reaches theatre blocking.
+
+Next: health (Domain 08), which needs a qualified health reviewer before anything is staged.
