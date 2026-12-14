@@ -545,6 +545,304 @@
       "rationale": "Checking claims from AI tools is information and AI literacy.",
       "status": "draft",
       "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E01",
+      "aliases": [
+        "long ago",
+        "olden days",
+        "old days",
+        "in the past",
+        "timeline",
+        "what came first"
+      ],
+      "rationale": "Talk of long ago and what came first starts from chronology.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E03",
+      "aliases": [
+        "used to be",
+        "how things changed"
+      ],
+      "rationale": "How something used to be and how it changed is continuity and change.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E05",
+      "aliases": [
+        "old things",
+        "old objects",
+        "artefact",
+        "artifact",
+        "ruins"
+      ],
+      "rationale": "Old objects and ruins are material remains.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O13",
+      "aliases": [
+        "archaeologist",
+        "digging up",
+        "excavation"
+      ],
+      "rationale": "Digging up the past is archaeological context.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O12",
+      "aliases": [
+        "grandparents",
+        "grandma",
+        "grandpa",
+        "grandmother",
+        "grandfather",
+        "paati",
+        "thatha",
+        "patti"
+      ],
+      "rationale": "What grandparents remember is oral history (with consent and checking).",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E09",
+      "aliases": [
+        "north",
+        "south",
+        "east",
+        "west",
+        "which direction"
+      ],
+      "rationale": "Compass directions are direction and orientation.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E10",
+      "aliases": [
+        "map",
+        "maps",
+        "plan of our house"
+      ],
+      "rationale": "Maps and plans are map representation.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E11",
+      "aliases": [
+        "map symbols",
+        "map key"
+      ],
+      "rationale": "Symbols and keys on maps are cartographic symbols.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E12",
+      "aliases": [
+        "hill",
+        "hilly",
+        "mountain",
+        "valley",
+        "plain"
+      ],
+      "rationale": "Hills, mountains and valleys are landforms.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E13",
+      "aliases": [
+        "jobs",
+        "farmer",
+        "fisherman",
+        "occupation",
+        "different work"
+      ],
+      "rationale": "The work people do in a place is livelihood geography.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E14",
+      "aliases": [
+        "transport",
+        "bus",
+        "train",
+        "bullock cart"
+      ],
+      "rationale": "How people and goods travel is transport networks.",
+      "status": "draft",
+      "verbs": [
+        "travel"
+      ],
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E16",
+      "aliases": [
+        "festival",
+        "pongal",
+        "diwali",
+        "eid",
+        "christmas",
+        "onam"
+      ],
+      "rationale": "Festivals are shared, learned cultural practices; families may choose differently.",
+      "status": "draft",
+      "verbs": [
+        "celebrate"
+      ],
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E17",
+      "aliases": [
+        "different clothes",
+        "different food",
+        "different languages"
+      ],
+      "rationale": "How groups differ without ranking them is cultural diversity.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E20",
+      "aliases": [
+        "temple",
+        "fort",
+        "palace",
+        "monument",
+        "heritage"
+      ],
+      "rationale": "Old buildings and monuments are tangible heritage (described, not religious claims).",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E21",
+      "aliases": [
+        "folk songs",
+        "traditional dance",
+        "traditional skills"
+      ],
+      "rationale": "Practices passed on by people are intangible heritage.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O19",
+      "aliases": [
+        "village"
+      ],
+      "rationale": "How and where villages grow is settlement development.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O20",
+      "aliases": [
+        "city",
+        "cities"
+      ],
+      "rationale": "How towns and cities change is urban development.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O31",
+      "aliases": [
+        "river",
+        "stream"
+      ],
+      "rationale": "Where rivers and streams carry water is drainage.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O33",
+      "aliases": [
+        "beach",
+        "seashore",
+        "coast"
+      ],
+      "rationale": "Where land meets sea is coastal geography.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O34",
+      "aliases": [
+        "climate"
+      ],
+      "rationale": "Climate is a long-term pattern, not one day's weather.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O36",
+      "aliases": [
+        "flood",
+        "cyclone",
+        "landslide"
+      ],
+      "rationale": "Floods and cyclones are geographical hazards; safety first, no reenactment.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O38",
+      "aliases": [
+        "people move",
+        "moving house",
+        "migration"
+      ],
+      "rationale": "Why people move is migration.",
+      "status": "draft",
+      "verbs": [
+        "migrate"
+      ],
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O43",
+      "aliases": [
+        "irrigation",
+        "dam",
+        "canal"
+      ],
+      "rationale": "Getting water to fields is water management.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O51",
+      "aliases": [
+        "museum",
+        "memorial",
+        "statue"
+      ],
+      "rationale": "What a place chooses to remember is historical memory.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O48",
+      "aliases": [
+        "family tree",
+        "relatives",
+        "cousins"
+      ],
+      "rationale": "Families and who cares for whom is kinship (fictional characters, no disclosure).",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
     }
   ]
 }

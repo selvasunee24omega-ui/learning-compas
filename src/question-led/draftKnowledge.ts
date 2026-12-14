@@ -144,3 +144,17 @@ export function withPilotEncounters(concepts: readonly CollectionConcept[], mani
   }
   return [...concepts.map(c => byId.get(c.conceptId)!), ...extra]
 }
+
+export type HistoryStaging = { records: readonly { conceptId: string; label: string; intention: string; parentPrompt: string;
+  correctedInstruction: string; misconception: string; evidence?: string; vocabulary?: readonly string[]; status: string }[]; source: string }
+/** Atlas H2.2 history and geography specifications (ages 6–9). The specification's parent prompt is the authored question;
+ * the corrected instruction (H2.2-R) is what to try together. Multi-word vocabulary matches; single words need an alias. */
+export function historyDraftConcepts(s: HistoryStaging): CollectionConcept[] {
+  return s.records.filter(r => r.status === 'draft').map(r => ({
+    conceptId: r.conceptId, label: r.label, status: 'draft' as const, source: s.source,
+    topic: r.label.replace(/\b(historical|geographical|geography|cartographic)\b/gi, '').replace(/\s+/g, ' ').trim().toLowerCase(),
+    terms: (r.vocabulary ?? []).filter(w => w.includes(' ')),
+    authored: [{ text: r.parentPrompt, purpose: 'Atlas H2.2 parent prompt (draft)' }],
+    understanding: r.intention, tryTogether: r.correctedInstruction, misconception: r.misconception,
+  }))
+}

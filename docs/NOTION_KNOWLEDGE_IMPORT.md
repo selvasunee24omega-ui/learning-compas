@@ -37,7 +37,21 @@ The Atlas holds language as teaching offerings, not inquiry registries. `scripts
 
 The Atlas has no authored inquiry questions for language. So the collection has something to show, Claude drafted two questions and a plain topic per offering from its modelling guidance (`content/staging/language-question-candidates.json`). They are marked as not founder-authored and need founder review (LLC-91). Reading, speech and handwriting offerings carry the Atlas safeguard: persistent concerns go to a qualified professional, and the app does not diagnose.
 
-Next, in LLC-45 pilot order: practical life, relationships and self-inquiry, then history, society, making and health. R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. 
+## History and geography 6–9 (Domain 05)
+
+`scripts/import-notion-history.mjs` reads three verbatim Atlas snapshots and joins them by specification key:
+- `atlas-d05-h2.2-history-6-9.md`: 21 essential and 53 optional H2.2 specifications.
+- `atlas-d05-h2.2-r-corrective.md`: corrective instruction overlays. These supersede each specification's original invitation, for example "seed pictures only as readiness".
+- `atlas-d05-h2.2-r-acceptance.md`: acceptance overlays A1–A4, with observable evidence, contingent guidance, vocabulary and retrieval.
+
+The output is `content/staging/notion-history-6-9.json`, which supports `--write` and `--check`. In the collection:
+- Each specification's own parent prompt is its authored question.
+- The corrected instruction is what to try together.
+- The specification's intention is the parent's understanding.
+
+IDs are review-local (`history:H2.2-E10`). Everyday words (map, river, festival, temple, grandparents…) are draft alias candidates, batch `history-6-9-2026-12-14`, for founder review.
+
+Next: society (Domain 11, 29 specifications) and making (Domain 07), then health with a qualified reviewer. Relationships, self-inquiry and practical life wait on the founder decision recorded in LLC-91. R2.2-B7 lists known defects to correct before approval: provisional taxonomy, missing per-record IDs, rights and safety metadata. 
 
 ## Word sense (R2.2-B7 finding)
 
