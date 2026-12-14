@@ -47,3 +47,9 @@ test('registry concepts reach draft preview only, with the authored question fir
   assert.equal(r.questions[0].prompt, 'Which details can you recognize from its outline?')
   assert.equal(r.parent.tryTogether, 'Observe a dark cutout')
 })
+
+test('everyday verbs do not resolve to an arts sense (study, process, reading)', () => {
+  const concepts = registryDraftConcepts(registry)
+  for (const words of ['Why do we study insects and animals?', 'What is the process of making bread?', 'Why do we like reading stories?'])
+    assert.notEqual(composeQuestionCollection(words, concepts, 'draft-preview').status, 'collection', words)
+})

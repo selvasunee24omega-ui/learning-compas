@@ -25,7 +25,10 @@ const harmlessModifiers = new Set(('big small tiny little large huge old new you
 // Words too general to identify a concept on their own.
 const generic = new Set(('water energy light time system change matter area group pattern result data model feature condition environment position ' +
   'direction image test trial question reason claim evidence resource function average layer age base rate product input output work power control ' +
-  'sample sense unit symbol type thing things part parts way ways people place shape size colour color food air heat').split(' '))
+  'sample sense unit symbol type thing things part parts way ways people place shape size colour color food air heat ' +
+  // Everyday words with several senses (R2.2-B7 word-sense finding): 'study' is a sketch in art, a verb elsewhere.
+  'study process context reading reflection value contrast scale support ground site joint style experiment feedback ' +
+  'intention possibility trade matrix edition solid structure transformation overlap variant registration record').split(' '))
 
 // Light, symmetric stemming: plurals, -ing, -ed, -ly and a final -e ("sharing", "share", "shared" -> "shar").
 export function stem(w: string) {

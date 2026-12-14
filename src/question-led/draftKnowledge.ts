@@ -68,7 +68,9 @@ export type NotionRegistry = { records: readonly { conceptId: string; label: str
 export function registryDraftConcepts(r: NotionRegistry): CollectionConcept[] {
   return r.records.filter(x => x.status === 'draft').map(x => ({
     conceptId: x.conceptId, label: x.label, topic: x.label, status: 'draft' as const,
-    terms: [x.vocabulary.word], source: x.source,
+    // A single-word vocabulary entry is a sense in context, not an identifier: match on the label and
+    // on multi-word vocabulary only.
+    terms: x.vocabulary.word.trim().includes(' ') ? [x.vocabulary.word] : [], source: x.source,
     authored: [{ text: x.question, purpose: 'Authored in the founder registry' }],
     practices: [x.practice as PracticeId],
     tryTogether: x.context,
