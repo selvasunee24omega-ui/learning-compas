@@ -38,4 +38,6 @@ test('everyday family questions reach history and geography', () => {
   assert.equal(collect('Why do rivers flow to the sea?').concept.conceptId, 'history:H2.2-O31')
   assert.ok(collect('Why do rivers flow to the sea?').questions.some(q => q.prompt === 'Where might this water go?'))
   assert.equal(collect('What do farmers and fishermen do?').concept.conceptId, 'history:H2.2-E13')
+  // The jobs question set attaches to the Atlas livelihood concept rather than competing with it.
+  assert.equal(collect('Why do people have different jobs?').concept.conceptId, 'history:H2.2-E13')
 })

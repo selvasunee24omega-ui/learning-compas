@@ -151,3 +151,7 @@ Founder direction, 14 Dec: the question collection must meet the pedagogy and th
 - "How does plastic reach the ocean?" is a topic, not an ocean activity.
 
 Consequence: 17 draft question sets (bees updated; ants, flocks, penguins, dragonfly eggs, eggshell, plastic, why study animals, lightning, electricity, electron, winter dark, Sun, idli/dosa, musicians, sharing dosas, jobs, inventing to save water) are draft content for founder and independent review. Released mode is unchanged: no draft reaches families. Feelings ("Why do I feel jealous?") remain a gap by design.
+
+## 2026-12-14 · Question sets attach to staged concepts (follow-up to #52)
+
+A draft question set can name `attachTo`, a staged concept it belongs to. `attachQuestionSets` merges the set into that concept (its questions lead, then the concept's own Atlas prompts) instead of adding a rival concept that wins the match. First use: the jobs set attaches to history H2.2-E13 (Livelihood geography). Hands-on status is now read per question, so Atlas prompts merged into a set keep the word screen on hazard topics.
