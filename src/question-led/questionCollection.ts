@@ -81,7 +81,8 @@ function inquiryTopic(words: string, term: string): string | null {
   if (at < 0) return null
   const word = raw[at].replace(/['’]s$/, '')
   if (!nounLike(word.toLowerCase())) return null
-  const before = raw[at - 1]?.toLowerCase()
+  // Keep the family's determiner, also across one describing word ('a steeper ramp' -> 'a ramp').
+  const before = [raw[at - 1], raw[at - 2]].map(w => w?.toLowerCase()).find(w => w && determiners.has(w))
   const shown = proper.has(word[0].toUpperCase() + word.slice(1).toLowerCase()) ? word[0].toUpperCase() + word.slice(1).toLowerCase() : word.toLowerCase()
   return before && determiners.has(before) ? `${before} ${shown}` : shown
 }
