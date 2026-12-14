@@ -242,13 +242,12 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
   const same = (a: string) => contentStems(a).join(' ') === contentStems(mention.match.term).join(' ')
   const byLabel = !(concept.aliases ?? []).some(same) && !(concept.verbs ?? []).some(same)
   const tagged = concept.authored.some(a => a.focus?.length)
-  const flagged = concept.authored.some(a => a.handsOn !== undefined)
   type Ranked = { item: CollectionItem; rank: number; start: boolean; closed: boolean }
   const authored: Ranked[] = []
   for (const a of concept.authored) {
     const text = a.text.trim()
-    // Sets that mark their hands-on questions are trusted; unmarked ones fall back to a word screen.
-    if (hazard && (flagged ? a.handsOn : handsOnWords.test(text))) continue
+    // Questions that mark hands-on status are trusted; unmarked ones (e.g. Atlas prompts merged into a set) fall back to a word screen.
+    if (hazard && (a.handsOn !== undefined ? a.handsOn : handsOnWords.test(text))) continue
     if (!/^[A-Z][^?!]*\?$/.test(text) || !fresh(text)) continue
     const focusHit = a.focus?.some(f => contentStems(f).some(s => focusStems.has(s))) ?? false
     // Tagged sets: questions for another focus of this inquiry follow. Untagged: a label match means the

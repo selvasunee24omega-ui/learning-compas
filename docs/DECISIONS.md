@@ -155,3 +155,6 @@ Consequence: 17 draft question sets (bees updated; ants, flocks, penguins, drago
 ## 2026-12-14 · Drafted questions for relationships, self-inquiry and practical life; person-struck safety
 
 The founder chose to have Claude draft questions for her to review, since Notion holds no authored questions for D09, D10 or D12. The 38 drafts are marked as not founder-authored and show only their own questions, each with its domain safeguard. Separately, a message describing a person being struck now gets the safety response. Consequences: nothing here is released. Relationships and self-inquiry need independent safeguarding review, and the safety pattern is a deterministic screen, not a classifier.
+## 2026-12-14 · Question sets attach to staged concepts (follow-up to #52)
+
+A draft question set can name `attachTo`, a staged concept it belongs to. `attachQuestionSets` merges the set into that concept (its questions lead, then the concept's own Atlas prompts) instead of adding a rival concept that wins the match. First use: the jobs set attaches to history H2.2-E13 (Livelihood geography). Hands-on status is now read per question, so Atlas prompts merged into a set keep the word screen on hazard topics.

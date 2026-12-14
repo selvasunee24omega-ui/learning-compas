@@ -94,3 +94,16 @@ test('feelings stay a gap: no inferred emotion and no draft content for inner li
 test('released mode is unchanged by draft sets', () => {
   for (const [, words] of naturalInquiries) assert.notEqual(composeQuestionCollection(words, encounters, 'released').status, 'collection', words)
 })
+
+test('a question set attaches to its staged concept instead of competing with it', async () => {
+  const {attachQuestionSets} = await import('../.inquiry-test/question-led/draftKnowledge.js')
+  const livelihood = {conceptId:'history:H2.2-E13', label:'Livelihood geography', terms:['livelihood'], status:'draft', source:'Atlas', authored:[{text:'Could people do different work in the same place?', purpose:'Atlas'}]}
+  const merged = attachQuestionSets([livelihood, ...encounters])
+  assert.ok(!merged.some(c => c.conceptId === 'encounter:different-jobs'))
+  const r = composeQuestionCollection('Why do people have different jobs?', merged, 'draft-preview')
+  assert.equal(r.concept.conceptId, 'history:H2.2-E13')
+  assert.match(r.questions[0].prompt, /breakfast/)
+  assert.match(r.parent.answer, /depend on one another/)
+  // Without the staged concept, the set stands alone.
+  assert.ok(attachQuestionSets(encounters).some(c => c.conceptId === 'encounter:different-jobs'))
+})
