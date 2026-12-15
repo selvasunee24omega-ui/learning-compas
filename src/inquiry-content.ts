@@ -10,6 +10,8 @@ export type DeepContent = {
   schema: 'llc.wonder-pack/1'
   status: 'draft' | 'reviewed'
   matchTerms: string[]
+  /** Canonical concept from the Master Knowledge Atlas registries this pack is the 6–9 offering view of. */
+  conceptId: string
   provenance: { source: string; draftedBy: string; reviewer: string | null; reviewedOn: string | null }
   label: string
   tags: string[]

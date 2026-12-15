@@ -8,6 +8,8 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const dirs = [['content/packs', 'reviewed'], ['content/staging/packs', 'draft']]
 const blockedHosts = /etsy|nationalgeographic|pinterest|substack|instagram|facebook|wisconsin|nhm\.ac|futurezone|dtnext|republica/i
 const illustrations = path.join(root, 'public/illustrations')
+const conceptBaseFile = path.join(root, 'content/generated/concept-base.json')
+const concepts = fs.existsSync(conceptBaseFile) ? new Map(JSON.parse(fs.readFileSync(conceptBaseFile, 'utf8')).records.map(r => [r.conceptId, r])) : new Map()
 
 export function checkPack(pack, expectedStatus) {
   const errors = []
@@ -18,6 +20,7 @@ export function checkPack(pack, expectedStatus) {
   need(text(pack.id) && text(pack.label), 'id and label are required')
   need(pack.status === expectedStatus, `status must be "${expectedStatus}" in this folder`)
   count(pack.matchTerms, 1, 30, 'matchTerms')
+  need(text(pack.conceptId) && concepts.has(pack.conceptId), `conceptId must name a canonical concept in the Knowledge Atlas base: ${pack.conceptId}`)
   count(pack.tags, 2, 4, 'tags')
   count(pack.questions, 4, 7, 'Guide me questions')
   need(text(pack.inBrief), 'inBrief (For you summary) is required')

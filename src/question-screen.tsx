@@ -8,6 +8,7 @@ import { useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
 import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRight, ChevronUp, ExternalLink, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Save, Telescope } from 'lucide-react'
 import { findDeepContent, type DeepContent } from './inquiry-content'
+import { conceptBase, type ConceptBase } from './concept-base'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
@@ -37,7 +38,9 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   const parent = concept?.parent
   const draft = concept?.concept.status === 'draft'
   const deep: DeepContent | undefined = findDeepContent(words, Boolean(drafts))
-  const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
+  // The Knowledge Atlas base for this wonder's canonical concept (founder preview): the pack's concept, else the engine's.
+  const atlas: ConceptBase | undefined = drafts ? conceptBase(deep?.conceptId ?? concept?.concept.conceptId) : undefined
+  const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : !shown?.questions.length && atlas?.questions.length ? atlas.questions.slice(0, 7).map(q => ({ prompt: q.text })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
   const tags = deep ? deep.tags.join(' · ') : concept?.concept.label
   const topic = deep?.label ?? concept?.concept.label ?? 'Your wonder'
   const picture = deep?.hero ? 'illustrations/' + deep.hero.image : deep ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
@@ -67,7 +70,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   const gap = (what: string) => <p className="tool-gap">No reviewed {what} for this wonder yet.</p>
   const list = (items: ToolkitItem[], what: string) => items.length
     ? <ul className="tool-list">{items.map(item => <li key={item.id}><strong>{item.title}</strong><span>{item.instruction}</span></li>)}</ul> : gap(what)
-  const understanding = parent?.answer ?? parent?.understanding
+  const understanding = parent?.answer ?? parent?.understanding ?? atlas?.answer ?? atlas?.understanding
 
   async function remember() {
     setError('')
@@ -276,6 +279,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     <div className="misconceptions">{deep.misconceptions.map(m => <div key={m.idea}><p className="mis-idea">{m.idea}</p><p className="mis-actually">{m.actually}</p></div>)}</div>
     <h2 className="inquiry-h2">Beyond the immediate wonder</h2>
     <ul className="beyond">{deep.beyond.map(b => <li key={b.title}><a href="#parent-explore"><span><strong>{b.title}</strong><span>{b.about}</span></span><ChevronRight size={18} aria-hidden="true"/></a></li>)}</ul>
+    {atlas && <AtlasRecord atlas={atlas} open={open.has('atlas')} onToggle={() => toggle('atlas')}/>}
     <h2 className="inquiry-h2">Scientific references</h2>
     <ul className="references">{deep.references.map(r => <li key={r.name}><strong>{r.name}</strong><span>{r.about}</span><a className="text-link" href={r.href} target="_blank" rel="noopener noreferrer">Visit resource <ExternalLink size={14}/></a></li>)}</ul>
     <p className="for-you-note"><Heart size={18} aria-hidden="true"/><span>This understanding is for you. Your child need not encounter all of it today. Let the conversation grow naturally.</span></p>
@@ -294,10 +298,14 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     {parent?.showFirst && <Fold id="show-first" title="Something to show first" icon={<Eye size={20}/>} open={open.has('show-first')} onToggle={() => toggle('show-first')}><p>{parent.showFirst}</p></Fold>}
     {parent?.tryTogether && <Fold id="try" title="Something to try together" icon={<Telescope size={20}/>} open={open.has('try')} onToggle={() => toggle('try')}><p>{parent.tryTogether}</p></Fold>}
     {parent?.conversationExample && <Fold id="talk" title="How it might sound in conversation" icon={<Languages size={20}/>} open={open.has('talk')} onToggle={() => toggle('talk')}><p>{parent.conversationExample}</p></Fold>}
-    {parent?.commonIdea && <>
+    {parent?.commonIdea ? <>
       <h2 className="inquiry-h2">Common misconceptions</h2>
       <div className="misconceptions">{parent.commonIdea.split(/(?<=[.;])\s+/).filter(Boolean).map(idea => <p key={idea}>{idea}</p>)}</div>
+    </> : atlas?.misconception && <>
+      <h2 className="inquiry-h2">Common misconceptions</h2>
+      <div className="misconceptions"><div><p className="mis-idea">{atlas.misconception}</p>{atlas.understanding && <p className="mis-actually">{atlas.understanding}</p>}</div></div>
     </>}
+    {atlas && <AtlasRecord atlas={atlas} open={open.has('atlas')} onToggle={() => toggle('atlas')}/>}
     {concept && concept.related.length > 0 && <>
       <h2 className="inquiry-h2">Beyond the immediate wonder</h2>
       <ul className="beyond">{concept.related.map(r => <li key={r.conceptId}>{r.label}</li>)}</ul>
@@ -342,13 +350,17 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     </Tool>
     <Tool id="words" icon={<Languages size={20}/>} title="Words" sub="Enrich your everyday conversations." open={open} toggle={toggle}>
       {deep?.words ? <><p className="word-list">{deep.words.list.join(' · ')}</p>{deep.words.example && <p className="step-hint">“{deep.words.example}”</p>}</>
-        : parent?.vocabulary?.length ? <><p className="word-list">{parent.vocabulary.join(' · ')}</p>{parent.conversationExample && <p className="step-hint">“{parent.conversationExample}”</p>}</> : gap('words')}
+        : parent?.vocabulary?.length ? <><p className="word-list">{parent.vocabulary.join(' · ')}</p>{parent.conversationExample && <p className="step-hint">“{parent.conversationExample}”</p>}</>
+        : atlas?.vocabulary.terms.length ? <><p className="word-list">{atlas.vocabulary.terms.join(' · ')}</p>{atlas.vocabulary.example && <p className="step-hint">“{atlas.vocabulary.example}”</p>}</> : gap('words')}
     </Tool>
     <Tool id="read" icon={<BookOpen size={20}/>} title="Read & Discover" sub="Books, stories and reference materials." open={open} toggle={toggle}>
       {deep ? <><p>Picture books, knowledge books, free libraries, field guides and poetry connected to this wonder.</p><button type="button" className="text-link" onClick={() => setView('read')}>Open the reading list <ArrowRight size={16}/></button></> : list(toolkit.read, 'books or stories')}
     </Tool>
     <Tool id="observe" icon={<Telescope size={20}/>} title="Observe & Experience" sub="Discover through real-world encounters." open={open} toggle={toggle}>
-      {parent?.tryTogether && <p>{parent.tryTogether}</p>}{(toolkit.observe.length || !parent?.tryTogether) ? list(toolkit.observe, 'experiences') : null}
+      {parent?.tryTogether && <p>{parent.tryTogether}</p>}
+      {!parent?.tryTogether && atlas?.encounter && <><p><strong>An encounter.</strong> {atlas.encounter}</p>{atlas.guidance && <p className="step-hint">{atlas.guidance}</p>}{atlas.representation && <p className="step-hint">A model to try: {atlas.representation}</p>}</>}
+      {atlas?.safety && <p className="notice">{atlas.safety}</p>}
+      {(toolkit.observe.length || (!parent?.tryTogether && !atlas?.encounter)) ? list(toolkit.observe, 'experiences') : null}
     </Tool>
     <Tool id="express" icon={<Palette size={20}/>} title="Expression Studio" sub="Draw, narrate, create and express." open={open} toggle={toggle}>
       {deep?.projects?.length ? <>{deep.projects.map(p => <p key={p.title}><strong>{p.title}</strong> · {p.question}</p>)}<button type="button" className="text-link" onClick={() => { setProject(deep.projects![0].title); setView('project') }}>Open the project <ArrowRight size={16}/></button></> : list(toolkit.express, 'expression ideas')}
@@ -357,6 +369,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     <Tool id="watch" icon={<PlayCircle size={20}/>} title="Watch & Listen" sub="Visual and auditory discoveries." open={open} toggle={toggle}>{list(toolkit.watch, 'videos or recordings')}</Tool>
     <Tool id="connections" icon={<Network size={20}/>} title="Learning connections" sub="Discover the wider landscape of knowledge." open={open} toggle={toggle}>
       {deep?.connections ? <><p>{deep.connections.disciplines.map(d => d.name).slice(0, 6).join(' · ')} and more.</p><button type="button" className="text-link" onClick={() => setView('connections')}>Open learning connections <ArrowRight size={16}/></button></>
+        : atlas && (atlas.supportedBy.length || atlas.supports.length || atlas.transfer) ? <AtlasLinks atlas={atlas}/>
         : deep ? <ul className="tool-list">{deep.beyond.map(b => <li key={b.title}><strong>{b.title}</strong><span>{b.about}</span></li>)}</ul>
         : concept ? <ul className="tool-list">{[{ conceptId: concept.concept.conceptId, label: concept.concept.label }, ...concept.related].map(r => <li key={r.conceptId}><strong>{r.label}</strong></li>)}</ul> : gap('connections')}
     </Tool>
@@ -432,4 +445,29 @@ function SymmetryDiagram() {
     <rect x="155" y="40" width="10" height="110" rx="5" fill="#626F46"/><circle cx="160" cy="38" r="9" fill="#4F5A38"/>
     <line x1="160" y1="10" x2="160" y2="165" stroke="#6A4E7F" strokeDasharray="4 4"/><text x="200" y="160" fontSize="10" fill="#66756B">Line of symmetry</text>
   </svg>
+}
+
+// The canonical concept record from the Master Knowledge Atlas, shown to the parent as reference (never a test).
+function AtlasRecord({ atlas, open, onToggle }: { atlas: ConceptBase; open: boolean; onToggle: () => void }) {
+  return <div className="tool-card">
+    <button type="button" className="fold-head" aria-expanded={open} onClick={onToggle}>
+      <span aria-hidden="true"><Network size={18}/></span><strong>From the Knowledge Atlas</strong>{open ? <ChevronUp size={20} aria-hidden="true"/> : <ChevronDown size={20} aria-hidden="true"/>}
+    </button>
+    {open && <div className="tool-body atlas-record">
+      <p className="step-hint">{atlas.label} · {atlas.conceptId.replace(/^[a-z-]+:/, '')}{atlas.domain ? ' · ' + atlas.domain : ''}</p>
+      {atlas.understanding && <p><strong>Understanding.</strong> {atlas.understanding}</p>}
+      {atlas.offering69 && <p><strong>Around 6–9.</strong> {atlas.offering69}</p>}
+      {atlas.evidence && <p><strong>What understanding can look like.</strong> {atlas.evidence} <span className="step-hint">Something to notice, never a test.</span></p>}
+      <AtlasLinks atlas={atlas}/>
+      <p className="draft-label">Teaching record from Notion · draft, not yet reviewed</p>
+    </div>}
+  </div>
+}
+
+function AtlasLinks({ atlas }: { atlas: ConceptBase }) {
+  return <ul className="tool-list">
+    {atlas.supportedBy.length > 0 && <li><strong>Builds on</strong><span>{atlas.supportedBy.map(x => x.label).join(' · ')}</span></li>}
+    {atlas.supports.length > 0 && <li><strong>Leads towards</strong><span>{atlas.supports.map(x => x.label).join(' · ')}</span></li>}
+    {atlas.transfer && <li><strong>Connects with</strong><span>{atlas.transfer.replace(/;\s*/g, ' · ')}</span></li>}
+  </ul>
 }

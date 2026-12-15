@@ -265,3 +265,34 @@ Following the founder's "Every Wonder: Experience Requirements" doc, the content
   - for reviewed packs, a named reviewer and review date
 - `npm test` runs the checker.
 - The dragonfly pack is the first file: draft, reviewer not yet named.
+
+## 2026-12-15 · Wonder packs merged with the Notion knowledge system
+
+The founder asked that wonder packs build on the detailed Notion knowledge system (Master Knowledge Atlas registries and matrices) rather than sit beside it.
+
+**Concept base.** `scripts/build-concept-base.mjs` assembles one record per canonical concept from the Notion imports already in `content/staging`:
+
+- science teaching records and supports edges
+- maths concepts, their 6–9 offerings and edges
+- the history, language, making, society and relationships/inner/practical-life registries
+- the twelve-domain inquiry registry
+- science vocabulary and parent vocabulary
+- everyday aliases and the founder encounter sets
+
+The output, `content/generated/concept-base.json`, has 1,071 concepts and is draft. It loads in the founder preview build only.
+
+**Packs as offering views.** Every wonder pack must name its canonical `conceptId` (Moon: science:SCI-ES-014; dragonflies: science:SCI-EC-001), and the pack checker refuses unknown IDs. A pack is the 6–9 offering view of that concept, adding only what the registries do not hold: the Inner Compass, reading, projects, illustrations and Discover.
+
+**Screens.** The inquiry screens fill from the concept base wherever no pack exists:
+
+- questions, words and the encounter with its guidance and representation
+- misconception paired with understanding
+- relationships: builds on, leads towards, connects with
+- "From the Knowledge Atlas" in For you: understanding, the 6–9 offering, and observable evidence shown as something to notice, never a test
+
+**Still open:**
+
+- Topic, claim and curriculum layers of the editorial record contract
+- Exposure records (introduced, explored, revisited) per child for the Compass breadth view
+- Navigation-node links to the doorways
+- Independent review of the registry text itself
