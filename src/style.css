@@ -329,7 +329,7 @@ h1,h2,h3{font-weight:500;letter-spacing:-.01em}
 .intentions-card strong+span{display:block;color:var(--forest-ink);margin-top:4px}
 @media(max-width:680px){
   .header-inner{flex-direction:row;align-items:center;padding:12px 0}
-  .site-header nav{position:fixed;left:0;right:0;bottom:0;z-index:20;margin:0;background:var(--still-white);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;width:auto}
+  .site-header nav.app-nav{position:fixed;left:0;right:0;bottom:0;z-index:20;margin:0;background:var(--still-white);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;width:auto}
   .site-header nav a{flex:1;flex-direction:column;gap:3px;font-size:.72rem;padding:6px 2px;min-height:56px;text-align:center;background:none!important}
   .site-header nav a[aria-current=page]{color:#4E6A3E}
   body{padding-bottom:84px}

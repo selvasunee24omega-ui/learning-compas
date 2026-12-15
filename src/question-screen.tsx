@@ -13,7 +13,7 @@ import { composeQuestionCollection, type CollectionConcept, type ContentMode, ty
 export type ToolkitItem = { id: string; title: string; instruction: string }
 export type ToolkitGroups = { read: ToolkitItem[]; observe: ToolkitItem[]; express: ToolkitItem[]; art: ToolkitItem[]; watch: ToolkitItem[] }
 
-export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit, onFollowInquiry }: {
+export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit, onFollowInquiry, parentHref }: {
   words: string
   childLabel: string
   began?: string
@@ -24,6 +24,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   onNewWonder: () => void
   onFullToolkit: () => void
   onFollowInquiry: (question: string) => void
+  parentHref?: string
 }) {
   const [drafts, setDrafts] = useState<CollectionConcept[]>()
   useEffect(() => { loadDrafts?.().then(setDrafts).catch(() => setDrafts(undefined)) }, [loadDrafts])
@@ -251,6 +252,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   </section>
 
   return <section className="inquiry-screen" aria-label="Living inquiry">
+    {parentHref && <a className="text-link" href={parentHref}>Return to previous inquiry</a>}
     <div className="inquiry-top"><span>{childLabel} · Living inquiry</span>{began && <span>{began}</span>}</div>
     {(draft || deep) && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
     {result.status === 'safety' && <p className="notice" role="alert">{result.message}</p>}

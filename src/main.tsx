@@ -1063,7 +1063,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
     <header className="site-header"><div className="header-inner">
       <a className="brand" href="#today"><LogoMark/><span><small>LIVING LEARNING</small>Compass</span></a>
       <button type="button" className="menu-button" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)}>{menuOpen ? <X size={24}/> : <Menu size={24}/>}</button>
-      <nav aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} onClick={() => setMenuOpen(false)} aria-current={(navOwner[section] ?? section) === id ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
+      <nav className="app-nav" aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} onClick={() => setMenuOpen(false)} aria-current={(navOwner[section] ?? section) === id ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
     </div></header>
     <main ref={main} tabIndex={-1} className="shell">
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
@@ -1124,6 +1124,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           released={releasedConcepts} loadDrafts={loadFounderDrafts} toolkit={inquiryToolkit(inquiryWords, source.kind)}
           onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }} onFullToolkit={() => openFullToolkit(source.kind + '/' + source.id)}
           onFollowInquiry={question => { setCaptureDraft(question); location.hash = 'capture' }}
+          parentHref={(inquiry?.parent ?? sourceQuestion?.parentInquiry) ? '#explore/moment/' + (inquiry?.parent ?? sourceQuestion?.parentInquiry)!.inquiryId : undefined}
           onRemember={() => saveInquiry({id:inquiry?.id ?? crypto.randomUUID(), date:inquiry?.date ?? new Date().toISOString(), source, words:inquiryWords,
             moments:inquiry?.moments ?? [], invitation:inquiry?.invitation ?? null, skipped:inquiry?.skipped ?? [], override:inquiry?.override, parent:inquiry?.parent}, inquiry)}/>
       : section === 'explore' && <>
