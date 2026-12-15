@@ -14,6 +14,9 @@ export type DeepContent = {
   label: string
   tags: string[]
   questions?: string[]
+  words?: { list: string[]; example?: string }
+  safety?: string
+  hero?: { image: string; alt: string }
   essential: string
   inBrief?: string
   subtopics: { title: string; body: string; author: 'founder' | 'claude' }[]
@@ -46,7 +49,7 @@ export type DeepContent = {
     disciplines: { name: string; sub: string; concepts: string[]; doorway: string }[]
     projects: { title: string; question: string; disciplines: string }[]
   }
-  discover?: { title: string; intro: string; stages: { name: string; image: string; alt: string; question: string; explanation: string; world: 'water' | 'edge' | 'air'; author: 'founder' | 'claude' }[] }
+  discover?: { title: string; intro: string; zones?: { id: string; label: string }[]; stages: { name: string; image: string; alt: string; question: string; explanation: string; world: string; author: 'founder' | 'claude' }[] }
 }
 
 const released = Object.values(import.meta.glob<DeepContent>('../content/packs/*.json', { eager: true, import: 'default' }))

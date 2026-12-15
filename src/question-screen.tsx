@@ -40,7 +40,8 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
   const tags = deep ? deep.tags.join(' · ') : concept?.concept.label
   const topic = deep?.label ?? concept?.concept.label ?? 'Your wonder'
-  const picture = deep ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
+  const picture = deep?.hero ? 'illustrations/' + deep.hero.image : deep ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
+  const pictureAlt = deep?.hero?.alt ?? (deep ? 'Watercolour of a dragonfly over a quiet pond' : 'Watercolour of green hills, a soft sun and birds in flight')
   const [shelf, setShelf] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem('llc.readingShelf') ?? '[]') } catch { return [] } })
   const keep = (title: string) => setShelf(current => {
     const next = current.includes(title) ? current.filter(t => t !== title) : [...current, title]
@@ -74,7 +75,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   }
 
   const wonderCard = (label: string) => <div className="wonder-card">
-    <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + picture} alt={deep ? 'Watercolour of a dragonfly over a quiet pond' : 'Watercolour of green hills, a soft sun and birds in flight'}/>
+    <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + picture} alt={pictureAlt}/>
     <div className="wonder-card-text">
       <span>{label}</span>
       <strong>{words}</strong>
@@ -143,7 +144,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
       <header className="inner-head"><span className="tool-icon big" aria-hidden="true"><Heart size={26}/></span><h1 id="inner-title">Inner Compass</h1><p>Discovering the world. Discovering ourselves.</p></header>
       {deep?.status === "draft" && <p className="draft-label">Founder preview · draft, not yet reviewed</p>}
       <div className="wonder-card inner-card">
-        <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + picture} alt="Watercolour of a dragonfly over a quiet pond"/>
+        <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + picture} alt={pictureAlt}/>
         <div className="wonder-card-text"><span>From today’s wonder</span><strong>{c.title}</strong><p>{c.summary}</p></div>
       </div>
       <p className="step-hint">Choose any invitation, or simply remain with the experience.</p>
@@ -205,7 +206,8 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
 
   if (view === 'discover' && deep?.discover) {
     const d = deep.discover, s = d.stages[stage]
-    const place = (world: 'water' | 'edge' | 'air') => d.stages.map((x, i) => x.world === world ? <span key={x.name} className={i === stage ? 'on' : ''}>{i + 1}. {x.name}</span> : null)
+    const zones = d.zones ?? [{ id: 'air', label: 'AIR' }, { id: 'edge', label: '' }, { id: 'water', label: 'WATER' }]
+    const place = (world: string) => d.stages.map((x, i) => x.world === world ? <span key={x.name} className={i === stage ? 'on' : ''}>{i + 1}. {x.name}</span> : null)
     return <section className="inquiry-screen" aria-labelledby="discover-title">
       <p className="inquiry-crumbs">Living inquiry / {topic} / Discover</p>
       <header><h1 id="discover-title" className="page-h1">{d.title}</h1><p className="page-sub">{d.intro}</p></header>
@@ -225,10 +227,8 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
         {s.author === 'claude' && <p className="draft-label">Question and explanation drafted by Claude for your review</p>}
       </div>
       <h2 className="inquiry-h2">See the connections</h2>
-      <div className="worlds" role="img" aria-label="Egg and nymph live in water; emergence happens at the water's edge; the adult lives in the air">
-        <div className="world air"><em>AIR</em>{place('air')}</div>
-        <div className="world edge">{place('edge')}</div>
-        <div className="world water"><em>WATER</em>{place('water')}</div>
+      <div className="worlds" role="img" aria-label={zones.map(z => (z.label || z.id) + ': ' + d.stages.filter(x => x.world === z.id).map(x => x.name).join(', ')).join('; ')}>
+        {zones.map((z, i) => <div key={z.id} className={'world ' + (d.zones ? 'zone zone-' + i : z.id)}>{z.label && <em>{z.label}</em>}{place(z.id)}</div>)}
       </div>
       <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our wonder</button>
     </section>
@@ -326,6 +326,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
         {questions.length ? <ul className="guide-questions">{questions.map(q => <li key={q.prompt}>{q.prompt}</li>)}</ul>
           : <p>{'message' in result ? result.message : 'Stay with your child’s own words for now.'}</p>}
         <p className="guide-note">Follow the question that interests your child. There is no required order.</p>
+        {deep?.safety && <p className="notice guide-safety">{deep.safety}</p>}
         {deep?.discover && <button type="button" className="guide-visual" onClick={() => setView('discover')}><Eye size={20} aria-hidden="true"/><span>Discover through a visual</span><ChevronRight size={18}/></button>}
         {!deep?.discover && parent?.showFirst && <>
           <button type="button" className="guide-visual" aria-expanded={visualOpen} onClick={() => setVisualOpen(v => !v)}><Eye size={20} aria-hidden="true"/><span>Discover through a visual</span>{visualOpen ? <ChevronUp size={18}/> : <ChevronDown size={18}/>}</button>
@@ -340,7 +341,8 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
       <button type="button" className="text-link" onClick={() => setView('for-you')}>Explore further <ArrowRight size={16}/></button>
     </Tool>
     <Tool id="words" icon={<Languages size={20}/>} title="Words" sub="Enrich your everyday conversations." open={open} toggle={toggle}>
-      {parent?.vocabulary?.length ? <><p className="word-list">{parent.vocabulary.join(' · ')}</p>{parent.conversationExample && <p className="step-hint">“{parent.conversationExample}”</p>}</> : gap('words')}
+      {deep?.words ? <><p className="word-list">{deep.words.list.join(' · ')}</p>{deep.words.example && <p className="step-hint">“{deep.words.example}”</p>}</>
+        : parent?.vocabulary?.length ? <><p className="word-list">{parent.vocabulary.join(' · ')}</p>{parent.conversationExample && <p className="step-hint">“{parent.conversationExample}”</p>}</> : gap('words')}
     </Tool>
     <Tool id="read" icon={<BookOpen size={20}/>} title="Read & Discover" sub="Books, stories and reference materials." open={open} toggle={toggle}>
       {deep ? <><p>Picture books, knowledge books, free libraries, field guides and poetry connected to this wonder.</p><button type="button" className="text-link" onClick={() => setView('read')}>Open the reading list <ArrowRight size={16}/></button></> : list(toolkit.read, 'books or stories')}

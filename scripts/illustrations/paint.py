@@ -185,8 +185,50 @@ def stage_adult(path):
 def stages(dir):
     stage_egg(dir + '/stage-egg.jpg'); stage_nymph(dir + '/stage-nymph.jpg'); stage_emergence(dir + '/stage-emergence.jpg'); stage_adult(dir + '/stage-adult.jpg')
 
+def moon_phase(path, lit):
+    """lit: fraction lit, -1..1; positive = right side lit (northern view). Light areas are left as bare paper."""
+    cv = paper()
+    cx, cy, r = W / 2, H * .42, 180
+    f = abs(lit); right = lit >= 0
+    stars = [(rng.uniform(0, W), rng.uniform(0, H * .7)) for _ in range(45)]
+    stars = [(x, y) for x, y in stars if math.hypot(x - cx, y - cy) > r + 20]
+    def sky(ctx):
+        ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+        ctx.rectangle(0, 0, W, H)
+        ctx.new_sub_path(); ctx.arc(cx, cy, r, 0, 2 * math.pi)
+        for x, y in stars: ctx.new_sub_path(); ctx.arc(x, y, rng.uniform(1.5, 3), 0, 2 * math.pi)
+    wash(cv, sky, '#33405A', .9, 1.2, 0)
+    wash(cv, band(H * .82, 20, 2.4, .7, H), '#1F2A2A', .7, 6)
+    def lit_path(ctx):
+        s = 1 if right else -1
+        n = 60
+        for i in range(n + 1):
+            t = -math.pi / 2 + math.pi * i / n
+            ctx.line_to(cx + s * r * math.cos(t), cy + r * math.sin(t))
+        k = r * (1 - 2 * f)
+        for i in range(n + 1):
+            t = math.pi / 2 - math.pi * i / n
+            ctx.line_to(cx + s * k * math.cos(t), cy + r * math.sin(t))
+        ctx.close_path()
+    def unlit(ctx):
+        ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+        ctx.arc(cx, cy, r, 0, 2 * math.pi); ctx.close_path()
+        if f > 0.02: ctx.new_sub_path(); lit_path(ctx)
+    wash(cv, unlit, '#5C6680', .75, 1.5, 0)
+    wash(cv, blob(cx, cy, r, r, 0), '#EFE6C8', .25, 2, .4)                   # warm moonlight tint over the disc
+    for (dx, dy, rr) in [(-50, -40, 28), (40, 30, 20), (-20, 70, 16), (70, -60, 14)]:
+        wash(cv, blob(cx + dx, cy + dy, rr, rr * .8, .1), '#B9B096', .35, 1.5, 0)
+    save(cv, path)
+
+def moon_set(dir):
+    for name, lit in [('moon-crescent', .2), ('moon-quarter', .5), ('moon-gibbous', .8), ('moon-full', 1), ('moon-waning', -.3)]:
+        moon_phase(f'{dir}/{name}.jpg', lit)
+
+if __name__ == "__main__" and sys.argv[1] == "moon":
+    moon_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "stages":
     stages(sys.argv[2]); sys.exit()
 if __name__ == "__main__":
     pond(sys.argv[1]); meadow(sys.argv[2])
+
 

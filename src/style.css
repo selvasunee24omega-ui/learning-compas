@@ -527,3 +527,9 @@ a.growing span{color:var(--forest-ink)}
 .remember-card{padding:18px;display:grid;gap:8px}
 .remember-card .secondary-button{justify-self:center}
 .wonder-card-text h1.wonder-title{font:650 1.6rem/1.25 var(--sans);color:#3E4A2E;margin:0}
+.world.zone{min-height:84px}
+.world.zone-0{background:#EEF1E6;border-radius:14px 14px 0 0}
+.world.zone-1{background:#F6F1DF}
+.world.zone-2{background:#ECE7F1;border-radius:0 0 14px 14px}
+.world.zone-3{background:#E3E9F0;border-radius:0 0 14px 14px}
+.guide-safety{margin:8px 0 0}

@@ -1,0 +1,121 @@
+{
+  "schema": "llc.wonder-pack/1",
+  "id": "draft:moon-phases",
+  "status": "draft",
+  "label": "The Moon's changing shape",
+  "matchTerms": ["moon", "moons", "full moon", "half moon", "crescent", "chand", "chanda", "chandamama", "purnima", "amavasya", "lunar"],
+  "tags": ["Sky", "Light and shadow", "Patterns in time"],
+  "hero": { "image": "moon-gibbous.jpg", "alt": "Watercolour of a bright, nearly full Moon above dark hills in a starry sky" },
+  "safety": "If you look for the Moon in the daytime, never look at the Sun, even briefly.",
+  "questions": [
+    "What shape was the Moon the last time you saw it? Can you draw it?",
+    "Where in the sky was it, and what time of day was it?",
+    "Do you think the Moon really changes shape, or does it only look different to us?",
+    "Which side of the Moon was bright? Where do you think the Sun was?",
+    "What might we notice if we looked for the Moon at the same time every evening for a week?",
+    "Have you ever seen the Moon in the daytime? When might that happen?"
+  ],
+  "words": {
+    "list": ["phase", "crescent", "half moon", "gibbous", "full moon", "new moon", "waxing", "waning", "orbit"],
+    "example": "The bright part is growing each night — the Moon is waxing. Shall we see if it's a little fuller tomorrow?"
+  },
+  "inBrief": "The Moon does not make its own light. The Sun always lights half of it. As the Moon travels around Earth, about once every 29.5 days, we see more or less of that lit half, so it seems to change shape.",
+  "essential": "The Moon is always a round ball, and the Sun always lights one half of it. Its changing shapes, called phases, come from our changing view of that lit half as the Moon travels around Earth, a cycle of about 29.5 days. Earth's shadow is not the cause; that only happens during a lunar eclipse.",
+  "subtopics": [
+    { "title": "Why the shapes change", "author": "claude", "body": "Imagine a ball lit by a lamp on one side. Walk around it and you see all of the lit side, part of it, or almost none. The Moon is that ball, the Sun is the lamp, and we watch from Earth as the Moon moves around us." },
+    { "title": "The eight phases and their names", "author": "claude", "body": "New moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, third quarter and waning crescent. Then the cycle begins again. Children do not need the names; noticing the pattern matters more." },
+    { "title": "Waxing and waning", "author": "claude", "body": "Waxing means the lit part is growing towards full moon; waning means it is shrinking towards new moon. Seen from India and other northern places, a waxing Moon is lit on the right and a waning Moon on the left, though the crescent often looks tilted, like a smile, near the horizon." },
+    { "title": "The Moon in the daytime", "author": "claude", "body": "The Moon is up in daylight for part of most days. Around first and third quarter it is easiest to spot, high in the sky while the Sun is up. A daytime Moon is a lovely surprise for children who think it only comes out at night." },
+    { "title": "Why we always see the same face", "author": "claude", "body": "The Moon turns once on its axis in the same time it takes to go once around Earth, so the same side always faces us. The far side still gets sunlight; we just never see it from Earth." },
+    { "title": "Eclipses are different", "author": "claude", "body": "In a lunar eclipse, Earth's shadow really does fall on the Moon. That only happens at full moon, when Sun, Earth and Moon line up exactly — which is why eclipses are rare and phases happen every month." },
+    { "title": "The Moon in Indian calendars", "author": "claude", "body": "Many Indian calendars count lunar days (tithis) and months, from Amavasya (new moon) to Purnima (full moon). Festivals such as Diwali, Holi and Eid are timed by the Moon, which is why their dates move on the solar calendar." }
+  ],
+  "misconceptions": [
+    { "idea": "Earth's shadow causes the Moon's phases.", "actually": "Phases come from how much of the Moon's sunlit half we can see. Earth's shadow touches the Moon only during a lunar eclipse." },
+    { "idea": "The Moon makes its own light.", "actually": "Only the Sun shines with its own light in our solar system. Moonlight is sunlight reflected off the Moon." },
+    { "idea": "The Moon only comes out at night.", "actually": "The Moon is often visible in the daytime, especially around the first and third quarter phases." },
+    { "idea": "The Moon really changes shape.", "actually": "The Moon is always a round ball; only our view of its lit half changes." }
+  ],
+  "beyond": [
+    { "title": "Light and shadow", "about": "How light travels and why shadows form." },
+    { "title": "Day, night and the turning Earth", "about": "Why the Sun and Moon rise and set." },
+    { "title": "Calendars and keeping time", "about": "Months, festivals and counting days by the Moon." },
+    { "title": "Exploring the Moon", "about": "Telescopes, astronauts and India's Chandrayaan missions." }
+  ],
+  "references": [
+    { "name": "NASA Science — Moon phases", "about": "Why the phases happen, with the eight phases in order", "href": "https://science.nasa.gov/moon/moon-phases/" },
+    { "name": "NASA Space Place — What are the Moon's phases?", "about": "A child-friendly explanation with an animation", "href": "https://spaceplace.nasa.gov/moon-phases/" },
+    { "name": "Royal Museums Greenwich — Moon watch", "about": "Finding the daytime Moon and modelling phases with a ball and torch", "href": "https://www.rmg.co.uk/schools-communities/teacher-resources/moon-watch" }
+  ],
+  "reading": [
+    { "title": "Picture books & living books", "intro": "Encounter knowledge through beautiful storytelling.", "items": [
+      { "title": "Kitten's First Full Moon", "by": "Kevin Henkes", "about": "A kitten mistakes the full Moon for a bowl of milk and keeps trying to reach it. A gentle story for talking about what the Moon really is.", "kind": "Fiction · Caldecott Medal 2005 · Read together" },
+      { "title": "Faces of the Moon", "by": "Bob Crelin · Leslie Evans", "about": "A rhyming book with die-cut pages that reveal the Moon's phases one by one. Pair it with a lamp-and-ball model, as the explanation can be hard to grasp from pictures alone.", "kind": "Informational picture book · Ages 6–9" }
+    ] },
+    { "title": "Free reading library", "items": [
+      { "title": "The Night the Moon Went Missing", "by": "Shreya Yadav · Sunaina Coelho · Pratham Books", "about": "When the Moon doesn't rise from the sea, Maisha and a flying fish set out to find it. Free to read on StoryWeaver.", "kind": "Story · Open licence (CC BY 4.0)" },
+      { "title": "Pratham Books — StoryWeaver", "about": "Freely accessible illustrated stories about the Moon and the night sky, in many Indian languages.", "href": "https://storyweaver.org.in" }
+    ] },
+    { "title": "Poetry & literature", "items": [
+      { "title": "“Is the moon tired? she looks so pale”", "by": "Christina Rossetti, from Sing-Song (1872)", "about": "A short public-domain poem about the pale daytime Moon. Read it aloud, then go and look: does the Moon look papery white before night?", "href": "https://www.gutenberg.org/ebooks/76703" }
+    ] },
+    { "title": "Field guides & references", "items": [
+      { "title": "NASA Space Place — Moon phases", "about": "Simple diagrams and an animation of the Moon's changing view.", "href": "https://spaceplace.nasa.gov/moon-phases/" }
+    ] },
+    { "title": "The living world today", "items": [
+      { "title": "India on the Moon", "about": "India's Chandrayaan missions and what they tell us about the Moon's surface.", "kind": "Contemporary reading theme · Specific articles require editorial review" }
+    ] }
+  ],
+  "readingNext": ["Stars and constellations", "The Sun, our nearest star", "Myths and stories of the Moon", "Calendars and festivals", "Astronauts and space travel"],
+  "inner": {
+    "title": "One Moon, many evenings",
+    "summary": "The same Moon has watched over every family, every festival and every bedtime for thousands of years. What might we discover by simply looking up together?",
+    "invitations": [
+      { "title": "A moment of noticing", "sub": "Being present", "questions": ["Can we look at the Moon quietly together for a little while?", "What do you notice about its colour, its edges and the sky around it?"], "forParent": "There is no need to explain anything yet. Simply share the looking." },
+      { "title": "Discovering ourselves", "sub": "Inquiry into oneself", "questions": ["How do you feel when you see the Moon at night?", "Does the Moon feel different when it is big and bright, or thin and quiet?"], "forParent": "Welcome whatever the child expresses, including uncertainty or silence." },
+      { "title": "Looking at our thinking", "sub": "Inquiry into thinking", "questions": ["Before we explored, why did you think the Moon changed shape?", "Has anything changed in the way you understand it now?"], "forParent": "Let earlier ideas stand as steps on the way, not as mistakes." },
+      { "title": "Seeing another perspective", "sub": "Understanding relationships", "questions": ["What might the Moon mean to a fisherman, a farmer, an owl or a child?", "Do people in other places see the same Moon tonight?"], "forParent": "Explore different relationships with the Moon without ranking them." },
+      { "title": "Living with compassion", "sub": "Care and coexistence", "questions": ["Which animals are awake under the Moon while we sleep?", "How can we keep our nights dark enough for them and for the stars?"], "forParent": "Invite care for night creatures without making the child feel responsible for problems beyond them." },
+      { "title": "Living & serving", "sub": "From understanding to action", "questions": ["Could we keep a Moon diary for a month and share it with someone?", "Is there a light at home we could switch off to see the sky better?"], "forParent": "Any action should come from genuine interest, not obligation. Even one evening of watching together is meaningful." }
+    ],
+    "away": { "title": "An invitation away from the screen", "text": "Step outside together after sunset, or look for a daytime Moon in the afternoon sky. Notice where it is, its shape and its colour.", "note": "Nothing needs to be recorded. Nothing needs to be achieved." },
+    "communication": { "text": "If your child insists the Moon is following the car, there is no need to correct them straight away.", "example": "“It really does look like it's following us. What makes it seem that way, do you think?”" }
+  },
+  "connections": {
+    "hub": [{ "label": "Physics", "sub": "Light & shadow" }, { "label": "Astronomy", "sub": "Orbits" }, { "label": "Mathematics", "sub": "Cycles & counting" }, { "label": "Culture", "sub": "Calendars & festivals" }, { "label": "Art", "sub": "Moonlight" }, { "label": "Engineering", "sub": "Moon missions" }],
+    "map": { "top": "The Moon", "left": [["Sunlight", "Half always lit"], ["Our view", "Changes nightly"]], "right": [["Orbit", "About 29.5 days"], ["Phases", "Waxing & waning"]], "bottom": ["Patterns in the sky", "Predicting the Moon"], "caption": "A conceptual pathway from light to predictable patterns" },
+    "disciplines": [
+      { "name": "Physics", "sub": "Light, shadow and reflection", "concepts": ["Light sources", "Reflection", "Shadows"], "doorway": "If the Moon has no light of its own, how can it shine so brightly?" },
+      { "name": "Astronomy", "sub": "Movement in the sky", "concepts": ["Orbit", "Rotation", "Phases", "Eclipses"], "doorway": "Why do we always see the same face of the Moon?" },
+      { "name": "Mathematics", "sub": "Cycles, counting and patterns", "concepts": ["Counting days", "Sequences", "Halves and quarters"], "doorway": "How many nights from one full moon to the next?" },
+      { "name": "Geography", "sub": "One sky, many places", "concepts": ["Hemispheres", "Time zones", "Tides"], "doorway": "Does someone on the other side of the world see the same Moon shape tonight?" },
+      { "name": "History & culture", "sub": "Calendars and festivals", "concepts": ["Lunar months", "Tithi", "Festivals"], "doorway": "Why does Diwali fall on a different date each year?" },
+      { "name": "Language & literature", "sub": "Words and stories of the Moon", "concepts": ["Poetry", "Myths", "Metaphor"], "doorway": "What would you call the Moon if you could give it a new name?" },
+      { "name": "Art & aesthetics", "sub": "Painting the night", "concepts": ["Light and dark", "Contrast", "Silhouette"], "doorway": "How could we paint moonlight on water?" },
+      { "name": "Engineering & technology", "sub": "Reaching the Moon", "concepts": ["Rockets", "Landers", "Telescopes"], "doorway": "What would you need to build to land gently on the Moon?" }
+    ],
+    "projects": [
+      { "title": "A month of moons", "question": "Can we draw the Moon every evening for a month and find its pattern?", "disciplines": "Astronomy · Mathematics · Art" },
+      { "title": "Moon in a shoebox", "question": "Can a lamp and a ball show us why the Moon seems to change shape?", "disciplines": "Physics · Astronomy · Engineering" },
+      { "title": "Festivals by moonlight", "question": "How do families in India use the Moon to choose festival days?", "disciplines": "Culture · Mathematics · Language" }
+    ]
+  },
+  "discover": {
+    "title": "A month of moons",
+    "intro": "Look closely. How does the bright part change from night to night?",
+    "zones": [{ "id": "waxing", "label": "WAXING — GROWING" }, { "id": "full", "label": "FULL" }, { "id": "waning", "label": "WANING — SHRINKING" }],
+    "stages": [
+      { "name": "Waxing crescent", "image": "moon-crescent.jpg", "alt": "A thin crescent Moon lit on the right in an evening sky", "world": "waxing", "author": "claude", "question": "Which side is bright? Where do you think the Sun has gone?", "explanation": "A few days after new moon, we see a thin sliver of the Moon's sunlit half, low in the western sky after sunset." },
+      { "name": "First quarter", "image": "moon-quarter.jpg", "alt": "A half-lit Moon, bright on the right side", "world": "waxing", "author": "claude", "question": "It looks like half a circle. Is half the Moon really missing?", "explanation": "About a week after new moon, we see half of the sunlit half — so it looks like half a disc. The whole Moon is still there." },
+      { "name": "Waxing gibbous", "image": "moon-gibbous.jpg", "alt": "A Moon that is more than half lit, bright on the right", "world": "waxing", "author": "claude", "question": "Is the bright part bigger or smaller than last time? What might it look like in a few days?", "explanation": "More and more of the sunlit side comes into view each night as the Moon moves around Earth towards full." },
+      { "name": "Full moon", "image": "moon-full.jpg", "alt": "A full, round Moon above dark hills", "world": "full", "author": "claude", "question": "When does a full moon rise? Where is the Sun then?", "explanation": "At full moon the Sun and Moon are on opposite sides of Earth, so we see the whole sunlit half. A full moon rises around sunset and sets around sunrise." },
+      { "name": "Waning crescent", "image": "moon-waning.jpg", "alt": "A thin crescent Moon lit on the left in an early morning sky", "world": "waning", "author": "claude", "question": "Why might we need to wake up early to see this Moon?", "explanation": "After full moon the lit part shrinks, now from the other side. A waning crescent rises late at night and is best seen before dawn." }
+    ]
+  },
+  "provenance": {
+    "source": "Drafted by Claude for founder review, 15 Dec 2026, from NASA Science and Space Place, Royal Museums Greenwich, the ALA Caldecott record and publisher records; follows the founder's dragonfly prototype",
+    "draftedBy": "Claude",
+    "reviewer": null,
+    "reviewedOn": null
+  }
+}
