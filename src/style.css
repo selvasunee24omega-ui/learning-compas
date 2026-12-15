@@ -534,3 +534,10 @@ a.growing span{color:var(--forest-ink)}
 .world.zone-3{background:#E3E9F0;border-radius:0 0 14px 14px}
 .guide-safety{margin:8px 0 0}
 .atlas-record p{line-height:1.55}
+.atlas-topics{margin-top:1.5rem}
+.atlas-topics h2{font-size:1.35rem;margin:.4em 0}
+.atlas-topic-list{list-style:none;padding:0;margin:.5rem 0;display:grid;gap:.5rem}
+.atlas-topic-list>li details{border:1px solid var(--line,#e4e0d4);border-radius:14px;background:#fff;padding:0 1rem}
+.atlas-topic-list summary{min-height:48px;display:flex;align-items:center;font-weight:600;cursor:pointer}
+.atlas-topic-list details[open]{padding-bottom:.8rem}
+.atlas-questions{padding-left:1.2rem;margin:.3rem 0}

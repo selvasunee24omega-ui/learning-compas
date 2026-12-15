@@ -14,9 +14,10 @@ import { composeQuestionCollection, type CollectionConcept, type ContentMode, ty
 export type ToolkitItem = { id: string; title: string; instruction: string }
 export type ToolkitGroups = { read: ToolkitItem[]; observe: ToolkitItem[]; express: ToolkitItem[]; art: ToolkitItem[]; watch: ToolkitItem[] }
 
-export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit, onFollowInquiry, parentHref, onJournalNote }: {
+export function QuestionScreen({ words, childLabel, began, atlasId, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit, onFollowInquiry, parentHref, onJournalNote }: {
   words: string
   childLabel: string
+  atlasId?: string
   began?: string
   released: readonly CollectionConcept[]
   loadDrafts?: () => Promise<CollectionConcept[]>
@@ -33,16 +34,20 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   const mode: ContentMode = drafts ? 'draft-preview' : 'released'
   const concepts = useMemo(() => drafts ? [...released, ...drafts] : [...released], [drafts, released])
   const result: QuestionCollection = useMemo(() => composeQuestionCollection(words, concepts, mode), [words, concepts, mode])
-  const shown = result.status === 'collection' || result.status === 'open' ? result : undefined
-  const concept = result.status === 'collection' ? result : undefined
+  // A wonder opened from an Explore heading names its Atlas concept; the engine's guess is used only when it agrees.
+  const fromExplore = atlasId ? conceptBase(atlasId) : undefined
+  const engineFits = !fromExplore || (result.status === 'collection' && result.concept.conceptId === atlasId)
+  const shown = engineFits && (result.status === 'collection' || result.status === 'open') ? result : undefined
+  const concept = engineFits && result.status === 'collection' ? result : undefined
   const parent = concept?.parent
   const draft = concept?.concept.status === 'draft'
-  const deep: DeepContent | undefined = findDeepContent(words, Boolean(drafts))
+  const found = findDeepContent(words, Boolean(drafts))
+  const deep: DeepContent | undefined = fromExplore && found?.conceptId !== atlasId ? undefined : found
   // The Knowledge Atlas base for this wonder's canonical concept (founder preview): the pack's concept, else the engine's.
-  const atlas: ConceptBase | undefined = drafts ? conceptBase(deep?.conceptId ?? concept?.concept.conceptId) : undefined
+  const atlas: ConceptBase | undefined = fromExplore ?? (drafts ? conceptBase(deep?.conceptId ?? concept?.concept.conceptId) : undefined)
   const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : !shown?.questions.length && atlas?.questions.length ? atlas.questions.slice(0, 7).map(q => ({ prompt: q.text })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
   const tags = deep ? deep.tags.join(' · ') : concept?.concept.label
-  const topic = deep?.label ?? concept?.concept.label ?? 'Your wonder'
+  const topic = deep?.label ?? concept?.concept.label ?? (atlas ? atlas.label[0].toUpperCase() + atlas.label.slice(1) : 'Your wonder')
   const picture = deep?.hero ? 'illustrations/' + deep.hero.image : deep ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
   const pictureAlt = deep?.hero?.alt ?? (deep ? 'Watercolour of a dragonfly over a quiet pond' : 'Watercolour of green hills, a soft sun and birds in flight')
   const [shelf, setShelf] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem('llc.readingShelf') ?? '[]') } catch { return [] } })

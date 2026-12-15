@@ -1067,7 +1067,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
     </div></header>
     <main ref={main} tabIndex={-1} className="shell">
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
-      {section === 'parent-explore' && <ParentExplore id={selected}/>}
+      {section === 'parent-explore' && <ParentExplore id={selected} onWonder={(words, context) => keepWonder(words, context, true)}/>}
       {menuOpen && <div className="menu-sheet" role="dialog" aria-label="Menu">
         <details open><summary>A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them.</p></details>
         <a className="text-link" href="#library" onClick={() => setMenuOpen(false)}>Journal privacy and backup</a>
@@ -1120,7 +1120,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
         {!selected && <section className="collection"><h2>Living Wonders</h2><p>Return whenever curiosity returns. Nothing needs to be completed.</p><label className="field"><span>Recall a question</span><input value={wonderQuery} onChange={e=>setWonderQuery(e.target.value)} /></label><label><input type="checkbox" checked={showArchived} onChange={e=>setShowArchived(e.target.checked)}/> Include archived wonders</label>{(wonderQuery.trim()?recallUnderstanding(journal,wonderQuery,showArchived):findWonders(journal.questions,'',showArchived).map(question=>({question,matching:[],score:0}))).map(({question:q,matching})=><div key={q.id} className="question-rows"><a className="question-row" href={'#library/'+q.id}>{q.title}{q.archived?' (archived)':''}</a>{q.intention&&<p>{q.intention}</p>}{q.context&&<p>{q.context}</p>}{matching.map(e=><p key={e.id}><strong>Earlier {e.kind} · {e.voice}</strong> {e.words}</p>)}<button type="button" onClick={()=>{void commit(j=>setWonderArchived(j,q.id,!q.archived),'wonder',q.archived?'Wonder restored.':'Wonder archived.').catch(()=>setMessage('Could not update wonder. Please try again.'))}}>{q.archived?'Restore':'Archive'}</button></div>)}</section>}
       </>}
       {section === 'explore' && source && inquiryWords && !legacy && !fullToolkit.has(source.kind + '/' + source.id) && !(selectedChild && selectedChild.band!=='6-9') ?
-        <QuestionScreen key={route} words={inquiryWords} childLabel="Your child" began={wonderBegan(sourceQuestion?.context ?? sourceObservation?.senses)}
+        <QuestionScreen key={route} words={inquiryWords} childLabel="Your child" atlasId={(sourceQuestion?.context ?? sourceObservation?.senses ?? '').match(/^Atlas concept: (\S+)$/m)?.[1]} began={wonderBegan(sourceQuestion?.context ?? sourceObservation?.senses)}
           released={releasedConcepts} loadDrafts={loadFounderDrafts} toolkit={inquiryToolkit(inquiryWords, source.kind)}
           onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }} onFullToolkit={() => openFullToolkit(source.kind + '/' + source.id)}
           onFollowInquiry={question => { setCaptureDraft(question); location.hash = 'capture' }}
