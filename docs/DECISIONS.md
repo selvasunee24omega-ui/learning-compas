@@ -213,3 +213,40 @@ Not done:
 - **Compass**, the fourth space (learning landscape), has no screen yet, and nothing was invented for it.
 - **Onboarding, child context and settings (A01–A08)** follow the account decision.
 - **Doorway imagery** waits for reviewed images (LLC-87).
+
+## 2026-12-15 · Founder's screens built to her own mockups
+
+The founder shared her ChatGPT mockups and brand sheet. Built exactly to them:
+
+- **Today (B01):** Learning with, Every day holds a wonder, Capture a wonder with Begin inquiry, Continue discovering, Explore the world (the four illustrated doorways) and Our intentions.
+- **Capture a wonder (B02).**
+- **A little closer to the wonder (B03):** how it began, the child's own thoughts. Both are optional and kept with the question's context.
+- **Inquiry (C01):** wonder card, Guide me with the engine's questions, the exploration toolkit with every category independent, A new wonder?, Remember this moment.
+- **For you (C03):** essential understanding, subtopics, misconception pairs, beyond, references.
+- **Read & Discover (E01):** reading groups and a reading shelf.
+- **Discover through a visual:** life-cycle stages, look closely, see the connections.
+- **Navigation:** Today, Explore, Journal, Library, Inner Compass.
+- **Brand:** her logo; Olive #626F46, Dusty Lavender #A89BB8, Warm Ivory #FAF7EF, Deep Plum #6A4E7F; SF Pro / Inter.
+
+Images:
+
+- The mockups' third-party pictures (Etsy, National Geographic) are not used.
+- Original watercolour illustrations are painted in code (`scripts/illustrations/paint.py`).
+- The doorway pictures are cropped from the founder's own images.
+
+Content:
+
+- Families see reviewed knowledge only. Each toolkit category with nothing reviewed says so.
+- Deeper content (`src/inquiry-content.ts`) is draft and appears only in the founder preview, labelled. The dragonfly record transcribes her prototype; texts Claude wrote are marked for her review.
+
+What changed for existing features:
+
+- The earlier toolkit and Think Together stay reachable through "Open the full toolkit" on the inquiry, and the browser regressions use that path.
+- The noticing invitation (MomentToNotice and its private inner offer) is no longer on Today, because her Today mockup has no place for it. The component is kept.
+
+Open:
+
+- Library and Inner Compass screens.
+- Child names in the pill (no names stored yet).
+- Voice and photo (privacy review).
+- Reviewed content for the toolkit categories.

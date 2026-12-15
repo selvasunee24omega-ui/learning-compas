@@ -20,6 +20,7 @@ export type DeepContent = {
   references: { name: string; about: string; href: string }[]
   reading: ReadingGroup[]
   readingNext?: string[]
+  discover?: { title: string; intro: string; stages: { name: string; image: string; alt: string; question: string; explanation: string; world: 'water' | 'edge' | 'air'; author: 'founder' | 'claude' }[] }
 }
 
 export const deepContent: readonly DeepContent[] = [{
@@ -87,6 +88,20 @@ export const deepContent: readonly DeepContent[] = [{
       { title: 'From a dragonfly to a wetland', about: 'Explore freshwater habitat loss, wetland restoration, urban biodiversity and conservation close to home.', kind: 'Contemporary reading themes · Specific articles require editorial review' },
     ] },
   ],
+  discover: { title: 'A life between two worlds', intro: 'Look closely. What story do these pictures tell?', stages: [
+    { name: 'Egg', image: 'stage-egg.jpg', alt: 'Watercolour of small round eggs along an underwater plant', world: 'water', author: 'founder',
+      question: 'What do you notice about where the eggs are placed? What might happen when they hatch?',
+      explanation: 'Female dragonflies lay eggs in water, on aquatic plants or in other suitable moist places, depending on the species.' },
+    { name: 'Aquatic nymph', image: 'stage-nymph.jpg', alt: 'Watercolour of a dragonfly nymph on a sandy pond bed', world: 'water', author: 'claude',
+      question: 'How is this creature different from a flying dragonfly? What might help it live underwater?',
+      explanation: 'The nymph lives underwater for months or even years. It breathes through gills inside its body, hunts with a hinged lower lip, and moults many times as it grows.' },
+    { name: 'Emergence', image: 'stage-emergence.jpg', alt: 'Watercolour of a new dragonfly climbing a reed beside its empty skin', world: 'edge', author: 'claude',
+      question: 'Why do you think the nymph climbs out of the water? What is left behind on the stem?',
+      explanation: 'A fully grown nymph climbs a stem out of the water. Its skin splits, the adult pulls itself out and pumps up its wings. The empty skin often stays on the stem.' },
+    { name: 'Adult dragonfly', image: 'stage-adult.jpg', alt: 'Watercolour of an adult dragonfly resting on a stem', world: 'air', author: 'claude',
+      question: 'Where might this dragonfly go next? Why might it come back to the water?',
+      explanation: 'The adult hunts flying insects in the air. It returns to water to find a mate and lay eggs, and the cycle begins again.' },
+  ] },
   readingNext: ['The secret lives of insects', 'Ponds, lakes and wetlands', 'The evolution of flight', 'Nature through an artist’s eyes', 'Caring for our living world'],
 }]
 

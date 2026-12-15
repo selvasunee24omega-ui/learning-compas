@@ -124,5 +124,69 @@ def meadow(path):
         for j in range(6): wash(cv, blob(x + rng.uniform(-4, 4), y + j * 12, 8, 6, .2), '#A89BB8', .75, 1.2)
     save(cv, path)
 
-if __name__ == '__main__':
+def stage_canvas(sky, ground):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), sky, .7, 30)
+    if ground: wash(cv, band(H * .78, 14, 3, .4, H), ground, .65, 6)
+    return cv
+
+def dragonfly(cv, x, y, s=1.0, angle=0, wing='#D7E2E6', body='#4F6E73', alpha=.85):
+    for a, l in [(-.25, 120), (.25, 120), (-.05, 105), (.05, 105)]:
+        side = -1 if a < 0 else 1
+        wash(cv, leaf(x, y, l * s, angle + (math.pi if side < 0 else 0) + a * side * 2, .22), wing, .6, 1.5, .5)
+    wash(cv, blob(x + math.sin(-angle) * 70 * s, y + math.cos(angle) * 70 * s, 7 * s, 78 * s, .02), body, alpha, 1.2)
+    wash(cv, blob(x, y - 6 * s, 12 * s, 12 * s, .02), '#3F5A5F', .9, 1.2)
+
+def stage_egg(path):
+    cv = stage_canvas('#BFD3D6', None)
+    wash(cv, band(0, 0, 1, 0, 120), '#E9EEEA', .6, 20)                            # surface light
+    for k in range(5):                                                             # water weed
+        wash(cv, blade(150 + k * 220, H + 20, rng.uniform(450, 650), rng.uniform(-80, 80), 10), '#7E9A6A', .6, 2)
+    for k in range(7):
+        wash(cv, leaf(560, 200 + k * 75, 160, rng.choice([-.4, math.pi + .4]), .3), '#8FAF72', .65, 2)
+    for k in range(26):                                                            # eggs
+        x, y = 560 + rng.uniform(-80, 80), 200 + k * 18 + rng.uniform(-6, 6)
+        wash(cv, blob(x, y, 11, 9, .05), '#C88A4E', .85, 1.2)
+    for k in range(12): wash(cv, blob(rng.uniform(80, 1100), rng.uniform(100, 700), 4, 4, 0), '#F4F7F2', .7, 1, 0)
+    save(cv, path)
+
+def stage_nymph(path):
+    cv = stage_canvas('#C4D6D3', '#D8C9A8')
+    for k in range(40): wash(cv, blob(rng.uniform(0, W), rng.uniform(H * .8, H), rng.uniform(4, 10), rng.uniform(3, 7), .1), rng.choice(['#B9A57E', '#9C8B6A', '#CDBF9C']), .7, 1)
+    for k in range(4): wash(cv, blade(120 + k * 320, H, rng.uniform(300, 520), rng.uniform(-60, 60), 6), '#8FA97A', .55, 2)
+    cx, cy = 600, 470                                                              # nymph: stout body, legs, big eyes
+    wash(cv, blob(cx + 60, cy, 170, 46, .04), '#7D7A4F', .8, 1.5)
+    for k in range(6): wash(cv, blob(cx - 20 + k * 45, cy + 8, 6, 30, .05), '#5F5D3B', .5, 1, 0)
+    wash(cv, blob(cx - 130, cy - 4, 52, 40, .05), '#6E6B45', .85, 1.5)
+    for ex in (-150, -112): wash(cv, blob(cx + ex, cy - 28, 18, 16, .02), '#3F4A3A', .85, 1)
+    for k, (dx, ang) in enumerate([(-70, 2.3), (-20, 2.0), (30, 1.4), (-70, -2.3), (-20, -2.0), (30, -1.4)]):
+        wash(cv, leaf(cx + dx, cy + (30 if ang > 0 else -30), 120, ang, .07), '#5F5D3B', .8, 1)
+    save(cv, path)
+
+def stage_emergence(path):
+    cv = stage_canvas('#DCE6D6', None)
+    wash(cv, band(H * .72, 10, 3, 1, H), '#B9CDD3', .6, 4)
+    wash(cv, blade(520, H + 10, H + 40, 30, 14), '#7C8C5A', .75, 1.5)              # reed
+    wash(cv, blade(820, H + 10, H - 50, -40, 9), '#9AA86F', .55, 1.5)
+    wash(cv, blob(500, 470, 34, 95, .06), '#B49A6A', .6, 1.5, .6)                 # empty skin (exuvia)
+    wash(cv, blob(492, 380, 26, 22, .05), '#A88E5E', .55, 1.5, .6)
+    wash(cv, blob(560, 300, 14, 120, .03), '#6E8A6C', .8, 1.2)                   # new adult, wings still crumpled
+    wash(cv, blob(560, 175, 18, 18, .03), '#4F6E73', .85, 1.2)
+    for a in (-.5, .5, -.3, .3): wash(cv, leaf(560, 200, 80, math.pi / 2 + a, .18), '#E7EEE6', .7, 1.5, .5)
+    save(cv, path)
+
+def stage_adult(path):
+    cv = stage_canvas('#CFE0EA', None)
+    wash(cv, blob(300, 160, 260, 80, .3), '#EAF1F4', .6, 30)
+    wash(cv, blade(600, H + 10, H + 10 - 120, 10, 9), '#7C8C5A', .8, 1.5)          # perch stem
+    dragonfly(cv, 600, 250, 1.6, 0, '#E5EEF2', '#B07A3E', .9)
+    save(cv, path)
+
+def stages(dir):
+    stage_egg(dir + '/stage-egg.jpg'); stage_nymph(dir + '/stage-nymph.jpg'); stage_emergence(dir + '/stage-emergence.jpg'); stage_adult(dir + '/stage-adult.jpg')
+
+if __name__ == "__main__" and sys.argv[1] == "stages":
+    stages(sys.argv[2]); sys.exit()
+if __name__ == "__main__":
     pond(sys.argv[1]); meadow(sys.argv[2])
+

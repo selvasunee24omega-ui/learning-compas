@@ -13,7 +13,7 @@ import { composeQuestionCollection, type CollectionConcept, type ContentMode, ty
 export type ToolkitItem = { id: string; title: string; instruction: string }
 export type ToolkitGroups = { read: ToolkitItem[]; observe: ToolkitItem[]; express: ToolkitItem[]; art: ToolkitItem[]; watch: ToolkitItem[] }
 
-export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder }: {
+export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit }: {
   words: string
   childLabel: string
   began?: string
@@ -22,6 +22,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   toolkit: ToolkitGroups
   onRemember: () => Promise<void>
   onNewWonder: () => void
+  onFullToolkit: () => void
 }) {
   const [drafts, setDrafts] = useState<CollectionConcept[]>()
   useEffect(() => { loadDrafts?.().then(setDrafts).catch(() => setDrafts(undefined)) }, [loadDrafts])
@@ -44,7 +45,9 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     return next
   })
 
-  const [view, setView] = useState<'inquiry' | 'for-you' | 'read'>('inquiry')
+  const [view, setView] = useState<'inquiry' | 'for-you' | 'read' | 'discover'>('inquiry')
+  const [stage, setStage] = useState(0)
+  const [explained, setExplained] = useState(false)
   const [guideOpen, setGuideOpen] = useState(true)
   const [visualOpen, setVisualOpen] = useState(false)
   const [open, setOpen] = useState<Set<string>>(new Set())
@@ -70,6 +73,37 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
       {tags && <em className="wonder-tags">{tags}</em>}
     </div>
   </div>
+
+  if (view === 'discover' && deep?.discover) {
+    const d = deep.discover, s = d.stages[stage]
+    const place = (world: 'water' | 'edge' | 'air') => d.stages.map((x, i) => x.world === world ? <span key={x.name} className={i === stage ? 'on' : ''}>{i + 1}. {x.name}</span> : null)
+    return <section className="inquiry-screen" aria-labelledby="discover-title">
+      <p className="inquiry-crumbs">Living inquiry / {topic} / Discover</p>
+      <header><h1 id="discover-title" className="page-h1">{d.title}</h1><p className="page-sub">{d.intro}</p></header>
+      <p className="draft-label">Founder preview · original illustrations; draft text, not yet reviewed</p>
+      <div className="stage-panel">
+        <div className="stage-grid">{d.stages.map((x, i) => <button key={x.name} type="button" className="stage-card" aria-pressed={i === stage} onClick={() => { setStage(i); setExplained(false) }}>
+          <img src={import.meta.env.BASE_URL + 'illustrations/' + x.image} alt={x.alt}/><span>{i + 1}. {x.name}</span>
+        </button>)}</div>
+        <p className="step-hint stage-hint">Tap a stage to look more closely.</p>
+      </div>
+      <div className="tool-card look-card" aria-live="polite">
+        <p className="look-title"><Eye size={22} aria-hidden="true"/> Look closely</p>
+        <p className="step-hint">{s.name}</p>
+        <p className="look-question">{s.question}</p>
+        <button type="button" className="text-link" aria-expanded={explained} onClick={() => setExplained(v => !v)}>{explained ? 'Hide explanation' : 'Show explanation'}</button>
+        {explained && <p className="look-explain">{s.explanation}</p>}
+        {s.author === 'claude' && <p className="draft-label">Question and explanation drafted by Claude for your review</p>}
+      </div>
+      <h2 className="inquiry-h2">See the connections</h2>
+      <div className="worlds" role="img" aria-label="Egg and nymph live in water; emergence happens at the water's edge; the adult lives in the air">
+        <div className="world air"><em>AIR</em>{place('air')}</div>
+        <div className="world edge">{place('edge')}</div>
+        <div className="world water"><em>WATER</em>{place('water')}</div>
+      </div>
+      <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our wonder</button>
+    </section>
+  }
 
   if (view === 'read' && deep) return <section className="inquiry-screen" aria-labelledby="read-title">
     <p className="inquiry-crumbs">Living inquiry / {topic} / Read &amp; Discover</p>
@@ -162,7 +196,8 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
         {questions.length ? <ul className="guide-questions">{questions.map(q => <li key={q.prompt}>{q.prompt}</li>)}</ul>
           : <p>{'message' in result ? result.message : 'Stay with your child’s own words for now.'}</p>}
         <p className="guide-note">Follow the question that interests your child. There is no required order.</p>
-        {parent?.showFirst && <>
+        {deep?.discover && <button type="button" className="guide-visual" onClick={() => setView('discover')}><Eye size={20} aria-hidden="true"/><span>Discover through a visual</span><ChevronRight size={18}/></button>}
+        {!deep?.discover && parent?.showFirst && <>
           <button type="button" className="guide-visual" aria-expanded={visualOpen} onClick={() => setVisualOpen(v => !v)}><Eye size={20} aria-hidden="true"/><span>Discover through a visual</span>{visualOpen ? <ChevronUp size={18}/> : <ChevronDown size={18}/>}</button>
           {visualOpen && <p className="step-hint">{parent.showFirst}</p>}
         </>}
@@ -200,6 +235,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     <button type="button" className="continue-button" disabled={saved} onClick={() => void remember()}><Save size={20} aria-hidden="true"/> {saved ? 'Moment remembered' : 'Remember this moment'}</button>
     {error && <p className="error" role="alert">{error}</p>}
     <p className="away-note">Learning can continue away from the screen.</p>
+    <button type="button" className="save-later" onClick={onFullToolkit}>Open the full toolkit</button>
   </section>
 }
 

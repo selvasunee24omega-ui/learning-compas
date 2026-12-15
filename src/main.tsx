@@ -852,7 +852,8 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
   const store = scoped ?? journalStore
   const selectedChild = useLocalChild()
   const [journal, setJournal] = useState(() => store.read())
-  const [fullToolkit, setFullToolkit] = useState<Set<string>>(() => new Set())
+  const [fullToolkit, setFullToolkit] = useState<Set<string>>(() => { try { return new Set(JSON.parse(sessionStorage.getItem('llc.fullToolkit') ?? '[]')) } catch { return new Set() } })
+  const openFullToolkit = (key: string) => setFullToolkit(current => { const next = new Set(current).add(key); try { sessionStorage.setItem('llc.fullToolkit', JSON.stringify([...next])) } catch { /* this visit only */ } return next })
   const [menuOpen, setMenuOpen] = useState(false)
   const [captureDraft, setCaptureDraft] = useState('')
   const [closer, setCloser] = useState<{words:string;context:string}>()
@@ -1118,10 +1119,10 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" value={question?.title} required/><Field name="intention" label="What does your child want to discover? (optional)" value={question?.intention} multiline/><Field name="context" label="Where did this question come from? (optional)" value={question?.context} multiline/></Form>}
         {!selected && <section className="collection"><h2>Living Wonders</h2><p>Return whenever curiosity returns. Nothing needs to be completed.</p><label className="field"><span>Recall a question</span><input value={wonderQuery} onChange={e=>setWonderQuery(e.target.value)} /></label><label><input type="checkbox" checked={showArchived} onChange={e=>setShowArchived(e.target.checked)}/> Include archived wonders</label>{(wonderQuery.trim()?recallUnderstanding(journal,wonderQuery,showArchived):findWonders(journal.questions,'',showArchived).map(question=>({question,matching:[],score:0}))).map(({question:q,matching})=><div key={q.id} className="question-rows"><a className="question-row" href={'#library/'+q.id}>{q.title}{q.archived?' (archived)':''}</a>{q.intention&&<p>{q.intention}</p>}{q.context&&<p>{q.context}</p>}{matching.map(e=><p key={e.id}><strong>Earlier {e.kind} · {e.voice}</strong> {e.words}</p>)}<button type="button" onClick={()=>{void commit(j=>setWonderArchived(j,q.id,!q.archived),'wonder',q.archived?'Wonder restored.':'Wonder archived.').catch(()=>setMessage('Could not update wonder. Please try again.'))}}>{q.archived?'Restore':'Archive'}</button></div>)}</section>}
       </>}
-      {section === 'explore' && source && inquiryWords && !legacy && !fullToolkit.has(route) && !(selectedChild && selectedChild.band!=='6-9') ?
+      {section === 'explore' && source && inquiryWords && !legacy && !fullToolkit.has(source.kind + '/' + source.id) && !(selectedChild && selectedChild.band!=='6-9') ?
         <QuestionScreen key={route} words={inquiryWords} childLabel="Your child" began={wonderBegan(sourceQuestion?.context ?? sourceObservation?.senses)}
           released={releasedConcepts} loadDrafts={loadFounderDrafts} toolkit={inquiryToolkit(inquiryWords, source.kind)}
-          onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }}
+          onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }} onFullToolkit={() => openFullToolkit(source.kind + '/' + source.id)}
           onRemember={() => saveInquiry({id:inquiry?.id ?? crypto.randomUUID(), date:inquiry?.date ?? new Date().toISOString(), source, words:inquiryWords,
             moments:inquiry?.moments ?? [], invitation:inquiry?.invitation ?? null, skipped:inquiry?.skipped ?? [], override:inquiry?.override, parent:inquiry?.parent}, inquiry)}/>
       : section === 'explore' && <>
