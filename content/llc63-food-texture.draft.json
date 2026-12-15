@@ -1,0 +1,390 @@
+{
+  "pack": {
+    "version": "llc63-food-texture-draft-1",
+    "offerings": [
+      {
+        "id": "llc63:food-texture:offering",
+        "conceptId": "llc63:food-texture:concept",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "relationships",
+        "target": "Relate cooking method, thickness and moisture to texture.",
+        "terms": [
+          "Why do idli and dosa made from the same batter have different textures?",
+          "Why are idli and dosa different?",
+          "How can the same batter make idli and dosa?",
+          "Why is idli soft and dosa crispy?",
+          "Why does the same batter become different foods?",
+          "Why is dosa crispy but idli spongy?"
+        ],
+        "status": "draft",
+        "source": "De-identified original encounter; editorial review pending",
+        "resourceIds": [
+          "llc63:food-texture:explanation",
+          "llc63:food-texture:visual",
+          "llc63:food-texture:experiment",
+          "llc63:food-texture:story",
+          "llc63:food-texture:comic",
+          "llc63:food-texture:music",
+          "llc63:food-texture:dance",
+          "llc63:food-texture:clay",
+          "llc63:food-texture:narration",
+          "llc63:food-texture:notebook",
+          "llc63:food-texture:book"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "llc63:food-texture:explanation",
+        "kind": "read",
+        "title": "Why the textures differ",
+        "instruction": "Fermented batter contains gas bubbles. Thick batter cooked in steam sets around bubbles and stays moist; thin batter on a hot tawa loses moisture and can crisp. Thickness, heat and time matter.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:visual",
+        "kind": "look",
+        "title": "Compare three cross sections",
+        "instruction": "Sketch thick porous idli, thin dosa on a tawa and thicker uthappam. Label escaping vapour; not to scale.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:experiment",
+        "kind": "experiment",
+        "title": "One batter, three textures",
+        "instruction": "Compare cooled idli, dosa and uthappam for holes, softness, bend and crunch.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:story",
+        "kind": "read",
+        "title": "The batter twins",
+        "instruction": "Two batter twins thought the tawa alone made food crispy, until soft uthappam arrived from the same tawa. Fictional talking food.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:comic",
+        "kind": "creative",
+        "title": "Draw a breakfast comic",
+        "instruction": "Draw three panels showing the different cooking processes.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:music",
+        "kind": "creative",
+        "title": "Breakfast soundscape",
+        "instruction": "Use voice or instruments to represent bubbling, sizzling and crunching.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:dance",
+        "kind": "creative",
+        "title": "Dance the cooking processes",
+        "instruction": "Use gestures to represent spreading, bubbles and rising vapour.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:clay",
+        "kind": "creative",
+        "title": "Model the textures",
+        "instruction": "Use clay to model the three cross sections; do not eat the clay.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:narration",
+        "kind": "creative",
+        "title": "Teach as a chef",
+        "instruction": "Explain the differences to a willing family member.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:notebook",
+        "kind": "creative",
+        "title": "Kitchen observation notebook",
+        "instruction": "Sketch and describe cooled food textures.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "original",
+        "source": "Original LLC editorial draft; scientific review pending"
+      },
+      {
+        "id": "llc63:food-texture:book",
+        "kind": "read",
+        "title": "The Science Chef: 100 Fun Food Experiments and Recipes for Kids (2nd edition)",
+        "instruction": "Candidate by Joan D’Amico and Karen Eich Drummond; verify edition, relevance and access before linking.",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "safe": false,
+        "rights": "unknown",
+        "source": "https://books.google.com/books?id=P_H3DwAAQBAJ",
+        "href": "https://books.google.com/books?id=P_H3DwAAQBAJ"
+      }
+    ]
+  },
+  "editorial": {
+    "release": "blocked",
+    "records": [
+      {
+        "resourceId": "llc63:food-texture:explanation",
+        "tool": "read",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Fermented batter contains gas bubbles. Thick batter cooked in steam sets around bubbles and stays moist; thin batter on a hot tawa loses moisture and can crisp. Thickness, heat and time matter.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage",
+        "knowledge": "Fermented batter contains gas bubbles. Thick batter cooked in steam sets around bubbles and stays moist; thin batter on a hot tawa loses moisture and can crisp. Thickness, heat and time matter. Fermentation can generate carbon dioxide and acids. Steam condensation transfers heat; the tawa transfers heat mainly by contact. Starch gelatinisation helps set batter. Evaporation and browning contribute to texture and colour.",
+        "connections": [
+          "Fermentation",
+          "Heat transfer",
+          "States of matter"
+        ],
+        "guidance": {
+          "before": "Recognise the child's existing knowledge of steaming.",
+          "during": "Offer the word griddle cooking if useful.",
+          "after": "Stop or continue according to the child's interest.",
+          "vocabulary": [
+            {
+              "word": "Griddle cooking",
+              "meaning": "Cooking on a hot flat surface",
+              "example": "Dosa cooks on a tawa."
+            },
+            {
+              "word": "Texture",
+              "meaning": "How food feels",
+              "example": "Idli feels soft."
+            },
+            {
+              "word": "Spread",
+              "meaning": "Make a thin layer",
+              "example": "Spread batter on the tawa."
+            },
+            {
+              "word": "Porous",
+              "meaning": "Containing small holes",
+              "example": "Look at the holes in cooled idli."
+            },
+            {
+              "word": "Evaporation",
+              "meaning": "Liquid becoming vapour",
+              "example": "Water leaves the dosa as vapour."
+            },
+            {
+              "word": "Steam",
+              "meaning": "Water in gas form",
+              "example": "Steam cooks idli; visible mist is droplets."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc63:food-texture:visual",
+        "tool": "look",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Sketch thick porous idli, thin dosa on a tawa and thicker uthappam. Label escaping vapour; not to scale.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:experiment",
+        "tool": "experiment",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [
+          "Cooled cooked idli, dosa and uthappam"
+        ],
+        "facilitation": "Compare cooled idli, dosa and uthappam for holes, softness, bend and crunch.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:story",
+        "tool": "read",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Two batter twins thought the tawa alone made food crispy, until soft uthappam arrived from the same tawa. Fictional talking food.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage",
+        "joy": {
+          "mode": "story",
+          "purpose": "explanation",
+          "fictional": true,
+          "factualNote": "Thickness, moisture, heat and time affect texture; a tawa alone does not determine crispness.",
+          "culturalContext": "Familiar South Indian breakfast foods; invite other household examples.",
+          "accessibleAlternative": "Read aloud or retell without pictures."
+        }
+      },
+      {
+        "resourceId": "llc63:food-texture:comic",
+        "tool": "creative",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Draw three panels showing the different cooking processes.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:music",
+        "tool": "creative",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Use voice or instruments to represent bubbling, sizzling and crunching.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:dance",
+        "tool": "creative",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Use gestures to represent spreading, bubbles and rising vapour.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:clay",
+        "tool": "creative",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [
+          "Non-toxic modelling clay"
+        ],
+        "facilitation": "Use clay to model the three cross sections; do not eat the clay.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:narration",
+        "tool": "creative",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Explain the differences to a willing family member.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:notebook",
+        "tool": "creative",
+        "approval": "blocked",
+        "review": "Independent source, pedagogy, safety, rights and access review pending",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Sketch and describe cooled food textures.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage"
+      },
+      {
+        "resourceId": "llc63:food-texture:book",
+        "tool": "read",
+        "approval": "blocked",
+        "review": "Bibliographic identity verified against Wiley catalogue and Google Books; local access, full content, developmental suitability and independent rights review pending. Remains blocked.",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Candidate by Joan D’Amico and Karen Eich Drummond; verify edition, relevance and access before linking.",
+        "safety": "Adult handles heat and steam; no raw batter tasting; respect allergies and child choice.",
+        "entry": "any-suitable-stage",
+        "livingBook": true,
+        "library": {
+          "medium": "living-book",
+          "creator": "Joan D'Amico and Karen E. Drummond",
+          "identifier": "ISBN 9781119608301 (2020 paperback)",
+          "culturalContext": "US-published kitchen science; connect to familiar Indian cooking without assuming recipes cover idli or dosa.",
+          "purpose": "Extend curiosity about food transformations; not evidence for the specific idli-dosa mechanism.",
+          "readiness": "Parent preview required; older edition listed for ages 9–12 by USDA. Younger child may need adult mediation.",
+          "accessRoute": "Bibliographic listing only; Indian purchase or library access unverified.",
+          "availabilityChecked": "2026-12-04",
+          "permittedUse": "Proposed bibliographic link only; no reproduction; rights review pending.",
+          "accessibleAlternative": "Original parent-led comparison of cooled idli and dosa, without reproducing book content.",
+          "introduction": "If interested, explore how other foods change during cooking; parent previews any activity first."
+        }
+      }
+    ]
+  }
+}

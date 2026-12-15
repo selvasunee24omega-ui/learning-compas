@@ -1,0 +1,930 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "conceptId": "science:SCI-EC-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "habitat",
+        "shelter",
+        "resource"
+      ],
+      "descriptive": [
+        "shaded",
+        "damp",
+        "sheltered"
+      ],
+      "reasoning": [
+        "suitable",
+        "needs"
+      ],
+      "conversationExample": "This sheltered corner provides a habitat for small organisms.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "population",
+        "species",
+        "area"
+      ],
+      "descriptive": [
+        "abundant",
+        "sparse"
+      ],
+      "reasoning": [
+        "count",
+        "estimate"
+      ],
+      "conversationExample": "We can estimate the population of this species in a small area.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "community",
+        "species",
+        "interaction"
+      ],
+      "descriptive": [
+        "diverse",
+        "interconnected"
+      ],
+      "reasoning": [
+        "interact",
+        "depend"
+      ],
+      "conversationExample": "Different species in this community interact in many ways.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "ecosystem",
+        "organism",
+        "environment"
+      ],
+      "descriptive": [
+        "living",
+        "nonliving",
+        "interconnected"
+      ],
+      "reasoning": [
+        "system",
+        "relationship"
+      ],
+      "conversationExample": "The pond ecosystem includes water, sunlight and living organisms.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "producer",
+        "consumer",
+        "food chain"
+      ],
+      "descriptive": [
+        "leafy",
+        "hungry"
+      ],
+      "reasoning": [
+        "transfer",
+        "sequence"
+      ],
+      "conversationExample": "A food chain shows how energy passes from producers to consumers.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "food web",
+        "predator",
+        "prey"
+      ],
+      "descriptive": [
+        "hidden",
+        "alert"
+      ],
+      "reasoning": [
+        "network",
+        "depend"
+      ],
+      "conversationExample": "A food web shows that predators and prey can have several feeding relationships.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "decomposition",
+        "organic matter",
+        "decomposer"
+      ],
+      "descriptive": [
+        "crumbly",
+        "decaying"
+      ],
+      "reasoning": [
+        "breakdown",
+        "transform"
+      ],
+      "conversationExample": "Decomposers help break down fallen leaves.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "nutrient",
+        "cycle",
+        "matter"
+      ],
+      "descriptive": [
+        "renewed",
+        "recycled"
+      ],
+      "reasoning": [
+        "circulate",
+        "return"
+      ],
+      "conversationExample": "Nutrients cycle through soil, water and living organisms.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "biodiversity",
+        "species",
+        "richness"
+      ],
+      "descriptive": [
+        "varied",
+        "abundant"
+      ],
+      "reasoning": [
+        "compare",
+        "diversity"
+      ],
+      "conversationExample": "We can appreciate the biodiversity here without disturbing it.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "symbiosis",
+        "host",
+        "interaction"
+      ],
+      "descriptive": [
+        "attached",
+        "interdependent"
+      ],
+      "reasoning": [
+        "benefit",
+        "relationship"
+      ],
+      "conversationExample": "In some forms of symbiosis both organisms benefit.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "succession",
+        "disturbance",
+        "community"
+      ],
+      "descriptive": [
+        "bare",
+        "gradual"
+      ],
+      "reasoning": [
+        "sequence",
+        "recover"
+      ],
+      "conversationExample": "After a disturbance, the community may gradually change through succession.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "conservation",
+        "pollution",
+        "habitat"
+      ],
+      "descriptive": [
+        "littered",
+        "fragile"
+      ],
+      "reasoning": [
+        "protect",
+        "consequence"
+      ],
+      "conversationExample": "Conservation can help protect habitats from pollution.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "material",
+        "property",
+        "absorbency"
+      ],
+      "descriptive": [
+        "porous",
+        "flexible",
+        "absorbent"
+      ],
+      "reasoning": [
+        "compare",
+        "property"
+      ],
+      "conversationExample": "This cloth has greater absorbency than the plastic sheet.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "solid",
+        "liquid",
+        "gas"
+      ],
+      "descriptive": [
+        "rigid",
+        "flowing"
+      ],
+      "reasoning": [
+        "classify",
+        "compare"
+      ],
+      "conversationExample": "A liquid flows to fit its container, while a solid usually keeps its shape.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "particle",
+        "motion",
+        "spacing"
+      ],
+      "descriptive": [
+        "closely spaced",
+        "scattered"
+      ],
+      "reasoning": [
+        "model",
+        "motion"
+      ],
+      "conversationExample": "A particle model helps us imagine how matter behaves.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "mixture",
+        "component",
+        "composition"
+      ],
+      "descriptive": [
+        "grainy",
+        "blended"
+      ],
+      "reasoning": [
+        "component",
+        "combine"
+      ],
+      "conversationExample": "This mixture contains several components that we can still distinguish.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "separation",
+        "filter",
+        "sieve"
+      ],
+      "descriptive": [
+        "coarse",
+        "fine"
+      ],
+      "reasoning": [
+        "separate",
+        "select"
+      ],
+      "conversationExample": "A sieve separates particles according to their size.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "solution",
+        "solute",
+        "solvent"
+      ],
+      "descriptive": [
+        "clear",
+        "uniform"
+      ],
+      "reasoning": [
+        "dissolve",
+        "combine"
+      ],
+      "conversationExample": "When sugar dissolves in water, it forms a solution.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "solubility",
+        "saturation",
+        "dissolve"
+      ],
+      "descriptive": [
+        "undissolved",
+        "concentrated"
+      ],
+      "reasoning": [
+        "limit",
+        "condition"
+      ],
+      "conversationExample": "At a given temperature, a saturated solution cannot dissolve more solute at equilibrium.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "physical change",
+        "shape",
+        "state"
+      ],
+      "descriptive": [
+        "folded",
+        "melted"
+      ],
+      "reasoning": [
+        "identity",
+        "change"
+      ],
+      "conversationExample": "Melting ice is a physical change because it remains water.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "chemical change",
+        "reactant",
+        "product"
+      ],
+      "descriptive": [
+        "bubbly",
+        "changed"
+      ],
+      "reasoning": [
+        "evidence",
+        "transform"
+      ],
+      "conversationExample": "A chemical change forms different substances; bubbles alone do not prove one occurred.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "atom",
+        "nucleus",
+        "electron"
+      ],
+      "descriptive": [
+        "tiny",
+        "central"
+      ],
+      "reasoning": [
+        "model",
+        "structure"
+      ],
+      "conversationExample": "An atom has a nucleus surrounded by electrons.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "element",
+        "atom",
+        "symbol"
+      ],
+      "descriptive": [
+        "distinct",
+        "pure"
+      ],
+      "reasoning": [
+        "identify",
+        "classify"
+      ],
+      "conversationExample": "Each chemical element has its own symbol and proton number.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "compound",
+        "element",
+        "composition"
+      ],
+      "descriptive": [
+        "combined",
+        "distinct"
+      ],
+      "reasoning": [
+        "composition",
+        "ratio"
+      ],
+      "conversationExample": "Water is a compound containing hydrogen and oxygen in a fixed ratio.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "periodic table",
+        "group",
+        "pattern"
+      ],
+      "descriptive": [
+        "ordered",
+        "repeating"
+      ],
+      "reasoning": [
+        "pattern",
+        "compare"
+      ],
+      "conversationExample": "The periodic table reveals patterns in the properties of elements.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "bond",
+        "atom",
+        "interaction"
+      ],
+      "descriptive": [
+        "linked",
+        "stable"
+      ],
+      "reasoning": [
+        "interaction",
+        "structure"
+      ],
+      "conversationExample": "Chemical bonds hold atoms together in molecules such as water.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "reaction",
+        "reactant",
+        "product"
+      ],
+      "descriptive": [
+        "changing",
+        "formed"
+      ],
+      "reasoning": [
+        "transform",
+        "account"
+      ],
+      "conversationExample": "Reactants are transformed into products during a chemical reaction.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "mass",
+        "conservation",
+        "system"
+      ],
+      "descriptive": [
+        "unchanged",
+        "contained"
+      ],
+      "reasoning": [
+        "measure",
+        "account"
+      ],
+      "conversationExample": "In an ordinary chemical reaction, total mass is conserved when we account for all substances.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "acid",
+        "base",
+        "indicator"
+      ],
+      "descriptive": [
+        "sour",
+        "colourful"
+      ],
+      "reasoning": [
+        "indicator",
+        "compare"
+      ],
+      "conversationExample": "An indicator can change colour depending on acidity; we need not taste substances to identify them.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "rate",
+        "collision",
+        "temperature"
+      ],
+      "descriptive": [
+        "rapid",
+        "gradual"
+      ],
+      "reasoning": [
+        "rate",
+        "compare"
+      ],
+      "conversationExample": "Temperature can influence how quickly a reaction proceeds.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "equilibrium",
+        "reversible",
+        "dynamic"
+      ],
+      "descriptive": [
+        "ongoing",
+        "steady"
+      ],
+      "reasoning": [
+        "balance",
+        "reverse"
+      ],
+      "conversationExample": "At dynamic equilibrium, opposing processes continue at equal rates.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "carbon",
+        "molecule",
+        "organic compound"
+      ],
+      "descriptive": [
+        "carbon-based",
+        "complex"
+      ],
+      "reasoning": [
+        "structure",
+        "composition"
+      ],
+      "conversationExample": "Many molecules in living things are organic compounds containing carbon.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "position",
+        "reference",
+        "location"
+      ],
+      "descriptive": [
+        "near",
+        "far"
+      ],
+      "reasoning": [
+        "reference",
+        "locate"
+      ],
+      "conversationExample": "We can describe the ball's position relative to the doorway.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "speed",
+        "distance",
+        "time"
+      ],
+      "descriptive": [
+        "swift",
+        "slow"
+      ],
+      "reasoning": [
+        "measure",
+        "compare"
+      ],
+      "conversationExample": "Speed tells us how much distance is travelled per unit time.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "velocity",
+        "direction",
+        "displacement"
+      ],
+      "descriptive": [
+        "eastward",
+        "straight"
+      ],
+      "reasoning": [
+        "direction",
+        "displacement"
+      ],
+      "conversationExample": "Velocity describes how quickly position changes and in which direction.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "acceleration",
+        "velocity",
+        "time"
+      ],
+      "descriptive": [
+        "speeding",
+        "slowing"
+      ],
+      "reasoning": [
+        "change",
+        "rate"
+      ],
+      "conversationExample": "Acceleration describes a change in velocity, including a change of direction.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "force",
+        "push",
+        "pull"
+      ],
+      "descriptive": [
+        "gentle",
+        "strong"
+      ],
+      "reasoning": [
+        "interaction",
+        "predict"
+      ],
+      "conversationExample": "A push or pull can change an object's motion.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "gravity",
+        "mass",
+        "attraction"
+      ],
+      "descriptive": [
+        "falling",
+        "downward"
+      ],
+      "reasoning": [
+        "attraction",
+        "explain"
+      ],
+      "conversationExample": "Earth's gravity attracts the falling ball.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "friction",
+        "surface",
+        "motion"
+      ],
+      "descriptive": [
+        "rough",
+        "smooth",
+        "slippery"
+      ],
+      "reasoning": [
+        "resist",
+        "compare"
+      ],
+      "conversationExample": "Friction resists sliding between these surfaces.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "balance",
+        "torque",
+        "pivot"
+      ],
+      "descriptive": [
+        "level",
+        "tilted"
+      ],
+      "reasoning": [
+        "pivot",
+        "turn"
+      ],
+      "conversationExample": "Moving a weight farther from the pivot changes its turning effect.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "inertia",
+        "force",
+        "acceleration"
+      ],
+      "descriptive": [
+        "stationary",
+        "moving"
+      ],
+      "reasoning": [
+        "resist",
+        "change"
+      ],
+      "conversationExample": "Inertia is why an object resists a change in its motion.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "momentum",
+        "mass",
+        "velocity"
+      ],
+      "descriptive": [
+        "heavy",
+        "swift"
+      ],
+      "reasoning": [
+        "mass",
+        "compare"
+      ],
+      "conversationExample": "Momentum depends on both mass and velocity.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "pressure",
+        "force",
+        "area"
+      ],
+      "descriptive": [
+        "broad",
+        "narrow"
+      ],
+      "reasoning": [
+        "distribute",
+        "area"
+      ],
+      "conversationExample": "The same force spread over a larger area produces less average pressure.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "buoyancy",
+        "fluid",
+        "displacement"
+      ],
+      "descriptive": [
+        "floating",
+        "submerged"
+      ],
+      "reasoning": [
+        "displace",
+        "compare"
+      ],
+      "conversationExample": "Water exerts an upward buoyant force on a submerged object.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "lever",
+        "pulley",
+        "mechanical advantage"
+      ],
+      "descriptive": [
+        "raised",
+        "lowered"
+      ],
+      "reasoning": [
+        "advantage",
+        "design"
+      ],
+      "conversationExample": "A lever can help us lift a load using a smaller force over a greater distance.",
+      "optional": true
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "status": "draft",
+      "audience": "parent",
+      "disciplinary": [
+        "circular motion",
+        "centre",
+        "direction"
+      ],
+      "descriptive": [
+        "curved",
+        "rotating"
+      ],
+      "reasoning": [
+        "centre",
+        "direction"
+      ],
+      "conversationExample": "Even at constant speed, an object moving in a circle keeps changing direction.",
+      "optional": true
+    }
+  ],
+  "notes": "Optional parent conversational language; no child assessment. Additional dimensions where meaningful; source review pending."
+}

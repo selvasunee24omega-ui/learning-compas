@@ -1,0 +1,30 @@
+name: Living Library inventory
+on:
+  push:
+    branches:
+      - feature/llc-63-response-quality
+    paths:
+      - 'content/**'
+      - 'scripts/inventory-library.mjs'
+      - '.github/workflows/library-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Inventory existing resources
+        run: |
+          node scripts/inventory-library.mjs > library-inventory.json
+          cat library-inventory.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: library-inventory
+          path: library-inventory.json
+          retention-days: 14

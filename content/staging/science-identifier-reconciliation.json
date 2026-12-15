@@ -1,0 +1,51 @@
+{
+  "status": "draft",
+  "sourceCommit": "644041f29d553d7f4e649a457f7e0eed33f284b8",
+  "registry": {
+    "count": 137,
+    "unique": 137,
+    "canonicalSelf": 137
+  },
+  "checks": [
+    {
+      "file": "science-inquiry-consolidated-v1",
+      "records": 137,
+      "unique": 137,
+      "missing": [],
+      "unknown": [],
+      "duplicates": []
+    },
+    {
+      "file": "science-parent-vocabulary-consolidated-v1",
+      "records": 137,
+      "unique": 137,
+      "missing": [],
+      "unknown": [],
+      "duplicates": []
+    },
+    {
+      "file": "science-pedagogy-context-candidates",
+      "records": 137,
+      "unique": 137,
+      "missing": [],
+      "unknown": [],
+      "duplicates": []
+    },
+    {
+      "file": "science-teaching-extension-index",
+      "records": 137,
+      "unique": 137,
+      "missing": [],
+      "unknown": [],
+      "duplicates": []
+    }
+  ],
+  "matrix": {
+    "rows": 262,
+    "unknownScience": []
+  },
+  "pilotCandidates": [],
+  "notes": [
+    "Structural identity check only; no semantic equivalence, canonical release or runtime approval."
+  ]
+}

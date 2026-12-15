@@ -1,0 +1,32 @@
+name: Family isolation (server, database, browser)
+# Founder decision 5 Dec 2026 (LLC-44): no real pilot until family and child isolation is verified.
+# Runs tests/local-family-integration.mjs against an isolated local stack (Postgres + GoTrue + local API)
+# with synthetic accounts only: cross-family denial, sibling isolation, stale contexts, consent
+# withdrawal, erasure, export and row-level security checks in the database.
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  stack:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Start the isolated stack and run the isolation test
+        env:
+          LLC_RUN_ISOLATION_TEST: '1'
+          LLC_SCREENSHOTS: ${{ runner.temp }}/family-isolation-evidence
+        run: bash scripts/start-local-family.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: family-isolation-evidence
+          path: ${{ runner.temp }}/family-isolation-evidence
+          if-no-files-found: ignore
+          retention-days: 7

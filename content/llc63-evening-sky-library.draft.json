@@ -1,0 +1,189 @@
+{
+  "pack": {
+    "version": "llc63-sky-library-draft-1",
+    "offerings": [
+      {
+        "id": "llc63:sky:offering",
+        "conceptId": "gic-001:seasonal-daylight",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "relationships",
+        "target": "Relate seasonal daylight to Earth tilt and latitude",
+        "terms": [
+          "Why does it get dark earlier in winter?"
+        ],
+        "status": "draft",
+        "source": "https://spaceplace.nasa.gov/seasons/en/",
+        "resourceIds": [
+          "llc63:sky:seasons",
+          "llc63:sky:earth",
+          "llc63:sky:changing",
+          "llc63:sky:epic"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "llc63:sky:seasons",
+        "title": "What Causes the Seasons?",
+        "kind": "online",
+        "source": "https://spaceplace.nasa.gov/seasons/en/",
+        "href": "https://spaceplace.nasa.gov/seasons/en/",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Compare the two hemispheres using the diagrams."
+      },
+      {
+        "id": "llc63:sky:earth",
+        "title": "What Is Earth?",
+        "kind": "online",
+        "source": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/",
+        "href": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Read the day and night section together."
+      },
+      {
+        "id": "llc63:sky:changing",
+        "title": "Changing seasons",
+        "kind": "online",
+        "source": "https://www.noaa.gov/education/resource-collections/climate/changing-seasons",
+        "href": "https://www.noaa.gov/education/resource-collections/climate/changing-seasons",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Parent previews and selects the daylight explanation."
+      },
+      {
+        "id": "llc63:sky:epic",
+        "title": "An Epic View of the Seasons",
+        "kind": "online",
+        "source": "https://science.nasa.gov/earth/earth-observatory/an-epic-view-of-the-seasons/",
+        "href": "https://science.nasa.gov/earth/earth-observatory/an-epic-view-of-the-seasons/",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Compare the boundary between illuminated and dark Earth."
+      }
+    ]
+  },
+  "editorial": {
+    "release": "blocked",
+    "records": [
+      {
+        "resourceId": "llc63:sky:seasons",
+        "tool": "online",
+        "review": "Source located; independent editorial, rights, safety and access review pending",
+        "approval": "blocked",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Compare the two hemispheres using the diagrams.",
+        "safety": "Never look directly at the Sun; parent mediates external browsing.",
+        "entry": "any-suitable-stage",
+        "library": {
+          "medium": "scientific-source",
+          "creator": "NASA Space Place",
+          "identifier": "https://spaceplace.nasa.gov/seasons/en/",
+          "culturalContext": "Global Earth science; compare seasonal daylight at Chennai latitude with higher latitudes, without assuming four temperate seasons locally.",
+          "purpose": "Earth tilt and seasonal sunlight",
+          "readiness": "Parent previews; use only if child is interested and can follow the selected representation.",
+          "accessRoute": "Public webpage; regional access not independently tested.",
+          "availabilityChecked": "2026-12-04",
+          "permittedUse": "Proposed link only; no reproduction or embedding; independent review pending.",
+          "accessibleAlternative": "Parent explains the relevant concept orally using an original globe demonstration.",
+          "introduction": "Compare the two hemispheres using the diagrams."
+        }
+      },
+      {
+        "resourceId": "llc63:sky:earth",
+        "tool": "online",
+        "review": "Source located; independent editorial, rights, safety and access review pending",
+        "approval": "blocked",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Read the day and night section together.",
+        "safety": "Never look directly at the Sun; parent mediates external browsing.",
+        "entry": "any-suitable-stage",
+        "library": {
+          "medium": "scientific-source",
+          "creator": "NASA",
+          "identifier": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/",
+          "culturalContext": "Global Earth science; compare seasonal daylight at Chennai latitude with higher latitudes, without assuming four temperate seasons locally.",
+          "purpose": "Rotation and day/night",
+          "readiness": "Parent previews; use only if child is interested and can follow the selected representation.",
+          "accessRoute": "Public webpage; regional access not independently tested.",
+          "availabilityChecked": "2026-12-04",
+          "permittedUse": "Proposed link only; no reproduction or embedding; independent review pending.",
+          "accessibleAlternative": "Parent explains the relevant concept orally using an original globe demonstration.",
+          "introduction": "Read the day and night section together."
+        }
+      },
+      {
+        "resourceId": "llc63:sky:changing",
+        "tool": "online",
+        "review": "Source located; independent editorial, rights, safety and access review pending",
+        "approval": "blocked",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Parent previews and selects the daylight explanation.",
+        "safety": "Never look directly at the Sun; parent mediates external browsing.",
+        "entry": "any-suitable-stage",
+        "library": {
+          "medium": "scientific-source",
+          "creator": "NOAA",
+          "identifier": "https://www.noaa.gov/education/resource-collections/climate/changing-seasons",
+          "culturalContext": "Global Earth science; compare seasonal daylight at Chennai latitude with higher latitudes, without assuming four temperate seasons locally.",
+          "purpose": "Latitude and seasonal daylight",
+          "readiness": "Parent previews; use only if child is interested and can follow the selected representation.",
+          "accessRoute": "Public webpage; regional access not independently tested.",
+          "availabilityChecked": "2026-12-04",
+          "permittedUse": "Proposed link only; no reproduction or embedding; independent review pending.",
+          "accessibleAlternative": "Parent explains the relevant concept orally using an original globe demonstration.",
+          "introduction": "Parent previews and selects the daylight explanation."
+        }
+      },
+      {
+        "resourceId": "llc63:sky:epic",
+        "tool": "online",
+        "review": "Source located; independent editorial, rights, safety and access review pending",
+        "approval": "blocked",
+        "minutes": 5,
+        "materials": [],
+        "facilitation": "Compare the boundary between illuminated and dark Earth.",
+        "safety": "Never look directly at the Sun; parent mediates external browsing.",
+        "entry": "any-suitable-stage",
+        "library": {
+          "medium": "scientific-source",
+          "creator": "NASA Earth Observatory",
+          "identifier": "https://science.nasa.gov/earth/earth-observatory/an-epic-view-of-the-seasons/",
+          "culturalContext": "Global Earth science; compare seasonal daylight at Chennai latitude with higher latitudes, without assuming four temperate seasons locally.",
+          "purpose": "Satellite evidence of seasonal illumination",
+          "readiness": "Parent previews; use only if child is interested and can follow the selected representation.",
+          "accessRoute": "Public webpage; regional access not independently tested.",
+          "availabilityChecked": "2026-12-04",
+          "permittedUse": "Proposed link only; no reproduction or embedding; independent review pending.",
+          "accessibleAlternative": "Parent explains the relevant concept orally using an original globe demonstration.",
+          "introduction": "Compare the boundary between illuminated and dark Earth."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "pack": {
+    "version": "llc45-math-draft-1",
+    "offerings": [
+      {
+        "id": "llc45:place-value:draft-toolkit:6-9",
+        "conceptId": "math:N18",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Place value bundles",
+        "terms": [
+          "place value",
+          "tens",
+          "ones"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:place-value:review-resource"
+        ]
+      },
+      {
+        "id": "llc45:fractions:draft-toolkit:6-9",
+        "conceptId": "math:N58",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Fraction folding",
+        "terms": [
+          "fractions",
+          "halves",
+          "quarters"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:fractions:review-resource"
+        ]
+      },
+      {
+        "id": "llc45:equal-groups:draft-toolkit:6-9",
+        "conceptId": "math:N41",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Equal groups",
+        "terms": [
+          "equal groups",
+          "multiplication"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:equal-groups:review-resource"
+        ]
+      },
+      {
+        "id": "llc45:kolam:draft-toolkit:6-9",
+        "conceptId": "math:A04",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Kolam patterns",
+        "terms": [
+          "kolam",
+          "repeating pattern"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:kolam:review-resource"
+        ]
+      },
+      {
+        "id": "llc45:length:draft-toolkit:6-9",
+        "conceptId": "math:M11",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Measuring lengths",
+        "terms": [
+          "length",
+          "ruler"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:length:review-resource"
+        ]
+      },
+      {
+        "id": "llc45:tally:draft-toolkit:6-9",
+        "conceptId": "math:D07",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Simple data tally",
+        "terms": [
+          "tally",
+          "counting"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:tally:review-resource"
+        ]
+      },
+      {
+        "id": "llc45:recipe-scaling:draft-toolkit:6-9",
+        "conceptId": "math:R02",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Recipe scaling",
+        "terms": [
+          "doubling",
+          "recipe scaling"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:recipe-scaling:review-resource"
+        ]
+      },
+      {
+        "id": "llc45:shopping:draft-toolkit:6-9",
+        "conceptId": "math:M34",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "representation",
+        "target": "Thoughtful shopping",
+        "terms": [
+          "shopping",
+          "cost",
+          "change"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "resourceIds": [
+          "llc45:shopping:review-resource"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "llc45:place-value:review-resource",
+        "title": "Place value bundles",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Arrange 34 blunt sticks for easy counting; model exchange of ten ones for a ten if needed."
+      },
+      {
+        "id": "llc45:fractions:review-resource",
+        "title": "Fraction folding",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Fold identical paper rectangles into equal-area shares; compare halves and quarters of the same-sized whole. Equal shares need not have identical shapes."
+      },
+      {
+        "id": "llc45:equal-groups:review-resource",
+        "title": "Equal groups",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Arrange four plates with three objects each. How could you find the total? Connect 3+3+3+3 to 4×3=12 and an array."
+      },
+      {
+        "id": "llc45:kolam:review-resource",
+        "title": "Kolam patterns",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Draw a repeating kolam-inspired motif on paper. What part repeats? Model the smallest repeating unit; invite translation into claps or shapes."
+      },
+      {
+        "id": "llc45:length:review-resource",
+        "title": "Measuring lengths",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Which ribbon is longer and how much longer? Compare directly then align ruler zero, count intervals, record cm."
+      },
+      {
+        "id": "llc45:tally:review-resource",
+        "title": "Simple data tally",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "What kinds of leaves can we find in a fixed observation area? Choose nonoverlapping categories, count each once, model tally groups of five."
+      },
+      {
+        "id": "llc45:recipe-scaling:review-resource",
+        "title": "Recipe scaling",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "On paper, double one cup curd and two spoons water for a fictional recipe serving four instead of two."
+      },
+      {
+        "id": "llc45:shopping:review-resource",
+        "title": "Thoughtful shopping",
+        "kind": "math",
+        "source": "https://app.notion.com/424ff1fabf1881dc9fffcc5cdf63546d",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Imagine two same-size notebooks costing ₹30 and ₹45 with a fictional ₹60 budget. Compare suitability, durability, saving or not buying. If requested, distinguish remaining budget from change returned when paying with a specified amount."
+      }
+    ]
+  },
+  "editorial": {
+    "release": "blocked",
+    "records": [
+      {
+        "resourceId": "llc45:place-value:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "34 blunt counting sticks"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Adult supervises; keep small materials away from younger children.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "How could we arrange these so counting is easier?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "bundle",
+              "meaning": "a group tied or held together",
+              "example": "A bundle of ten sticks."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc45:fractions:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "identical paper rectangles"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Use paper folding; no sharp tools.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-07",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "How can we check whether the shares are equal?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "equal shares",
+              "meaning": "parts with the same amount",
+              "example": "Two equal shares of one sheet."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc45:equal-groups:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "four plates",
+          "12 safe counting objects"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Adult supervises; avoid choking hazards.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-05",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "How do the groups help us find the total?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "equal groups",
+              "meaning": "groups containing the same number",
+              "example": "Four groups of three."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc45:kolam:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "paper",
+          "pencil"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Use paper, not slippery floor powders; cultural example is optional.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "Which small part repeats?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "repeating unit",
+              "meaning": "the smallest part that repeats in a pattern",
+              "example": "Clap clap tap repeats."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc45:length:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "ribbons",
+          "ruler"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Use short ribbons and blunt ruler under supervision.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-07",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "How could we compare these lengths?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "interval",
+              "meaning": "space between two marks",
+              "example": "Count ruler intervals."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc45:tally:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "paper",
+          "pencil"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Observe safe ground-level area; no plant handling or identifying data.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-02",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "How can we avoid counting the same leaf twice?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "tally",
+              "meaning": "marks used to keep count",
+              "example": "One mark for each leaf."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc45:recipe-scaling:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "paper",
+          "pencil"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Use fictional quantities only in this draft; no food handling or tasting.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-05",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "What happens to each amount if we serve twice as many?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "double",
+              "meaning": "make twice as much",
+              "example": "Double one cup to two."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "llc45:shopping:review-resource",
+        "tool": "math",
+        "review": "Draft conversion only; factual wording, source rights, safety, accessibility and existing offering reconciliation pending.",
+        "approval": "blocked",
+        "minutes": 10,
+        "materials": [
+          "paper",
+          "pencil"
+        ],
+        "facilitation": "Follow the child's actual question; answer directly when requested; offer at most one invitation, accept refusal and stop.",
+        "safety": "Fictional rupees only; no actual purchase or financial data.",
+        "entry": "any-suitable-stage",
+        "guidance": {
+          "practice": "LTP-08",
+          "before": "Follow the child's interest; answer directly if requested.",
+          "during": "What matters to you in this choice?",
+          "after": "Offer a pause or optional expression; no evidence required.",
+          "vocabulary": [
+            {
+              "word": "trade-off",
+              "meaning": "giving up one benefit to gain another",
+              "example": "Saving money may mean choosing a simpler notebook."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1409 @@
+{
+  "status": "draft",
+  "stats": {
+    "atlasRows": 135,
+    "explicitProvisionalLinks": 101,
+    "rowsWithExplicitLinks": 81
+  },
+  "records": [
+    {
+      "locator": "B.1/1",
+      "label": "DNA and RNA",
+      "reference": "BC-008; GE-002,007",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "BC-008",
+        "GE-002"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/2",
+      "label": "Genes",
+      "reference": "GE-003",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-003"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/3",
+      "label": "Chromosomes and genome",
+      "reference": "GE-004,005",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-004"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/4",
+      "label": "DNA replication",
+      "reference": "GE-006",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-006"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/5",
+      "label": "Transcription",
+      "reference": "GE-008",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-008"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/6",
+      "label": "Translation and genetic code",
+      "reference": "GE-009,010",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-009"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/7",
+      "label": "Gene regulation",
+      "reference": "GE-011",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-011"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/8",
+      "label": "Alleles and genotype",
+      "reference": "GE-012,013",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-012"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/9",
+      "label": "Mendelian inheritance",
+      "reference": "GE-014,015,016",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-014"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/10",
+      "label": "Polygenic traits",
+      "reference": "GE-017",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-017"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/11",
+      "label": "Mutation",
+      "reference": "GE-018",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-018"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/12",
+      "label": "Recombination",
+      "reference": "GE-019; CB-024",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-019",
+        "CB-024"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/13",
+      "label": "Genetic variation",
+      "reference": "GE-020; EV-001",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-020",
+        "EV-001"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/14",
+      "label": "Gene–environment interaction",
+      "reference": "GE-021",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-021"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/15",
+      "label": "Epigenetic regulation",
+      "reference": "GE-022",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/16",
+      "label": "DNA methylation",
+      "reference": "GE-022",
+      "disposition": "Specialist depth",
+      "provisionalRefs": [
+        "GE-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/17",
+      "label": "Histone modifications",
+      "reference": "GE-022",
+      "disposition": "Specialist depth",
+      "provisionalRefs": [
+        "GE-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/18",
+      "label": "Chromatin accessibility",
+      "reference": "GE-022; GE-011",
+      "disposition": "Specialist depth",
+      "provisionalRefs": [
+        "GE-022",
+        "GE-011"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/19",
+      "label": "Noncoding RNA regulation",
+      "reference": "GE-007,011",
+      "disposition": "Specialist depth",
+      "provisionalRefs": [
+        "GE-007"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/20",
+      "label": "Cell differentiation",
+      "reference": "CB-025; SCI-HB-008",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "CB-025"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/21",
+      "label": "Epigenetic reprogramming",
+      "reference": "GE-022; CB-025",
+      "disposition": "Specialist depth",
+      "provisionalRefs": [
+        "GE-022",
+        "CB-025"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/22",
+      "label": "Transgenerational inheritance",
+      "reference": "GE-022",
+      "disposition": "Specialist depth",
+      "provisionalRefs": [
+        "GE-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/23",
+      "label": "Population genetics",
+      "reference": "GE-023; EV-005,006",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-023",
+        "EV-005"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/24",
+      "label": "Genetic conditions and privacy",
+      "reference": "GE-024; BT-022",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "GE-024",
+        "BT-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/25",
+      "label": "Gene editing",
+      "reference": "BT-015,016",
+      "disposition": "Reuse",
+      "provisionalRefs": [
+        "BT-015"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.1/26",
+      "label": "Genetic evidence literacy",
+      "reference": "GE-024; BT-022",
+      "disposition": "Specialist depth",
+      "provisionalRefs": [
+        "GE-024",
+        "BT-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/1",
+      "label": "Neurons",
+      "reference": "SCI-HB-006",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/2",
+      "label": "Glial cells",
+      "reference": "SCI-HB-006",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/3",
+      "label": "Electrical signaling",
+      "reference": "SCI-HB-006",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/4",
+      "label": "Synaptic transmission",
+      "reference": "SCI-HB-006",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/5",
+      "label": "Central and peripheral nervous systems",
+      "reference": "SCI-HB-006",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/6",
+      "label": "Sensory processing",
+      "reference": "SCI-HB-001,006",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/7",
+      "label": "Reflexes and voluntary movement",
+      "reference": "SCI-HB-006",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/8",
+      "label": "Motor coordination",
+      "reference": "SCI-HB-002,006",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/9",
+      "label": "Neuroplasticity and skill learning",
+      "reference": "MI-07.4A rows 53–58",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/10",
+      "label": "Musculoskeletal function",
+      "reference": "SCI-HB-002",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/11",
+      "label": "Digestion and absorption",
+      "reference": "SCI-HB-003",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/12",
+      "label": "Ventilation and gas exchange",
+      "reference": "SCI-HB-004",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/13",
+      "label": "Circulation",
+      "reference": "SCI-HB-005",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/14",
+      "label": "Cellular energy metabolism",
+      "reference": "BC-009–011",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "BC-009"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/15",
+      "label": "Homeostasis and feedback",
+      "reference": "SCI-HB-010",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/16",
+      "label": "Renal filtration and fluid balance",
+      "reference": "FL-008; SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "FL-008"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/17",
+      "label": "Endocrine signaling",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/18",
+      "label": "Thermoregulation",
+      "reference": "SCI-HB-010",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/19",
+      "label": "Interoception",
+      "reference": "SCI-HB-001,010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/20",
+      "label": "Autonomic regulation",
+      "reference": "SCI-HB-006,010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/21",
+      "label": "Sympathetic and parasympathetic pathways",
+      "reference": "SCI-HB-006,010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/22",
+      "label": "HPA axis",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/23",
+      "label": "Acute stress response",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/24",
+      "label": "Chronic stress and allostatic load",
+      "reference": "SCI-HB-010",
+      "disposition": "gap",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/25",
+      "label": "Recovery and regulation",
+      "reference": "SCI-HB-010; MI-07.4A emotional regulation",
+      "disposition": "related",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/26",
+      "label": "Social buffering and co-regulation",
+      "reference": "MI-07.4A emotional regulation",
+      "disposition": "related",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/27",
+      "label": "Circadian rhythms",
+      "reference": "SCI-HB-010",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/28",
+      "label": "Central and peripheral biological clocks",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/29",
+      "label": "Light entrainment",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/30",
+      "label": "Melatonin and timing",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/31",
+      "label": "Sleep pressure",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/32",
+      "label": "Sleep stages",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/33",
+      "label": "Sleep and memory consolidation",
+      "reference": "Living Memory row 4; MI-07.4A row 57",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/34",
+      "label": "Developmental sleep variation",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.2/35",
+      "label": "Chronotype",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/1",
+      "label": "Macronutrients",
+      "reference": "SCI-HB-011; BC-002–004",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "BC-002"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/2",
+      "label": "Micronutrients",
+      "reference": "SCI-HB-011",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/3",
+      "label": "Water and hydration",
+      "reference": "BC-001; SCI-HB-011",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "BC-001"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/4",
+      "label": "Dietary fibre",
+      "reference": "SCI-HB-011",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/6",
+      "label": "Nutrient bioavailability",
+      "reference": "SCI-HB-003,011",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/7",
+      "label": "Food diversity and dietary patterns",
+      "reference": "SCI-HB-011",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/8",
+      "label": "Food preparation and nutrient changes",
+      "reference": "BC-006,014; SCI-HB-011",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "BC-006"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/9",
+      "label": "Food safety and storage",
+      "reference": "MI-014,015",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-014"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/10",
+      "label": "Nutrition evidence literacy",
+      "reference": "SCI-HB-011",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/11",
+      "label": "Microbial diversity",
+      "reference": "MI-001–006",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "MI-001"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/12",
+      "label": "Microbiomes",
+      "reference": "MI-010",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "MI-010"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/13",
+      "label": "Microbial symbiosis",
+      "reference": "MI-011",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "MI-011"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/14",
+      "label": "Food fermentation",
+      "reference": "MI-013; BT-002; BC-013",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "MI-013",
+        "BT-002",
+        "BC-013"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/15",
+      "label": "Gut microbial ecology",
+      "reference": "MI-010",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-010"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/16",
+      "label": "Microbial metabolites",
+      "reference": "MI-009,010",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-009"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/17",
+      "label": "Microbiome and immunity",
+      "reference": "MI-010; SCI-HB-007",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-010"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/18",
+      "label": "Gut–brain communication",
+      "reference": "MI-010; SCI-HB-006",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-010"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/19",
+      "label": "Probiotics and prebiotics",
+      "reference": "MI-010,013",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-010"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/20",
+      "label": "Microbiome variability and evidence",
+      "reference": "MI-010",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-010"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/21",
+      "label": "Physical and chemical barriers",
+      "reference": "SCI-HB-007",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/22",
+      "label": "Innate immunity",
+      "reference": "SCI-HB-007",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/23",
+      "label": "Adaptive immunity",
+      "reference": "SCI-HB-007",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/24",
+      "label": "Antigens and antibodies",
+      "reference": "SCI-HB-007",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/25",
+      "label": "Immune memory",
+      "reference": "SCI-HB-007",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/26",
+      "label": "Vaccination principles",
+      "reference": "SCI-HB-007; BT-009",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "BT-009"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/27",
+      "label": "Inflammation",
+      "reference": "SCI-HB-007",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/28",
+      "label": "Allergy and autoimmunity",
+      "reference": "SCI-HB-007",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/29",
+      "label": "Pathogens and transmission",
+      "reference": "MI-014",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "MI-014"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/30",
+      "label": "Antimicrobial resistance",
+      "reference": "MI-016; BT-008",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "MI-016",
+        "BT-008"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/31",
+      "label": "Air pollution and exposure",
+      "reference": "EC-026; SCI-HB-004",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "EC-026"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/32",
+      "label": "Water quality and sanitation",
+      "reference": "EC-026; MI-015",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "EC-026",
+        "MI-015"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/33",
+      "label": "Food contamination",
+      "reference": "MI-014,015",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-014"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/34",
+      "label": "Heat and climate-related health",
+      "reference": "EC-028; SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "EC-028"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/35",
+      "label": "Noise and sensory health",
+      "reference": "SCI-HB-001; EC-026",
+      "disposition": "related",
+      "provisionalRefs": [
+        "EC-026"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/36",
+      "label": "Exposure dose and duration",
+      "reference": "EC-026",
+      "disposition": "gap",
+      "provisionalRefs": [
+        "EC-026"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/37",
+      "label": "Environmental health inequities",
+      "reference": "EC-031",
+      "disposition": "gap",
+      "provisionalRefs": [
+        "EC-031"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/38",
+      "label": "One Health",
+      "reference": "MI-014; EC-031",
+      "disposition": "gap",
+      "provisionalRefs": [
+        "MI-014",
+        "EC-031"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.3/39",
+      "label": "Community prevention and public health",
+      "reference": "MI-015; SCI-HB-007",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "MI-015"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/1",
+      "label": "Variation",
+      "reference": "EV-001; GE-020",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-001",
+        "GE-020"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/2",
+      "label": "Inheritance",
+      "reference": "EV-002; GE-001",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-002",
+        "GE-001"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/3",
+      "label": "Natural selection",
+      "reference": "EV-003",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-003"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/4",
+      "label": "Adaptation",
+      "reference": "EV-004",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-004"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/5",
+      "label": "Genetic drift",
+      "reference": "EV-005",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-005"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/6",
+      "label": "Gene flow",
+      "reference": "EV-006",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-006"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/7",
+      "label": "Speciation",
+      "reference": "EV-007",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-007"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/8",
+      "label": "Common ancestry",
+      "reference": "EV-008",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-008"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/9",
+      "label": "Phylogenetic trees",
+      "reference": "EV-009",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-009"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/10",
+      "label": "Fossil evidence",
+      "reference": "EV-010",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-010"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/11",
+      "label": "Comparative anatomy",
+      "reference": "EV-011",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-011"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/12",
+      "label": "Molecular evidence",
+      "reference": "EV-012",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-012"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/13",
+      "label": "Extinction",
+      "reference": "EV-013",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "EV-013"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/14",
+      "label": "Human evolution",
+      "reference": "EV-008,011,012",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "EV-008"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/15",
+      "label": "Cell cycle and division",
+      "reference": "CB-022,023",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "CB-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/16",
+      "label": "Meiosis and gametes",
+      "reference": "CB-024; SCI-HB-009",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "CB-024"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/17",
+      "label": "Fertilization",
+      "reference": "SCI-HB-009",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/18",
+      "label": "Embryonic development",
+      "reference": "SCI-HB-009",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/20",
+      "label": "Stem cells",
+      "reference": "CB-026; BT-017",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "CB-026",
+        "BT-017"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/21",
+      "label": "Tissue and organ formation",
+      "reference": "CB-027",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "CB-027"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/22",
+      "label": "Cell signaling in development",
+      "reference": "CB-028",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "CB-028"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/23",
+      "label": "Growth and maturation",
+      "reference": "SCI-HB-008",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/24",
+      "label": "Puberty and developmental variation",
+      "reference": "SCI-HB-009",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/25",
+      "label": "Developmental timing and sensitive periods",
+      "reference": "SCI-HB-008; MI-07.4A row 56",
+      "disposition": "related",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/28",
+      "label": "Individual physiological variation",
+      "reference": "SCI-HB-010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/29",
+      "label": "Developmental diversity",
+      "reference": "SCI-HB-008",
+      "disposition": "reuse",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/30",
+      "label": "Phenotypic plasticity",
+      "reference": "GE-021; EV-004",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "GE-021",
+        "EV-004"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/31",
+      "label": "Human variation and anti-essentialism",
+      "reference": "GE-020; EV-001",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "GE-020",
+        "EV-001"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/32",
+      "label": "Life cycles",
+      "reference": "FL-011,012",
+      "disposition": "reuse",
+      "provisionalRefs": [
+        "FL-011"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/33",
+      "label": "Cellular senescence",
+      "reference": "CB-022",
+      "disposition": "gap",
+      "provisionalRefs": [
+        "CB-022"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/34",
+      "label": "DNA damage and repair",
+      "reference": "GE-006,018",
+      "disposition": "depth",
+      "provisionalRefs": [
+        "GE-006"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/35",
+      "label": "Telomeres and ageing",
+      "reference": "GE-004",
+      "disposition": "gap",
+      "provisionalRefs": [
+        "GE-004"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/36",
+      "label": "Age-related physiological changes",
+      "reference": "SCI-HB-008,010",
+      "disposition": "depth",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/37",
+      "label": "Lifespan and healthspan",
+      "reference": "SCI-HB-008",
+      "disposition": "gap",
+      "provisionalRefs": [],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/38",
+      "label": "Death and decomposition",
+      "reference": "MI-012; EC-011",
+      "disposition": "related",
+      "provisionalRefs": [
+        "MI-012",
+        "EC-011"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    },
+    {
+      "locator": "B.4/39",
+      "label": "Intergenerational continuity",
+      "reference": "FL-012; EV-002",
+      "disposition": "related",
+      "provisionalRefs": [
+        "FL-012",
+        "EV-002"
+      ],
+      "status": "draft",
+      "note": "Original reference retained; abbreviated ranges and comma references not expanded in this pass."
+    }
+  ],
+  "source": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+  "notes": "Retained 135 Atlas locators; omitted four superseded locators per structural ledger. Original references are candidate links, not ownership approval."
+}

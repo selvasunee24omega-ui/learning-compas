@@ -1,0 +1,44 @@
+name: Verify
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Audit Living Library inventory
+        run: node scripts/inventory-library.mjs
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+
+      - run: node scripts/import-math.mjs
+      - run: npm run validate:toolkit
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+      - name: Verify isolated contextual inquiry candidates
+        run: |
+          fixture_dir=$(mktemp -d)
+          trap 'rm -rf "$fixture_dir"' EXIT
+          npx vite build --mode contextual-test --outDir "$fixture_dir/dist"
+          COMPASS_TEST_CONTEXTUAL=1 COMPASS_TEST_TOOLKIT_DIST="$fixture_dir/dist" npx playwright test --grep 'contextual candidate fixture'
+      - run: npx playwright test --config playwright.family.config.ts
+      - run: npx playwright test --config playwright.timeline.config.ts
+      - run: node tests/run-toolkit-browser.mjs
+      - name: Run inherited journal and adaptive regressions
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4190 --strictPort &
+          preview_pid=$!
+          trap 'kill "$preview_pid" 2>/dev/null || true' EXIT
+          for attempt in {1..30}; do
+            if curl --silent --fail http://127.0.0.1:4190/ > /dev/null; then break; fi
+            sleep 1
+          done
+          export JOURNAL_TEST_URL=http://127.0.0.1:4190/
+          node tests/journal-review.cjs
+          node tests/adaptive-inquiry.cjs

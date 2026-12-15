@@ -1,0 +1,3577 @@
+{
+  "status": "draft",
+  "records": [
+    {
+      "id": "science-vocab:001",
+      "term": "living",
+      "conceptIds": [
+        "science:SCI-LS-001"
+      ],
+      "status": "draft",
+      "definition": "Showing the processes characteristic of life, even if temporarily inactive.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:002",
+      "term": "organism",
+      "conceptIds": [
+        "science:SCI-LS-001",
+        "science:SCI-EC-004"
+      ],
+      "status": "draft",
+      "definition": "An individual living thing.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:003",
+      "term": "dormant",
+      "conceptIds": [
+        "science:SCI-LS-001"
+      ],
+      "status": "draft",
+      "definition": "Temporarily inactive or growing very slowly.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:004",
+      "term": "resource",
+      "conceptIds": [
+        "science:SCI-LS-002",
+        "science:SCI-EC-001"
+      ],
+      "status": "draft",
+      "definition": "Something available for use to meet a need.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:005",
+      "term": "habitat",
+      "conceptIds": [
+        "science:SCI-LS-002",
+        "science:SCI-EC-001",
+        "science:SCI-EC-012"
+      ],
+      "status": "draft",
+      "definition": "The place and conditions in which an organism lives.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:006",
+      "term": "nutrient",
+      "conceptIds": [
+        "science:SCI-LS-002",
+        "science:SCI-LS-009",
+        "science:SCI-EC-008",
+        "science:SCI-HB-003",
+        "science:SCI-HB-011"
+      ],
+      "status": "draft",
+      "definition": "A substance an organism needs for growth or functioning.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:007",
+      "term": "cell",
+      "conceptIds": [
+        "science:SCI-LS-003",
+        "science:SCI-HB-008"
+      ],
+      "status": "draft",
+      "definition": "A basic structural and functional unit of life.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:008",
+      "term": "membrane",
+      "conceptIds": [
+        "science:SCI-LS-003"
+      ],
+      "status": "draft",
+      "definition": "A thin boundary that separates regions, such as the inside and outside of a cell.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:009",
+      "term": "microscope",
+      "conceptIds": [
+        "science:SCI-LS-003"
+      ],
+      "status": "draft",
+      "definition": "An instrument for viewing objects too small to see clearly unaided.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:010",
+      "term": "tissue",
+      "conceptIds": [
+        "science:SCI-LS-004"
+      ],
+      "status": "draft",
+      "definition": "A group of cells organized to perform functions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:011",
+      "term": "organ",
+      "conceptIds": [
+        "science:SCI-LS-004"
+      ],
+      "status": "draft",
+      "definition": "A body part made of tissues working together.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:012",
+      "term": "function",
+      "conceptIds": [
+        "science:SCI-LS-004"
+      ],
+      "status": "draft",
+      "definition": "The role or activity of a part or process.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:013",
+      "term": "root",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "status": "draft",
+      "definition": "A plant organ usually involved in anchoring and absorbing water and minerals.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:014",
+      "term": "stem",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "status": "draft",
+      "definition": "A plant organ that supports other parts and transports materials.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:015",
+      "term": "leaf",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "status": "draft",
+      "definition": "A plant organ commonly involved in photosynthesis and gas exchange.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:016",
+      "term": "seed",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "status": "draft",
+      "definition": "A structure containing a plant embryo and protective covering.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:017",
+      "term": "germination",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "status": "draft",
+      "definition": "The beginning of growth from a seed.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:018",
+      "term": "seedling",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "status": "draft",
+      "definition": "A young plant that has developed from a seed.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:019",
+      "term": "light",
+      "conceptIds": [
+        "science:SCI-LS-007",
+        "science:SCI-WE-004",
+        "science:SCI-ES-016"
+      ],
+      "status": "draft",
+      "definition": "Visible electromagnetic radiation; in broader physics, electromagnetic radiation may also be called light.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:020",
+      "term": "carbon dioxide",
+      "conceptIds": [
+        "science:SCI-LS-007"
+      ],
+      "status": "draft",
+      "definition": "A gas made of molecules containing one carbon and two oxygen atoms.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:021",
+      "term": "photosynthesis",
+      "conceptIds": [
+        "science:SCI-LS-007"
+      ],
+      "status": "draft",
+      "definition": "A process using light energy to make organic substances from carbon dioxide; plants release oxygen in this process.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:022",
+      "term": "cellular respiration",
+      "conceptIds": [
+        "science:SCI-LS-008"
+      ],
+      "status": "draft",
+      "definition": "Cellular processes that transfer energy from fuel molecules into usable forms such as ATP.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:023",
+      "term": "energy",
+      "conceptIds": [
+        "science:SCI-LS-008",
+        "science:SCI-EN-001",
+        "science:SCI-EN-003",
+        "science:SCI-EN-006",
+        "science:SCI-WE-011"
+      ],
+      "status": "draft",
+      "definition": "A measurable physical quantity transferred or transformed in processes.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:024",
+      "term": "glucose",
+      "conceptIds": [
+        "science:SCI-LS-008"
+      ],
+      "status": "draft",
+      "definition": "A simple sugar used by many cells as a fuel and building material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:025",
+      "term": "transport",
+      "conceptIds": [
+        "science:SCI-LS-009"
+      ],
+      "status": "draft",
+      "definition": "Movement of substances or objects from one place to another.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:026",
+      "term": "water",
+      "conceptIds": [
+        "science:SCI-LS-009"
+      ],
+      "status": "draft",
+      "definition": "A substance whose molecules contain two hydrogen atoms and one oxygen atom.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:027",
+      "term": "reproduction",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-HB-009"
+      ],
+      "status": "draft",
+      "definition": "Processes by which organisms produce new individuals.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:028",
+      "term": "offspring",
+      "conceptIds": [
+        "science:SCI-LS-010"
+      ],
+      "status": "draft",
+      "definition": "New individuals produced by reproduction.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:029",
+      "term": "life cycle",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-HB-009"
+      ],
+      "status": "draft",
+      "definition": "The sequence of developmental stages in an organism's life.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:030",
+      "term": "inheritance",
+      "conceptIds": [
+        "science:SCI-LS-011"
+      ],
+      "status": "draft",
+      "definition": "Transmission of biological information and traits between generations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:031",
+      "term": "gene",
+      "conceptIds": [
+        "science:SCI-LS-011"
+      ],
+      "status": "draft",
+      "definition": "A DNA sequence contributing to a functional product or biological function.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:032",
+      "term": "trait",
+      "conceptIds": [
+        "science:SCI-LS-011",
+        "science:SCI-LS-012",
+        "science:SCI-LS-013"
+      ],
+      "status": "draft",
+      "definition": "A characteristic of an organism.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:033",
+      "term": "variation",
+      "conceptIds": [
+        "science:SCI-LS-012"
+      ],
+      "status": "draft",
+      "definition": "Differences among individuals or observations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:034",
+      "term": "population",
+      "conceptIds": [
+        "science:SCI-LS-012",
+        "science:SCI-EC-002",
+        "science:SCI-SI-010"
+      ],
+      "status": "draft",
+      "definition": "Individuals of the same species living in a defined area at a given time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:035",
+      "term": "adaptation",
+      "conceptIds": [
+        "science:SCI-LS-013"
+      ],
+      "status": "draft",
+      "definition": "An inherited feature that contributes to survival or reproduction in a particular environment; also the evolutionary process producing such features.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:036",
+      "term": "environment",
+      "conceptIds": [
+        "science:SCI-LS-013",
+        "science:SCI-EC-004"
+      ],
+      "status": "draft",
+      "definition": "The surroundings and conditions affecting an organism or system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:037",
+      "term": "generation",
+      "conceptIds": [
+        "science:SCI-LS-014"
+      ],
+      "status": "draft",
+      "definition": "A group of individuals at a similar stage in a sequence of descent.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:038",
+      "term": "selection",
+      "conceptIds": [
+        "science:SCI-LS-014"
+      ],
+      "status": "draft",
+      "definition": "In evolution, differences in reproductive success associated with heritable variation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:039",
+      "term": "evolution",
+      "conceptIds": [
+        "science:SCI-LS-014"
+      ],
+      "status": "draft",
+      "definition": "Change in inherited characteristics of populations across generations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:040",
+      "term": "classification",
+      "conceptIds": [
+        "science:SCI-LS-015",
+        "science:SCI-SI-002"
+      ],
+      "status": "draft",
+      "definition": "Grouping things according to stated characteristics or criteria.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:041",
+      "term": "feature",
+      "conceptIds": [
+        "science:SCI-LS-015",
+        "science:SCI-SI-001"
+      ],
+      "status": "draft",
+      "definition": "An observable or identifiable characteristic.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:042",
+      "term": "criterion",
+      "conceptIds": [
+        "science:SCI-LS-015",
+        "science:SCI-SI-002"
+      ],
+      "status": "draft",
+      "definition": "A rule or standard used to make a judgment or grouping.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:043",
+      "term": "microorganism",
+      "conceptIds": [
+        "science:SCI-LS-016"
+      ],
+      "status": "draft",
+      "definition": "An organism generally too small to see clearly without magnification.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:044",
+      "term": "yeast",
+      "conceptIds": [
+        "science:SCI-LS-016"
+      ],
+      "status": "draft",
+      "definition": "A fungus that typically grows as single cells.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:045",
+      "term": "bacterium",
+      "conceptIds": [
+        "science:SCI-LS-016"
+      ],
+      "status": "draft",
+      "definition": "A single-celled organism belonging to the domain Bacteria.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:046",
+      "term": "shelter",
+      "conceptIds": [
+        "science:SCI-EC-001"
+      ],
+      "status": "draft",
+      "definition": "A place or structure providing protection from environmental conditions or danger.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:047",
+      "term": "species",
+      "conceptIds": [
+        "science:SCI-EC-002",
+        "science:SCI-EC-003",
+        "science:SCI-EC-009"
+      ],
+      "status": "draft",
+      "definition": "A group of organisms classified as a distinct biological kind; criteria vary among organisms.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:048",
+      "term": "area",
+      "conceptIds": [
+        "science:SCI-EC-002",
+        "science:SCI-FM-011"
+      ],
+      "status": "draft",
+      "definition": "The extent of a surface, measured in square units.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:049",
+      "term": "community",
+      "conceptIds": [
+        "science:SCI-EC-003",
+        "science:SCI-EC-011"
+      ],
+      "status": "draft",
+      "definition": "Populations of different species living and interacting in an area.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:050",
+      "term": "interaction",
+      "conceptIds": [
+        "science:SCI-EC-003",
+        "science:SCI-EC-010",
+        "science:SCI-MT-014"
+      ],
+      "status": "draft",
+      "definition": "An effect or influence between entities or processes.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:051",
+      "term": "ecosystem",
+      "conceptIds": [
+        "science:SCI-EC-004"
+      ],
+      "status": "draft",
+      "definition": "A community of organisms together with its physical environment and their interactions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:052",
+      "term": "producer",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "definition": "An organism that makes organic matter from inorganic materials using light or chemical energy.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:053",
+      "term": "consumer",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "definition": "An organism obtaining organic matter by feeding on other organisms or their products.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:054",
+      "term": "food chain",
+      "conceptIds": [
+        "science:SCI-EC-005"
+      ],
+      "status": "draft",
+      "definition": "A sequence showing feeding relationships and energy transfer.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:055",
+      "term": "food web",
+      "conceptIds": [
+        "science:SCI-EC-006"
+      ],
+      "status": "draft",
+      "definition": "A network of interconnected feeding relationships.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:056",
+      "term": "predator",
+      "conceptIds": [
+        "science:SCI-EC-006"
+      ],
+      "status": "draft",
+      "definition": "An organism that hunts and feeds on other organisms.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:057",
+      "term": "prey",
+      "conceptIds": [
+        "science:SCI-EC-006"
+      ],
+      "status": "draft",
+      "definition": "An organism hunted or eaten by a predator.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:058",
+      "term": "decomposition",
+      "conceptIds": [
+        "science:SCI-EC-007"
+      ],
+      "status": "draft",
+      "definition": "Breakdown of dead organic material into simpler substances.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:059",
+      "term": "organic matter",
+      "conceptIds": [
+        "science:SCI-EC-007",
+        "science:SCI-ES-001"
+      ],
+      "status": "draft",
+      "definition": "Material derived from organisms, including their remains and products.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:060",
+      "term": "decomposer",
+      "conceptIds": [
+        "science:SCI-EC-007"
+      ],
+      "status": "draft",
+      "definition": "An organism that breaks down dead organic matter.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:061",
+      "term": "cycle",
+      "conceptIds": [
+        "science:SCI-EC-008"
+      ],
+      "status": "draft",
+      "definition": "A sequence of processes that repeats or returns material through a system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:062",
+      "term": "matter",
+      "conceptIds": [
+        "science:SCI-EC-008"
+      ],
+      "status": "draft",
+      "definition": "Physical substance that has mass and occupies space.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:063",
+      "term": "biodiversity",
+      "conceptIds": [
+        "science:SCI-EC-009"
+      ],
+      "status": "draft",
+      "definition": "Variety of life at genetic, species and ecosystem levels.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:064",
+      "term": "richness",
+      "conceptIds": [
+        "science:SCI-EC-009"
+      ],
+      "status": "draft",
+      "definition": "The number of distinct kinds present, such as species in an area.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:065",
+      "term": "symbiosis",
+      "conceptIds": [
+        "science:SCI-EC-010"
+      ],
+      "status": "draft",
+      "definition": "A close association between organisms of different species.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:066",
+      "term": "host",
+      "conceptIds": [
+        "science:SCI-EC-010"
+      ],
+      "status": "draft",
+      "definition": "An organism in or on which another organism lives or obtains resources.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:067",
+      "term": "succession",
+      "conceptIds": [
+        "science:SCI-EC-011"
+      ],
+      "status": "draft",
+      "definition": "Change in the composition of an ecological community over time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:068",
+      "term": "disturbance",
+      "conceptIds": [
+        "science:SCI-EC-011"
+      ],
+      "status": "draft",
+      "definition": "An event that alters environmental conditions or community structure.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:069",
+      "term": "conservation",
+      "conceptIds": [
+        "science:SCI-EC-012",
+        "science:SCI-MT-016",
+        "science:SCI-EN-006"
+      ],
+      "status": "draft",
+      "definition": "Protection and responsible management of nature; in physics, constancy of a quantity in an isolated system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:070",
+      "term": "pollution",
+      "conceptIds": [
+        "science:SCI-EC-012"
+      ],
+      "status": "draft",
+      "definition": "Introduction of substances or energy that cause harmful environmental changes.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:071",
+      "term": "material",
+      "conceptIds": [
+        "science:SCI-MT-001",
+        "science:SCI-WE-012"
+      ],
+      "status": "draft",
+      "definition": "A substance or combination of substances from which something is made.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:072",
+      "term": "property",
+      "conceptIds": [
+        "science:SCI-MT-001"
+      ],
+      "status": "draft",
+      "definition": "A characteristic of a substance, object or system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:073",
+      "term": "absorbency",
+      "conceptIds": [
+        "science:SCI-MT-001"
+      ],
+      "status": "draft",
+      "definition": "Ability of a material to take up a liquid.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:074",
+      "term": "solid",
+      "conceptIds": [
+        "science:SCI-MT-002"
+      ],
+      "status": "draft",
+      "definition": "A state of matter with a relatively fixed shape and volume.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:075",
+      "term": "liquid",
+      "conceptIds": [
+        "science:SCI-MT-002"
+      ],
+      "status": "draft",
+      "definition": "A state of matter with relatively fixed volume but shape that follows its container.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:076",
+      "term": "gas",
+      "conceptIds": [
+        "science:SCI-MT-002",
+        "science:SCI-ES-008"
+      ],
+      "status": "draft",
+      "definition": "A state of matter that expands to fill its available container.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:077",
+      "term": "particle",
+      "conceptIds": [
+        "science:SCI-MT-003"
+      ],
+      "status": "draft",
+      "definition": "A small discrete unit used to describe matter or physical systems.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:078",
+      "term": "motion",
+      "conceptIds": [
+        "science:SCI-MT-003",
+        "science:SCI-FM-007"
+      ],
+      "status": "draft",
+      "definition": "Change of position relative to a reference over time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:079",
+      "term": "spacing",
+      "conceptIds": [
+        "science:SCI-MT-003"
+      ],
+      "status": "draft",
+      "definition": "Distance or gaps between objects or particles.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:080",
+      "term": "mixture",
+      "conceptIds": [
+        "science:SCI-MT-004"
+      ],
+      "status": "draft",
+      "definition": "A combination of substances not chemically combined into a single substance.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:081",
+      "term": "component",
+      "conceptIds": [
+        "science:SCI-MT-004"
+      ],
+      "status": "draft",
+      "definition": "A constituent part of a mixture or system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:082",
+      "term": "composition",
+      "conceptIds": [
+        "science:SCI-MT-004",
+        "science:SCI-MT-012",
+        "science:SCI-ES-003"
+      ],
+      "status": "draft",
+      "definition": "The kinds and proportions of constituents in a material or system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:083",
+      "term": "separation",
+      "conceptIds": [
+        "science:SCI-MT-005"
+      ],
+      "status": "draft",
+      "definition": "A process of isolating components from one another.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:084",
+      "term": "filter",
+      "conceptIds": [
+        "science:SCI-MT-005"
+      ],
+      "status": "draft",
+      "definition": "A device or material that selectively allows some components to pass through.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:085",
+      "term": "sieve",
+      "conceptIds": [
+        "science:SCI-MT-005"
+      ],
+      "status": "draft",
+      "definition": "A tool with openings that separates particles by size.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:086",
+      "term": "solution",
+      "conceptIds": [
+        "science:SCI-MT-006"
+      ],
+      "status": "draft",
+      "definition": "A homogeneous mixture of substances.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:087",
+      "term": "solute",
+      "conceptIds": [
+        "science:SCI-MT-006"
+      ],
+      "status": "draft",
+      "definition": "A substance dissolved in a solvent.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:088",
+      "term": "solvent",
+      "conceptIds": [
+        "science:SCI-MT-006"
+      ],
+      "status": "draft",
+      "definition": "A substance in which another substance dissolves.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:089",
+      "term": "solubility",
+      "conceptIds": [
+        "science:SCI-MT-007"
+      ],
+      "status": "draft",
+      "definition": "The amount of a substance that can dissolve under specified conditions at equilibrium.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:090",
+      "term": "saturation",
+      "conceptIds": [
+        "science:SCI-MT-007"
+      ],
+      "status": "draft",
+      "definition": "A condition in which a solution contains the equilibrium maximum dissolved solute under given conditions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:091",
+      "term": "dissolve",
+      "conceptIds": [
+        "science:SCI-MT-007"
+      ],
+      "status": "draft",
+      "definition": "To become dispersed at molecular or ionic scale in a solvent.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:092",
+      "term": "physical change",
+      "conceptIds": [
+        "science:SCI-MT-008"
+      ],
+      "status": "draft",
+      "definition": "A change that does not alter the chemical identity of a substance.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:093",
+      "term": "shape",
+      "conceptIds": [
+        "science:SCI-MT-008"
+      ],
+      "status": "draft",
+      "definition": "The form or outline of an object.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:094",
+      "term": "state",
+      "conceptIds": [
+        "science:SCI-MT-008"
+      ],
+      "status": "draft",
+      "definition": "A condition or form of a system, such as a phase of matter.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:095",
+      "term": "chemical change",
+      "conceptIds": [
+        "science:SCI-MT-009"
+      ],
+      "status": "draft",
+      "definition": "A change involving formation of chemically different substances.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:096",
+      "term": "reactant",
+      "conceptIds": [
+        "science:SCI-MT-009",
+        "science:SCI-MT-015"
+      ],
+      "status": "draft",
+      "definition": "A substance consumed or transformed in a chemical reaction.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:097",
+      "term": "product",
+      "conceptIds": [
+        "science:SCI-MT-009",
+        "science:SCI-MT-015"
+      ],
+      "status": "draft",
+      "definition": "A substance formed in a chemical reaction.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:098",
+      "term": "atom",
+      "conceptIds": [
+        "science:SCI-MT-010",
+        "science:SCI-MT-011",
+        "science:SCI-MT-014"
+      ],
+      "status": "draft",
+      "definition": "The smallest unit of an element retaining its chemical identity.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:099",
+      "term": "nucleus",
+      "conceptIds": [
+        "science:SCI-MT-010"
+      ],
+      "status": "draft",
+      "definition": "The central region of an atom containing protons and usually neutrons; in cells, a distinct organelle containing genetic material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:100",
+      "term": "electron",
+      "conceptIds": [
+        "science:SCI-MT-010"
+      ],
+      "status": "draft",
+      "definition": "A negatively charged elementary particle.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:101",
+      "term": "element",
+      "conceptIds": [
+        "science:SCI-MT-011",
+        "science:SCI-MT-012"
+      ],
+      "status": "draft",
+      "definition": "A substance whose atoms have the same number of protons.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:102",
+      "term": "symbol",
+      "conceptIds": [
+        "science:SCI-MT-011"
+      ],
+      "status": "draft",
+      "definition": "A conventional sign representing an entity or quantity.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:103",
+      "term": "compound",
+      "conceptIds": [
+        "science:SCI-MT-012"
+      ],
+      "status": "draft",
+      "definition": "A substance containing atoms of different elements chemically combined in characteristic proportions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:104",
+      "term": "periodic table",
+      "conceptIds": [
+        "science:SCI-MT-013"
+      ],
+      "status": "draft",
+      "definition": "An arrangement of chemical elements by atomic number and recurring properties.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:105",
+      "term": "group",
+      "conceptIds": [
+        "science:SCI-MT-013",
+        "science:SCI-SI-002"
+      ],
+      "status": "draft",
+      "definition": "A collection sharing a characteristic; in the periodic table, a vertical column.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:106",
+      "term": "pattern",
+      "conceptIds": [
+        "science:SCI-MT-013",
+        "science:SCI-ES-007",
+        "science:SCI-SI-005"
+      ],
+      "status": "draft",
+      "definition": "A recognizable regularity or arrangement.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:107",
+      "term": "bond",
+      "conceptIds": [
+        "science:SCI-MT-014"
+      ],
+      "status": "draft",
+      "definition": "An interaction holding atoms or ions together in a chemical structure.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:108",
+      "term": "reaction",
+      "conceptIds": [
+        "science:SCI-MT-015"
+      ],
+      "status": "draft",
+      "definition": "A process in which chemical substances are transformed.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:109",
+      "term": "mass",
+      "conceptIds": [
+        "science:SCI-MT-016",
+        "science:SCI-FM-006",
+        "science:SCI-FM-010",
+        "science:SCI-EN-004"
+      ],
+      "status": "draft",
+      "definition": "A physical quantity measuring inertia, expressed in kilograms in SI.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:110",
+      "term": "system",
+      "conceptIds": [
+        "science:SCI-MT-016",
+        "science:SCI-EN-001",
+        "science:SCI-EN-005",
+        "science:SCI-EN-011"
+      ],
+      "status": "draft",
+      "definition": "A collection of interacting parts or a defined portion of the world under study.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:111",
+      "term": "acid",
+      "conceptIds": [
+        "science:SCI-MT-017"
+      ],
+      "status": "draft",
+      "definition": "A substance that donates protons in the Brønsted–Lowry model.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:112",
+      "term": "base",
+      "conceptIds": [
+        "science:SCI-MT-017"
+      ],
+      "status": "draft",
+      "definition": "A substance that accepts protons in the Brønsted–Lowry model.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:113",
+      "term": "indicator",
+      "conceptIds": [
+        "science:SCI-MT-017"
+      ],
+      "status": "draft",
+      "definition": "A substance or measure that signals a condition, such as acidity.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:114",
+      "term": "rate",
+      "conceptIds": [
+        "science:SCI-MT-018"
+      ],
+      "status": "draft",
+      "definition": "Change in a quantity per unit of another quantity, often time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:115",
+      "term": "collision",
+      "conceptIds": [
+        "science:SCI-MT-018"
+      ],
+      "status": "draft",
+      "definition": "An encounter in which objects or particles interact over a short interval.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:116",
+      "term": "temperature",
+      "conceptIds": [
+        "science:SCI-MT-018",
+        "science:SCI-EN-007"
+      ],
+      "status": "draft",
+      "definition": "A physical quantity characterizing thermal state and determining the direction of spontaneous heat transfer.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:117",
+      "term": "equilibrium",
+      "conceptIds": [
+        "science:SCI-MT-019"
+      ],
+      "status": "draft",
+      "definition": "A state with no net change in specified macroscopic quantities under given conditions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:118",
+      "term": "reversible",
+      "conceptIds": [
+        "science:SCI-MT-019"
+      ],
+      "status": "draft",
+      "definition": "Able to proceed in the opposite direction under suitable conditions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:119",
+      "term": "dynamic",
+      "conceptIds": [
+        "science:SCI-MT-019"
+      ],
+      "status": "draft",
+      "definition": "Involving ongoing motion or change.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:120",
+      "term": "carbon",
+      "conceptIds": [
+        "science:SCI-MT-020"
+      ],
+      "status": "draft",
+      "definition": "The chemical element with atomic number six.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:121",
+      "term": "molecule",
+      "conceptIds": [
+        "science:SCI-MT-020"
+      ],
+      "status": "draft",
+      "definition": "A discrete electrically neutral group of two or more atoms bonded together.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:122",
+      "term": "organic compound",
+      "conceptIds": [
+        "science:SCI-MT-020"
+      ],
+      "status": "draft",
+      "definition": "A carbon-based compound belonging to organic chemistry, with conventional exceptions such as carbon dioxide and carbonates.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:123",
+      "term": "position",
+      "conceptIds": [
+        "science:SCI-FM-001",
+        "science:SCI-EN-005"
+      ],
+      "status": "draft",
+      "definition": "Location relative to a chosen coordinate system or reference.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:124",
+      "term": "reference",
+      "conceptIds": [
+        "science:SCI-FM-001"
+      ],
+      "status": "draft",
+      "definition": "A chosen point, object or framework used for comparison.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:125",
+      "term": "location",
+      "conceptIds": [
+        "science:SCI-FM-001"
+      ],
+      "status": "draft",
+      "definition": "The place where something is situated.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:126",
+      "term": "speed",
+      "conceptIds": [
+        "science:SCI-FM-002",
+        "science:SCI-EN-004"
+      ],
+      "status": "draft",
+      "definition": "Distance travelled per unit time, instantaneously or on average.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:127",
+      "term": "distance",
+      "conceptIds": [
+        "science:SCI-FM-002"
+      ],
+      "status": "draft",
+      "definition": "Length of a path or separation between points, depending on context.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:128",
+      "term": "time",
+      "conceptIds": [
+        "science:SCI-FM-002",
+        "science:SCI-FM-004",
+        "science:SCI-EN-003"
+      ],
+      "status": "draft",
+      "definition": "A quantity used to describe duration and sequence of events.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:129",
+      "term": "velocity",
+      "conceptIds": [
+        "science:SCI-FM-003",
+        "science:SCI-FM-004",
+        "science:SCI-FM-010"
+      ],
+      "status": "draft",
+      "definition": "Rate of change of displacement, including direction.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:130",
+      "term": "direction",
+      "conceptIds": [
+        "science:SCI-FM-003",
+        "science:SCI-FM-014",
+        "science:SCI-WE-006"
+      ],
+      "status": "draft",
+      "definition": "Orientation or sense of movement or a vector.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:131",
+      "term": "displacement",
+      "conceptIds": [
+        "science:SCI-FM-003",
+        "science:SCI-FM-012",
+        "science:SCI-EN-002"
+      ],
+      "status": "draft",
+      "definition": "Change in position from initial to final point, including direction.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:132",
+      "term": "acceleration",
+      "conceptIds": [
+        "science:SCI-FM-004",
+        "science:SCI-FM-009"
+      ],
+      "status": "draft",
+      "definition": "Rate of change of velocity with time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:133",
+      "term": "force",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-009",
+        "science:SCI-FM-011",
+        "science:SCI-EN-002"
+      ],
+      "status": "draft",
+      "definition": "An interaction capable of changing momentum, measured in newtons.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:134",
+      "term": "push",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "status": "draft",
+      "definition": "A force directed away from the agent applying it in everyday descriptions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:135",
+      "term": "pull",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "status": "draft",
+      "definition": "A force directed toward the agent applying it in everyday descriptions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:136",
+      "term": "gravity",
+      "conceptIds": [
+        "science:SCI-FM-006",
+        "science:SCI-ES-017"
+      ],
+      "status": "draft",
+      "definition": "The interaction associated with mass and energy that produces gravitational effects.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:137",
+      "term": "attraction",
+      "conceptIds": [
+        "science:SCI-FM-006"
+      ],
+      "status": "draft",
+      "definition": "An interaction tending to draw objects toward one another.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:138",
+      "term": "friction",
+      "conceptIds": [
+        "science:SCI-FM-007"
+      ],
+      "status": "draft",
+      "definition": "A force opposing relative sliding or tendency to slide between contacting surfaces.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:139",
+      "term": "surface",
+      "conceptIds": [
+        "science:SCI-FM-007"
+      ],
+      "status": "draft",
+      "definition": "The boundary or outer face of an object or material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:140",
+      "term": "balance",
+      "conceptIds": [
+        "science:SCI-FM-008"
+      ],
+      "status": "draft",
+      "definition": "A condition of stability; in static mechanics, zero net force and torque.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:141",
+      "term": "torque",
+      "conceptIds": [
+        "science:SCI-FM-008"
+      ],
+      "status": "draft",
+      "definition": "The turning effect of a force about an axis or point.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:142",
+      "term": "pivot",
+      "conceptIds": [
+        "science:SCI-FM-008"
+      ],
+      "status": "draft",
+      "definition": "A point or axis about which an object turns.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:143",
+      "term": "inertia",
+      "conceptIds": [
+        "science:SCI-FM-009"
+      ],
+      "status": "draft",
+      "definition": "The tendency of an object to resist changes in its velocity.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:144",
+      "term": "momentum",
+      "conceptIds": [
+        "science:SCI-FM-010"
+      ],
+      "status": "draft",
+      "definition": "A vector quantity equal to mass times velocity in classical mechanics.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:145",
+      "term": "pressure",
+      "conceptIds": [
+        "science:SCI-FM-011",
+        "science:SCI-ES-008"
+      ],
+      "status": "draft",
+      "definition": "Normal force per unit area.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:146",
+      "term": "buoyancy",
+      "conceptIds": [
+        "science:SCI-FM-012"
+      ],
+      "status": "draft",
+      "definition": "Upward force exerted by a fluid on an immersed object.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:147",
+      "term": "fluid",
+      "conceptIds": [
+        "science:SCI-FM-012"
+      ],
+      "status": "draft",
+      "definition": "A substance that flows, including liquids and gases.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:148",
+      "term": "lever",
+      "conceptIds": [
+        "science:SCI-FM-013"
+      ],
+      "status": "draft",
+      "definition": "A rigid bar turning about a pivot to transmit force.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:149",
+      "term": "pulley",
+      "conceptIds": [
+        "science:SCI-FM-013"
+      ],
+      "status": "draft",
+      "definition": "A wheel over which a rope or belt passes to transmit force.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:150",
+      "term": "mechanical advantage",
+      "conceptIds": [
+        "science:SCI-FM-013"
+      ],
+      "status": "draft",
+      "definition": "Ratio of output force to input force in a machine.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:151",
+      "term": "circular motion",
+      "conceptIds": [
+        "science:SCI-FM-014"
+      ],
+      "status": "draft",
+      "definition": "Movement along a circular path.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:152",
+      "term": "centre",
+      "conceptIds": [
+        "science:SCI-FM-014"
+      ],
+      "status": "draft",
+      "definition": "The point around which a circle is defined.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:153",
+      "term": "transfer",
+      "conceptIds": [
+        "science:SCI-EN-001",
+        "science:SCI-EN-006"
+      ],
+      "status": "draft",
+      "definition": "Movement of matter, energy or information between places or systems.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:154",
+      "term": "work",
+      "conceptIds": [
+        "science:SCI-EN-002",
+        "science:SCI-EN-011"
+      ],
+      "status": "draft",
+      "definition": "Energy transferred by a force acting through a displacement.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:155",
+      "term": "power",
+      "conceptIds": [
+        "science:SCI-EN-003"
+      ],
+      "status": "draft",
+      "definition": "Rate of energy transfer or work done.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:156",
+      "term": "kinetic energy",
+      "conceptIds": [
+        "science:SCI-EN-004"
+      ],
+      "status": "draft",
+      "definition": "Energy associated with motion.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:157",
+      "term": "potential energy",
+      "conceptIds": [
+        "science:SCI-EN-005"
+      ],
+      "status": "draft",
+      "definition": "Energy associated with the configuration of a system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:158",
+      "term": "thermometer",
+      "conceptIds": [
+        "science:SCI-EN-007"
+      ],
+      "status": "draft",
+      "definition": "An instrument for measuring temperature.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:159",
+      "term": "thermal",
+      "conceptIds": [
+        "science:SCI-EN-007"
+      ],
+      "status": "draft",
+      "definition": "Relating to temperature or thermal energy.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:160",
+      "term": "conduction",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "status": "draft",
+      "definition": "Transfer of thermal energy through interactions within matter without bulk movement.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:161",
+      "term": "convection",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "status": "draft",
+      "definition": "Transfer of thermal energy by bulk movement of a fluid.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:162",
+      "term": "radiation",
+      "conceptIds": [
+        "science:SCI-EN-008",
+        "science:SCI-WE-004",
+        "science:SCI-WE-016"
+      ],
+      "status": "draft",
+      "definition": "Energy emitted or transmitted as waves or particles.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:163",
+      "term": "melting",
+      "conceptIds": [
+        "science:SCI-EN-009"
+      ],
+      "status": "draft",
+      "definition": "Change from solid to liquid.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:164",
+      "term": "freezing",
+      "conceptIds": [
+        "science:SCI-EN-009"
+      ],
+      "status": "draft",
+      "definition": "Change from liquid to solid.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:165",
+      "term": "evaporation",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-ES-005"
+      ],
+      "status": "draft",
+      "definition": "Escape of molecules from a liquid surface into the gas phase.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:166",
+      "term": "efficiency",
+      "conceptIds": [
+        "science:SCI-EN-010"
+      ],
+      "status": "draft",
+      "definition": "Ratio of useful output to total input of the same quantity, often energy.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:167",
+      "term": "input",
+      "conceptIds": [
+        "science:SCI-EN-010"
+      ],
+      "status": "draft",
+      "definition": "Something supplied to a system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:168",
+      "term": "output",
+      "conceptIds": [
+        "science:SCI-EN-010"
+      ],
+      "status": "draft",
+      "definition": "Something produced or delivered by a system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:169",
+      "term": "heat",
+      "conceptIds": [
+        "science:SCI-EN-011"
+      ],
+      "status": "draft",
+      "definition": "Energy transferred because of a temperature difference.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:170",
+      "term": "vibration",
+      "conceptIds": [
+        "science:SCI-WE-001"
+      ],
+      "status": "draft",
+      "definition": "Repeated movement about a position.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:171",
+      "term": "oscillation",
+      "conceptIds": [
+        "science:SCI-WE-001"
+      ],
+      "status": "draft",
+      "definition": "Repeated variation about a reference value or position.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:172",
+      "term": "period",
+      "conceptIds": [
+        "science:SCI-WE-001"
+      ],
+      "status": "draft",
+      "definition": "Time taken for one complete cycle.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:173",
+      "term": "sound",
+      "conceptIds": [
+        "science:SCI-WE-002"
+      ],
+      "status": "draft",
+      "definition": "Mechanical waves that can travel through matter and may be heard.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:174",
+      "term": "medium",
+      "conceptIds": [
+        "science:SCI-WE-002",
+        "science:SCI-WE-006"
+      ],
+      "status": "draft",
+      "definition": "Material through which a wave travels.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:175",
+      "term": "wave",
+      "conceptIds": [
+        "science:SCI-WE-002"
+      ],
+      "status": "draft",
+      "definition": "A propagating disturbance that transfers energy.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:176",
+      "term": "pitch",
+      "conceptIds": [
+        "science:SCI-WE-003"
+      ],
+      "status": "draft",
+      "definition": "Perceived highness or lowness of a sound, strongly related to frequency.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:177",
+      "term": "frequency",
+      "conceptIds": [
+        "science:SCI-WE-003",
+        "science:SCI-WE-008"
+      ],
+      "status": "draft",
+      "definition": "Number of cycles per unit time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:178",
+      "term": "loudness",
+      "conceptIds": [
+        "science:SCI-WE-003"
+      ],
+      "status": "draft",
+      "definition": "Perceived strength of a sound.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:179",
+      "term": "vision",
+      "conceptIds": [
+        "science:SCI-WE-004"
+      ],
+      "status": "draft",
+      "definition": "The ability to perceive visual information.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:180",
+      "term": "reflection",
+      "conceptIds": [
+        "science:SCI-WE-005"
+      ],
+      "status": "draft",
+      "definition": "Return of a wave from a boundary.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:181",
+      "term": "mirror",
+      "conceptIds": [
+        "science:SCI-WE-005"
+      ],
+      "status": "draft",
+      "definition": "A surface designed to reflect light to form an image.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:182",
+      "term": "angle",
+      "conceptIds": [
+        "science:SCI-WE-005"
+      ],
+      "status": "draft",
+      "definition": "Measure of separation between directions or lines.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:183",
+      "term": "refraction",
+      "conceptIds": [
+        "science:SCI-WE-006"
+      ],
+      "status": "draft",
+      "definition": "Change in wave direction associated with a change in propagation speed at a boundary.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:184",
+      "term": "lens",
+      "conceptIds": [
+        "science:SCI-WE-007"
+      ],
+      "status": "draft",
+      "definition": "An optical element that refracts light to alter its convergence or divergence.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:185",
+      "term": "focus",
+      "conceptIds": [
+        "science:SCI-WE-007"
+      ],
+      "status": "draft",
+      "definition": "A point or region where rays converge or appear to diverge.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:186",
+      "term": "image",
+      "conceptIds": [
+        "science:SCI-WE-007"
+      ],
+      "status": "draft",
+      "definition": "An optical representation of an object formed by light.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:187",
+      "term": "wavelength",
+      "conceptIds": [
+        "science:SCI-WE-008",
+        "science:SCI-WE-016"
+      ],
+      "status": "draft",
+      "definition": "Distance between successive corresponding points of a periodic wave.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:188",
+      "term": "amplitude",
+      "conceptIds": [
+        "science:SCI-WE-008"
+      ],
+      "status": "draft",
+      "definition": "Maximum displacement or variation from equilibrium in an oscillation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:189",
+      "term": "charge",
+      "conceptIds": [
+        "science:SCI-WE-009",
+        "science:SCI-WE-010"
+      ],
+      "status": "draft",
+      "definition": "A property of matter associated with electromagnetic interactions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:190",
+      "term": "positive",
+      "conceptIds": [
+        "science:SCI-WE-009"
+      ],
+      "status": "draft",
+      "definition": "One of two conventional signs of electric charge.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:191",
+      "term": "negative",
+      "conceptIds": [
+        "science:SCI-WE-009"
+      ],
+      "status": "draft",
+      "definition": "The electric charge sign carried by electrons.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:192",
+      "term": "current",
+      "conceptIds": [
+        "science:SCI-WE-010",
+        "science:SCI-WE-012",
+        "science:SCI-WE-015"
+      ],
+      "status": "draft",
+      "definition": "Rate of flow of electric charge.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:193",
+      "term": "circuit",
+      "conceptIds": [
+        "science:SCI-WE-010",
+        "science:SCI-WE-013"
+      ],
+      "status": "draft",
+      "definition": "An arrangement of components providing paths for electric current.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:194",
+      "term": "voltage",
+      "conceptIds": [
+        "science:SCI-WE-011"
+      ],
+      "status": "draft",
+      "definition": "Electric potential difference between two points.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:195",
+      "term": "potential difference",
+      "conceptIds": [
+        "science:SCI-WE-011"
+      ],
+      "status": "draft",
+      "definition": "Difference in electric potential energy per unit charge between points.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:196",
+      "term": "resistance",
+      "conceptIds": [
+        "science:SCI-WE-012"
+      ],
+      "status": "draft",
+      "definition": "Ratio of voltage to current for a component at a specified operating condition.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:197",
+      "term": "conductor",
+      "conceptIds": [
+        "science:SCI-WE-013"
+      ],
+      "status": "draft",
+      "definition": "Material through which electric charge or thermal energy can move relatively readily.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:198",
+      "term": "insulator",
+      "conceptIds": [
+        "science:SCI-WE-013"
+      ],
+      "status": "draft",
+      "definition": "Material that strongly impedes electric charge flow or thermal energy transfer.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:199",
+      "term": "magnet",
+      "conceptIds": [
+        "science:SCI-WE-014"
+      ],
+      "status": "draft",
+      "definition": "An object producing a magnetic field with persistent magnetic properties.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:200",
+      "term": "pole",
+      "conceptIds": [
+        "science:SCI-WE-014"
+      ],
+      "status": "draft",
+      "definition": "A region of a magnet associated with north or south polarity; also an endpoint of an axis.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:201",
+      "term": "field",
+      "conceptIds": [
+        "science:SCI-WE-014"
+      ],
+      "status": "draft",
+      "definition": "A quantity defined throughout a region of space, such as magnetic field.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:202",
+      "term": "induction",
+      "conceptIds": [
+        "science:SCI-WE-015"
+      ],
+      "status": "draft",
+      "definition": "Production of an electromotive force by changing magnetic flux.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:203",
+      "term": "magnetic field",
+      "conceptIds": [
+        "science:SCI-WE-015"
+      ],
+      "status": "draft",
+      "definition": "A vector field describing magnetic influences on moving charges and magnetic materials.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:204",
+      "term": "spectrum",
+      "conceptIds": [
+        "science:SCI-WE-016"
+      ],
+      "status": "draft",
+      "definition": "A range of values, such as electromagnetic wavelengths or frequencies.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:205",
+      "term": "soil",
+      "conceptIds": [
+        "science:SCI-ES-001"
+      ],
+      "status": "draft",
+      "definition": "Natural surface material containing mineral particles, organic matter, water, air and organisms in varying proportions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:206",
+      "term": "mineral",
+      "conceptIds": [
+        "science:SCI-ES-001",
+        "science:SCI-ES-003"
+      ],
+      "status": "draft",
+      "definition": "A naturally occurring solid with characteristic chemical composition and ordered structure, subject to conventional exceptions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:207",
+      "term": "rock",
+      "conceptIds": [
+        "science:SCI-ES-002"
+      ],
+      "status": "draft",
+      "definition": "A natural aggregate of minerals or other geological material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:208",
+      "term": "texture",
+      "conceptIds": [
+        "science:SCI-ES-002"
+      ],
+      "status": "draft",
+      "definition": "The arrangement, size or feel of constituent features of a material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:209",
+      "term": "grain",
+      "conceptIds": [
+        "science:SCI-ES-002"
+      ],
+      "status": "draft",
+      "definition": "An individual particle or crystal within a material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:210",
+      "term": "crystal",
+      "conceptIds": [
+        "science:SCI-ES-003"
+      ],
+      "status": "draft",
+      "definition": "A solid whose constituents have an ordered repeating arrangement.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:211",
+      "term": "rock cycle",
+      "conceptIds": [
+        "science:SCI-ES-004"
+      ],
+      "status": "draft",
+      "definition": "Processes transforming rocks and their constituent materials over geological time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:212",
+      "term": "weathering",
+      "conceptIds": [
+        "science:SCI-ES-004"
+      ],
+      "status": "draft",
+      "definition": "Breakdown or alteration of rock at or near Earth's surface.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:213",
+      "term": "sediment",
+      "conceptIds": [
+        "science:SCI-ES-004"
+      ],
+      "status": "draft",
+      "definition": "Particles or material deposited after transport or precipitation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:214",
+      "term": "condensation",
+      "conceptIds": [
+        "science:SCI-ES-005"
+      ],
+      "status": "draft",
+      "definition": "Change from gas to liquid.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:215",
+      "term": "precipitation",
+      "conceptIds": [
+        "science:SCI-ES-005"
+      ],
+      "status": "draft",
+      "definition": "Water falling from the atmosphere as rain, snow or other forms; also formation of a solid from solution in chemistry.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:216",
+      "term": "weather",
+      "conceptIds": [
+        "science:SCI-ES-006"
+      ],
+      "status": "draft",
+      "definition": "Atmospheric conditions at a particular place and time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:217",
+      "term": "forecast",
+      "conceptIds": [
+        "science:SCI-ES-006"
+      ],
+      "status": "draft",
+      "definition": "An estimate of future conditions based on available information.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:218",
+      "term": "humidity",
+      "conceptIds": [
+        "science:SCI-ES-006"
+      ],
+      "status": "draft",
+      "definition": "Amount of water vapour in air, expressed using measures such as relative humidity.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:219",
+      "term": "climate",
+      "conceptIds": [
+        "science:SCI-ES-007"
+      ],
+      "status": "draft",
+      "definition": "Long-term statistical patterns of weather in a region.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:220",
+      "term": "average",
+      "conceptIds": [
+        "science:SCI-ES-007"
+      ],
+      "status": "draft",
+      "definition": "A summary value such as the arithmetic mean.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:221",
+      "term": "atmosphere",
+      "conceptIds": [
+        "science:SCI-ES-008"
+      ],
+      "status": "draft",
+      "definition": "The envelope of gases surrounding a celestial body.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:222",
+      "term": "tectonic plate",
+      "conceptIds": [
+        "science:SCI-ES-009"
+      ],
+      "status": "draft",
+      "definition": "A moving segment of Earth's rigid outer lithosphere.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:223",
+      "term": "crust",
+      "conceptIds": [
+        "science:SCI-ES-009"
+      ],
+      "status": "draft",
+      "definition": "Earth's outermost compositional layer.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:224",
+      "term": "mantle",
+      "conceptIds": [
+        "science:SCI-ES-009"
+      ],
+      "status": "draft",
+      "definition": "Earth's rocky layer between crust and core.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:225",
+      "term": "geological time",
+      "conceptIds": [
+        "science:SCI-ES-010"
+      ],
+      "status": "draft",
+      "definition": "The timescale of Earth's history and geological events.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:226",
+      "term": "layer",
+      "conceptIds": [
+        "science:SCI-ES-010"
+      ],
+      "status": "draft",
+      "definition": "A distinguishable sheet or region of material.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:227",
+      "term": "age",
+      "conceptIds": [
+        "science:SCI-ES-010"
+      ],
+      "status": "draft",
+      "definition": "Elapsed time since formation, birth or another specified event.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:228",
+      "term": "fossil",
+      "conceptIds": [
+        "science:SCI-ES-011"
+      ],
+      "status": "draft",
+      "definition": "Preserved remains or traces of past life.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:229",
+      "term": "trace",
+      "conceptIds": [
+        "science:SCI-ES-011"
+      ],
+      "status": "draft",
+      "definition": "A mark or other evidence left by an event or organism.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:230",
+      "term": "preservation",
+      "conceptIds": [
+        "science:SCI-ES-011"
+      ],
+      "status": "draft",
+      "definition": "Processes that retain material or evidence over time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:231",
+      "term": "rotation",
+      "conceptIds": [
+        "science:SCI-ES-012"
+      ],
+      "status": "draft",
+      "definition": "Turning about an axis.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:232",
+      "term": "axis",
+      "conceptIds": [
+        "science:SCI-ES-012"
+      ],
+      "status": "draft",
+      "definition": "A line about which rotation occurs or relative to which position is described.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:233",
+      "term": "daylight",
+      "conceptIds": [
+        "science:SCI-ES-012"
+      ],
+      "status": "draft",
+      "definition": "Natural illumination from the Sun during daytime.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:234",
+      "term": "season",
+      "conceptIds": [
+        "science:SCI-ES-013"
+      ],
+      "status": "draft",
+      "definition": "A recurring part of the year associated with characteristic environmental patterns.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:235",
+      "term": "tilt",
+      "conceptIds": [
+        "science:SCI-ES-013"
+      ],
+      "status": "draft",
+      "definition": "Inclination relative to a reference direction or plane.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:236",
+      "term": "orbit",
+      "conceptIds": [
+        "science:SCI-ES-013",
+        "science:SCI-ES-015"
+      ],
+      "status": "draft",
+      "definition": "The path of an object moving under gravitational influence around another object or shared centre of mass.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:237",
+      "term": "moon",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "status": "draft",
+      "definition": "Earth's natural satellite, or more generally a natural satellite of a celestial body.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:238",
+      "term": "phase",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "status": "draft",
+      "definition": "A distinguishable state or stage, such as the visible illuminated fraction of the Moon.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:239",
+      "term": "illumination",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "status": "draft",
+      "definition": "Lighting of an object or surface.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:240",
+      "term": "planet",
+      "conceptIds": [
+        "science:SCI-ES-015"
+      ],
+      "status": "draft",
+      "definition": "A celestial body classified as a planet under applicable astronomical criteria; Solar System planets orbit the Sun and meet additional criteria.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:241",
+      "term": "solar system",
+      "conceptIds": [
+        "science:SCI-ES-015"
+      ],
+      "status": "draft",
+      "definition": "The Sun and the objects gravitationally bound to it.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:242",
+      "term": "star",
+      "conceptIds": [
+        "science:SCI-ES-016",
+        "science:SCI-ES-017"
+      ],
+      "status": "draft",
+      "definition": "A luminous celestial body powered for much of its life by nuclear fusion.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:243",
+      "term": "fusion",
+      "conceptIds": [
+        "science:SCI-ES-016"
+      ],
+      "status": "draft",
+      "definition": "Combination of light atomic nuclei into heavier nuclei, with energy changes.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:244",
+      "term": "galaxy",
+      "conceptIds": [
+        "science:SCI-ES-017"
+      ],
+      "status": "draft",
+      "definition": "A gravitationally bound system of stars, gas, dust and other matter.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:245",
+      "term": "universe",
+      "conceptIds": [
+        "science:SCI-ES-018"
+      ],
+      "status": "draft",
+      "definition": "The totality of space-time and its physical contents.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:246",
+      "term": "expansion",
+      "conceptIds": [
+        "science:SCI-ES-018"
+      ],
+      "status": "draft",
+      "definition": "Increase in size or extent; in cosmology, increase in large-scale distances between comoving locations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:247",
+      "term": "evidence",
+      "conceptIds": [
+        "science:SCI-ES-018",
+        "science:SCI-SI-004",
+        "science:SCI-SI-015",
+        "science:SCI-SI-017",
+        "science:SCI-SI-018"
+      ],
+      "status": "draft",
+      "definition": "Information or observations relevant to assessing a claim.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:248",
+      "term": "sense",
+      "conceptIds": [
+        "science:SCI-HB-001"
+      ],
+      "status": "draft",
+      "definition": "A capacity to detect and respond to a kind of stimulus.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:249",
+      "term": "receptor",
+      "conceptIds": [
+        "science:SCI-HB-001"
+      ],
+      "status": "draft",
+      "definition": "A cell, structure or molecule that detects a stimulus or signal.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:250",
+      "term": "perception",
+      "conceptIds": [
+        "science:SCI-HB-001"
+      ],
+      "status": "draft",
+      "definition": "Interpretation of sensory information by the nervous system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:251",
+      "term": "muscle",
+      "conceptIds": [
+        "science:SCI-HB-002"
+      ],
+      "status": "draft",
+      "definition": "Tissue specialized to generate force through contraction.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:252",
+      "term": "joint",
+      "conceptIds": [
+        "science:SCI-HB-002"
+      ],
+      "status": "draft",
+      "definition": "A connection between bones or skeletal structures.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:253",
+      "term": "bone",
+      "conceptIds": [
+        "science:SCI-HB-002"
+      ],
+      "status": "draft",
+      "definition": "A rigid living connective tissue forming much of the vertebrate skeleton.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:254",
+      "term": "digestion",
+      "conceptIds": [
+        "science:SCI-HB-003"
+      ],
+      "status": "draft",
+      "definition": "Breakdown of food into components that can be absorbed.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:255",
+      "term": "absorption",
+      "conceptIds": [
+        "science:SCI-HB-003"
+      ],
+      "status": "draft",
+      "definition": "Uptake of substances across a boundary, such as nutrients through the intestinal wall.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:256",
+      "term": "breathing",
+      "conceptIds": [
+        "science:SCI-HB-004"
+      ],
+      "status": "draft",
+      "definition": "Movement of air or another respiratory medium into and out of respiratory structures.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:257",
+      "term": "lung",
+      "conceptIds": [
+        "science:SCI-HB-004"
+      ],
+      "status": "draft",
+      "definition": "An organ involved in gas exchange with air.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:258",
+      "term": "oxygen",
+      "conceptIds": [
+        "science:SCI-HB-004"
+      ],
+      "status": "draft",
+      "definition": "A chemical element with atomic number eight; molecular oxygen is used in aerobic respiration.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:259",
+      "term": "heart",
+      "conceptIds": [
+        "science:SCI-HB-005"
+      ],
+      "status": "draft",
+      "definition": "A muscular organ that pumps blood in humans and many other animals.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:260",
+      "term": "blood",
+      "conceptIds": [
+        "science:SCI-HB-005"
+      ],
+      "status": "draft",
+      "definition": "Fluid connective tissue transporting substances and cells through blood vessels.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:261",
+      "term": "circulation",
+      "conceptIds": [
+        "science:SCI-HB-005"
+      ],
+      "status": "draft",
+      "definition": "Movement of blood through the cardiovascular system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:262",
+      "term": "nerve",
+      "conceptIds": [
+        "science:SCI-HB-006"
+      ],
+      "status": "draft",
+      "definition": "A bundle of nerve fibres carrying signals in the peripheral nervous system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:263",
+      "term": "brain",
+      "conceptIds": [
+        "science:SCI-HB-006"
+      ],
+      "status": "draft",
+      "definition": "An organ of the nervous system involved in processing information and coordinating functions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:264",
+      "term": "signal",
+      "conceptIds": [
+        "science:SCI-HB-006"
+      ],
+      "status": "draft",
+      "definition": "A detectable change or message carrying information.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:265",
+      "term": "immune system",
+      "conceptIds": [
+        "science:SCI-HB-007"
+      ],
+      "status": "draft",
+      "definition": "Cells, tissues and processes involved in defending the body and regulating immune responses.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:266",
+      "term": "defence",
+      "conceptIds": [
+        "science:SCI-HB-007"
+      ],
+      "status": "draft",
+      "definition": "A process or structure that helps protect against harm.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:267",
+      "term": "pathogen",
+      "conceptIds": [
+        "science:SCI-HB-007"
+      ],
+      "status": "draft",
+      "definition": "An agent capable of causing disease in a susceptible host.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:268",
+      "term": "growth",
+      "conceptIds": [
+        "science:SCI-HB-008"
+      ],
+      "status": "draft",
+      "definition": "Increase in size, mass or number of cells in an organism or part.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:269",
+      "term": "development",
+      "conceptIds": [
+        "science:SCI-HB-008",
+        "science:SCI-HB-009"
+      ],
+      "status": "draft",
+      "definition": "Changes in structure, function or abilities over time.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:270",
+      "term": "homeostasis",
+      "conceptIds": [
+        "science:SCI-HB-010"
+      ],
+      "status": "draft",
+      "definition": "Regulation of internal conditions within ranges compatible with functioning.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:271",
+      "term": "regulation",
+      "conceptIds": [
+        "science:SCI-HB-010"
+      ],
+      "status": "draft",
+      "definition": "Processes that adjust or maintain the behaviour of a system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:272",
+      "term": "feedback",
+      "conceptIds": [
+        "science:SCI-HB-010",
+        "science:SCI-SI-018"
+      ],
+      "status": "draft",
+      "definition": "Influence of a system's output on its subsequent behaviour.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:273",
+      "term": "nutrition",
+      "conceptIds": [
+        "science:SCI-HB-011"
+      ],
+      "status": "draft",
+      "definition": "Obtaining and using nutrients to support life and functioning.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:274",
+      "term": "variety",
+      "conceptIds": [
+        "science:SCI-HB-011"
+      ],
+      "status": "draft",
+      "definition": "Presence of different kinds or forms.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:275",
+      "term": "observation",
+      "conceptIds": [
+        "science:SCI-SI-001",
+        "science:SCI-SI-015"
+      ],
+      "status": "draft",
+      "definition": "Noticing or recording information using senses or instruments.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:276",
+      "term": "inference",
+      "conceptIds": [
+        "science:SCI-SI-001"
+      ],
+      "status": "draft",
+      "definition": "An interpretation or conclusion drawn from observations or other evidence.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:277",
+      "term": "measurement",
+      "conceptIds": [
+        "science:SCI-SI-003"
+      ],
+      "status": "draft",
+      "definition": "Determination of a quantity by comparison with a reference or unit.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:278",
+      "term": "unit",
+      "conceptIds": [
+        "science:SCI-SI-003"
+      ],
+      "status": "draft",
+      "definition": "A defined reference quantity used to express measurements.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:279",
+      "term": "instrument",
+      "conceptIds": [
+        "science:SCI-SI-003"
+      ],
+      "status": "draft",
+      "definition": "A tool or device used to observe or measure.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:280",
+      "term": "question",
+      "conceptIds": [
+        "science:SCI-SI-004"
+      ],
+      "status": "draft",
+      "definition": "An expression of something one wants to understand or find out.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:281",
+      "term": "investigation",
+      "conceptIds": [
+        "science:SCI-SI-004"
+      ],
+      "status": "draft",
+      "definition": "A systematic process of seeking information or evidence.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:282",
+      "term": "prediction",
+      "conceptIds": [
+        "science:SCI-SI-005"
+      ],
+      "status": "draft",
+      "definition": "A statement about an expected outcome or observation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:283",
+      "term": "reason",
+      "conceptIds": [
+        "science:SCI-SI-005",
+        "science:SCI-SI-017"
+      ],
+      "status": "draft",
+      "definition": "A consideration offered in support of a conclusion or action.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:284",
+      "term": "hypothesis",
+      "conceptIds": [
+        "science:SCI-SI-006"
+      ],
+      "status": "draft",
+      "definition": "A proposed explanation that can be evaluated against evidence.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:285",
+      "term": "explanation",
+      "conceptIds": [
+        "science:SCI-SI-006",
+        "science:SCI-SI-016"
+      ],
+      "status": "draft",
+      "definition": "An account of how or why something happens.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:286",
+      "term": "test",
+      "conceptIds": [
+        "science:SCI-SI-006"
+      ],
+      "status": "draft",
+      "definition": "A procedure used to evaluate a prediction, claim or property.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:287",
+      "term": "variable",
+      "conceptIds": [
+        "science:SCI-SI-007"
+      ],
+      "status": "draft",
+      "definition": "A quantity or characteristic that can take different values.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:288",
+      "term": "change",
+      "conceptIds": [
+        "science:SCI-SI-007"
+      ],
+      "status": "draft",
+      "definition": "A difference in state or value over time or between situations.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:289",
+      "term": "condition",
+      "conceptIds": [
+        "science:SCI-SI-007",
+        "science:SCI-SI-009"
+      ],
+      "status": "draft",
+      "definition": "A circumstance or state relevant to an observation or process.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:290",
+      "term": "comparison",
+      "conceptIds": [
+        "science:SCI-SI-008"
+      ],
+      "status": "draft",
+      "definition": "Examination of similarities and differences between things.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:291",
+      "term": "similarity",
+      "conceptIds": [
+        "science:SCI-SI-008"
+      ],
+      "status": "draft",
+      "definition": "A shared feature or degree of resemblance.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:292",
+      "term": "difference",
+      "conceptIds": [
+        "science:SCI-SI-008"
+      ],
+      "status": "draft",
+      "definition": "A feature or value that is not the same between things.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:293",
+      "term": "control",
+      "conceptIds": [
+        "science:SCI-SI-009"
+      ],
+      "status": "draft",
+      "definition": "A reference condition or procedure used to help distinguish the effect under investigation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:294",
+      "term": "baseline",
+      "conceptIds": [
+        "science:SCI-SI-009"
+      ],
+      "status": "draft",
+      "definition": "A reference measurement or condition for comparison.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:295",
+      "term": "sample",
+      "conceptIds": [
+        "science:SCI-SI-010"
+      ],
+      "status": "draft",
+      "definition": "A subset of a larger population or material selected for study.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:296",
+      "term": "representative",
+      "conceptIds": [
+        "science:SCI-SI-010"
+      ],
+      "status": "draft",
+      "definition": "Reflecting relevant characteristics of the population or material being studied.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:297",
+      "term": "repeatability",
+      "conceptIds": [
+        "science:SCI-SI-011"
+      ],
+      "status": "draft",
+      "definition": "Closeness of results under specified repeated measurement conditions.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:298",
+      "term": "trial",
+      "conceptIds": [
+        "science:SCI-SI-011"
+      ],
+      "status": "draft",
+      "definition": "One instance of carrying out a procedure or observation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:299",
+      "term": "result",
+      "conceptIds": [
+        "science:SCI-SI-011"
+      ],
+      "status": "draft",
+      "definition": "An outcome obtained from an observation, measurement or investigation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:300",
+      "term": "data",
+      "conceptIds": [
+        "science:SCI-SI-012"
+      ],
+      "status": "draft",
+      "definition": "Recorded observations, measurements or other information.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:301",
+      "term": "table",
+      "conceptIds": [
+        "science:SCI-SI-012"
+      ],
+      "status": "draft",
+      "definition": "An arrangement of information in rows and columns.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:302",
+      "term": "graph",
+      "conceptIds": [
+        "science:SCI-SI-012"
+      ],
+      "status": "draft",
+      "definition": "A visual representation of relationships or data, often using axes.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:303",
+      "term": "uncertainty",
+      "conceptIds": [
+        "science:SCI-SI-013"
+      ],
+      "status": "draft",
+      "definition": "A lack of exact knowledge; in measurement, a quantified dispersion associated with a result.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:304",
+      "term": "estimate",
+      "conceptIds": [
+        "science:SCI-SI-013"
+      ],
+      "status": "draft",
+      "definition": "An approximate value or judgment based on available information.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:305",
+      "term": "limitation",
+      "conceptIds": [
+        "science:SCI-SI-013"
+      ],
+      "status": "draft",
+      "definition": "A constraint on what a method, model or conclusion can establish.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:306",
+      "term": "model",
+      "conceptIds": [
+        "science:SCI-SI-014"
+      ],
+      "status": "draft",
+      "definition": "A representation used to describe, explain or predict aspects of a system.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:307",
+      "term": "representation",
+      "conceptIds": [
+        "science:SCI-SI-014"
+      ],
+      "status": "draft",
+      "definition": "A way of expressing or depicting information or an object.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:308",
+      "term": "assumption",
+      "conceptIds": [
+        "science:SCI-SI-014"
+      ],
+      "status": "draft",
+      "definition": "A premise accepted for the purposes of reasoning or modelling.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:309",
+      "term": "claim",
+      "conceptIds": [
+        "science:SCI-SI-015"
+      ],
+      "status": "draft",
+      "definition": "A statement presented as true or supported by evidence.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:310",
+      "term": "mechanism",
+      "conceptIds": [
+        "science:SCI-SI-016"
+      ],
+      "status": "draft",
+      "definition": "A process or set of interactions explaining how an outcome occurs.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:311",
+      "term": "cause",
+      "conceptIds": [
+        "science:SCI-SI-016"
+      ],
+      "status": "draft",
+      "definition": "A factor or process contributing to an outcome.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:312",
+      "term": "argument",
+      "conceptIds": [
+        "science:SCI-SI-017"
+      ],
+      "status": "draft",
+      "definition": "Reasoning offered to support or challenge a conclusion.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:313",
+      "term": "revision",
+      "conceptIds": [
+        "science:SCI-SI-018"
+      ],
+      "status": "draft",
+      "definition": "Modification of an idea or record in response to evidence or reflection.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:314",
+      "term": "ethics",
+      "conceptIds": [
+        "science:SCI-SI-019"
+      ],
+      "status": "draft",
+      "definition": "Principles and reasoning concerning responsible conduct and consequences.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:315",
+      "term": "consent",
+      "conceptIds": [
+        "science:SCI-SI-019"
+      ],
+      "status": "draft",
+      "definition": "Voluntary, informed agreement to a proposed action or participation.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    },
+    {
+      "id": "science-vocab:316",
+      "term": "impact",
+      "conceptIds": [
+        "science:SCI-SI-019"
+      ],
+      "status": "draft",
+      "definition": "An effect or consequence of an action or event.",
+      "definitionStatus": "authored-unreviewed",
+      "language": "en"
+    }
+  ],
+  "notes": "String-level index only; split meanings after contextual review. Definitions newly authored, not source-verified."
+}

@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "source": "LLC-88 navigation commit 6892d1f4",
+  "status": "draft",
+  "routes": [
+    {
+      "nodeId": "everyday:01",
+      "primaryDomainId": "domains:01",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:02",
+      "primaryDomainId": "domains:07",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:03",
+      "primaryDomainId": "domains:05",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:04",
+      "primaryDomainId": "domains:02",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:05",
+      "primaryDomainId": "domains:11",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:06",
+      "primaryDomainId": "domains:10",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:07",
+      "primaryDomainId": "domains:05",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:08",
+      "primaryDomainId": "domains:05",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:09",
+      "primaryDomainId": "domains:08",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:10",
+      "primaryDomainId": "domains:09",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:11",
+      "primaryDomainId": "domains:04",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "everyday:12",
+      "primaryDomainId": "domains:11",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:01",
+      "primaryDomainId": "domains:01",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:02",
+      "primaryDomainId": "domains:02",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:03",
+      "primaryDomainId": "domains:06",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:04",
+      "primaryDomainId": "domains:07",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:05",
+      "primaryDomainId": "domains:06",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:06",
+      "primaryDomainId": "domains:10",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:07",
+      "primaryDomainId": "domains:07",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:08",
+      "primaryDomainId": "domains:04",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:09",
+      "primaryDomainId": "domains:06",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:10",
+      "primaryDomainId": "domains:01",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:11",
+      "primaryDomainId": "domains:03",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:12",
+      "primaryDomainId": "domains:07",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:13",
+      "primaryDomainId": "domains:05",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "interests:14",
+      "primaryDomainId": "domains:01",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:01",
+      "primaryDomainId": "domains:01",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:02",
+      "primaryDomainId": "domains:02",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:03",
+      "primaryDomainId": "domains:07",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:04",
+      "primaryDomainId": "domains:01",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:05",
+      "primaryDomainId": "domains:10",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:06",
+      "primaryDomainId": "domains:06",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:07",
+      "primaryDomainId": "domains:04",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:08",
+      "primaryDomainId": "domains:05",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:09",
+      "primaryDomainId": "domains:11",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:10",
+      "primaryDomainId": "domains:11",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:11",
+      "primaryDomainId": "domains:07",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:12",
+      "primaryDomainId": "domains:10",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:13",
+      "primaryDomainId": "domains:12",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    },
+    {
+      "nodeId": "experiences:14",
+      "primaryDomainId": "domains:06",
+      "status": "candidate",
+      "basis": "contextual category affinity; not concept equivalence"
+    }
+  ],
+  "aliases": [
+    {
+      "from": "everyday:01:03",
+      "to": "everyday:01:13",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "everyday:01:04",
+      "to": "everyday:01:14",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "everyday:01:05",
+      "to": "everyday:01:15",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "everyday:01:07",
+      "to": "everyday:01:16",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "everyday:01:11",
+      "to": "everyday:01:17",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "everyday:02:03",
+      "to": "everyday:02:12",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "everyday:05:01",
+      "to": "everyday:05:10",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "everyday:06:03",
+      "to": "everyday:06:10",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "experiences:02:04",
+      "to": "experiences:02:08",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "experiences:04:04",
+      "to": "experiences:04:07",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    },
+    {
+      "from": "experiences:10:01",
+      "to": "experiences:10:06",
+      "status": "review-required",
+      "reason": "overlapping navigation labels; retain IDs until semantic review"
+    }
+  ],
+  "releaseConceptLinks": [],
+  "note": "Domain affinity is not a canonical concept mapping. No runtime publication."
+}

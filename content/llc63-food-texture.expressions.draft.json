@@ -1,0 +1,101 @@
+[
+  {
+    "id": "llc63:food-texture:expression:comic",
+    "form": "visual-9",
+    "materials": [
+      "paper",
+      "pencil"
+    ],
+    "prompt": "Draw a three-panel comic comparing the cooking processes.",
+    "reason": "Represent sequence and differences.",
+    "tags": [
+      "llc63:food-texture:concept"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "source": "Original LLC editorial candidate; independent review pending"
+  },
+  {
+    "id": "llc63:food-texture:expression:sound",
+    "form": "sound-7",
+    "materials": [],
+    "prompt": "Use your voice to imitate bubbling, sizzling and crunching.",
+    "reason": "Express sensory observations.",
+    "tags": [
+      "llc63:food-texture:concept"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "source": "Original LLC editorial candidate; independent review pending"
+  },
+  {
+    "id": "llc63:food-texture:expression:dance",
+    "form": "performance-1",
+    "materials": [],
+    "prompt": "Use movements to show spreading batter, bubbles and rising vapour.",
+    "reason": "Represent changes through movement.",
+    "tags": [
+      "llc63:food-texture:concept"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "source": "Original LLC editorial candidate; independent review pending"
+  },
+  {
+    "id": "llc63:food-texture:expression:clay",
+    "form": "making-1",
+    "materials": [
+      "non-toxic modelling clay"
+    ],
+    "prompt": "Model three food cross sections; keep clay away from food.",
+    "reason": "Represent thickness and pores.",
+    "tags": [
+      "llc63:food-texture:concept"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "source": "Original LLC editorial candidate; independent review pending"
+  },
+  {
+    "id": "llc63:food-texture:expression:teach",
+    "form": "teaching-1",
+    "materials": [],
+    "prompt": "If you wish, teach a willing parent why textures differ.",
+    "reason": "Express causal understanding in your own words.",
+    "tags": [
+      "llc63:food-texture:concept"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "source": "Original LLC editorial candidate; independent review pending"
+  },
+  {
+    "id": "llc63:food-texture:expression:journal",
+    "form": "literary-1",
+    "materials": [
+      "paper",
+      "pencil"
+    ],
+    "prompt": "Sketch and describe the cooled foods in a notebook.",
+    "reason": "Record observations without requiring conclusions.",
+    "tags": [
+      "llc63:food-texture:concept"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "source": "Original LLC editorial candidate; independent review pending"
+  },
+  {
+    "id": "llc63:food-texture:expression:story",
+    "form": "oral-5",
+    "materials": [],
+    "prompt": "Invent a story about batter siblings discovering why their textures differ.",
+    "reason": "Explore a causal idea through fiction.",
+    "tags": [
+      "llc63:food-texture:concept"
+    ],
+    "ageBand": "6-9",
+    "review": "draft",
+    "source": "Original LLC editorial candidate; independent review pending"
+  }
+]

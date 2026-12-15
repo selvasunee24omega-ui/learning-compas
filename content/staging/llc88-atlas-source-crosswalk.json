@@ -1,0 +1,1129 @@
+{
+  "version": 1,
+  "status": "draft",
+  "sourcePage": "424ff1fa-bf18-8150-80f0-c49380828fa6",
+  "records": [
+    {
+      "sourceId": "CAND-LAN-001",
+      "label": "oral comprehension"
+    },
+    {
+      "sourceId": "CAND-LAN-002",
+      "label": "oral expression"
+    },
+    {
+      "sourceId": "CAND-LAN-003",
+      "label": "conversation conventions"
+    },
+    {
+      "sourceId": "CAND-LAN-004",
+      "label": "phonological awareness"
+    },
+    {
+      "sourceId": "CAND-LAN-005",
+      "label": "script sound correspondence"
+    },
+    {
+      "sourceId": "CAND-LAN-006",
+      "label": "decoding"
+    },
+    {
+      "sourceId": "CAND-LAN-007",
+      "label": "word recognition"
+    },
+    {
+      "sourceId": "CAND-LAN-008",
+      "label": "reading fluency"
+    },
+    {
+      "sourceId": "CAND-LAN-009",
+      "label": "vocabulary"
+    },
+    {
+      "sourceId": "CAND-LAN-010",
+      "label": "literal comprehension"
+    },
+    {
+      "sourceId": "CAND-LAN-011",
+      "label": "inference and prediction"
+    },
+    {
+      "sourceId": "CAND-LAN-012",
+      "label": "narrative structure and retelling"
+    },
+    {
+      "sourceId": "CAND-LAN-013",
+      "label": "informational text"
+    },
+    {
+      "sourceId": "CAND-LAN-014",
+      "label": "grammar and syntax"
+    },
+    {
+      "sourceId": "CAND-LAN-015",
+      "label": "spelling"
+    },
+    {
+      "sourceId": "CAND-LAN-016",
+      "label": "written composition"
+    },
+    {
+      "sourceId": "CAND-LAN-017",
+      "label": "revision"
+    },
+    {
+      "sourceId": "CAND-LAN-018",
+      "label": "poetry and figurative language"
+    },
+    {
+      "sourceId": "CAND-LAN-019",
+      "label": "literary perspective"
+    },
+    {
+      "sourceId": "CAND-LAN-020",
+      "label": "multilingual transfer"
+    },
+    {
+      "sourceId": "CAND-LAN-021",
+      "label": "argument and rhetoric"
+    },
+    {
+      "sourceId": "CAND-LAN-022",
+      "label": "critical media reading"
+    },
+    {
+      "sourceId": "CAND-ART-001",
+      "label": "line"
+    },
+    {
+      "sourceId": "CAND-ART-002",
+      "label": "shape"
+    },
+    {
+      "sourceId": "CAND-ART-003",
+      "label": "form"
+    },
+    {
+      "sourceId": "CAND-ART-004",
+      "label": "colour"
+    },
+    {
+      "sourceId": "CAND-ART-005",
+      "label": "texture"
+    },
+    {
+      "sourceId": "CAND-ART-006",
+      "label": "space"
+    },
+    {
+      "sourceId": "CAND-ART-007",
+      "label": "composition"
+    },
+    {
+      "sourceId": "CAND-ART-008",
+      "label": "observational drawing"
+    },
+    {
+      "sourceId": "CAND-ART-009",
+      "label": "painting"
+    },
+    {
+      "sourceId": "CAND-ART-010",
+      "label": "sculpture"
+    },
+    {
+      "sourceId": "CAND-ART-011",
+      "label": "printmaking"
+    },
+    {
+      "sourceId": "CAND-ART-012",
+      "label": "craft and materials"
+    },
+    {
+      "sourceId": "CAND-ART-013",
+      "label": "visual interpretation"
+    },
+    {
+      "sourceId": "CAND-ART-014",
+      "label": "art history and cultural context"
+    },
+    {
+      "sourceId": "CAND-ART-015",
+      "label": "creative revision"
+    },
+    {
+      "sourceId": "CAND-MUS-001",
+      "label": "pulse"
+    },
+    {
+      "sourceId": "CAND-MUS-002",
+      "label": "rhythm"
+    },
+    {
+      "sourceId": "CAND-MUS-003",
+      "label": "duration and rests"
+    },
+    {
+      "sourceId": "CAND-MUS-004",
+      "label": "tempo"
+    },
+    {
+      "sourceId": "CAND-MUS-005",
+      "label": "pitch"
+    },
+    {
+      "sourceId": "CAND-MUS-006",
+      "label": "dynamics"
+    },
+    {
+      "sourceId": "CAND-MUS-007",
+      "label": "timbre"
+    },
+    {
+      "sourceId": "CAND-MUS-008",
+      "label": "melody"
+    },
+    {
+      "sourceId": "CAND-MUS-009",
+      "label": "meter and tala"
+    },
+    {
+      "sourceId": "CAND-MUS-010",
+      "label": "notation"
+    },
+    {
+      "sourceId": "CAND-MUS-011",
+      "label": "listening"
+    },
+    {
+      "sourceId": "CAND-MUS-012",
+      "label": "ensemble"
+    },
+    {
+      "sourceId": "CAND-MUS-013",
+      "label": "improvisation"
+    },
+    {
+      "sourceId": "CAND-MUS-014",
+      "label": "composition"
+    },
+    {
+      "sourceId": "CAND-MUS-015",
+      "label": "musical traditions"
+    },
+    {
+      "sourceId": "CAND-MUS-016",
+      "label": "harmony"
+    },
+    {
+      "sourceId": "CAND-MUS-017",
+      "label": "musical form"
+    },
+    {
+      "sourceId": "CAND-MOV-001",
+      "label": "body movement"
+    },
+    {
+      "sourceId": "CAND-MOV-002",
+      "label": "spatial awareness"
+    },
+    {
+      "sourceId": "CAND-MOV-003",
+      "label": "gesture"
+    },
+    {
+      "sourceId": "CAND-MOV-004",
+      "label": "rhythmic movement"
+    },
+    {
+      "sourceId": "CAND-MOV-005",
+      "label": "dramatic role"
+    },
+    {
+      "sourceId": "CAND-MOV-006",
+      "label": "improvisation"
+    },
+    {
+      "sourceId": "CAND-MOV-007",
+      "label": "choreography"
+    },
+    {
+      "sourceId": "CAND-MOV-008",
+      "label": "performance and audience"
+    },
+    {
+      "sourceId": "CAND-MOV-009",
+      "label": "theatre and dance traditions"
+    },
+    {
+      "sourceId": "CAND-MAK-001",
+      "label": "material selection"
+    },
+    {
+      "sourceId": "CAND-MAK-002",
+      "label": "tool safety"
+    },
+    {
+      "sourceId": "CAND-MAK-003",
+      "label": "design problem and criteria"
+    },
+    {
+      "sourceId": "CAND-MAK-004",
+      "label": "structural stability"
+    },
+    {
+      "sourceId": "CAND-MAK-005",
+      "label": "prototype and iteration"
+    },
+    {
+      "sourceId": "CAND-MAK-006",
+      "label": "mechanisms"
+    },
+    {
+      "sourceId": "CAND-MAK-007",
+      "label": "energy systems"
+    },
+    {
+      "sourceId": "CAND-MAK-008",
+      "label": "electrical safety"
+    },
+    {
+      "sourceId": "CAND-MAK-009",
+      "label": "algorithmic thinking"
+    },
+    {
+      "sourceId": "CAND-MAK-010",
+      "label": "coding"
+    },
+    {
+      "sourceId": "CAND-MAK-011",
+      "label": "debugging"
+    },
+    {
+      "sourceId": "CAND-MAK-012",
+      "label": "computing systems"
+    },
+    {
+      "sourceId": "CAND-MAK-013",
+      "label": "robotics"
+    },
+    {
+      "sourceId": "CAND-MAK-014",
+      "label": "AI literacy"
+    },
+    {
+      "sourceId": "CAND-MAK-015",
+      "label": "design ethics"
+    },
+    {
+      "sourceId": "CAND-REL-001",
+      "label": "belonging"
+    },
+    {
+      "sourceId": "CAND-REL-002",
+      "label": "expressing feelings"
+    },
+    {
+      "sourceId": "CAND-REL-003",
+      "label": "needs"
+    },
+    {
+      "sourceId": "CAND-REL-004",
+      "label": "reflective listening"
+    },
+    {
+      "sourceId": "CAND-REL-005",
+      "label": "perspective taking"
+    },
+    {
+      "sourceId": "CAND-REL-006",
+      "label": "boundaries"
+    },
+    {
+      "sourceId": "CAND-REL-007",
+      "label": "consent"
+    },
+    {
+      "sourceId": "CAND-REL-008",
+      "label": "cooperation"
+    },
+    {
+      "sourceId": "CAND-REL-009",
+      "label": "conflict and voluntary repair"
+    },
+    {
+      "sourceId": "CAND-REL-010",
+      "label": "help seeking"
+    },
+    {
+      "sourceId": "CAND-REL-011",
+      "label": "fairness"
+    },
+    {
+      "sourceId": "CAND-REL-012",
+      "label": "social context"
+    },
+    {
+      "sourceId": "CAND-LIF-001",
+      "label": "self care"
+    },
+    {
+      "sourceId": "CAND-LIF-002",
+      "label": "household participation"
+    },
+    {
+      "sourceId": "CAND-LIF-003",
+      "label": "food preparation"
+    },
+    {
+      "sourceId": "CAND-LIF-004",
+      "label": "recipe adaptation"
+    },
+    {
+      "sourceId": "CAND-LIF-005",
+      "label": "planning and sequencing"
+    },
+    {
+      "sourceId": "CAND-LIF-006",
+      "label": "resource stewardship"
+    },
+    {
+      "sourceId": "CAND-LIF-007",
+      "label": "money choices"
+    },
+    {
+      "sourceId": "CAND-LIF-008",
+      "label": "budgeting"
+    },
+    {
+      "sourceId": "CAND-LIF-009",
+      "label": "saving"
+    },
+    {
+      "sourceId": "CAND-LIF-010",
+      "label": "consumer awareness"
+    },
+    {
+      "sourceId": "CAND-LIF-011",
+      "label": "banking"
+    },
+    {
+      "sourceId": "CAND-LIF-012",
+      "label": "entrepreneurship"
+    },
+    {
+      "sourceId": "CAND-LIF-013",
+      "label": "financial risk"
+    },
+    {
+      "sourceId": "CAND-INR-001",
+      "label": "sensory noticing"
+    },
+    {
+      "sourceId": "CAND-INR-002",
+      "label": "bodily noticing"
+    },
+    {
+      "sourceId": "CAND-INR-003",
+      "label": "attention"
+    },
+    {
+      "sourceId": "CAND-INR-004",
+      "label": "emotional awareness"
+    },
+    {
+      "sourceId": "CAND-INR-005",
+      "label": "voluntary private reflection"
+    },
+    {
+      "sourceId": "CAND-INR-006",
+      "label": "metacognition"
+    },
+    {
+      "sourceId": "CAND-INR-007",
+      "label": "motivation"
+    },
+    {
+      "sourceId": "CAND-INR-008",
+      "label": "habits"
+    },
+    {
+      "sourceId": "CAND-INR-009",
+      "label": "values"
+    },
+    {
+      "sourceId": "CAND-INR-010",
+      "label": "identity"
+    },
+    {
+      "sourceId": "CAND-INR-011",
+      "label": "meaning and purpose"
+    },
+    {
+      "sourceId": "CAND-INR-012",
+      "label": "philosophical inquiry"
+    },
+    {
+      "sourceId": "CAND-INR-013",
+      "label": "inner stillness"
+    }
+  ],
+  "links": [
+    {
+      "nodeId": "everyday:04:10",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-006",
+          "label": "space"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "everyday:09:08",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "everyday:10:02",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-003",
+          "label": "needs"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "everyday:10:03",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "everyday:10:11",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-008",
+          "label": "cooperation"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "everyday:10:12",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-006",
+          "label": "boundaries"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "everyday:10:13",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-001",
+          "label": "belonging"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:04:04",
+      "candidates": [
+        {
+          "sourceId": "CAND-LAN-009",
+          "label": "vocabulary"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:06:03",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-007",
+          "label": "composition"
+        },
+        {
+          "sourceId": "CAND-MUS-014",
+          "label": "composition"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:07:04",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:07:07",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-010",
+          "label": "coding"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:07:08",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-013",
+          "label": "robotics"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:09:01",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-001",
+          "label": "belonging"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:09:03",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-003",
+          "label": "needs"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:09:05",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:09:06",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-006",
+          "label": "boundaries"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:09:07",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-007",
+          "label": "consent"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:10:07",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-008",
+          "label": "budgeting"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:10:08",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-009",
+          "label": "saving"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:10:09",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-011",
+          "label": "banking"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:12:02",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-003",
+          "label": "attention"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:12:04",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-006",
+          "label": "metacognition"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:12:06",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-008",
+          "label": "habits"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:12:07",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-009",
+          "label": "values"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "domains:12:08",
+      "candidates": [
+        {
+          "sourceId": "CAND-INR-010",
+          "label": "identity"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:01:06",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-007",
+          "label": "timbre"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:02:01",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-001",
+          "label": "pulse"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:02:02",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-002",
+          "label": "rhythm"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:02:03",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-004",
+          "label": "tempo"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:02:04",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-008",
+          "label": "melody"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:02:08",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-016",
+          "label": "harmony"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:02:09",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-010",
+          "label": "notation"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:02:10",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-017",
+          "label": "musical form"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:07",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-007",
+          "label": "composition"
+        },
+        {
+          "sourceId": "CAND-MUS-014",
+          "label": "composition"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:07:05",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-013",
+          "label": "improvisation"
+        },
+        {
+          "sourceId": "CAND-MOV-006",
+          "label": "improvisation"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:10:04",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-010",
+          "label": "notation"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:13",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-002",
+          "label": "rhythm"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:14",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-008",
+          "label": "melody"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:03:15",
+      "candidates": [
+        {
+          "sourceId": "CAND-MUS-011",
+          "label": "listening"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:04:15",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:05:01",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-009",
+          "label": "painting"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:05:12",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-010",
+          "label": "sculpture"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:07:14",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-004",
+          "label": "structural stability"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:09:14",
+      "candidates": [
+        {
+          "sourceId": "CAND-MOV-007",
+          "label": "choreography"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:12:05",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-013",
+          "label": "robotics"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:12:12",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "interests:12:14",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-010",
+          "label": "coding"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "experiences:03:05",
+      "candidates": [
+        {
+          "sourceId": "CAND-MAK-006",
+          "label": "mechanisms"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "experiences:06:02",
+      "candidates": [
+        {
+          "sourceId": "CAND-ART-009",
+          "label": "painting"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "experiences:10:05",
+      "candidates": [
+        {
+          "sourceId": "CAND-REL-008",
+          "label": "cooperation"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    },
+    {
+      "nodeId": "experiences:12:10",
+      "candidates": [
+        {
+          "sourceId": "CAND-LIF-008",
+          "label": "budgeting"
+        }
+      ],
+      "status": "review-required",
+      "basis": "exact label; not verified equivalence"
+    }
+  ],
+  "unmatchedSourceIds": [
+    "CAND-LAN-001",
+    "CAND-LAN-002",
+    "CAND-LAN-003",
+    "CAND-LAN-004",
+    "CAND-LAN-005",
+    "CAND-LAN-006",
+    "CAND-LAN-007",
+    "CAND-LAN-008",
+    "CAND-LAN-010",
+    "CAND-LAN-011",
+    "CAND-LAN-012",
+    "CAND-LAN-013",
+    "CAND-LAN-014",
+    "CAND-LAN-015",
+    "CAND-LAN-016",
+    "CAND-LAN-017",
+    "CAND-LAN-018",
+    "CAND-LAN-019",
+    "CAND-LAN-020",
+    "CAND-LAN-021",
+    "CAND-LAN-022",
+    "CAND-ART-001",
+    "CAND-ART-002",
+    "CAND-ART-003",
+    "CAND-ART-004",
+    "CAND-ART-005",
+    "CAND-ART-008",
+    "CAND-ART-011",
+    "CAND-ART-012",
+    "CAND-ART-013",
+    "CAND-ART-014",
+    "CAND-ART-015",
+    "CAND-MUS-003",
+    "CAND-MUS-005",
+    "CAND-MUS-006",
+    "CAND-MUS-009",
+    "CAND-MUS-012",
+    "CAND-MUS-015",
+    "CAND-MOV-001",
+    "CAND-MOV-002",
+    "CAND-MOV-003",
+    "CAND-MOV-004",
+    "CAND-MOV-005",
+    "CAND-MOV-008",
+    "CAND-MOV-009",
+    "CAND-MAK-001",
+    "CAND-MAK-002",
+    "CAND-MAK-003",
+    "CAND-MAK-005",
+    "CAND-MAK-007",
+    "CAND-MAK-008",
+    "CAND-MAK-009",
+    "CAND-MAK-011",
+    "CAND-MAK-012",
+    "CAND-MAK-014",
+    "CAND-MAK-015",
+    "CAND-REL-002",
+    "CAND-REL-004",
+    "CAND-REL-005",
+    "CAND-REL-009",
+    "CAND-REL-010",
+    "CAND-REL-011",
+    "CAND-REL-012",
+    "CAND-LIF-001",
+    "CAND-LIF-002",
+    "CAND-LIF-003",
+    "CAND-LIF-004",
+    "CAND-LIF-005",
+    "CAND-LIF-006",
+    "CAND-LIF-007",
+    "CAND-LIF-010",
+    "CAND-LIF-012",
+    "CAND-LIF-013",
+    "CAND-INR-001",
+    "CAND-INR-002",
+    "CAND-INR-004",
+    "CAND-INR-005",
+    "CAND-INR-007",
+    "CAND-INR-011",
+    "CAND-INR-012",
+    "CAND-INR-013"
+  ]
+}

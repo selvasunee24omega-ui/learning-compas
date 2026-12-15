@@ -1,0 +1,570 @@
+{
+  "status": "draft",
+  "sourceCommit": "e503d9f1729c0ba11416fd05f8c6db45ad878769",
+  "atlas": "https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6",
+  "domains": [
+    {
+      "domain": 1,
+      "label": "Nature & living systems",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 2,
+      "label": "Physical world & science",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 3,
+      "label": "Mathematics & patterns",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 4,
+      "label": "Language & literature",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 5,
+      "label": "History, geography & culture",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 6,
+      "label": "Arts, music & movement",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 7,
+      "label": "Making & technology",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 8,
+      "label": "Body, health & wellbeing",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 9,
+      "label": "Relationships & Compassionate Communication",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 10,
+      "label": "Practical life & financial literacy",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 11,
+      "label": "Society, ethics & service",
+      "coverage": "not yet measured at leaf level"
+    },
+    {
+      "domain": 12,
+      "label": "Self-inquiry & inner awareness",
+      "coverage": "not yet measured at leaf level"
+    }
+  ],
+  "packResources": [
+    {
+      "id": "gic-001:R01",
+      "kind": "read",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R02",
+      "kind": "read",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R03",
+      "kind": "look",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R04",
+      "kind": "look",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R05",
+      "kind": "listen",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R06",
+      "kind": "listen",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R07",
+      "kind": "experiment",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R08",
+      "kind": "experiment",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R09",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R10",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R11",
+      "kind": "online",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-001:R12",
+      "kind": "project",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/staging/gic-001-resource-pack.json"
+    },
+    {
+      "id": "gic-002:arch",
+      "kind": "experiment",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-002:egg-structure"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-003:path",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-003:ocean-plastic"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-004:loads",
+      "kind": "field",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-004:ant-load"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-005:flock",
+      "kind": "field",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-005:flocks"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-006:sequence",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-006:thunder"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:oil",
+      "kind": "experiment",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:rock-book",
+      "kind": "read",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:pebble",
+      "kind": "field",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:story",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:cauvery",
+      "kind": "look",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:kallanai",
+      "kind": "look",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:irrigation",
+      "kind": "experiment",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "gic-007:math",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-007:indirect-evidence"
+      ],
+      "path": "content/staging/gic-002-to-007-resource-pack.json"
+    },
+    {
+      "id": "llc45:place-value:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:N18"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc45:fractions:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:N58"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc45:equal-groups:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:N41"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc45:kolam:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:A04"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc45:length:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:M11"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc45:tally:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:D07"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc45:recipe-scaling:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:R02"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc45:shopping:review-resource",
+      "kind": "math",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "math:M34"
+      ],
+      "path": "content/staging/llc45-math-resource-pack.json"
+    },
+    {
+      "id": "llc63:sky:seasons",
+      "kind": "online",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/llc63-evening-sky-library.draft.json"
+    },
+    {
+      "id": "llc63:sky:earth",
+      "kind": "online",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/llc63-evening-sky-library.draft.json"
+    },
+    {
+      "id": "llc63:sky:changing",
+      "kind": "online",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/llc63-evening-sky-library.draft.json"
+    },
+    {
+      "id": "llc63:sky:epic",
+      "kind": "online",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "gic-001:seasonal-daylight"
+      ],
+      "path": "content/llc63-evening-sky-library.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:explanation",
+      "kind": "read",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:visual",
+      "kind": "look",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:experiment",
+      "kind": "experiment",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:story",
+      "kind": "read",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:comic",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:music",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:dance",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:clay",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:narration",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:notebook",
+      "kind": "creative",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    },
+    {
+      "id": "llc63:food-texture:book",
+      "kind": "read",
+      "status": "draft",
+      "safe": false,
+      "concepts": [
+        "llc63:food-texture:concept"
+      ],
+      "path": "content/llc63-food-texture.draft.json"
+    }
+  ],
+  "counts": {
+    "packRecords": 48,
+    "uniqueIds": 48,
+    "approvedSafe": 0,
+    "joyDrafts": 12,
+    "expressionDrafts": 7,
+    "mathConcepts": 394,
+    "mathOfferings": 1784,
+    "scienceConcepts": 137
+  },
+  "notionCandidateGroups": {
+    "art": 6,
+    "visualTraditions": 10,
+    "music": 12,
+    "instruments": 12,
+    "dance": 12,
+    "originalStoryBriefs": 8
+  },
+  "notes": [
+    "Counts are distinct record types, not additive asset totals. Earlier 37 inventory omitted food texture pack. Existing inventory script filters library-like media, not all resources. Full source-level and leaf-level coverage remains pending; do not infer absent content from missing mapping."
+  ]
+}

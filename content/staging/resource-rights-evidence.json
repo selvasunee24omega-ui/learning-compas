@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "reviewDate": "2026-12-08",
+  "records": [
+    {
+      "work": "Impression III (Concert)",
+      "source": "https://www.lenbachhaus.de/digital/sammlung-online/detail/impression-iii-konzert-30012206",
+      "asset": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Impression_III_(Konzert)_-_GMS_78_-_Lenbachhaus.jpg",
+      "identity": "1911, GMS 78",
+      "rightsEvidence": "Commons identifies this reproduction as CC BY-SA 4.0; attribution, licence link, change notice and applicable share-alike required. Confirm institutional licence provenance before use.",
+      "runtimeEligible": false
+    },
+    {
+      "ids": [
+        "gic-001:R11",
+        "llc63:sky:seasons"
+      ],
+      "policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rightsEvidence": "General NASA media policy reviewed; third-party material, logos, identifiable persons and endorsement restrictions apply. Exact page assets and link suitability not checked.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "4′33″",
+      "source": "https://data-johncage.org/pp/John-Cage-Work-Detail.cfm?work_ID=17",
+      "rightsPolicy": "https://johncage.org/rights",
+      "identity": "1952; Peters EP 6777/6777a",
+      "rightsEvidence": "Official Trust identifies licensing contacts for score reproduction, synchronization and mechanical rights. No recording selected or permission obtained.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "A Book for Puchku",
+      "source": "https://storyweaver.org.in/stories/24620-a-book-for-puchku",
+      "secondaryEvidence": [
+        "https://stories-littleleaf.com/books/3005/",
+        "https://content.digitallibrary.io/wp-content/uploads/2020/10/20821-7c82e3c3967af7cd0fc0bc6c6c18d468.pdf"
+      ],
+      "rightsEvidence": "Secondary edition credits identify Pratham Books 2017, Deepanjana Pal and Rajiv Eipe, CC BY 4.0 story and illustrations. Original publisher page not directly verified; narration excluded.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "The Great Wave",
+      "source": "https://www.metmuseum.org/art/collection/search/36491",
+      "identity": "JP10, ca. 1830–32",
+      "rightsEvidence": "Museum labels image Public Domain; open access commercial and noncommercial use policy stated at https://www.metmuseum.org/art/collection/search/56353. Exact downloaded file not acquired.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "Raga Yaman (Alap (Flute))",
+      "candidateFor": "gic-001:R05",
+      "source": "https://www.youtube.com/watch?v=5QTGBsiCJdA",
+      "identity": "Hariprasad Chaurasia, Sans - Breath; provider metadata Navras Records, phonogram 2006 Sony Music Entertainment India / Navras Records",
+      "rightsEvidence": "External link candidate only; no copying, embedding or playback clearance. Parent preview and platform terms pending.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "The Champa Flower",
+      "source": "https://www.gutenberg.org/cache/epub/6520/pg6520-images.html",
+      "editionEvidence": "https://books.google.com/books?id=RrBLAAAAMAAJ",
+      "manuscriptEvidence": "https://bichitra.jdvu.ac.in/manuscript/manuscript_viewer.php?manid=702&mname=HRVD_015",
+      "identity": "Author's English translation, The Crescent Moon, Macmillan 1913, starts p. 29 in Google Books catalogue",
+      "rightsEvidence": "Gutenberg US reuse terms subject to local law; exact edition transcription match, Indian rights and separate illustration rights pending.",
+      "runtimeEligible": false
+    },
+    {
+      "work": "Paper Boats",
+      "source": "https://www.gutenberg.org/cache/epub/6520/pg6520-images.html",
+      "editionEvidence": "https://books.google.com/books?id=RrBLAAAAMAAJ",
+      "manuscriptEvidence": "https://bichitra.jdvu.ac.in/manuscript/manuscript_viewer.php?manid=702&mname=HRVD_015",
+      "identity": "Author's English translation, The Crescent Moon, Macmillan 1913, starts p. 38 in Google Books catalogue",
+      "rightsEvidence": "Gutenberg US reuse terms subject to local law; exact edition transcription match, Indian rights and separate illustration rights pending.",
+      "runtimeEligible": false
+    }
+  ],
+  "notes": [
+    "Partial source review only. Other works remain pending. No media downloaded or embedded; no legal or editorial clearance."
+  ]
+}

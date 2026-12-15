@@ -1,1 +1,35 @@
-{"name":"learning-compass","version":"0.1.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"tsc --noEmit && vite build","preview":"vite preview --host 0.0.0.0"},"dependencies":{"@vitejs/plugin-react":"^4.5.0","vite":"^6.3.5","typescript":"^5.8.3","react":"^19.1.0","react-dom":"^19.1.0","lucide-react":"^0.511.0","@types/react":"^19.1.0","@types/react-dom":"^19.1.0"}}
+{
+  "name": "learning-compass",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run compile:content && tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "npm run compile:content && node --test tests/*.test.mjs",
+    "compile:content": "tsc src/journal.ts src/parent-navigation.ts src/question-led/browseRegistry.ts src/question-led/parentBrowse.ts src/retrieval/resource-intake.ts src/resource-editorial.ts src/retrieval/resource-cache.ts src/retrieval/resource-identity.ts src/retrieval/resource-discovery.ts src/resource-asset-policy.ts src/admin-service.ts src/admin-audit.ts src/admin-authorization.ts src/local-provider-identity.ts src/question-led/inquiryPolicy.ts src/question-led/knowledgeGraph.ts src/question-led/sunInquiryCandidate.ts src/question-led/continuityContext.ts src/family-development.ts src/family-engine-context.ts src/family-engine-policy.ts src/family-data-rights.ts src/family-media.ts src/family-workspace.ts src/family-migration.ts src/family-timeline.ts src/living-timeline.ts src/living-timeline-actions.ts src/living-timeline-catalog.ts src/family-authorization.ts src/family-identity-adapter.ts src/family-api.ts src/family-repository.ts src/encounter.ts src/inquiry.ts src/pedagogy.ts src/content.ts src/release-adapter.ts src/toolkit-release.ts src/expression-release.ts src/question-led/adaptiveDecision.ts src/question-led/conceptualDepth.ts src/question-led/civicIntegrity.ts src/question-led/mediaInquiry.ts src/question-led/trustedKnowledge.ts src/contracts/v1.ts src/contracts/adapters.ts src/contracts/journalAdapter.ts src/retrieval/releaseIndex.ts src/retrieval/evaluation.ts src/retrieval/bm25.ts src/retrieval/graph.ts src/retrieval/vector.ts src/retrieval/fusion.ts src/retrieval/decision.ts src/retrieval/pipeline.ts src/thinking-practice-registry.ts src/question-led/contextualExpression.ts src/question-led/encounterContext.ts src/question-led/visualIntegrity.ts src/question-led/contextualLibrary.ts src/question-led/conceptMention.ts src/question-led/questionCollection.ts src/question-led/inquiryParse.ts src/question-led/thinkTogether.ts src/question-led/draftKnowledge.ts --target ES2022 --module ESNext --outDir .inquiry-test --skipLibCheck --strict",
+    "validate:toolkit": "npm run compile:content && node scripts/validate-toolkit.mjs",
+    "import:notion": "node scripts/import-notion-registry.mjs",
+    "import:language": "node scripts/import-notion-language.mjs",
+    "import:history": "node scripts/import-notion-history.mjs",
+    "import:society": "node scripts/import-notion-society.mjs",
+    "import:making": "node scripts/import-notion-making.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/lora": "^5.3.1",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "lucide-react": "^0.511.0",
+    "pg": "8.16.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}

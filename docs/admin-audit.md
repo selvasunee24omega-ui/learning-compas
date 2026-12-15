@@ -1,0 +1,2 @@
+# Administrative audit candidate
+Record trusted staff identifier, enumerated action, server time and authorization outcome only. No arbitrary payload, credentials or private child text. This is an authorization-decision prototype, not a durable operation audit. Production requires transactional append-only storage, operation result and opaque target reference where necessary, access restrictions, retention, monitoring, and separate handling of unauthenticated attempts. Never treat an allowed decision as proof an operation succeeded.

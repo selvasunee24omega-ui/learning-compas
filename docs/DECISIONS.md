@@ -21,3 +21,195 @@ The versioned browser storage adapter saves observations, questions, exploration
 ## 2026-11-20 · Keep project guidance in the repository
 
 Start feature work by reading the root guidance and the four project documents. Update the roadmap and decisions log after significant changes so future work starts from the project’s actual state and the reasoning behind it.
+
+## 2026-11-26 · Draft deterministic inquiry selector
+Use a pure typed local selector and original authored registry before AI. Unknown readiness is conservative; prior journal entries do not establish evidence or mastery. Preserve v1 journal slots. Safety keyword filtering is incomplete; no activity generation or external calls. Pending build and human review. PR #5.
+
+## Phase 2 — draft pedagogical intelligence
+Pure enrich wrapper retains Phase 1 safety and consent gates. Six age-band observation variants, English intent heuristic, exact-band approved-only retrieval, readiness/depth filtering, foundation/discovery metadata, optional resource language/rights/safety checks and world/thinking/self dimension. Three draft candidate offerings and one original draft resource are NOT published; tests use synthetic approval only. No full inventory import, graph, curriculum mapping or factual answer generation. UI adds optional readiness under parent disclosure; no resource display until reviewed content integration. Static review: full build/browser tests still required; journal slots unchanged, attachment path outside selector and draft navigation loss remain open. 14 new acceptance tests authored, not executed in this phase. PR #5; LLC-5/6/8/13/15/17/36. Long-term age scope 0–18, existing pilot scope unchanged.
+
+## Phase 3 — staging infrastructure (draft)
+Notion mathematics source rows exported to content/staging/math-source.json: 394 concepts, 1784 targets, 673 candidate supports edges; raw rows and fetched-document line locators preserved. importRows normalizes into namespaced draft records, validates references and cycles, and release filters approved records only. No authenticated approval, manifest hashing, transactional publication, rollback or full supplemental migration yet. Source snapshot not connected to live retrieval. Inquiry attachments now gated by recording permission and privacy notice; unload warning exists but hash navigation and async attachment race require browser verification. Combined test suite authored; execution and full build not verified in this session. PR #5 remains draft.
+## 2026-11-20 · Resume guided exploration from the saved prompt
+
+Show one authored prompt at a time so families can pause between observations. Save for later records the current prompt and all notes on the exploration itself. Finishing updates the same record and can add a follow-up question. Existing explorations retain their original eight note positions and are treated as complete unless they have a saved prompt. The [adaptive inquiry decision](#2026-11-20--choose-one-invitation-from-the-childs-words) supersedes this flow for new inquiries.
+
+## 2026-11-20 · Make details optional and preserve links during edits
+
+Quick capture needs one sentence and can include an image. Families can expand details when they want to capture more. Edits keep original record IDs and existing links. A linked question is a journal entry in its own right, so clearing a note keeps the question entry. New exploration follow-ups have an explicit link. Adding a follow-up to a previously empty prompt creates a linked question. Older unlinked follow-up text has no reliable identity to match automatically, so editing it keeps it in the exploration.
+
+## 2026-11-20 · Offer a browser-local journal export
+
+Keep the existing storage key and add draft metadata as optional fields. Export a versioned JSON snapshot with all records, relationships, and stored images. The file is a portable copy. The library explains that this version cannot restore the file. Import and cross-device sync remain future decisions.
+
+## 2026-11-20 · Protect exploration drafts across tabs
+
+Use a browser storage lock where Web Locks is available to serialize journal writes. An exploration form keeps the version it opened with so a save can detect a change made in another tab. If a save conflicts or storage fills up, keep the edits on screen and show a message. Completed explorations can jump directly to a prompt and save all notes from any step.
+
+## 2026-11-20 · Choose one invitation from the child's words
+
+New Explore sessions use a transparent browser-local suggestion engine. It accepts the child's words, prior moments, skipped invitations, and an optional parent choice. It returns one invitation with a short reason, or a pause when that approach has run out of invitations. It never writes an observation or answer for the child. The engine boundary gives a future consent-based service a place to integrate while the family keeps control of the invitation and their data.
+
+Store adaptive inquiries as an optional collection under the existing journal key. The absence of the collection means the original journal has no adaptive entries. No rewrite is needed when reading older data. Each inquiry retains its source ID, starting words, and timestamped responses and attachments. Its current suggestion is saved for resuming. Existing eight-note explorations, including drafts, keep their original fields, links, and editor.
+
+## 2026-11-26 · Reconcile the encounter and stabilization branches
+
+Keep PR #2’s linked journal editor and Web Locks updates, PR #4’s source-linked inquiry timeline, and PR #5’s content registry, fail-closed validation and editorial pipeline. The encounter composer uses the existing pedagogical policy before selecting an authored prompt. It receives the original words and optional recorded responses. The selection is a suggestion and does not infer mastery. Keep eight-position notes and their editor available for existing explorations.
+
+Parent depth uses one disclosure panel at a time. Expression replaces the current invitation only on request. “Just observe” with evidence saves and pauses the inquiry. The authored evening-sky explanation has explicit source attribution. Resource retrieval requires an approved, age-matched, safe and appropriately licensed item with provenance. The default pack remains draft, so shared enrichment shows an empty state until a reviewed pack is authorized.
+
+## 2026-11-26 · Offer a contextual toolkit through the existing composer
+
+The composer recognizes GIC-001 using direct references or a combination of fading light, evening context, and a time comparison. It uses the family's original words and observation details locally. English cue matching is a transparent heuristic for this pilot. Pathways reflect relevance and an adult's choice and readiness for this encounter. No learning-style labels or persistent preferences are stored.
+
+A parent can choose a reviewed experiment or another suitable tool as the first action before recording any response. Projects stay optional and never replace the focal invitation. They appear on explicit request or after recorded responses on two dates. Journal records keep their existing shape and store a stable toolkit invitation ID and generic wording. A withdrawn or unavailable resource falls back to the current authored suggestion when reopened.
+
+The existing signed-review workflow authorizes the toolkit using exact staging bytes and per-resource review evidence. A static build projects only verified candidate data using an independently configured reviewer fingerprint, candidate digest and current withdrawal list. The production default ships without an active toolkit.
+
+## 2026-11-26 · Add Socratic facilitation inside the encounter
+
+The optional Think together panel uses the current parent-mediated inquiry form and composer. A local selector chooses one authored move from a reported response, supported by contextual evidence, or returns an observation, explanation, or pause. Safety is checked before selection. A previously used or skipped move is suppressed. The pilot uses conservative English language cues and has no model, recording, or remote processing.
+
+Exact child-owned questions are optional additions to v1 inquiry moments. They can guide a subsequent invitation and are kept separately from observations and reported replies. The original narrative, earlier questions, and links are retained. A parent can save or stop without transcribing anything. The prompt rubric applies to the app’s authored questions and is never a score for family text.
+
+## 2026-11-26 · Bring Living Thinking Practices and resource feedback into the encounter
+
+The eleven Living Thinking Practices have stable LTP IDs and original parent-facing labels. Legacy routine keys remain journal identifiers. Authored Socratic moves still run through the existing composer and retain direct explanation, safety, and pause precedence. The research attribution remains in the pedagogy record. Working labels and materials still need a human provenance and commercial-use review.
+
+Guidance and vocabulary live in the signed editorial resource detail. The same verifier controls publication, including withdrawals. An older verified record with no guidance remains usable. The app keeps one optional toolkit panel available after each turn, including an ordinary pause. A safety hold closes it. Opening another resource does not require feedback.
+
+Resource reports are optional v1 journal moments. The note is stored verbatim as a reported response. Its resource ID and optional status are separate metadata. Taps that name an activity state supply no evidence of understanding. A reported observation may inform the next invitation through the existing selector. Notes are staged per resource and survive a switch. A parent-selected activity has a private journal reference and never enters shared retrieval.
+
+Voice stays outside this implementation. See [Voice capture feasibility](VOICE_CAPTURE_FEASIBILITY.md).
+
+## 2026-11-26 · Reuse one toolkit across nested experiences
+
+An experience discloses one parent panel at a time and keeps point-of-use safety visible. The existing composer still handles requested explanation, pause, reported observations and safety. The shell follows stable IDs from the signed catalogue. The release projection removes links to unapproved resources, and runtime retrieval also checks age, language, rights, safety and relevance. The Living Library is contextual to the current encounter. Its living-book shelf supplies an explicit editorial gap when there is no eligible book. Optional learning connections describe concepts or practices that can arise in an activity.
+
+The current experience path, unsubmitted reports and unsubmitted wonders are session-local. A report belongs to one resource and must be deliberately submitted before it is included in the journal. Starting a linked inquiry atomically saves the parent encounter and the new question with the parent inquiry and resource IDs. Other drafts remain available when the parent returns. These links are optional additions to the existing v1 records. The app uses its existing optimistic journal revision check for saving and branching. Voice capture remains disabled.
+
+## 2026-12-03 · Stabilize the frozen MVP on the audit branch
+
+Merge the reviewed integration head into the audit branch and retain all four original audit documents. Correct existing contrast and accessible naming defects within frozen scope. Keep engineering verification, canonical screen acceptance, and pilot readiness distinct. Synthetic signatures and passing CI do not approve a family pilot or release. See the [MVP readiness report](MVP_READINESS_REPORT.md).
+
+## 2026-12-07 · Keep science matrix staging separate from runtime
+
+The editorial matrix preserves provenance and quarantine flags; inspection emits no runtime edges. This avoids publishing draft knowledge or bypassing signed packs. Canonical ID reconciliation and approval remain separate gates.
+
+## 2026-12-09 · Verify the science transfer against the unified candidate
+
+Retain the 33 imported files exactly as staged in PR #40. Add regression coverage for canonical identifiers, source-row accounting, and the draft boundary in the inquiry graph and retrieval pipeline. The existing decision to keep the matrix inspection-only still applies. See the [integration evidence](SCIENCE_MATRIX_INTEGRATION.md).
+
+## 2026-12-09 · Project Atlas navigation separately from editorial content
+
+Reuse the LLC-88 stable navigation IDs and staging crosswalks. Expose the approved labels as browsable pathways. Publication of a concept link requires an approved mapping and a matching verified offering. Resource disclosures stay independent; the parent chooses whether and when to open or use a resource. See the [founder exploration acceptance record](FOUNDER_EXPLORATION_ACCEPTANCE.md).
+
+## 2026-12-09 · Integrate a loopback-only, authenticated Family workspace
+
+Mount the existing learning app behind an explicit local server entry point. Verify provider identity before mapping it to the existing parent account and run the Family API and PostgreSQL RLS checks for each selected-child operation. Browser sessions use a bounded opaque cookie and keep the provider token server-side. Profile switches, consent revisions and confirmed data deletion invalidate old contexts. Use the existing Journal shape and Timeline projection over separate scoped records. Keep legacy bytes quarantined and use no private media or real resources for the synthetic Timeline. The static regression build retains its existing journal entry point. Provider, email recovery, storage and pilot rollout decisions remain open.
+
+## 2026-12-09 · Keep editorial evidence outside publication inputs
+
+Attach passage evidence, contextual suitability and clearance decisions to existing encounter, route, matrix and resource identifiers. Keep the review overlays documentation-only. Identifiers and factual support do not establish editorial approval, rights or signing. Retain unresolved rows in quarantine and treat cross-disciplinary relationships as optional encounter context.
+
+## 2026-12-14 · Turn off new media capture in the browser journal
+
+New photo and image uploads are no longer offered. This follows the October 2026 founder decision that Compass never captures photos of the child, and SRS-01: media capture stays off until a reviewed consent flow exists. Photos already saved still display and can be removed. Expression remains possible offline or as typed notes. Re-enabling capture requires a new decision, consent design and privacy review, not just flipping `MEDIA_CAPTURE_ENABLED`.
+
+## 2026-12-14 · Living Thinking Practices registry gates facilitation at runtime
+
+Each authored facilitation move now maps to one approved registry branch (`facilitationBranches`). Before a question is offered, the composer checks that branch through `eligiblePracticeBranches`, with explicit safety and willingness. This makes the framework active in the engine, per the founder invariant of 9 December 2026, rather than only preserved in tests. Branch IDs stay internal. They are never shown to parents, written to the journal, or used to describe a child. Parent-facing wording is unchanged, and no questions are generated.
+
+## 2026-12-14 · Question collection pipeline and draft preview mode (engine/question-collection)
+
+Implements the 10 December MVP interaction: a parent inquiry returns a grounded question collection. Concept matching moves from whole-sentence equality to bounded mention resolution with abstention and ambiguity reporting. Hazard screening distinguishes knowledge questions from dangerous actions. A founder-lab draft preview mode shows what staged draft knowledge would produce; the family-facing path stays reviewed-only. Everyday-word alias candidates are draft and need founder review row by row. Consequence: coverage now depends mainly on structured, approved knowledge outside mathematics and science, and on authored concept-specific questions.
+
+## 2026-12-14 · Notion registries enter the repository as verbatim snapshots (LLC-90)
+
+Authored Notion registries are imported through committed snapshots and a validating importer, not by retyping or by live API calls from CI. Each snapshot records its source page, edit time and stated row count; the importer fails on any mismatch and the unit tests check the staged file against the snapshots. Imported records stay draft and appear only in the founder-lab draft preview. Consequence: refreshing knowledge from Notion is a reviewable diff, and the snapshot history shows what changed.
+
+## 2026-12-14 · Founder decisions after the engineering handover; question relevance
+
+Recorded with the founder on 14 Dec: template-composed questions are approved alongside authored ones in the question collection, including the released mode; each merge is approved by the founder per PR; PRs #31–33 stay closed (their commits are in the candidate).
+
+Question quality: authored questions that share no content word with the inquiry now follow the composed prompts and are labelled as a related idea, so an off-topic authored question never leads. Concepts can carry their own safety guidance for the parent. The handover's bee-hive example is a draft founder encounter record and a regression test.
+
+## 2026-12-14 · Review-local IDs for music and movement records
+
+Music and movement registry rows name a candidate parent and a branch, not an Atlas subkey. They are imported with review-local IDs (`music:CAND-MUS-005/scale`) marked `idStatus: review-local`, so nothing claims to be canonical. Everyday-word aliases are stored apart from a concept's own vocabulary. Consequence: when the Atlas assigns per-record IDs (R2.2-B7), records are re-keyed by snapshot refresh; the founder preview behaviour does not change.
+
+## 2026-12-14 · Questions that prompt the child to think (engine/thinking-questions)
+
+Founder direction, 14 Dec: the question collection must meet the pedagogy and the golden inquiry cases — questions that make the child think, not generic prompts about a matched noun.
+
+- The engine reads the kind of thinking the inquiry asks for (why, how, compare, classify, what is inside, people and work, design, practical problem) and offers composed questions for that kind: the child's own idea first, then noticing, another possibility, a safe check, a connection.
+- Removed: "What would you most like to find out about X?" (it replaced the child's own question) and every prompt built from an abstract concept label ("about adaptation").
+- Authored question sets can mark a focus (`rain`, `hive`), a starting question, follow-ups for what the child might say, hands-on status and something to show first. The inquiry's own focus leads.
+- Every collection has exactly one starting question, contingent follow-ups, a short answer for the parent and four lines on how to use it (one at a time, wait, give the answer when asked, stop when the child wants).
+- Mechanism questions ("what might be happening that we cannot see?") are offered only with something to show first (R2.1).
+- Composed prompts are scaffolding: a concept with four or more lead questions of its own gets none.
+- "How does plastic reach the ocean?" is a topic, not an ocean activity.
+
+Consequence: 17 draft question sets (bees updated; ants, flocks, penguins, dragonfly eggs, eggshell, plastic, why study animals, lightning, electricity, electron, winter dark, Sun, idli/dosa, musicians, sharing dosas, jobs, inventing to save water) are draft content for founder and independent review. Released mode is unchanged: no draft reaches families. Feelings ("Why do I feel jealous?") remain a gap by design.
+
+## 2026-12-14 · Drafted questions for relationships, self-inquiry and practical life; person-struck safety
+
+The founder chose to have Claude draft questions for her to review, since Notion holds no authored questions for D09, D10 or D12. The 38 drafts are marked as not founder-authored and show only their own questions, each with its domain safeguard. Separately, a message describing a person being struck now gets the safety response. Consequences: nothing here is released. Relationships and self-inquiry need independent safeguarding review, and the safety pattern is a deterministic screen, not a classifier.
+## 2026-12-14 · Question sets attach to staged concepts (follow-up to #52)
+
+A draft question set can name `attachTo`, a staged concept it belongs to. `attachQuestionSets` merges the set into that concept (its questions lead, then the concept's own Atlas prompts) instead of adding a rival concept that wins the match. First use: the jobs set attaches to history H2.2-E13 (Livelihood geography). Hands-on status is now read per question, so Atlas prompts merged into a set keep the word screen on hazard topics.
+
+## 2026-12-14 · The engine hears the child's question (engine/understand-inquiry)
+
+Founder direction: the engine must answer the way the pedagogy wants for any question, not only for authored ones ("Do plants sleep at night?" was answered with day-and-night questions). Founder gave Claude latitude to shape the pedagogy; it is written up in PEDAGOGY.md.
+
+- `parseInquiry` finds the subject and the phenomenon. Concept matching weights the subject. A concept counts as on topic only when it reaches the phenomenon; otherwise it is shown as a related idea and its answer is withheld.
+- Questions are built from the child's own subject and phenomenon, by form of question, in the golden-case pattern. Only clean questions are repeated: letters only, no names (capitalised words), no I/you, no listed insults.
+- New status `open`: no checked knowledge, but thinking questions and an honest note. Ties between concepts are broken by curated sets, then by the phenomenon; an unbroken tie becomes `open` with the related ideas named.
+- 48 more draft question sets (66 in all). Some attach to science concepts (germination, Moon phases, gravity, magnetism, breathing, digestion, water cycle, fossils) with focus tags, so they lead only for their own phenomenon; LLC-45 pilot questions keep the lead.
+- Consequence: 40 held-out child questions (`scripts/unseen-inquiry-probe.mjs`): before, 18 got questions and none started from the child's question; now 40 do, 35 with a starting question on the child's own question. Released mode now returns `open` thinking questions (no facts) instead of a bare gap. Feelings remain a gap.
+
+## 2026-12-14 · Family isolation is verified in CI at every layer
+
+The server, database and browser isolation test had only run by hand. It now runs in its own workflow against an isolated stack (Postgres, GoTrue and the local family API) on every pull request. A new acceptance suite checks each case in the 5 Dec decision against the authorization policy and the family adapters. Consequence: a change that weakens isolation fails CI. The remaining pre-pilot gaps (hosted service, durable deletion, reviewed consent) are listed in `docs/FAMILY_ISOLATION_ACCEPTANCE.md`.
+
+## 2026-12-14 · Think Together (engine/think-together)
+
+Founder go-ahead after #56. `thinkTogether.ts` reads the parent's paraphrase of the child's reply (idea, observation, plan, changed mind, don't know, wants the answer, new question, stop, unsafe, yes/no, unclear) and returns one next move, never repeating one, at most seven questions. The answer is given at once when asked; a new question becomes a new wonder; unsafe replies go to safety. `thinkingTrace` shows the child's ideas, observations, new questions and how an idea changed, in the parent's words. Consequence: the founder lab runs whole conversations. The family-facing screen and journal saving are not built yet; text paraphrase only, no voice, per the October decision.
+
+## 2026-12-14 · Preview hosted on GitHub Pages (founder approved)
+
+The founder chose GitHub for hosting. `pages-preview.yml` publishes the browser-local parent app from the integration candidate on every push. GitHub Pages from a public repository is public to anyone with the address, so the site asks search engines not to index it. It holds no accounts, family server, AI or shared storage: journals stay in each visitor's browser. Consequence: the family server, consent and isolation stack are not part of this preview. A private, server-backed preview needs hosting that supports a server and access control, and a security review.
+
+## 2026-12-15 · Founder: keep her design; remove the Claude-designed "Think about it together" panel
+
+The founder reviewed the app and said the panel added on 15 Dec (#63) was not her design. Her design was made with ChatGPT and Codex under the Quiet Wonder charter and the UI/UX Master Specification, and it is the one in the code. #63 is reverted in full. The app returns to her Today, Wonder and inquiry screens exactly as before. Rule from now on: parent-facing UI follows the founder's charter and screen register (one focal module, Breathing Interface, C01–C11 shell). Engineering does not design screens. Any engine output reaches families only through her existing screens and with her direction. The question engine, Think Together logic and draft knowledge stay in the code, behind those screens and unchanged.
+
+## 2026-12-15 · Apply the founder's Quiet Wonder look
+
+The founder confirmed that the look she designed with ChatGPT is the "Quiet Wonder" look in her UI/UX Design Charter v0.1 (Notion). The app was still using the older look: DM Sans and Playfair fonts with rust and sage colours. This change only restyles; screens, wording and routes are unchanged.
+
+- The charter's colours are now design tokens in `src/style.css`. The quiet workspace styles use the same tokens.
+- Inter and Lora are now self-hosted through @fontsource, so they load offline and in the Claude preview. The Google Fonts import is removed.
+- The primary action colour is #496650, the touch-target minimum is 48px, and focal modules are calm white with a soft lift.
+- The four doorways each take one charter colour: Tender Leaf, Open Sky, Little Sunshine and Quiet Lavender.
+- AGENTS.md now points to the charter instead of the earlier terracotta guidance.
+
+Not yet done: a screen-by-screen check against the Screen Register (A01–K11) for layout differences beyond colour and type.
+
+## 2026-12-15 · Founder's layout: Today focal module and Today/Explore/Journal navigation
+
+The founder asked for the layout she designed. It is taken from her UI/UX Design Charter (Stages 4–6, Breathing Interface) and the Screen Register (B01, B02, B05, UX-00).
+
+- **Today (B01).** One heading, one line of guidance, one primary action ("Share a moment") and one optional alternative ("Inspire me").
+  - Choosing either action replaces the module in place instead of stacking a new one. Back restores the module and focus.
+  - "Share a moment" (B02) offers "Something we noticed" or "A question we're carrying", which lead to the existing Observe and Wonder forms.
+  - "Inspire me" (B05) shows one low-preparation invitation, "A little invitation for today", using the existing noticing engine.
+  - The extra Today buttons, the "Our living wonders" link and the second static leaf activity are removed. "Return to a wonder" and the parent guide stay as quiet folds.
+- **Navigation.** The menu is Today, Explore and Journal. The Library is renamed Journal and keeps its #library address (UX-00). Observe and Wonder are capture flows from Today; their routes and deep links are unchanged.
+- The internal practice label "Living Observation Practices" no longer appears to parents.
+
+Not done:
+- **Compass**, the fourth space (learning landscape), has no screen yet, and nothing was invented for it.
+- **Onboarding, child context and settings (A01–A08)** follow the account decision.
+- **Doorway imagery** waits for reviewed images (LLC-87).

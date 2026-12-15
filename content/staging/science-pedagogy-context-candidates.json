@@ -1,0 +1,1782 @@
+{
+  "status": "draft",
+  "scienceSourceCommit": "7e3df77dd1c7a30f7d7dc6ffcb750b0065cd6e8a",
+  "registrySourceCommit": "fcf7d1cd9f0ecbc4ecfe6c6d5058c870ecb92a1e",
+  "notes": [
+    "Branch-level candidates only; not individual reviewed questions or expression sparks.",
+    "No automatic selection or release. Check willingness, safety, readiness, materials and contextual relevance. No inner-state inference or private disclosure.",
+    "Registry identifiers are references, not duplicated definitions."
+  ],
+  "records": [
+    {
+      "conceptId": "science:SCI-LS-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-012",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-014",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function",
+        "LTP-01:change"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-05:interdependence",
+        "LTP-06:systems-and-scale"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-1",
+        "literary-12"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-012",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-013",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-014",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-015",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-016",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-017",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-018",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-019",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-MT-020",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:comparison",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-10",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-013",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-FM-014",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:causal-relationships",
+        "LTP-07:prediction"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "making-6"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-EN-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:mechanisms",
+        "LTP-05:transfer"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-012",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-014",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-015",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-WE-016",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-01:patterns",
+        "LTP-06:mechanisms"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-013",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-014",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-015",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-017",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-ES-018",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:systems-and-scale",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "visual-1",
+        "literary-14"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-HB-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-06:structure-function"
+      ],
+      "expressionFormCandidates": [
+        "symbolic-3",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-001",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-002",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-003",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-004",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-005",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-006",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-007",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-008",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-009",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-010",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-011",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-012",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-013",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-014",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-016",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-017",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-018",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    },
+    {
+      "conceptId": "science:SCI-SI-019",
+      "status": "draft",
+      "practiceBranchCandidates": [
+        "LTP-02:evidence-versus-inference",
+        "LTP-07:evidence"
+      ],
+      "expressionFormCandidates": [
+        "literary-14",
+        "oral-3"
+      ],
+      "basis": "branch-level contextual seed; individual applicability unverified"
+    }
+  ]
+}

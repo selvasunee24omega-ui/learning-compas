@@ -1,0 +1,10 @@
+# ADR — Third-party embedding model adoption and future fine-tuning
+Date: 2026-12-04
+Status: Founder-approved strategy; individual model production approval pending.
+## Decision
+MVP Option A: evaluate and adopt a commercially reusable pretrained embedding model with no mandatory model license fees or royalties. Candidates sentence-transformers/all-MiniLM-L6-v2 (published Apache-2.0) and intfloat/multilingual-e5-small (published MIT). Neither requires purchasing a license merely because LLC charges customers, subject to applicable terms and rights verification. See MODEL_LICENSE_REVIEW.md. Hosting, compute, maintenance and optional services are separate costs; no paid service commitment authorized.
+Future Option B: consider LLC-specific fine-tuning of a commercially reusable base model using rights-cleared educational data, only after evidence of need, privacy review, evaluation and budget approval. No training from scratch commitment.
+## Developer handover requirements
+Treat pretrained weights/tokenizers as third-party dependencies, not LLC-owned IP. Maintain provider-independent embedding interface and deterministic lexical fallback. Register exact artifact revision, source, license text, copyright/NOTICE, modifications, dependency licenses, security review, data rights, model limitations, owner, approval state and replacement plan before production. Pin versions; no silent upgrades. Reassess license and security for each revision. Retain notices when redistributing. Do not send private child journal data to external model services or use it for training by default. No production adoption until outstanding artifact, training-data rights, dependency, privacy, evaluation and legal gates resolved.
+## Scope and limitations
+Founder approves strategy, not a specific checkpoint, vendor, expense, production release or final legal clearance. No model downloaded or executed by this decision. Current license screening is preliminary. Engineering onboarding must link this ADR and license register; wider retrospective third-party inventory remains outstanding.

@@ -1,0 +1,7 @@
+# Historical event knowledge crosswalk
+
+Inspected src/content.ts and src/release-adapter.ts. Snapshot v1 contains concepts, offerings and edges; it does not contain historical event records. Its release function filters approved status but explicitly separates authenticated publication. Do not treat status flags as signatures. Do not mutate v1 or create a second independent knowledge graph.
+
+Proposed additive versioned event metadata extension: event ID/revision, linked canonical concept IDs, title, domains, location, source references, date interval/precision/original label, attribution uncertainty, review status and immutable release binding. Validate links against approved concepts from the same verified release or explicitly versioned dependency. Events can link multiple concepts without becoming developmental offerings. No age gate on historical chronology; developmental presentation is separate. Reject duplicate IDs, dangling links, malformed intervals, draft/withdrawn events and unverified releases. Revision reconciliation must preserve original saved provenance and require reviewed correction; no silent rewriting. Existing signed release mechanism must be reconciled before activation. Catalog never creates personal entries; only explicit confirmed encounter saves do. No production records authored or approved in this checkpoint.
+
+Next: implement extension against actual verified release contract, independent editorial review, and integration tests. Existing v1 remains unchanged. Synthetic prototype remains isolated.

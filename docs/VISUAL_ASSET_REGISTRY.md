@@ -1,0 +1,7 @@
+# Reviewed visual asset registry
+Status: proposed implementation contract; no asset release approved.
+Each record must include stable asset ID, version, concept IDs, linked resource ID, representation type, developmental bands, media location, media digest, creator, provenance, rights and attribution, factual claims and sources, alt text, extended description, model limitations, safety notes, editorial status, accessibility review and withdrawal status.
+Types: diagram, comparison, process, cross-section, microscopic view, map, timeline, mathematical model, photograph.
+Use original or explicitly licensed media; no arbitrary remote embeds or unreviewed generated diagrams. Validate content digest and bind to authenticated release. Prefer static accessible assets with equivalent textual descriptions; interactive models require separate review. Unknown rights, missing review, withdrawal or mismatched concept block display.
+Pilot: idli/dosa cooking comparison, draft only. Show moist steaming versus thin griddle cooking, moisture escape, porous structure, and variation in dosa texture. Do not imply all dosa is crisp or that steam alone explains texture. No child-facing hot equipment handling.
+Acceptance: signed asset manifest, tamper/withdrawal tests, exact resource binding, responsive rendering, alt text and extended description, no external tracking, keyboard and screen-reader review.

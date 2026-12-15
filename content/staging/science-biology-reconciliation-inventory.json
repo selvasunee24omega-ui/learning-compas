@@ -1,0 +1,2434 @@
+{
+  "status": "draft",
+  "source": "https://app.notion.com/p/424ff1fabf1881409717eeae6b9f1f74",
+  "stats": {
+    "S": 120,
+    "N": 58,
+    "R": 19,
+    "A": 21,
+    "E": 17
+  },
+  "records": [
+    {
+      "id": "BC-001",
+      "label": "Water in living systems",
+      "anchors": [
+        "SCI-LS-002"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "BC-002",
+      "label": "Carbohydrates",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-003",
+      "label": "Lipids",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-004",
+      "label": "Proteins",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-005",
+      "label": "Amino acids",
+      "anchors": [
+        "SCI-MT-020",
+        "SCI-HB-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-006",
+      "label": "Enzymes",
+      "anchors": [
+        "SCI-MT-018"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-007",
+      "label": "Nucleotides",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-008",
+      "label": "DNA and RNA",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BC-009",
+      "label": "ATP",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-010",
+      "label": "Metabolism",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BC-011",
+      "label": "Cellular respiration",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "BC-012",
+      "label": "Photosynthesis; molecular detail separate offering",
+      "anchors": [
+        "SCI-LS-007"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "BC-013",
+      "label": "Fermentation",
+      "anchors": [
+        "SCI-LS-008",
+        "SCI-LS-016"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BC-014",
+      "label": "Enzyme activity",
+      "anchors": [
+        "SCI-MT-018"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BO-001",
+      "label": "Plant growth forms",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-002",
+      "label": "Flowering plants",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-003",
+      "label": "Conifers",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-004",
+      "label": "Ferns",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-005",
+      "label": "Mosses",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-006",
+      "label": "Root systems",
+      "anchors": [
+        "SCI-LS-005"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-007",
+      "label": "Modified roots",
+      "anchors": [
+        "SCI-LS-005"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-008",
+      "label": "Stem structure",
+      "anchors": [
+        "SCI-LS-005"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-009",
+      "label": "Modified stems",
+      "anchors": [
+        "SCI-LS-005"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-010",
+      "label": "Leaf structure and venation",
+      "anchors": [
+        "SCI-LS-005"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-011",
+      "label": "Stomata",
+      "anchors": [
+        "SCI-LS-005"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-012",
+      "label": "Plant tissues",
+      "anchors": [
+        "SCI-LS-005"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-013",
+      "label": "Vascular transport",
+      "anchors": [
+        "SCI-LS-009"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "priorDisposition": "Specialization",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-014",
+      "label": "Transpiration",
+      "anchors": [
+        "SCI-LS-009"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-015",
+      "label": "Flower anatomy",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-016",
+      "label": "Pollination distinct from fertilization",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "priorDisposition": "Specialization",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-017",
+      "label": "Fertilization",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-018",
+      "label": "Fruit formation",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-019",
+      "label": "Seed structure",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-020",
+      "label": "Seed dispersal",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-021",
+      "label": "Dormancy distinct from germination",
+      "anchors": [
+        "SCI-LS-006"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "priorDisposition": "Partial overlap",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "BO-022",
+      "label": "Plant life cycles",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-023",
+      "label": "Tropisms",
+      "anchors": [
+        "SCI-LS-005",
+        "SCI-LS-013"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BO-024",
+      "label": "Plant hormones",
+      "anchors": [
+        "SCI-LS-005",
+        "SCI-LS-013"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BO-025",
+      "label": "Vegetative propagation",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-026",
+      "label": "Plant adaptations",
+      "anchors": [
+        "SCI-LS-013"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "BO-027",
+      "label": "Crop diversity",
+      "anchors": [
+        "SCI-EC-009"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "BO-028",
+      "label": "Plant uses and sustainable agriculture",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-001",
+      "label": "Traditional biotechnology",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-002",
+      "label": "Microorganisms in food production",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-003",
+      "label": "Selective breeding",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-LS-012"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-004",
+      "label": "Plant tissue culture",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-010"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-005",
+      "label": "Industrial fermentation",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-MT-018"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-006",
+      "label": "Bioreactors",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-MT-018"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BT-007",
+      "label": "Enzyme technology",
+      "anchors": [
+        "SCI-MT-018"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-008",
+      "label": "Antibiotic production and resistance literacy",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-HB-007"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-009",
+      "label": "Vaccine biotechnology",
+      "anchors": [
+        "SCI-HB-007"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-010",
+      "label": "Recombinant DNA concepts",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BT-011",
+      "label": "Recombinant protein production",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-012",
+      "label": "Genetically modified organisms",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BT-013",
+      "label": "PCR and molecular diagnostics",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-014",
+      "label": "DNA sequencing",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-015",
+      "label": "Gene editing and CRISPR",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BT-016",
+      "label": "Gene therapy",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-017",
+      "label": "Stem-cell applications",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-018",
+      "label": "Bioinformatics",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-SI-012"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BT-019",
+      "label": "Environmental biotechnology",
+      "anchors": [
+        "SCI-EC-012",
+        "SCI-LS-016"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "BT-020",
+      "label": "Synthetic biology foundations",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-LS-003"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BT-021",
+      "label": "Biosafety and biosecurity",
+      "anchors": [
+        "SCI-SI-019"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "BT-022",
+      "label": "Bioethics and responsible innovation",
+      "anchors": [
+        "SCI-SI-019"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-001",
+      "label": "Cell theory",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-002",
+      "label": "Microscopy",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "CB-003",
+      "label": "Unicellular organisms",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-004",
+      "label": "Multicellular organisms",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-005",
+      "label": "Prokaryotic cells",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-006",
+      "label": "Eukaryotic cells",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-007",
+      "label": "Cell membrane",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-008",
+      "label": "Cell wall",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-009",
+      "label": "Cytoplasm",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-010",
+      "label": "Nucleus",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-011",
+      "label": "Mitochondria",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-012",
+      "label": "Chloroplasts",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-013",
+      "label": "Ribosomes",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-014",
+      "label": "Endoplasmic reticulum",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-015",
+      "label": "Golgi apparatus",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-016",
+      "label": "Vacuoles",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-017",
+      "label": "Lysosomes",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-018",
+      "label": "Cytoskeleton",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "CB-019",
+      "label": "Diffusion",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-009"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-020",
+      "label": "Osmosis",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-009"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-021",
+      "label": "Active transport",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-009"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-022",
+      "label": "Cell cycle",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-023",
+      "label": "Cell division not defined by existing cell record",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "priorDisposition": "Related/new owner candidate",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-024",
+      "label": "Meiosis",
+      "anchors": [
+        "SCI-LS-010",
+        "SCI-LS-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-025",
+      "label": "Cell differentiation",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-004"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-026",
+      "label": "Stem cells",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-004"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "CB-027",
+      "label": "Tissues and organs",
+      "anchors": [
+        "SCI-LS-004"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "CB-028",
+      "label": "Cell signaling",
+      "anchors": [
+        "SCI-LS-003"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-001",
+      "label": "Habitats",
+      "anchors": [
+        "SCI-EC-001"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-002",
+      "label": "Ecological niches",
+      "anchors": [
+        "SCI-EC-001",
+        "SCI-EC-004"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-003",
+      "label": "Populations",
+      "anchors": [
+        "SCI-EC-002"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-004",
+      "label": "Communities",
+      "anchors": [
+        "SCI-EC-003"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-005",
+      "label": "Ecosystems",
+      "anchors": [
+        "SCI-EC-004"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-006",
+      "label": "Biomes",
+      "anchors": [
+        "SCI-EC-004"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-007",
+      "label": "Food chains",
+      "anchors": [
+        "SCI-EC-005"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-008",
+      "label": "Food webs",
+      "anchors": [
+        "SCI-EC-006"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-009",
+      "label": "Trophic levels",
+      "anchors": [
+        "SCI-EC-005",
+        "SCI-EC-006"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-010",
+      "label": "Energy flow",
+      "anchors": [
+        "SCI-EC-005",
+        "SCI-EC-006"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-011",
+      "label": "Decomposition",
+      "anchors": [
+        "SCI-EC-007"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-012",
+      "label": "Carbon cycle",
+      "anchors": [
+        "SCI-EC-008"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-013",
+      "label": "Nitrogen cycle",
+      "anchors": [
+        "SCI-EC-008"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-014",
+      "label": "Water cycle",
+      "anchors": [
+        "SCI-ES-005",
+        "SCI-EC-008"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "EC-015",
+      "label": "Competition",
+      "anchors": [
+        "SCI-EC-003",
+        "SCI-EC-006"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-016",
+      "label": "Predation",
+      "anchors": [
+        "SCI-EC-003",
+        "SCI-EC-006"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "EC-017",
+      "label": "Mutualism",
+      "anchors": [
+        "SCI-EC-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-018",
+      "label": "Commensalism",
+      "anchors": [
+        "SCI-EC-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-019",
+      "label": "Parasitism",
+      "anchors": [
+        "SCI-EC-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-020",
+      "label": "Succession",
+      "anchors": [
+        "SCI-EC-011"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-021",
+      "label": "Population dynamics",
+      "anchors": [
+        "SCI-EC-002"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-022",
+      "label": "Carrying capacity",
+      "anchors": [
+        "SCI-EC-002"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-023",
+      "label": "Biodiversity",
+      "anchors": [
+        "SCI-EC-009"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EC-024",
+      "label": "Ecosystem services",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-025",
+      "label": "Invasive species",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-026",
+      "label": "Pollution",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-027",
+      "label": "Habitat loss",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-028",
+      "label": "Climate impacts",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-029",
+      "label": "Conservation within combined record",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "priorDisposition": "Specialization",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EC-030",
+      "label": "Restoration",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "EC-031",
+      "label": "Human impacts; separate owner review",
+      "anchors": [
+        "SCI-EC-012"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "priorDisposition": "Specialization",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-001",
+      "label": "Variation",
+      "anchors": [
+        "SCI-LS-012"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EV-002",
+      "label": "Inheritance",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EV-003",
+      "label": "Natural selection is one evolutionary mechanism",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "priorDisposition": "Specialization",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-004",
+      "label": "Adaptation",
+      "anchors": [
+        "SCI-LS-013"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "EV-005",
+      "label": "Genetic drift",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-006",
+      "label": "Gene flow",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-007",
+      "label": "Speciation",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-008",
+      "label": "Common ancestry",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-009",
+      "label": "Phylogenetic trees",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-010",
+      "label": "Fossil evidence",
+      "anchors": [
+        "SCI-ES-011"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "EV-011",
+      "label": "Comparative anatomy",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-012",
+      "label": "Molecular evidence",
+      "anchors": [
+        "SCI-LS-014"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-013",
+      "label": "Extinction",
+      "anchors": [
+        "SCI-LS-014",
+        "SCI-EC-012"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-014",
+      "label": "Classification and nomenclature",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "EV-015",
+      "label": "Three domains",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "EV-016",
+      "label": "Biodiversity and evolutionary history",
+      "anchors": [
+        "SCI-EC-009",
+        "SCI-LS-014"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "FL-001",
+      "label": "Living/nonliving distinction",
+      "anchors": [
+        "SCI-LS-001"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "FL-002",
+      "label": "Characteristics of life",
+      "anchors": [
+        "SCI-LS-001"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "FL-003",
+      "label": "Levels of organization",
+      "anchors": [
+        "SCI-LS-003",
+        "SCI-LS-004"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "FL-004",
+      "label": "Water and nutrients",
+      "anchors": [
+        "SCI-LS-002"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "FL-005",
+      "label": "Metabolism",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "FL-006",
+      "label": "Gas exchange distinct from respiration",
+      "anchors": [
+        "SCI-LS-008"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "priorDisposition": "Related, not equivalent",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "FL-007",
+      "label": "Transport",
+      "anchors": [
+        "SCI-LS-009"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "FL-008",
+      "label": "Excretion",
+      "anchors": [
+        "SCI-HB-010"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "FL-009",
+      "label": "Response to stimuli",
+      "anchors": [
+        "SCI-HB-001",
+        "SCI-HB-006"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "FL-010",
+      "label": "Homeostasis",
+      "anchors": [
+        "SCI-HB-010"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "FL-011",
+      "label": "Growth and development",
+      "anchors": [
+        "SCI-HB-008",
+        "SCI-LS-010"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "FL-012",
+      "label": "Reproduction",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-001",
+      "label": "Heredity",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "E",
+      "status": "draft",
+      "priorDisposition": "Equivalent scope",
+      "nextAction": "Compare exact scope before alias approval"
+    },
+    {
+      "id": "GE-002",
+      "label": "DNA structure and base pairing",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-003",
+      "label": "Genes",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-004",
+      "label": "Chromosomes",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-005",
+      "label": "Genome",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-006",
+      "label": "DNA replication",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-007",
+      "label": "RNA structure and functions",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-008",
+      "label": "Transcription",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-009",
+      "label": "Translation",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-010",
+      "label": "Genetic code",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-011",
+      "label": "Gene regulation",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-012",
+      "label": "Alleles",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-013",
+      "label": "Genotype and phenotype",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-014",
+      "label": "Mendelian inheritance",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-015",
+      "label": "Dominance and recessiveness",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-016",
+      "label": "Punnett squares and probability",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "GE-017",
+      "label": "Polygenic and multifactorial traits",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-018",
+      "label": "Mutation",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-019",
+      "label": "Genetic recombination",
+      "anchors": [
+        "SCI-LS-011"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-020",
+      "label": "Genetic variation",
+      "anchors": [
+        "SCI-LS-012"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "GE-021",
+      "label": "Gene–environment interactions",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-LS-012"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "GE-022",
+      "label": "Epigenetics",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-LS-012"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "GE-023",
+      "label": "Population genetics",
+      "anchors": [
+        "SCI-LS-014",
+        "SCI-LS-011"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "GE-024",
+      "label": "Genetic conditions and ethical literacy",
+      "anchors": [
+        "SCI-LS-011",
+        "SCI-SI-019"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "MI-001",
+      "label": "Microbial diversity",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MI-002",
+      "label": "Bacteria",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MI-003",
+      "label": "Archaea",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MI-004",
+      "label": "Microscopic eukaryotes",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MI-005",
+      "label": "Algae diversity",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MI-006",
+      "label": "Protozoan diversity",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MI-007",
+      "label": "Viruses and hosts",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "MI-008",
+      "label": "Microbial growth",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-LS-008"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MI-009",
+      "label": "Microbial metabolism",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-LS-008"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "MI-010",
+      "label": "Microbiomes",
+      "anchors": [
+        "SCI-EC-010",
+        "SCI-LS-016"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "MI-011",
+      "label": "Symbiosis",
+      "anchors": [
+        "SCI-EC-010",
+        "SCI-LS-016"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "MI-012",
+      "label": "Decomposition",
+      "anchors": [
+        "SCI-EC-007"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "MI-013",
+      "label": "Food fermentation",
+      "anchors": [
+        "SCI-LS-016"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "priorDisposition": "Application",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "MI-014",
+      "label": "Pathogens and transmission",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-HB-007"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "MI-015",
+      "label": "Hygiene and prevention",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-HB-007"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "MI-016",
+      "label": "Antimicrobial resistance",
+      "anchors": [
+        "SCI-LS-014",
+        "SCI-HB-007"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "MY-001",
+      "label": "Fungal diversity",
+      "anchors": [
+        "SCI-LS-015",
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MY-002",
+      "label": "Yeasts",
+      "anchors": [
+        "SCI-LS-015",
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MY-003",
+      "label": "Moulds",
+      "anchors": [
+        "SCI-LS-015",
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MY-004",
+      "label": "Mushrooms not necessarily microscopic",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "priorDisposition": "Classification context",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "MY-005",
+      "label": "Hyphae and mycelium",
+      "anchors": [
+        "SCI-LS-015",
+        "SCI-LS-016"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MY-006",
+      "label": "Fungal nutrition",
+      "anchors": [
+        "SCI-LS-002"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "MY-007",
+      "label": "Spores and reproduction",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MY-008",
+      "label": "Mycorrhizae",
+      "anchors": [
+        "SCI-EC-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MY-009",
+      "label": "Lichens",
+      "anchors": [
+        "SCI-EC-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "MY-010",
+      "label": "Fungi in food and industry",
+      "anchors": [
+        "SCI-LS-016",
+        "SCI-MT-009"
+      ],
+      "triage": "A",
+      "status": "draft",
+      "nextAction": "Resolve contextual offering or method owner"
+    },
+    {
+      "id": "MY-011",
+      "label": "Fungal disease and safety",
+      "anchors": [
+        "SCI-HB-007",
+        "SCI-LS-016"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-001",
+      "label": "Animal body plans",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-002",
+      "label": "Vertebrates and invertebrates",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-003",
+      "label": "Mammals",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-004",
+      "label": "Birds",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-005",
+      "label": "Reptiles",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-006",
+      "label": "Amphibians",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-007",
+      "label": "Fish diversity",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-008",
+      "label": "Insects",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-009",
+      "label": "Arachnids",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-010",
+      "label": "Crustaceans",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-011",
+      "label": "Molluscs",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-012",
+      "label": "Annelids",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-013",
+      "label": "Cnidarians",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-014",
+      "label": "Sponges",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-015",
+      "label": "Echinoderms",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-016",
+      "label": "Other animal diversity",
+      "anchors": [
+        "SCI-LS-015"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-017",
+      "label": "Skeletons and locomotion",
+      "anchors": [
+        "SCI-HB-002"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "ZO-018",
+      "label": "Feeding strategies",
+      "anchors": [
+        "SCI-HB-003"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "ZO-019",
+      "label": "Comparative digestion",
+      "anchors": [
+        "SCI-HB-003"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-020",
+      "label": "Gas exchange",
+      "anchors": [
+        "SCI-HB-004",
+        "SCI-LS-008"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "ZO-021",
+      "label": "Circulation",
+      "anchors": [
+        "SCI-HB-005",
+        "SCI-LS-009"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "ZO-022",
+      "label": "Excretion and osmoregulation",
+      "anchors": [
+        "SCI-HB-010"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-023",
+      "label": "Sensory systems",
+      "anchors": [
+        "SCI-HB-001"
+      ],
+      "triage": "R",
+      "status": "draft",
+      "nextAction": "Resolve typed relationship; do not alias"
+    },
+    {
+      "id": "ZO-024",
+      "label": "Animal communication",
+      "anchors": [
+        "SCI-HB-006"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-025",
+      "label": "Innate and learned behaviour",
+      "anchors": [
+        "SCI-HB-006"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-026",
+      "label": "Social behaviour",
+      "anchors": [
+        "SCI-HB-006"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-027",
+      "label": "Migration",
+      "anchors": [
+        "SCI-LS-013"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-028",
+      "label": "Camouflage and mimicry",
+      "anchors": [
+        "SCI-LS-013"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-029",
+      "label": "Dormancy",
+      "anchors": [
+        "SCI-LS-013"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-030",
+      "label": "Reproductive strategies",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-031",
+      "label": "Parental care",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    },
+    {
+      "id": "ZO-032",
+      "label": "Metamorphosis",
+      "anchors": [
+        "SCI-LS-010"
+      ],
+      "triage": "S",
+      "status": "draft",
+      "nextAction": "Resolve owner and preserve distinct offering"
+    },
+    {
+      "id": "ZO-033",
+      "label": "Animal welfare",
+      "anchors": [
+        "SCI-SI-019",
+        "SCI-EC-012"
+      ],
+      "triage": "N",
+      "status": "draft",
+      "nextAction": "Resolve candidate owner against Atlas and advanced inventory"
+    }
+  ],
+  "notes": "All 235 provisional IDs retained. EV-014 corrected to related. CB-023 included in N beyond original 57. Labels for 18 prior rows are editorial scope descriptions, not authoritative inventory labels. No approved aliases or owners."
+}

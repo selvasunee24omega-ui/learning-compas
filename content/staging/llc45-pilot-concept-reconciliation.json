@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "kind": "draft-concept-reconciliation",
+  "manifestBlob": "54b8f7364bb08927da315d9b48a2745e3e7c259d",
+  "mathRegistryBlob": "69faa3e03d1d6026619006f468ea255f506b4408",
+  "release": "blocked",
+  "records": [
+    {
+      "encounterKey": "llc45:place-value",
+      "primaryCandidate": "math:N18",
+      "verifiedDraftOffering": "math:N18:6-9",
+      "originalCandidate": "N18",
+      "relatedCandidates": [],
+      "status": "verified-draft-registry-match",
+      "note": null
+    },
+    {
+      "encounterKey": "llc45:fractions",
+      "primaryCandidate": "math:N58",
+      "verifiedDraftOffering": "math:N58:6-9",
+      "originalCandidate": "N58",
+      "relatedCandidates": [
+        "math:N64"
+      ],
+      "status": "verified-draft-registry-match",
+      "note": "N58 primary equal-area target; N64 separate equivalence extension; do not silently reuse existing pilot offering."
+    },
+    {
+      "encounterKey": "llc45:leaves",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": "SCI-LS-005",
+      "relatedCandidates": [],
+      "status": "unresolved-definition-candidate",
+      "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
+      "scienceSourceMatch": "SCI-LS-005",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-LS-005",
+        "label": "Plant structure",
+        "status": "draft",
+        "runtimeEligible": false
+      }
+    },
+    {
+      "encounterKey": "llc45:ramp",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": "SCI-FM-005",
+      "relatedCandidates": [],
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-FM-005",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-FM-005",
+        "label": "Forces",
+        "status": "draft",
+        "runtimeEligible": false
+      }
+    },
+    {
+      "encounterKey": "llc45:story-prediction",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-LAN-011"
+    },
+    {
+      "encounterKey": "llc45:paper-bridge",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [
+        "CAND-MAK-003",
+        "CAND-MAK-004"
+      ],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-MAK-005"
+    },
+    {
+      "encounterKey": "llc45:equal-groups",
+      "primaryCandidate": "math:N41",
+      "verifiedDraftOffering": "math:N41:6-9",
+      "originalCandidate": "N41",
+      "relatedCandidates": [],
+      "status": "verified-draft-registry-match",
+      "note": null
+    },
+    {
+      "encounterKey": "llc45:kolam",
+      "primaryCandidate": "math:A04",
+      "verifiedDraftOffering": "math:A04:6-9",
+      "originalCandidate": "A04",
+      "relatedCandidates": [],
+      "status": "verified-draft-registry-match",
+      "note": null
+    },
+    {
+      "encounterKey": "llc45:length",
+      "primaryCandidate": "math:M11",
+      "verifiedDraftOffering": "math:M11:6-9",
+      "originalCandidate": "M11",
+      "relatedCandidates": [],
+      "status": "verified-draft-registry-match",
+      "note": null
+    },
+    {
+      "encounterKey": "llc45:tally",
+      "primaryCandidate": "math:D07",
+      "verifiedDraftOffering": "math:D07:6-9",
+      "originalCandidate": "D07",
+      "relatedCandidates": [],
+      "status": "verified-draft-registry-match",
+      "note": null
+    },
+    {
+      "encounterKey": "llc45:germination",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": "SCI-LS-006",
+      "relatedCandidates": [],
+      "status": "unresolved-definition-candidate",
+      "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
+      "scienceSourceMatch": "SCI-LS-006",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-LS-006",
+        "label": "Germination",
+        "status": "draft",
+        "runtimeEligible": false
+      }
+    },
+    {
+      "encounterKey": "llc45:pitch",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": "SCI-WE-003",
+      "relatedCandidates": [],
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-WE-003",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-WE-003",
+        "label": "Pitch",
+        "status": "draft",
+        "runtimeEligible": false
+      }
+    },
+    {
+      "encounterKey": "llc45:insulation",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": "SCI-EN-008",
+      "relatedCandidates": [],
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-EN-008",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-EN-008",
+        "label": "Heat transfer",
+        "status": "draft",
+        "runtimeEligible": false
+      }
+    },
+    {
+      "encounterKey": "llc45:moon",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": "SCI-ES-014",
+      "relatedCandidates": [],
+      "status": "verified-draft-atlas-source-match",
+      "note": "Source ID and label verified; runtime canonical identity and age-band offering not verified.",
+      "scienceSourceMatch": "SCI-ES-014",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-ES-014",
+        "label": "Moon phases",
+        "status": "draft",
+        "runtimeEligible": false
+      }
+    },
+    {
+      "encounterKey": "llc45:story-retell",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-LAN-012"
+    },
+    {
+      "encounterKey": "llc45:botanical-art",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-ART-008"
+    },
+    {
+      "encounterKey": "llc45:rhythm",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [
+        "CAND-MUS-001",
+        "CAND-MUS-003",
+        "CAND-MUS-014"
+      ],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-MUS-002"
+    },
+    {
+      "encounterKey": "llc45:recipe-scaling",
+      "primaryCandidate": "math:R02",
+      "verifiedDraftOffering": "math:R02:6-9",
+      "originalCandidate": "R02",
+      "relatedCandidates": [],
+      "status": "verified-draft-registry-match",
+      "note": "R02 supports doubling; proportional recipe context needs separate review."
+    },
+    {
+      "encounterKey": "llc45:shopping",
+      "primaryCandidate": "math:M34",
+      "verifiedDraftOffering": "math:M34:6-9",
+      "originalCandidate": "M34",
+      "relatedCandidates": [],
+      "status": "verified-draft-registry-match",
+      "note": "M34 supports cost/change; economic priorities need cross-domain link."
+    },
+    {
+      "encounterKey": "llc45:listening",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-REL-004"
+    },
+    {
+      "encounterKey": "llc45:repair",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-REL-009"
+    },
+    {
+      "encounterKey": "llc45:sensory-noticing",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-INR-001"
+    },
+    {
+      "encounterKey": "llc45:private-reflection",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": null,
+      "relatedCandidates": [],
+      "status": "documented-atlas-candidate-not-canonical",
+      "note": "Existing Notion Atlas pilot crosswalk; no runtime identity or approval. English-only app scope applies; preserve offline choice and privacy.",
+      "atlasCandidate": "CAND-INR-005"
+    },
+    {
+      "encounterKey": "llc45:biodiversity",
+      "primaryCandidate": null,
+      "verifiedDraftOffering": null,
+      "originalCandidate": "SCI-EC-009",
+      "relatedCandidates": [],
+      "status": "supporting-definition-candidate",
+      "note": "Crosswalk and proposed definition found; identity unresolved, independent review pending.",
+      "scienceSourceMatch": "SCI-EC-009",
+      "scienceRegistryCandidate": {
+        "id": "science:SCI-EC-009",
+        "label": "Biodiversity",
+        "status": "draft",
+        "runtimeEligible": false
+      }
+    }
+  ],
+  "scienceEvidence": {
+    "commit": "be0e1c7731f02671ba0797a2c7c309701b967a39",
+    "atlasBlob": "88841dc7eaf651378a6b9fc91c1fd5a21c2908f2",
+    "crosswalkBlob": "df193c1ecd72b94c2a527f9920e5976d71b99e5b",
+    "definitionsBlob": "1b1be926c4a1b4500626883102377d4f2fcd2599"
+  },
+  "interdisciplinaryEvidence": "https://app.notion.com/424ff1fabf18815080f0c49380828fa6",
+  "scienceRegistryReconciliation": {
+    "sourceCommit": "597c038fac0b8b0aa06cf496da73aa3497350802",
+    "matched": 7,
+    "notes": "Draft registry matches only. Existing unresolved definition status, primaryCandidate and verifiedDraftOffering unchanged. No runtime activation."
+  }
+}

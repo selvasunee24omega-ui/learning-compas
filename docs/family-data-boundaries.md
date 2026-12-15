@@ -1,0 +1,9 @@
+# FAC-01 data boundary inventory
+
+Source inspection: main.tsx photo attachments, session drafts, storage event sync; journal.ts browser store and backups; expression-release.ts and toolkit-release.ts content adapters; inquiry/pedagogy/adaptiveDecision pure inputs. Shared expression/toolkit catalog adapters are not personal record stores. Photos travel through form state into journal records; scope and asynchronous completion must be checked. External resource links must not carry private child context. Browser storage events and hash routes are not authorization.
+
+Private: observations, questions, photos/drawings, exploration notes, inquiry moments, emotional reflections, recall/familiarity, drafts, saved expressions, timeline, exports and recommendation context. Shared: reviewed knowledge, routines, resources, expression suggestions, release metadata. Parent account/family membership and consent are separate restricted records. Do not require DOB, legal name or photo. No child-content telemetry or cross-child AI context. External AI processing requires separate review of actual data flow and provider terms.
+
+Migration: existing unscoped journal/drafts cannot be silently assigned to a child; preserve recovery and require explicit authorized migration. Synthetic samples never migrate. Stale tab, asynchronous image completion, cache and route transitions must be tested. No real data persistence until authorization and consent gates pass.
+
+Limitations: targeted source inspection, not exhaustive branch inventory, network audit or penetration test; absence of AI/telemetry in inspected excerpts does not prove absence elsewhere. Reconcile active branches and actual provider/backend choices before release. Proceed to FAC-02 data contract without assuming a backend. No runtime changes.

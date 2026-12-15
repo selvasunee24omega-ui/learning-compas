@@ -1,0 +1,1054 @@
+{
+  "status": "draft",
+  "purpose": "Everyday words children and parents use, mapped to existing concept IDs so a natural inquiry can find its concept. Founder review required for each row; draft-preview mode only. No new concept IDs.",
+  "created": "2026-12-14",
+  "records": [
+    {
+      "conceptId": "science:SCI-ES-013",
+      "aliases": [
+        "winter",
+        "summer",
+        "dark earlier",
+        "longer days",
+        "shorter days"
+      ],
+      "rationale": "Day length changing across the year is the seasons concept (tilt and orbit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "aliases": [
+        "night",
+        "sunrise",
+        "sunset"
+      ],
+      "rationale": "Everyday words for day and night caused by rotation.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-ES-016",
+      "aliases": [
+        "sun",
+        "stars"
+      ],
+      "rationale": "The Sun is a star; its light and energy belong to the stars concept.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-WE-013",
+      "aliases": [
+        "electricity"
+      ],
+      "rationale": "Children's 'electricity' questions map first to circuits; current and voltage are deeper follow-ons.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "aliases": [
+        "survival"
+      ],
+      "rationale": "How living things survive conditions is the adaptation concept.",
+      "status": "draft",
+      "verbs": [
+        "survive"
+      ]
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "aliases": [
+        "hive",
+        "nest",
+        "burrow"
+      ],
+      "rationale": "Animal homes and shelters belong to habitats.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "aliases": [
+        "idli",
+        "dosa batter",
+        "fermentation",
+        "curd",
+        "dough"
+      ],
+      "rationale": "Idli, curd and dough change through microorganisms (fermentation); India-first everyday anchor.",
+      "status": "draft",
+      "verbs": [
+        "ferment"
+      ]
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "aliases": [
+        "penguin",
+        "bird",
+        "mammal",
+        "reptile",
+        "amphibian"
+      ],
+      "rationale": "Questions about which group an animal belongs to are classification.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-EC-012",
+      "aliases": [
+        "save water",
+        "waste",
+        "litter"
+      ],
+      "rationale": "Saving resources and reducing waste belong to conservation and human impacts.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N48",
+      "aliases": [
+        "share equally",
+        "equal shares",
+        "sharing"
+      ],
+      "rationale": "Sharing a quantity equally is sharing division.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-006",
+      "aliases": [
+        "sprout",
+        "sprouting"
+      ],
+      "rationale": "Sprouting is germination (LLC-45 pilot: seed germination).",
+      "status": "draft",
+      "verbs": [
+        "germinate",
+        "sprout"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-005",
+      "aliases": [
+        "flower",
+        "plant parts",
+        "leaf shape"
+      ],
+      "rationale": "Questions about parts of a plant, including flowers and leaf shapes, are plant structure (LLC-45 pilot: leaf observation).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-007",
+      "aliases": [
+        "green leaves",
+        "plant food",
+        "sunlight plants"
+      ],
+      "rationale": "Why leaves are green and how plants make food is photosynthesis.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-009",
+      "aliases": [
+        "plants drink",
+        "plant water"
+      ],
+      "rationale": "How water moves up a plant is transport.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-FM-005",
+      "aliases": [
+        "ramp",
+        "slope",
+        "push",
+        "pull"
+      ],
+      "rationale": "Toy ramps and slopes start from forces (LLC-45 pilot: toy ramp; canonical candidate SCI-FM-005).",
+      "status": "draft",
+      "verbs": [
+        "roll"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-EN-008",
+      "aliases": [
+        "flask",
+        "stay hot",
+        "stay warm",
+        "keep warm",
+        "stay cold",
+        "sweater",
+        "blanket",
+        "insulation"
+      ],
+      "rationale": "Keeping things warm or cold is heat transfer and insulation (LLC-45 pilot: thermal insulation).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-WE-002",
+      "aliases": [
+        "echo",
+        "ears"
+      ],
+      "rationale": "Hearing, ears and echoes start from sound.",
+      "status": "draft",
+      "verbs": [
+        "hear"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-WE-006",
+      "aliases": [
+        "rainbow"
+      ],
+      "rationale": "A rainbow comes from light bending and splitting in raindrops (refraction).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-WE-004",
+      "aliases": [
+        "shadow"
+      ],
+      "rationale": "Shadows are about light travelling and being blocked.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-005",
+      "aliases": [
+        "rain",
+        "rainfall",
+        "cloud",
+        "puddle"
+      ],
+      "rationale": "Rain, clouds and drying puddles are the water cycle.",
+      "status": "draft",
+      "verbs": [
+        "evaporate"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-006",
+      "aliases": [
+        "wind",
+        "storm"
+      ],
+      "rationale": "Wind and storms are weather.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-EN-009",
+      "aliases": [
+        "ice"
+      ],
+      "rationale": "Melting, freezing and boiling are phase changes.",
+      "status": "draft",
+      "verbs": [
+        "melt",
+        "freeze",
+        "boil"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-FM-012",
+      "aliases": [
+        "boat"
+      ],
+      "rationale": "Floating and sinking is buoyancy.",
+      "status": "draft",
+      "verbs": [
+        "float",
+        "sink"
+      ],
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-010",
+      "aliases": [
+        "caterpillar",
+        "butterfly",
+        "tadpole",
+        "life cycle"
+      ],
+      "rationale": "How a caterpillar becomes a butterfly is a life cycle (reproduction).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-009",
+      "aliases": [
+        "volcano",
+        "earthquake"
+      ],
+      "rationale": "Volcanoes and earthquakes are explained by plate movement.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-ES-011",
+      "aliases": [
+        "dinosaur"
+      ],
+      "rationale": "What we know about dinosaurs comes from fossils (Interests doorway: Animals & Dinosaurs).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "aliases": [
+        "whiskers",
+        "fur",
+        "beak",
+        "claws"
+      ],
+      "rationale": "Body features that help an animal live where it does are adaptations.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-EC-001",
+      "aliases": [
+        "earthworm",
+        "worm",
+        "build nests",
+        "build a nest"
+      ],
+      "rationale": "Where small creatures live and shelter is habitats. \"Build nests\" outranks the bird-group sense of \"birds\".",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-LS-016",
+      "aliases": [
+        "bread"
+      ],
+      "rationale": "Bread rising is yeast at work (microorganisms).",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-HB-003",
+      "aliases": [
+        "stomach",
+        "tummy"
+      ],
+      "rationale": "What happens to food after eating is digestion.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "science:SCI-HB-007",
+      "aliases": [
+        "germs"
+      ],
+      "rationale": "Germs and getting sick start from immunity. Health questions need qualified review before release.",
+      "status": "draft",
+      "batch": "science-pilot-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-004",
+      "aliases": [
+        "rhyme",
+        "rhyming words",
+        "sounds in words"
+      ],
+      "rationale": "Rhyme and hearing sounds in words is phonological awareness (Atlas: poetry/rhyme links LAN-004 and LAN-018).",
+      "status": "draft",
+      "verbs": [
+        "rhyme"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-006",
+      "aliases": [
+        "learn to read",
+        "sound out"
+      ],
+      "rationale": "Working out an unfamiliar printed word is decoding.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-009",
+      "aliases": [
+        "new word",
+        "new words",
+        "word mean",
+        "word means",
+        "word meaning"
+      ],
+      "rationale": "What a word means is vocabulary.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-011",
+      "aliases": [
+        "what happens next",
+        "story ending"
+      ],
+      "rationale": "Guessing what happens next from clues is inference and prediction (LLC-45 pilot: story prediction).",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-012",
+      "aliases": [
+        "retell",
+        "tell the story again"
+      ],
+      "rationale": "Retelling a story in order is narrative structure and retelling (LLC-45 pilot: story retell).",
+      "status": "draft",
+      "verbs": [
+        "retell"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-015",
+      "aliases": [
+        "spell",
+        "spelling",
+        "spelt",
+        "spelled"
+      ],
+      "rationale": "How words are spelled is spelling.",
+      "status": "draft",
+      "verbs": [
+        "spell"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-016",
+      "aliases": [
+        "write a letter",
+        "write a story",
+        "write a note"
+      ],
+      "rationale": "Writing for a purpose and a reader is written composition.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-018",
+      "aliases": [
+        "poem",
+        "poetry"
+      ],
+      "rationale": "Poems are poetry and figurative language.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-020",
+      "aliases": [
+        "two languages",
+        "other language",
+        "another language",
+        "speak tamil",
+        "speak hindi",
+        "speak english"
+      ],
+      "rationale": "Using more than one language is multilingual transfer.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-031",
+      "aliases": [
+        "translate",
+        "translation"
+      ],
+      "rationale": "Carrying meaning from one language to another is translation and interpretation.",
+      "status": "draft",
+      "verbs": [
+        "translate"
+      ],
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-022",
+      "aliases": [
+        "advertisement",
+        "advert"
+      ],
+      "rationale": "Who made an advert and why is critical media reading.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-023",
+      "aliases": [
+        "left to right"
+      ],
+      "rationale": "Which way print runs and how books work is print concepts.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-024",
+      "aliases": [
+        "handwriting"
+      ],
+      "rationale": "Forming letters or using a writing tool is letter formation and transcription.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-032",
+      "aliases": [
+        "accent",
+        "dialect"
+      ],
+      "rationale": "Different ways of speaking the same language is register and language variation.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-037",
+      "aliases": [
+        "two meanings",
+        "same word different meaning"
+      ],
+      "rationale": "Words with more than one meaning is lexical semantics.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-039",
+      "aliases": [
+        "full stop",
+        "question mark",
+        "comma"
+      ],
+      "rationale": "Marks that show sentence boundaries are punctuation.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "language:CAND-LAN-047",
+      "aliases": [
+        "chatgpt",
+        "chatbot",
+        "artificial intelligence"
+      ],
+      "rationale": "Checking claims from AI tools is information and AI literacy.",
+      "status": "draft",
+      "batch": "language-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E01",
+      "aliases": [
+        "long ago",
+        "olden days",
+        "old days",
+        "in the past",
+        "timeline",
+        "what came first"
+      ],
+      "rationale": "Talk of long ago and what came first starts from chronology.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E03",
+      "aliases": [
+        "used to be",
+        "how things changed"
+      ],
+      "rationale": "How something used to be and how it changed is continuity and change.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E05",
+      "aliases": [
+        "old things",
+        "old objects",
+        "artefact",
+        "artifact",
+        "ruins"
+      ],
+      "rationale": "Old objects and ruins are material remains.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O13",
+      "aliases": [
+        "archaeologist",
+        "digging up",
+        "excavation"
+      ],
+      "rationale": "Digging up the past is archaeological context.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O12",
+      "aliases": [
+        "grandparents",
+        "grandma",
+        "grandpa",
+        "grandmother",
+        "grandfather",
+        "paati",
+        "thatha",
+        "patti"
+      ],
+      "rationale": "What grandparents remember is oral history (with consent and checking).",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E09",
+      "aliases": [
+        "north",
+        "south",
+        "east",
+        "west",
+        "which direction"
+      ],
+      "rationale": "Compass directions are direction and orientation.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E10",
+      "aliases": [
+        "map",
+        "maps",
+        "plan of our house"
+      ],
+      "rationale": "Maps and plans are map representation.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E11",
+      "aliases": [
+        "map symbols",
+        "map key"
+      ],
+      "rationale": "Symbols and keys on maps are cartographic symbols.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E12",
+      "aliases": [
+        "hill",
+        "hilly",
+        "mountain",
+        "valley",
+        "plain"
+      ],
+      "rationale": "Hills, mountains and valleys are landforms.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E13",
+      "aliases": [
+        "jobs",
+        "farmer",
+        "fisherman",
+        "occupation",
+        "different work"
+      ],
+      "rationale": "The work people do in a place is livelihood geography.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E14",
+      "aliases": [
+        "transport",
+        "bus",
+        "train",
+        "bullock cart"
+      ],
+      "rationale": "How people and goods travel is transport networks.",
+      "status": "draft",
+      "verbs": [
+        "travel"
+      ],
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E16",
+      "aliases": [
+        "festival",
+        "pongal",
+        "diwali",
+        "eid",
+        "christmas",
+        "onam"
+      ],
+      "rationale": "Festivals are shared, learned cultural practices; families may choose differently.",
+      "status": "draft",
+      "verbs": [
+        "celebrate"
+      ],
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E17",
+      "aliases": [
+        "different clothes",
+        "different food",
+        "different languages"
+      ],
+      "rationale": "How groups differ without ranking them is cultural diversity.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E20",
+      "aliases": [
+        "temple",
+        "fort",
+        "palace",
+        "monument",
+        "heritage"
+      ],
+      "rationale": "Old buildings and monuments are tangible heritage (described, not religious claims).",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-E21",
+      "aliases": [
+        "folk songs",
+        "traditional dance",
+        "traditional skills"
+      ],
+      "rationale": "Practices passed on by people are intangible heritage.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O19",
+      "aliases": [
+        "village"
+      ],
+      "rationale": "How and where villages grow is settlement development.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O20",
+      "aliases": [
+        "city",
+        "cities"
+      ],
+      "rationale": "How towns and cities change is urban development.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O31",
+      "aliases": [
+        "river",
+        "stream"
+      ],
+      "rationale": "Where rivers and streams carry water is drainage.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O33",
+      "aliases": [
+        "beach",
+        "seashore",
+        "coast"
+      ],
+      "rationale": "Where land meets sea is coastal geography.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O34",
+      "aliases": [
+        "climate"
+      ],
+      "rationale": "Climate is a long-term pattern, not one day's weather.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O36",
+      "aliases": [
+        "flood",
+        "cyclone",
+        "landslide"
+      ],
+      "rationale": "Floods and cyclones are geographical hazards; safety first, no reenactment.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O38",
+      "aliases": [
+        "people move",
+        "moving house",
+        "migration"
+      ],
+      "rationale": "Why people move is migration.",
+      "status": "draft",
+      "verbs": [
+        "migrate"
+      ],
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O43",
+      "aliases": [
+        "irrigation",
+        "dam",
+        "canal"
+      ],
+      "rationale": "Getting water to fields is water management.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O51",
+      "aliases": [
+        "museum",
+        "memorial",
+        "statue"
+      ],
+      "rationale": "What a place chooses to remember is historical memory.",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "history:H2.2-O48",
+      "aliases": [
+        "family tree",
+        "relatives",
+        "cousins"
+      ],
+      "rationale": "Families and who cares for whom is kinship (fictional characters, no disclosure).",
+      "status": "draft",
+      "batch": "history-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-government",
+      "aliases": [
+        "the government",
+        "minister",
+        "prime minister",
+        "chief minister",
+        "president"
+      ],
+      "rationale": "Who runs public decisions starts from government (not one person).",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-governance",
+      "aliases": [
+        "who decides",
+        "who makes the rules",
+        "make the rules",
+        "rules"
+      ],
+      "rationale": "How a group decides and sets rules is governance.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-political-participation",
+      "aliases": [
+        "election",
+        "elections"
+      ],
+      "rationale": "Voting and other ways to be heard are political participation.",
+      "status": "draft",
+      "verbs": [
+        "vote"
+      ],
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-human-rights",
+      "aliases": [
+        "rights",
+        "right to"
+      ],
+      "rationale": "Rights that apply to everyone are human rights.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-public-services",
+      "aliases": [
+        "cleans the streets",
+        "garbage truck",
+        "rubbish",
+        "waste collection",
+        "post office",
+        "public library"
+      ],
+      "rationale": "Services organised for everyone are public services.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-money-functions",
+      "aliases": [
+        "what is money",
+        "why do we need money",
+        "coins and notes",
+        "pay for things"
+      ],
+      "rationale": "What money does is money functions.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-opportunity-cost",
+      "aliases": [
+        "choose between",
+        "give up"
+      ],
+      "rationale": "What you give up when you choose is opportunity cost.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-scarcity",
+      "aliases": [
+        "not enough",
+        "run out",
+        "limited"
+      ],
+      "rationale": "Wanting more than there is starts from scarcity.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-social-roles",
+      "aliases": [
+        "boys and girls",
+        "boys jobs",
+        "girls jobs"
+      ],
+      "rationale": "Roles are not fixed by gender (social roles).",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-social-norms",
+      "aliases": [
+        "why do people say",
+        "greetings",
+        "customs"
+      ],
+      "rationale": "Shared expectations that vary by place are social norms.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-social-influence",
+      "aliases": [
+        "copy their friends",
+        "peer pressure",
+        "everyone else"
+      ],
+      "rationale": "Others shaping our choices is social influence.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-memory",
+      "aliases": [
+        "remember",
+        "forget"
+      ],
+      "rationale": "Remembering and forgetting is memory.",
+      "status": "draft",
+      "verbs": [
+        "remember",
+        "forget"
+      ],
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-perception",
+      "aliases": [
+        "optical illusion",
+        "trick my eyes"
+      ],
+      "rationale": "Seeing two ways at once is perception.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-human-development",
+      "aliases": [
+        "grow up",
+        "growing up",
+        "get older"
+      ],
+      "rationale": "How people change as they grow is human development.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-emotion",
+      "aliases": [
+        "emotions"
+      ],
+      "rationale": "What emotions are (never inferring anyone's actual feelings) is emotion.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-testimony",
+      "aliases": [
+        "telling the truth",
+        "how do they know",
+        "who told"
+      ],
+      "rationale": "Information from other people is testimony.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-moral-reasoning",
+      "aliases": [
+        "promise",
+        "promises",
+        "tell a lie",
+        "lying",
+        "right or wrong"
+      ],
+      "rationale": "Reasons about promises and lies are moral reasoning.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "society:R3-justice",
+      "aliases": [
+        "fair share",
+        "punishment"
+      ],
+      "rationale": "Fairness in sharing and procedures is justice.",
+      "status": "draft",
+      "batch": "society-6-9-2026-12-14"
+    }
+  ]
+}

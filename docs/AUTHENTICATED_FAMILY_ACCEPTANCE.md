@@ -1,0 +1,25 @@
+# Authenticated Family integration
+
+Base commit `169f31a18bd35b37ca81bdd4c2a532747d902fb4` on draft PR #39. The local scope follows [LLC-86](https://livinglearningcompass.atlassian.net/browse/LLC-86), [LLC-67](https://livinglearningcompass.atlassian.net/browse/LLC-67), [LLC-65](https://livinglearningcompass.atlassian.net/browse/LLC-65) and the [infrastructure decision](infrastructure-founder-decision.md).
+
+| Screen register | Synthetic preview behavior | Open gates |
+| --- | --- | --- |
+| A02 | GoTrue email/password for preprovisioned synthetic accounts. Invalid and expired sessions require sign-in. | Confirm email OTP or alternative, recovery, Google OIDC and account linking. |
+| A04–A05, A07 | Add/edit a nickname and optional developmental band, select a child explicitly, and open the same app in their learning scope. Capture and recall remain available outside the validated 6–9 guidance band. | Manual usability and accessibility review. |
+| A08, K03 | Explicit learning-record permission, append-only local consent decisions, withdrawal, authenticated export and confirmed deletion. Independent context/revision checks prevent stale writes. | Consent wording and retention review, export and deletion for future hosted backups and media, real shared-device review. |
+| H01–H07 | Save and revisit scoped journal data. Optional continuity uses the existing journal and inquiry. Personal historical Timeline is separate, starts empty and can link back to a voluntarily recorded journal encounter. Only the synthetic mode contains a fictional dated event. | Production-signed Timeline catalogue, private media, migration and full founder acceptance. |
+| K02, K07–K09 | Keyboard-addressable controls, unloaded/select/error/empty states and responsive layouts. | TalkBack and other real-device testing. |
+
+## Run the synthetic preview
+
+Install the repo dependencies and use Linux with Docker host networking. Run `bash scripts/start-local-family.sh`. The script starts isolated pinned PostgreSQL and GoTrue containers, applies the existing candidate migrations plus restricted local runtime policies, creates two synthetic accounts and prints the path to an owner-readable credential file. Open the loopback founder entry printed by the script. Stop with Ctrl+C to remove the two containers and the temporary database. Docker may require fetching the two images the first time. For a concurrent run set `LLC_PORT`, `LLC_DB_PORT` and `LLC_AUTH_PORT` to unused loopback ports. The static build and its fixture entry points remain available for existing regression tests.
+
+For integration verification, source the printed directory’s `test-env` with shell export enabled, and run `node tests/local-family-integration.mjs`. Set `LLC_TEST_ORIGIN` if using a non-default app port. `LLC_AXE_PATH` accepts the path to an installed axe-core browser bundle, and `LLC_SCREENSHOTS` selects a destination for paired captures. Optional `LLC_EXPIRY_TEST_ORIGIN` points to a second instance configured with `LLC_SESSION_SECONDS=1` against the same local Auth and database. Keep credentials and fixture exports private. No credentials are read by the Vite frontend build.
+
+## Authentication and provider gates
+
+The server asks GoTrue to verify the bearer, checks issuer, audience, subject and expiry, then resolves the active existing identity binding. The frontend receives only an HttpOnly SameSite Strict local session cookie; credentials and provider tokens never become app storage. Requests come from the bound loopback origin, with strict Host and Origin checks and no-store responses. Local logout invalidates the opaque session even when the provider is unavailable. Remote TLS cookie configuration and a durable revocation/session strategy are pending release gates.
+
+The approved account methods are email and Google. Synthetic password sign-in verifies the provider integration while email method selection is open. For email, agree on OTP or another approved flow, verify sender ownership and deliverability, set expiry, reuse and abuse limits, and design parent recovery. For Google, use the provider's configured authorization-code flow with PKCE, verified state and exact redirect allowlists. Request minimum identity scopes and bind the verified issuer and subject. Handle duplicate email and linking through a verified account action with fresh authentication. Self-registration, Google callbacks and email delivery are unavailable in this preview. No hosted tenant, OAuth secret or paid product was provisioned.
+
+Hosting/provider selection, India residency and subprocessors, data transfer and retention, contractual and commercial licensing, cost ceilings and operational review remain outstanding. Keep legacy browser journals and drafts in place. No automatic import, source cleanup, backup restore or media persistence is enabled on the authenticated path. Scope and consent are evaluated by the database per operation. The local consent audit records minimal decision metadata and remains append-only to the runtime role.

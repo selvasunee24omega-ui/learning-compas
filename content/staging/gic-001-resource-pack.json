@@ -1,0 +1,590 @@
+{
+  "pack": {
+    "version": "gic-001-draft-1.1",
+    "offerings": [
+      {
+        "id": "gic-001:daylight:6-9",
+        "conceptId": "gic-001:seasonal-daylight",
+        "band": "6-9",
+        "provision": "discovery",
+        "depth": "relationships",
+        "target": "Compare evening light across dates and explore possible causes.",
+        "terms": [
+          "evening sky",
+          "sunset",
+          "football players",
+          "dark at six"
+        ],
+        "status": "draft",
+        "source": "https://app.notion.com/p/423ff1fabf1881a19395c475a6a70e5a",
+        "resourceIds": [
+          "gic-001:R01",
+          "gic-001:R02",
+          "gic-001:R03",
+          "gic-001:R04",
+          "gic-001:R05",
+          "gic-001:R06",
+          "gic-001:R07",
+          "gic-001:R08",
+          "gic-001:R09",
+          "gic-001:R10",
+          "gic-001:R11",
+          "gic-001:R12"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "gic-001:R01",
+        "title": "Sun Up, Sun Down",
+        "kind": "read",
+        "href": "https://openlibrary.org/books/OL3503073M/Sun_up_sun_down",
+        "source": "https://openlibrary.org/books/OL3503073M/Sun_up_sun_down",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Read an owned or borrowed copy; invite a connection to the evening walk."
+      },
+      {
+        "id": "gic-001:R02",
+        "title": "The Sun Is My Favorite Star",
+        "kind": "read",
+        "href": "https://www.publishersweekly.com/9780152021276",
+        "source": "https://www.publishersweekly.com/9780152021276",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Hold recommendation until full-text safety review; do not imitate concentrated sunlight activity."
+      },
+      {
+        "id": "gic-001:R03",
+        "title": "Impression, Sunrise",
+        "kind": "look",
+        "href": "https://smarthistory.org/claude-monets-impression-sunrise/",
+        "source": "https://smarthistory.org/claude-monets-impression-sunrise/",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Look quietly; ask where your eyes go first."
+      },
+      {
+        "id": "gic-001:R04",
+        "title": "The Starry Night",
+        "kind": "look",
+        "href": "https://www.moma.org/collection/works/79802",
+        "source": "https://www.moma.org/collection/works/79802",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Ask whether the sky feels still or moving; accept varied responses."
+      },
+      {
+        "id": "gic-001:R05",
+        "title": "Raga Yaman — bansuri",
+        "kind": "listen",
+        "source": "Unresolved source",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "unknown",
+        "safe": false,
+        "instruction": "Listen together if a reviewed recording becomes available; invite a colour response."
+      },
+      {
+        "id": "gic-001:R06",
+        "title": "Clair de lune — Laurens Goedhart",
+        "kind": "listen",
+        "href": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+        "source": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Listen quietly; optional drawing or movement."
+      },
+      {
+        "id": "gic-001:R07",
+        "title": "Make day and night",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Adult holds a cool LED torch steady while child rotates a globe with a home sticker. Notice when home moves into darkness. Never use a laser or look directly at the Sun.",
+        "kind": "experiment"
+      },
+      {
+        "id": "gic-001:R08",
+        "title": "Why can days become shorter?",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Adult keeps globe axis parallel at opposite orbital positions around a fixed LED light; compare the illuminated fraction of a rotation at a northern location. Never look directly at the Sun.",
+        "kind": "experiment"
+      },
+      {
+        "id": "gic-001:R09",
+        "title": "Two evenings, two skies",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Invite two pictures of remembered and current evenings. Let child choose colours.",
+        "kind": "creative"
+      },
+      {
+        "id": "gic-001:R10",
+        "title": "If the Sun could speak",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Invite an imaginative story. Distinguish fictional ideas from physical causes when relevant.",
+        "kind": "creative"
+      },
+      {
+        "id": "gic-001:R11",
+        "title": "What Causes the Seasons?",
+        "kind": "online",
+        "href": "https://spaceplace.nasa.gov/seasons/en/",
+        "source": "https://spaceplace.nasa.gov/seasons/en/",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "link-only",
+        "safe": false,
+        "instruction": "Read the short answer together when wanted; connect tilt and orbit to daylight duration."
+      },
+      {
+        "id": "gic-001:R12",
+        "title": "Our Evening Sky Diary",
+        "source": "Original Living Learning Compass candidate",
+        "language": "en",
+        "bands": [
+          "6-9"
+        ],
+        "status": "draft",
+        "rights": "original",
+        "safe": false,
+        "instruction": "Only after sustained interest or explicit request: compare selected evenings at a fixed time; note clouds and published sunset times, optionally create timeline. No compulsory schedule or precise location collection.",
+        "kind": "project"
+      }
+    ]
+  },
+  "editorial": {
+    "release": "blocked",
+    "reviewDate": "2026-11-26",
+    "notes": "Staging only. Each candidate requires trusted signed review before runtime use. Blocked records require revising and re-reviewing the source snapshot.",
+    "records": [
+      {
+        "resourceId": "gic-001:R01",
+        "tool": "read",
+        "minutes": 5,
+        "materials": [
+          "book"
+        ],
+        "review": "Bibliographic review only; full text and India availability pending.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Read together and leave room for your child to connect the story to a remembered evening.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-05",
+          "before": "Recall an evening when it stayed light.",
+          "during": "Pause at a page that reminds you of a real evening.",
+          "after": "Let your child say what in the book felt familiar.",
+          "deeper": "Compare the book’s view with a memory of your street.",
+          "vocabulary": [
+            {
+              "word": "horizon",
+              "meaning": "Where the sky and land or water seem to meet.",
+              "example": "The buildings cut across our horizon."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R02",
+        "tool": "read",
+        "minutes": 5,
+        "materials": [
+          "book"
+        ],
+        "review": "Review identifies a leaf smouldering under magnified sunlight; blocked.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "blocked",
+        "facilitation": "Keep this candidate on editorial hold.",
+        "safety": "Do not reproduce any concentrated sunlight activity. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Let your child choose a picture to look at.",
+          "during": "Notice which corner of the picture catches their attention.",
+          "after": "Leave room for a detail they want to remember.",
+          "deeper": "This draft remains on full-text safety hold.",
+          "vocabulary": [
+            {
+              "word": "glow",
+              "meaning": "A soft, steady light.",
+              "example": "There is a glow beside the window."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R03",
+        "tool": "look",
+        "minutes": 3,
+        "materials": [],
+        "review": "Artwork identified; no image reproduction.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Let your child choose one detail to linger with.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Give the painting a quiet moment.",
+          "during": "Notice one patch of colour where water meets sky.",
+          "after": "Let your child describe a detail they nearly missed.",
+          "deeper": "Look at a different part of the painting and compare the light.",
+          "vocabulary": [
+            {
+              "word": "muted",
+              "meaning": "Soft or less bright than expected.",
+              "example": "That patch is a muted orange."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R04",
+        "tool": "look",
+        "minutes": 3,
+        "materials": [],
+        "review": "Official museum record; link only.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Invite your child to describe what feels still or moving.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-01",
+          "before": "Let your child choose where to look first.",
+          "during": "Notice how the brush marks pull your gaze.",
+          "after": "Invite them to describe how the painted sky feels to them.",
+          "deeper": "Compare a still detail with one that seems to move.",
+          "vocabulary": [
+            {
+              "word": "swirl",
+              "meaning": "A shape or motion that curls around.",
+              "example": "I see a blue swirl beside the star."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R05",
+        "tool": "listen",
+        "minutes": 5,
+        "materials": [],
+        "review": "Exact recording unresolved.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "blocked",
+        "facilitation": "Let your child choose whether to listen or respond.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. Keep playback at a comfortable volume.",
+        "guidance": {
+          "practice": "LTP-04",
+          "before": "Let your child choose whether to listen.",
+          "during": "Give one soft passage a little space.",
+          "after": "If they wish, let them describe an image the music brought to mind.",
+          "deeper": "Try a few marks to capture the movement they heard.",
+          "vocabulary": [
+            {
+              "word": "lingering",
+              "meaning": "Staying for a little while.",
+              "example": "The note has a lingering sound."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R06",
+        "tool": "listen",
+        "minutes": 5,
+        "materials": [],
+        "review": "Recording identified; audio and license verification pending.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "blocked",
+        "facilitation": "Listen together for a short passage and pause when wanted.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share. Keep playback at a comfortable volume.",
+        "guidance": {
+          "practice": "LTP-04",
+          "before": "Listen comfortably together.",
+          "during": "Notice a moment where the sound changes pace.",
+          "after": "Welcome their own words for a feeling or image.",
+          "deeper": "Play the same passage again only if your child asks.",
+          "vocabulary": [
+            {
+              "word": "hushed",
+              "meaning": "Very quiet or softened.",
+              "example": "This part feels hushed to me."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R07",
+        "tool": "experiment",
+        "minutes": 5,
+        "materials": [
+          "globe",
+          "sticker",
+          "LED torch"
+        ],
+        "review": "Original model; adult supervision; explains rotation only.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Hold the light steady and invite your child to turn the globe slowly.",
+        "safety": "Use a cool LED torch indoors. Keep it pointed at the globe and away from eyes. Never use a laser or look directly at the Sun.",
+        "guidance": {
+          "practice": "LTP-07",
+          "before": "Invite a guess about when the sticker will move out of the light.",
+          "during": "Turn the globe slowly and watch where the light stops reaching the sticker.",
+          "after": "Ask which part of the model supports their idea.",
+          "deeper": "Try the sticker in another spot. Name what the model leaves out and keep any new wonder.",
+          "vocabulary": [
+            {
+              "word": "rotate",
+              "meaning": "To turn around a centre or line.",
+              "example": "The globe rotates while the torch stays still."
+            }
+          ]
+        },
+        "knowledge": "Earth rotates around its axis. A location experiences daylight when it faces the Sun and night when it faces away.",
+        "claims": [
+          {
+            "id": "gic-001:rotation-claim-1",
+            "kind": "fact",
+            "text": "Earth rotates around its axis. A location experiences daylight when it faces the Sun and night when it faces away.",
+            "scope": "Ordinary day and night away from polar exceptions; twilight is not represented.",
+            "basis": "Earth rotation and illumination",
+            "source": "https://spaceplace.nasa.gov/earth/en/",
+            "version": "1"
+          }
+        ]
+      },
+      {
+        "resourceId": "gic-001:R08",
+        "tool": "experiment",
+        "minutes": 10,
+        "materials": [
+          "tilted globe",
+          "LED torch"
+        ],
+        "review": "Original model; supervision; approximate scale and geometry; source NASA Space Place.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Move the globe yourself and ask what changes at one marked place.",
+        "safety": "Use a stable indoor surface and a cool LED torch pointed away from eyes. Never use a laser or look directly at the Sun.",
+        "guidance": {
+          "practice": "LTP-07",
+          "before": "Invite a guess about what one marked place might show.",
+          "during": "Compare the light at that place in two globe positions.",
+          "after": "Name what you saw and leave the cause open if the model is unclear.",
+          "deeper": "Ask what the tiny model can and cannot tell you about real daylight.",
+          "vocabulary": [
+            {
+              "word": "tilt",
+              "meaning": "A lean away from upright.",
+              "example": "The globe keeps the same tilt as we move it."
+            }
+          ]
+        },
+        "discovery": {
+          "question": "Why can days become shorter?",
+          "prerequisite": "Earth spins around its axis and travels around the Sun. Its axis is tilted.",
+          "representation": "Keep a tilted globe's axis pointing in the same direction as an adult moves it to opposite sides of a fixed cool LED light. Mark one northern location and compare how much of one rotation it spends in light.",
+          "modelLimit": "The globe and lamp are not to scale. This model shows changing daylight duration, not weather, exact sunset times or the apparent size of the Sun.",
+          "invitation": "What do you notice about the time the marked place spends in the light?",
+          "source": "https://spaceplace.nasa.gov/seasons/en/"
+        },
+        "claims": [
+          {
+            "id": "gic-001:daylight-claim-1",
+            "kind": "fact",
+            "text": "Earth's tilted axis and its orbit around the Sun change the duration of daylight through the year at most latitudes.",
+            "scope": "Seasonal daylight duration; not daily cloud cover or exact local sunset time.",
+            "basis": "Earth-Sun geometry",
+            "source": "https://spaceplace.nasa.gov/seasons/en/",
+            "version": "1"
+          },
+          {
+            "id": "gic-001:daylight-claim-2",
+            "kind": "model",
+            "text": "A tilted globe and fixed light can help compare the illuminated portion of a rotation at different orbital positions.",
+            "scope": "Qualitative model of seasonal daylight",
+            "basis": "Geometric representation",
+            "limitation": "The globe and lamp are not to scale. This model shows changing daylight duration, not weather, exact sunset times or the apparent size of the Sun.",
+            "source": "https://spaceplace.nasa.gov/seasons/en/",
+            "version": "1"
+          }
+        ],
+        "knowledge": "Earth's tilted axis and its orbit around the Sun change the duration of daylight through the year at most latitudes."
+      },
+      {
+        "resourceId": "gic-001:R09",
+        "tool": "creative",
+        "minutes": 10,
+        "materials": [
+          "paper",
+          "colours"
+        ],
+        "review": "Original creative activity.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Let your child choose the colours and whether to tell you about their picture.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose.",
+        "guidance": {
+          "practice": "LTP-11",
+          "before": "Choose any materials your child wants to draw with.",
+          "during": "Let one mark capture a detail from each evening.",
+          "after": "Invite them to talk about a difference only if they wish.",
+          "deeper": "Try a different colour or mark for the same sky.",
+          "vocabulary": [
+            {
+              "word": "contrast",
+              "meaning": "A difference that stands out.",
+              "example": "The pale streak contrasts with the dark roof."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R10",
+        "tool": "creative",
+        "minutes": 5,
+        "materials": [],
+        "review": "Original storytelling activity.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Listen to the story and distinguish imagination from physical explanations if asked.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose.",
+        "guidance": {
+          "practice": "LTP-04",
+          "before": "Invite a made-up voice for the Sun.",
+          "during": "Let their story take its own direction.",
+          "after": "Keep interesting ideas from the story without needing to explain them.",
+          "deeper": "If the child asks, talk about one idea we could check outside the story.",
+          "vocabulary": [
+            {
+              "word": "imagine",
+              "meaning": "To picture something in your mind.",
+              "example": "I imagine the sky as a curtain."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R11",
+        "tool": "online",
+        "minutes": 5,
+        "materials": [],
+        "review": "Official NASA source checked.",
+        "followUp": "Pause or revisit only if curiosity continues",
+        "entry": "any-suitable-stage",
+        "approval": "pending",
+        "facilitation": "Read the short answer aloud if your child wants help with it.",
+        "safety": "An adult stays nearby and lets the child stop whenever they choose. An adult opens the page and chooses what to share.",
+        "guidance": {
+          "practice": "LTP-05",
+          "before": "Recall one thing your child still wonders about daylight.",
+          "during": "Read a short passage together if wanted.",
+          "after": "Let the child point to an idea that helped or puzzled them.",
+          "deeper": "Compare the explanation with a detail from your own evening.",
+          "vocabulary": [
+            {
+              "word": "axis",
+              "meaning": "An imaginary line something turns around.",
+              "example": "Earth turns around its axis."
+            }
+          ]
+        }
+      },
+      {
+        "resourceId": "gic-001:R12",
+        "tool": "project",
+        "minutes": 10,
+        "materials": [
+          "notebook"
+        ],
+        "review": "Original optional later project; duration per session.",
+        "followUp": "Optional presentation or pause",
+        "entry": "later-only",
+        "approval": "pending",
+        "facilitation": "Let your child choose which evenings to compare and whether to keep a record.",
+        "safety": "Observe from a safe place with an adult, away from edges and traffic. Never look directly at the Sun. Keep precise locations private.",
+        "guidance": {
+          "practice": "LTP-09",
+          "before": "Pick an evening your child is curious about.",
+          "during": "Keep one detail from a safe place, if wanted.",
+          "after": "Notice whether an earlier idea still fits.",
+          "deeper": "Make a timeline only if several entries spark more curiosity.",
+          "vocabulary": [
+            {
+              "word": "pattern",
+              "meaning": "Something you notice happening more than once.",
+              "example": "I wonder if the light follows a pattern."
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

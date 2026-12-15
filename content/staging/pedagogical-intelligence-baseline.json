@@ -1,0 +1,380 @@
+{
+  "version": "0.1",
+  "status": "audit-only transcription of approved research; not runtime release",
+  "sources": {
+    "R1": "https://app.notion.com/p/42cff1fabf1881c4a595fc5802830844",
+    "R2": "https://app.notion.com/p/42cff1fabf18813c868cc7ec23b7f2d8",
+    "R21": "https://app.notion.com/p/42cff1fabf188179a5f9db44143dd8c3",
+    "scope": "docs/FOUNDER_INQUIRY_INTERACTION_SCOPE.md"
+  },
+  "constructs": [
+    {
+      "id": "R1-C01",
+      "name": "Curiosity"
+    },
+    {
+      "id": "R1-C02",
+      "name": "Inquiry"
+    },
+    {
+      "id": "R1-C03",
+      "name": "Understanding"
+    },
+    {
+      "id": "R1-C04",
+      "name": "Discernment"
+    },
+    {
+      "id": "R1-C05",
+      "name": "Agency"
+    },
+    {
+      "id": "R1-C06",
+      "name": "Facilitation"
+    },
+    {
+      "id": "R1-C07",
+      "name": "Expression"
+    },
+    {
+      "id": "R1-C08",
+      "name": "Inner inquiry"
+    },
+    {
+      "id": "R1-C09",
+      "name": "Continuity"
+    },
+    {
+      "id": "R1-C10",
+      "name": "Conceptual depth"
+    }
+  ],
+  "practices": [
+    {
+      "id": "LTP-01",
+      "name": "Notice Anew",
+      "branches": [
+        {
+          "auditKey": "LTP-01-B01",
+          "purpose": "sensory detail"
+        },
+        {
+          "auditKey": "LTP-01-B02",
+          "purpose": "patterns"
+        },
+        {
+          "auditKey": "LTP-01-B03",
+          "purpose": "change"
+        },
+        {
+          "auditKey": "LTP-01-B04",
+          "purpose": "comparison"
+        },
+        {
+          "auditKey": "LTP-01-B05",
+          "purpose": "overlooked features"
+        }
+      ]
+    },
+    {
+      "id": "LTP-02",
+      "name": "Trace Your Thought",
+      "branches": [
+        {
+          "auditKey": "LTP-02-B01",
+          "purpose": "prior knowledge"
+        },
+        {
+          "auditKey": "LTP-02-B02",
+          "purpose": "assumptions"
+        },
+        {
+          "auditKey": "LTP-02-B03",
+          "purpose": "reasons"
+        },
+        {
+          "auditKey": "LTP-02-B04",
+          "purpose": "evidence versus inference"
+        },
+        {
+          "auditKey": "LTP-02-B05",
+          "purpose": "uncertainty"
+        }
+      ]
+    },
+    {
+      "id": "LTP-03",
+      "name": "Find Your Wonder",
+      "branches": [
+        {
+          "auditKey": "LTP-03-B01",
+          "purpose": "original question"
+        },
+        {
+          "auditKey": "LTP-03-B02",
+          "purpose": "uncertainty"
+        },
+        {
+          "auditKey": "LTP-03-B03",
+          "purpose": "question refinement"
+        },
+        {
+          "auditKey": "LTP-03-B04",
+          "purpose": "investigability"
+        },
+        {
+          "auditKey": "LTP-03-B05",
+          "purpose": "branching"
+        }
+      ]
+    },
+    {
+      "id": "LTP-04",
+      "name": "Imagine Possibilities",
+      "branches": [
+        {
+          "auditKey": "LTP-04-B01",
+          "purpose": "alternatives"
+        },
+        {
+          "auditKey": "LTP-04-B02",
+          "purpose": "counterfactuals"
+        },
+        {
+          "auditKey": "LTP-04-B03",
+          "purpose": "prediction"
+        },
+        {
+          "auditKey": "LTP-04-B04",
+          "purpose": "imagination"
+        },
+        {
+          "auditKey": "LTP-04-B05",
+          "purpose": "constraints"
+        }
+      ]
+    },
+    {
+      "id": "LTP-05",
+      "name": "Make Connections",
+      "branches": [
+        {
+          "auditKey": "LTP-05-B01",
+          "purpose": "familiar experience"
+        },
+        {
+          "auditKey": "LTP-05-B02",
+          "purpose": "analogy and limits"
+        },
+        {
+          "auditKey": "LTP-05-B03",
+          "purpose": "interdisciplinary links"
+        },
+        {
+          "auditKey": "LTP-05-B04",
+          "purpose": "transfer"
+        },
+        {
+          "auditKey": "LTP-05-B05",
+          "purpose": "interdependence"
+        }
+      ]
+    },
+    {
+      "id": "LTP-06",
+      "name": "Look Beneath",
+      "branches": [
+        {
+          "auditKey": "LTP-06-B01",
+          "purpose": "parts and wholes"
+        },
+        {
+          "auditKey": "LTP-06-B02",
+          "purpose": "structure and function"
+        },
+        {
+          "auditKey": "LTP-06-B03",
+          "purpose": "mechanisms"
+        },
+        {
+          "auditKey": "LTP-06-B04",
+          "purpose": "causal relationships"
+        },
+        {
+          "auditKey": "LTP-06-B05",
+          "purpose": "systems and scale"
+        }
+      ]
+    },
+    {
+      "id": "LTP-07",
+      "name": "Try and Discover",
+      "branches": [
+        {
+          "auditKey": "LTP-07-B01",
+          "purpose": "testable question"
+        },
+        {
+          "auditKey": "LTP-07-B02",
+          "purpose": "prediction"
+        },
+        {
+          "auditKey": "LTP-07-B03",
+          "purpose": "safe observation"
+        },
+        {
+          "auditKey": "LTP-07-B04",
+          "purpose": "fair comparison"
+        },
+        {
+          "auditKey": "LTP-07-B05",
+          "purpose": "evidence"
+        },
+        {
+          "auditKey": "LTP-07-B06",
+          "purpose": "revision"
+        }
+      ]
+    },
+    {
+      "id": "LTP-08",
+      "name": "Through Other Eyes",
+      "branches": [
+        {
+          "auditKey": "LTP-08-B01",
+          "purpose": "empathy"
+        },
+        {
+          "auditKey": "LTP-08-B02",
+          "purpose": "perspective"
+        },
+        {
+          "auditKey": "LTP-08-B03",
+          "purpose": "context"
+        },
+        {
+          "auditKey": "LTP-08-B04",
+          "purpose": "competing interpretations"
+        },
+        {
+          "auditKey": "LTP-08-B05",
+          "purpose": "fairness"
+        }
+      ]
+    },
+    {
+      "id": "LTP-09",
+      "name": "Revisit Your Understanding",
+      "branches": [
+        {
+          "auditKey": "LTP-09-B01",
+          "purpose": "recall"
+        },
+        {
+          "auditKey": "LTP-09-B02",
+          "purpose": "compare earlier ideas"
+        },
+        {
+          "auditKey": "LTP-09-B03",
+          "purpose": "new evidence"
+        },
+        {
+          "auditKey": "LTP-09-B04",
+          "purpose": "revision"
+        },
+        {
+          "auditKey": "LTP-09-B05",
+          "purpose": "unfinished wonders"
+        }
+      ]
+    },
+    {
+      "id": "LTP-10",
+      "name": "Listen Within",
+      "branches": [
+        {
+          "auditKey": "LTP-10-B01",
+          "purpose": "feelings"
+        },
+        {
+          "auditKey": "LTP-10-B02",
+          "purpose": "thoughts"
+        },
+        {
+          "auditKey": "LTP-10-B03",
+          "purpose": "intentions"
+        },
+        {
+          "auditKey": "LTP-10-B04",
+          "purpose": "responses"
+        },
+        {
+          "auditKey": "LTP-10-B05",
+          "purpose": "values"
+        },
+        {
+          "auditKey": "LTP-10-B06",
+          "purpose": "quiet reflection"
+        }
+      ]
+    },
+    {
+      "id": "LTP-11",
+      "name": "Imagine, Make, Refine",
+      "branches": [
+        {
+          "auditKey": "LTP-11-B01",
+          "purpose": "expression"
+        },
+        {
+          "auditKey": "LTP-11-B02",
+          "purpose": "design"
+        },
+        {
+          "auditKey": "LTP-11-B03",
+          "purpose": "materials"
+        },
+        {
+          "auditKey": "LTP-11-B04",
+          "purpose": "making"
+        },
+        {
+          "auditKey": "LTP-11-B05",
+          "purpose": "iteration"
+        },
+        {
+          "auditKey": "LTP-11-B06",
+          "purpose": "practical problem-solving"
+        }
+      ]
+    }
+  ],
+  "questionRecordFields": [
+    "questionId",
+    "conceptIds",
+    "practiceIds",
+    "branchKeys",
+    "inquiryDirection",
+    "purpose",
+    "contextualTrigger",
+    "prerequisiteKnowledge",
+    "availableEvidence",
+    "promptVariants",
+    "expectedResponseRange",
+    "contingentSupport",
+    "nonUseConditions",
+    "safety",
+    "privacy",
+    "provenance",
+    "founderDecision",
+    "editorialStatus",
+    "version"
+  ],
+  "policy": {
+    "mvp": "reviewed authored questions; relevant optional collection; parent chooses",
+    "experimental": "dynamic wording isolated pending separate approval",
+    "future": "interactive Think Together",
+    "nonUse": "retain safety, privacy, factual grounding and relevance; no inferred readiness or willingness suppression",
+    "branchKeys": "provisional engineering identifiers, not new pedagogical constructs"
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "status": "draft",
+  "provenance": "Drafted by Claude (engineering) on 14 Dec 2026 from each row's Atlas L2.3 modelling guidance, because the Atlas has no authored inquiry questions for Domain 04. Not founder-authored; founder review required for every question (LLC-91). Draft preview only.",
+  "records": [
+    {
+      "conceptId": "language:CAND-LAN-001",
+      "topic": "following and explaining",
+      "questions": [
+        "How would you explain these steps to someone else?",
+        "Which part of what you heard would you like to hear again?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-002",
+      "topic": "describing what we notice",
+      "questions": [
+        "How would you describe this to someone who cannot see it?",
+        "What detail would help someone picture it?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-003",
+      "topic": "talking and listening together",
+      "questions": [
+        "What could we ask when we are not sure what someone means?",
+        "How could we check that we understood each other?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-004",
+      "topic": "sounds in words",
+      "questions": [
+        "Which words do you know that end with the same sound?",
+        "How many sounds can you hear in this word?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-005",
+      "topic": "letters and sounds",
+      "questions": [
+        "Which sound does this letter or letter pair make in this word?",
+        "Where else have you seen these letters together?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-006",
+      "topic": "working out new words",
+      "questions": [
+        "Which sounds can you put together to read this word?",
+        "What could you try when a word is new to you?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-007",
+      "topic": "words we know by sight",
+      "questions": [
+        "Where else have you seen this word?",
+        "Which part of this word is spelled in an unexpected way?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-008",
+      "topic": "reading aloud",
+      "questions": [
+        "How could reading this line in a different way change its meaning?",
+        "Which part would you like to read again?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-009",
+      "topic": "words and their meanings",
+      "questions": [
+        "Where have you heard this word before?",
+        "How could we work out what this word means here?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-010",
+      "topic": "finding what the story says",
+      "questions": [
+        "Where in the story does it tell us who was there?",
+        "Which words in the book tell us that?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-011",
+      "topic": "guessing what happens next",
+      "questions": [
+        "What do you think might happen next, and what made you think so?",
+        "Which clue in the story helped you form that idea?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-012",
+      "topic": "retelling a story",
+      "questions": [
+        "What happened first, and what happened because of it?",
+        "How would you like to tell this story: drawing, acting or talking?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-013",
+      "topic": "finding facts in books",
+      "questions": [
+        "Where in this book might we find the answer?",
+        "How could the headings or pictures help us search?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-014",
+      "topic": "how sentences work",
+      "questions": [
+        "What changes when we talk about one bird or many birds?",
+        "How could you say this sentence a different way with the same meaning?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-015",
+      "topic": "spelling",
+      "questions": [
+        "Which sounds can you hear in this word, and how might we write them?",
+        "Which part of this word is tricky to spell?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-016",
+      "topic": "writing for someone",
+      "questions": [
+        "Who would you like to write to?",
+        "What would your reader need to know from your message?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-017",
+      "topic": "improving our writing",
+      "questions": [
+        "What could you add so your reader understands better?",
+        "Which part of your writing would you like to change?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-018",
+      "topic": "poems",
+      "questions": [
+        "Which words in this poem paint a picture for you?",
+        "What line would you write about something you noticed today?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-019",
+      "topic": "seeing a story through a character",
+      "questions": [
+        "How might the other character tell this same event?",
+        "Which clue in the story shows what this character wanted?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-020",
+      "topic": "using more than one language",
+      "questions": [
+        "How would you say this in another language you know?",
+        "Which idea is easier to explain in one language than another?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-021",
+      "topic": "giving reasons",
+      "questions": [
+        "What reason would you give for your choice?",
+        "What example could help someone understand your reason?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-022",
+      "topic": "who says it and why",
+      "questions": [
+        "Who made this, and why might they want us to believe it?",
+        "How could we find out whether this claim is true?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-023",
+      "topic": "how books and print work",
+      "questions": [
+        "Which way do we read the words on this page?",
+        "Where would you look to find a part of this book?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-024",
+      "topic": "forming letters",
+      "questions": [
+        "Which letter would you like to practise writing?",
+        "What would help you write this label so others can read it?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-025",
+      "topic": "parts of words",
+      "questions": [
+        "What changes when we add an ending to this word?",
+        "Which other words share this part?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-026",
+      "topic": "joining ideas in sentences",
+      "questions": [
+        "How could we join these two ideas into one sentence?",
+        "Which word could show that one thing happened because of another?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-027",
+      "topic": "noticing when we are confused",
+      "questions": [
+        "Which part did not make sense, and what could we try?",
+        "What could we do when a word or sentence confuses us?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-028",
+      "topic": "stories, instructions and explanations",
+      "questions": [
+        "How is a recipe different from a story?",
+        "Which kind of writing would suit what you want to share?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-029",
+      "topic": "where information comes from",
+      "questions": [
+        "Where did we learn this fact?",
+        "How could we check this fact in a second book?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-030",
+      "topic": "stories from different places",
+      "questions": [
+        "What is similar between these two tales?",
+        "Where do you think this story was first told?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-031",
+      "topic": "translating",
+      "questions": [
+        "What does this phrase really mean here, beyond each word?",
+        "How might the meaning change when we translate it?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-032",
+      "topic": "different ways of speaking",
+      "questions": [
+        "How might people say this differently at home and at school?",
+        "Why might the same language sound different in different places?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-033",
+      "topic": "pictures and words together",
+      "questions": [
+        "How could a picture and a caption explain this together?",
+        "Where would you place the words so a reader can follow?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-034",
+      "topic": "the main idea",
+      "questions": [
+        "What is the most important idea in this part?",
+        "How could you say this in your own words?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-035",
+      "topic": "speech sounds",
+      "questions": [
+        "What changes in meaning when this sound is longer?",
+        "Which pair of words sound almost the same?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-036",
+      "topic": "how scripts are written",
+      "questions": [
+        "How does this script show a sound differently from English?",
+        "Which marks change how this letter is read?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-037",
+      "topic": "words with more than one meaning",
+      "questions": [
+        "What else could this word mean in another sentence?",
+        "Which clue tells us which meaning is used here?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-038",
+      "topic": "what people really mean",
+      "questions": [
+        "What might someone mean when they ask, can you close the door?",
+        "How could we check what someone meant?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-039",
+      "topic": "punctuation",
+      "questions": [
+        "How does this mark change how we read the sentence?",
+        "Where would you put a question mark in your note?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-041",
+      "topic": "how poems are shaped",
+      "questions": [
+        "How is this poem different from a story about the same thing?",
+        "Which words or sounds repeat in this poem?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-043",
+      "topic": "explaining what we found",
+      "questions": [
+        "What did we see, and what do we think explains it?",
+        "Which words would help explain our finding clearly?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-044",
+      "topic": "giving credit",
+      "questions": [
+        "How could we say where this fact came from?",
+        "Which words are ours, and which came from the book?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-045",
+      "topic": "getting writing ready for a reader",
+      "questions": [
+        "What would make this easier for your reader to use?",
+        "Who would you like to share this with, if anyone?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-047",
+      "topic": "checking what AI tools say",
+      "questions": [
+        "How could we check whether this claim is true?",
+        "Why might a computer tool give a wrong answer?"
+      ],
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-048",
+      "topic": "reading with expression",
+      "questions": [
+        "How could your voice show this is a question?",
+        "Which word would you stress to change the meaning?"
+      ],
+      "status": "draft"
+    }
+  ]
+}

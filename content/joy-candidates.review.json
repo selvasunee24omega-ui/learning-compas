@@ -1,0 +1,311 @@
+{
+  "version": "joy-review-0.1",
+  "release": "blocked",
+  "resources": [
+    {
+      "id": "JOY-R001",
+      "title": "The elephant who wanted to hide",
+      "mode": "story",
+      "domain": "biology",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "An elephant stood behind a thin tree. Only her trunk was hidden! She wondered where she could blend into the landscape.",
+      "invitation": "Imagine a creature whose colours match its surroundings.",
+      "factualNote": "Camouflage depends on surroundings, appearance and the observer; hiding behind an object is not the same as blending in.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R002",
+      "title": "The ant with an enormous idli",
+      "mode": "humour",
+      "domain": "biology",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "An imaginary ant restaurant advertised one idli for the entire neighbourhood. How would the cooks move their lunch?",
+      "invitation": "Watch real ants without touching or feeding them.",
+      "factualNote": "Relative lifting ability varies by species; small size and body structure matter.",
+      "culturalContext": "India-first familiar context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R003",
+      "title": "The runaway raindrop",
+      "mode": "story",
+      "domain": "physics",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "A drop in a puddle imagined travelling into the sky and returning to a garden.",
+      "invitation": "Draw possible journeys of water.",
+      "factualNote": "Evaporation produces water vapour; condensation forms droplets; precipitation returns water. A particular drop's route is unknown.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R004",
+      "title": "The shadow that never gets tired",
+      "mode": "riddle",
+      "domain": "physics",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "I follow you in sunshine, stretch and shrink, but need no shoes. What am I?",
+      "invitation": "Compare shadows using a safe lamp and toy.",
+      "factualNote": "Shadows form when objects block light; multiple sources can produce multiple shadows.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R005",
+      "title": "The monkey's banana shop",
+      "mode": "role-play",
+      "domain": "mathematics/economics",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "A pretend monkey shop has twelve bananas and three customers. Each wants a fair share.",
+      "invitation": "Use counters to try different equal groups or pretend prices.",
+      "factualNote": "Equal sharing and buying are distinct mathematical situations; no real purchase required.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [
+        "math:N48"
+      ],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "verified-existing-draft-id-review-pending",
+      "mappingSource": "content/staging/math-v1.json at verified observation base 184892dc230fe91b1496a915a518c6539d7a8acf"
+    },
+    {
+      "id": "JOY-R006",
+      "title": "The pebble's travel diary",
+      "mode": "story",
+      "domain": "geology/geography",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "Imagine a pebble writing a diary about a journey beside the Cauvery, bumping against other stones.",
+      "invitation": "Draw a possible river journey.",
+      "factualNote": "Water can transport and abrade sediment; the actual origin and route of a pebble require evidence.",
+      "culturalContext": "India-first familiar context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R007",
+      "title": "The kolam detective",
+      "mode": "play",
+      "domain": "mathematics/art",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "A detective finds a repeating shape in a kolam and wonders what might come next.",
+      "invitation": "Notice or invent a pattern using dots on paper.",
+      "factualNote": "Repetition and symmetry are different properties; not every kolam has both.",
+      "culturalContext": "India-first familiar context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [
+        "math:A04"
+      ],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "verified-existing-draft-id-review-pending",
+      "mappingSource": "content/staging/math-v1.json at verified observation base 184892dc230fe91b1496a915a518c6539d7a8acf"
+    },
+    {
+      "id": "JOY-R008",
+      "title": "The orchestra of kitchen sounds",
+      "mode": "play",
+      "domain": "music/physics",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "A wooden spoon auditions for an imaginary orchestra. A plastic bowl joins in.",
+      "invitation": "Gently tap safe unbreakable objects or clap a rhythm.",
+      "factualNote": "Sound involves vibration; pitch and loudness are distinct. Avoid loud sounds and breakable objects.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R009",
+      "title": "The sentence that lost its shoes",
+      "mode": "humour",
+      "domain": "language",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "The sentence says: The banana wore my shoes. What changes if banana becomes brother?",
+      "invitation": "Invent a silly sentence in a familiar language.",
+      "factualNote": "Grammar and meaning are related but distinct; Tamil and English patterns need separate review.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R010",
+      "title": "Two traders and a mysterious parcel",
+      "mode": "role-play",
+      "domain": "history",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "Two imaginary traders meet with goods and must decide what exchange suits them both.",
+      "invitation": "Pretend to exchange counters and explain choices if desired.",
+      "factualNote": "This is fictional, not a reconstruction of a particular historical trade system.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R011",
+      "title": "The cloud carrying too much",
+      "mode": "story",
+      "domain": "inner awareness",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "An imaginary cloud felt crowded by all its worries and wished for a quiet place.",
+      "invitation": "Enjoy the story or stop; no personal sharing or recording.",
+      "factualNote": "Metaphor only, not a description of weather or an assessment of a child's feelings.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "privateInner": true,
+      "releaseBlocked": true,
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    },
+    {
+      "id": "JOY-R012",
+      "title": "The helpful robot that misunderstood",
+      "mode": "humour",
+      "domain": "engineering/social",
+      "ageBands": [
+        "6-9"
+      ],
+      "language": "en",
+      "purpose": "encounter",
+      "fictional": true,
+      "readAloud": "A robot told to put socks on a chair carefully dressed the chair's legs.",
+      "invitation": "Give a pretend robot a clearer instruction.",
+      "factualNote": "Instructions can be ambiguous; actual robots depend on programming and sensing. Never mock a person for misunderstanding.",
+      "culturalContext": "Adapt to family context",
+      "accessibleAlternative": "Listen, describe, gesture or skip; no reading or drawing required.",
+      "rights": "original",
+      "status": "draft",
+      "safe": false,
+      "conceptIds": [],
+      "review": "Pending factual, developmental, cultural, accessibility and rights review; canonical concept mapping required.",
+      "mappingStatus": "unresolved",
+      "mappingSource": null
+    }
+  ],
+  "editorialGate": {
+    "release": "blocked",
+    "requirements": [
+      "Resolve existing canonical concept and age-band offering",
+      "Independent factual and developmental review",
+      "Cultural and accessibility review",
+      "Original rights verification",
+      "Existing signed toolkit release approval"
+    ],
+    "note": "Draft mappings are not approved runtime links. No new concept IDs created."
+  }
+}
