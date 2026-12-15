@@ -1124,6 +1124,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           released={releasedConcepts} loadDrafts={loadFounderDrafts} toolkit={inquiryToolkit(inquiryWords, source.kind)}
           onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }} onFullToolkit={() => openFullToolkit(source.kind + '/' + source.id)}
           onFollowInquiry={question => { setCaptureDraft(question); location.hash = 'capture' }}
+          onJournalNote={(note, project) => saveObservation({id:crypto.randomUUID(), date:dateKey(), title:note, place:'', senses:'From the project: ' + project + '\nWonder: ' + inquiryWords, surprise:''}, false)}
           parentHref={(inquiry?.parent ?? sourceQuestion?.parentInquiry) ? '#explore/moment/' + (inquiry?.parent ?? sourceQuestion?.parentInquiry)!.inquiryId : undefined}
           onRemember={() => saveInquiry({id:inquiry?.id ?? crypto.randomUUID(), date:inquiry?.date ?? new Date().toISOString(), source, words:inquiryWords,
             moments:inquiry?.moments ?? [], invitation:inquiry?.invitation ?? null, skipped:inquiry?.skipped ?? [], override:inquiry?.override, parent:inquiry?.parent}, inquiry)}/>

@@ -520,3 +520,9 @@ img.capture-picture{width:100%;height:auto;object-fit:cover;display:block}
 .project-card strong{font-size:1.15rem}
 a.growing{color:var(--deep-plum)}
 a.growing span{color:var(--forest-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.chips span{background:var(--still-white);border-radius:14px;padding:4px 10px;font-size:.9rem;color:var(--olive)}
+.section-picture{width:100%;border-radius:14px;aspect-ratio:16/9;object-fit:cover}
+.person{display:grid;gap:2px;padding-bottom:10px;border-bottom:1px solid #EEECE4}
+.remember-card{padding:18px;display:grid;gap:8px}
+.remember-card .secondary-button{justify-self:center}

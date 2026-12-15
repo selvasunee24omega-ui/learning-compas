@@ -13,7 +13,7 @@ import { composeQuestionCollection, type CollectionConcept, type ContentMode, ty
 export type ToolkitItem = { id: string; title: string; instruction: string }
 export type ToolkitGroups = { read: ToolkitItem[]; observe: ToolkitItem[]; express: ToolkitItem[]; art: ToolkitItem[]; watch: ToolkitItem[] }
 
-export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit, onFollowInquiry, parentHref }: {
+export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit, onFollowInquiry, parentHref, onJournalNote }: {
   words: string
   childLabel: string
   began?: string
@@ -25,6 +25,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   onFullToolkit: () => void
   onFollowInquiry: (question: string) => void
   parentHref?: string
+  onJournalNote: (note: string, project: string) => Promise<void>
 }) {
   const [drafts, setDrafts] = useState<CollectionConcept[]>()
   useEffect(() => { loadDrafts?.().then(setDrafts).catch(() => setDrafts(undefined)) }, [loadDrafts])
@@ -47,8 +48,12 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     return next
   })
 
-  const [view, setView] = useState<'inquiry' | 'for-you' | 'read' | 'discover' | 'inner' | 'connections'>('inquiry')
+  const [view, setView] = useState<'inquiry' | 'for-you' | 'read' | 'discover' | 'inner' | 'connections' | 'project'>('inquiry')
   const [mapTab, setMapTab] = useState<'hub' | 'map'>('hub')
+  const [project, setProject] = useState<string>()
+  const [creation, setCreation] = useState('')
+  const [studioNote, setStudioNote] = useState('')
+  const [note, setNote] = useState('')
   const [stage, setStage] = useState(0)
   const [explained, setExplained] = useState(false)
   const [guideOpen, setGuideOpen] = useState(true)
@@ -76,6 +81,60 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
       {tags && <em className="wonder-tags">{tags}</em>}
     </div>
   </div>
+
+  const chosen = deep?.projects?.find(p => p.title === project)
+  if (view === 'project' && chosen) {
+    const pr = chosen
+    const section = (id: string, title: string, sub: string, icon: ReactNode, body: ReactNode) => <div className="tool-card">
+      <button type="button" className="tool-head" aria-expanded={!open.has('pclosed:' + id)} onClick={() => toggle('pclosed:' + id)}>
+        <span className="tool-icon leaf" aria-hidden="true">{icon}</span><span className="tool-text"><strong>{title}</strong><span>{sub}</span></span>
+        {open.has('pclosed:' + id) ? <ChevronDown size={20} aria-hidden="true"/> : <ChevronUp size={20} aria-hidden="true"/>}
+      </button>
+      {!open.has('pclosed:' + id) && <div className="tool-body">{body}</div>}
+    </div>
+    return <section className="inquiry-screen" aria-labelledby="project-title">
+      <p className="inquiry-crumbs">Living inquiry / Expression Studio / Projects</p>
+      <p className="draft-label">Founder preview · draft, not yet reviewed</p>
+      <div className="wonder-card">
+        <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + 'illustrations/stage-adult.jpg'} alt="Watercolour of a dragonfly resting on a stem"/>
+        <div className="wonder-card-text"><span>An interdisciplinary exploration</span><strong id="project-title">{pr.title}</strong><p>{pr.question}</p>
+          <p className="chips">{pr.disciplines.map(d => <span key={d}>{d}</span>)}</p><span>{pr.audience}</span></div>
+      </div>
+      <header><h2 className="inquiry-h2">Where curiosity can take us</h2><p className="page-sub">Choose one exploration or return to another on a different day.</p></header>
+      <div className="map-card"><HubDiagram centre={pr.centre.label} centreSub={pr.centre.sub} nodes={pr.paths}/></div>
+      {section('observe', pr.observe.title, pr.observe.sub, <Eye size={18}/>, <>
+        <img className="section-picture" src={import.meta.env.BASE_URL + 'illustrations/stage-adult.jpg'} alt="Watercolour of a dragonfly resting on a stem"/>
+        <p className="doorway-q"><strong>{pr.observe.heading}</strong></p>{pr.observe.questions.map(q => <p key={q} className="inner-q">{q}</p>)}
+        <div className="for-parent"><span>For the parent</span><p>{pr.observe.forParent}</p></div></>)}
+      {section('science', pr.science.title, pr.science.sub, <Telescope size={18}/>, <>
+        <ForcesDiagram/><p className="step-hint">{pr.science.caption}</p>
+        <p className="doorway-q"><strong>{pr.science.activityTitle}</strong></p><p>{pr.science.activity}</p><p className="inner-q">{pr.science.question}</p></>)}
+      {section('maths', pr.maths.title, pr.maths.sub, <Network size={18}/>, <>
+        <p className="inner-q">{pr.maths.question}</p><SymmetryDiagram/>
+        <p className="doorway-q"><strong>{pr.maths.activityTitle}</strong></p><p>{pr.maths.activity}</p><p className="inner-q">{pr.maths.followUp}</p></>)}
+      {section('inventor', pr.inventor.title, pr.inventor.sub, <Lightbulb size={18}/>, <>
+        {pr.inventor.people.map(person => <div key={person.name} className="person"><strong>{person.name}</strong>{person.years && <span className="step-hint">{person.years}</span>}<p>{person.about}</p></div>)}
+        <p className="doorway-q"><strong>{pr.inventor.todayTitle}</strong></p><p>{pr.inventor.today}</p>
+        <div className="for-parent"><span>{pr.inventor.problemTitle}</span><p>{pr.inventor.problem}</p></div></>)}
+      {section('studio', 'Expression Studio', pr.studio.intro, <Palette size={18}/>, <>
+        <fieldset className="began"><legend className="capture-label">{pr.studio.prompt}</legend>
+          {pr.studio.options.map(o => <label key={o}><input type="radio" name="creation" checked={creation === o} onChange={() => setCreation(o)}/>{o}</label>)}</fieldset>
+        <button type="button" className="continue-button" disabled={!creation} onClick={() => setStudioNote('The design studio is being designed with you next. Your choice: ' + creation + '.')}>Enter the design studio</button>
+        {studioNote && <p className="step-hint" role="status">{studioNote}</p>}</>)}
+      {section('read', 'Read & Discover', 'Stories of nature, discovery and invention', <BookOpen size={18}/>, <ul className="read-list">{pr.reading.map(item => <li key={item.title}>
+        <span className="read-cover" aria-hidden="true"><BookOpen size={22}/></span><div><strong>{item.title}</strong><span className="read-by">{item.by}</span><p>{item.about}</p></div></li>)}</ul>)}
+      <div className="new-wonder-card"><p className="new-wonder-title"><Heart size={20} aria-hidden="true"/> Inner Compass</p>{pr.inner.map(q => <p key={q}>{q}</p>)}</div>
+      <div className="tool-card remember-card">
+        <label className="capture-label" htmlFor="project-note">Remember our discoveries</label>
+        <span className="step-hint">Optional · Living Inquiry Journal</span>
+        <textarea id="project-note" className="capture-input" rows={3} value={note} onChange={e => setNote(e.target.value)} placeholder="Something we noticed, imagined, created or understood"/>
+        <button type="button" className="secondary-button" disabled={!note.trim()} onClick={() => void onJournalNote(note.trim(), pr.title).catch(e => setError(e instanceof Error ? e.message : 'This could not be saved.'))}>Open journal entry</button>
+        {error && <p className="error" role="alert">{error}</p>}
+      </div>
+      <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our original wonder</button>
+      <p className="away-note">{pr.closing}</p>
+    </section>
+  }
 
   if (view === 'inner' && deep?.inner) {
     const c = deep.inner
@@ -136,7 +195,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
       <header><h2 className="inquiry-h2">When worlds come together</h2><p className="page-sub">Interdisciplinary possibilities</p></header>
       {c.projects.map(pr => <div key={pr.title} className="tool-card project-card">
         <strong>{pr.title}</strong><p>{pr.question}</p><span className="concepts">{pr.disciplines}</span>
-        <button type="button" className="text-link" onClick={() => onFollowInquiry(pr.question)}>Explore project <ArrowRight size={16}/></button>
+        <button type="button" className="text-link" onClick={() => { if (deep.projects?.some(p => p.title === pr.title)) { setProject(pr.title); setView('project') } else onFollowInquiry(pr.question) }}>Explore project <ArrowRight size={16}/></button>
       </div>)}
       <a className="new-wonder-card growing" href="#library"><strong>Our growing understanding</strong><span>See how this encounter connects with earlier discoveries.</span></a>
       <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our wonder</button>
@@ -289,7 +348,9 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     <Tool id="observe" icon={<Telescope size={20}/>} title="Observe & Experience" sub="Discover through real-world encounters." open={open} toggle={toggle}>
       {parent?.tryTogether && <p>{parent.tryTogether}</p>}{(toolkit.observe.length || !parent?.tryTogether) ? list(toolkit.observe, 'experiences') : null}
     </Tool>
-    <Tool id="express" icon={<Palette size={20}/>} title="Expression Studio" sub="Draw, narrate, create and express." open={open} toggle={toggle}>{list(toolkit.express, 'expression ideas')}</Tool>
+    <Tool id="express" icon={<Palette size={20}/>} title="Expression Studio" sub="Draw, narrate, create and express." open={open} toggle={toggle}>
+      {deep?.projects?.length ? <>{deep.projects.map(p => <p key={p.title}><strong>{p.title}</strong> · {p.question}</p>)}<button type="button" className="text-link" onClick={() => { setProject(deep.projects![0].title); setView('project') }}>Open the project <ArrowRight size={16}/></button></> : list(toolkit.express, 'expression ideas')}
+    </Tool>
     <Tool id="art" icon={<Music size={20}/>} title="Art & Music" sub="Encounter beauty through different forms." open={open} toggle={toggle}>{list(toolkit.art, 'art or music')}</Tool>
     <Tool id="watch" icon={<PlayCircle size={20}/>} title="Watch & Listen" sub="Visual and auditory discoveries." open={open} toggle={toggle}>{list(toolkit.watch, 'videos or recordings')}</Tool>
     <Tool id="connections" icon={<Network size={20}/>} title="Learning connections" sub="Discover the wider landscape of knowledge." open={open} toggle={toggle}>
@@ -332,14 +393,14 @@ function Fold({ id, title, icon, open, onToggle, children }: { id: string; title
   </div>
 }
 
-function HubDiagram({ centre, nodes }: { centre: string; nodes: { label: string; sub: string }[] }) {
+function HubDiagram({ centre, centreSub = 'Living encounter', nodes }: { centre: string; centreSub?: string; nodes: { label: string; sub: string }[] }) {
   const tones = ['#E8EBDD', '#DDE8F3', '#EFEAF3', '#E8EBDD', '#DDE8F3', '#EFEAF3']
   return <svg viewBox="0 0 320 300" className="hub" role="img" aria-label={centre + ' connects to ' + nodes.map(n => n.label).join(', ')}>
     {nodes.map((n, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / nodes.length; const x = 160 + 112 * Math.cos(a), y = 150 + 112 * Math.sin(a)
       return <g key={n.label}><line x1="160" y1="150" x2={x} y2={y} stroke="#B9C2A6"/><rect x={x - 42} y={y - 20} width="84" height="40" rx="10" fill={tones[i % 6]}/>
         <text x={x} y={y - 3} textAnchor="middle" fontSize="11" fontWeight="600" fill="#34443C">{n.label}</text><text x={x} y={y + 11} textAnchor="middle" fontSize="9" fill="#66756B">{n.sub}</text></g> })}
     <circle cx="160" cy="150" r="44" fill="#F7F6EF" stroke="#B9C2A6"/>
-    <text x="160" y="148" textAnchor="middle" fontSize="12" fontWeight="600" fill="#34443C">{centre}</text><text x="160" y="163" textAnchor="middle" fontSize="9" fill="#66756B">Living encounter</text>
+    <text x="160" y="148" textAnchor="middle" fontSize="12" fontWeight="600" fill="#34443C">{centre}</text><text x="160" y="163" textAnchor="middle" fontSize="9" fill="#66756B">{centreSub}</text>
   </svg>
 }
 
@@ -350,5 +411,23 @@ function ConceptMap({ map }: { map: { top: string; left: [string, string][]; rig
     <g stroke="#B9C2A6"><line x1="150" y1="52" x2="88" y2="96"/><line x1="170" y1="52" x2="232" y2="96"/><line x1="88" y1="140" x2="88" y2="172"/><line x1="232" y1="140" x2="232" y2="172"/><line x1="96" y1="216" x2="150" y2="262"/><line x1="224" y1="216" x2="170" y2="262"/></g>
     {box(160, 36, [map.top, ''], '#E8EBDD')}{box(88, 118, map.left[0], '#DDE8F3')}{box(232, 118, map.right[0], '#EFEAF3')}
     {box(88, 194, map.left[1], '#DDE8F3')}{box(232, 194, map.right[1], '#EFEAF3')}{box(160, 284, map.bottom, '#E8EBDD')}
+  </svg>
+}
+
+function ForcesDiagram() {
+  const arrow = (x2: number, y2: number, label: string, lx: number, ly: number) => <g><line x1="160" y1="100" x2={x2} y2={y2} stroke="#66756B" strokeWidth="1.5" markerEnd="url(#arrowhead)"/><text x={lx} y={ly} textAnchor="middle" fontSize="11" fill="#34443C">{label}</text></g>
+  return <svg viewBox="0 0 320 200" className="hub" role="img" aria-label="Four forces on a flying object: lift up, weight down, thrust forward, drag backward">
+    <defs><marker id="arrowhead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#66756B"/></marker></defs>
+    {arrow(160, 30, 'Lift', 160, 22)}{arrow(160, 170, 'Weight', 160, 190)}{arrow(260, 100, 'Thrust', 290, 104)}{arrow(60, 100, 'Drag', 30, 104)}
+    <path d="M140 100 L160 92 L180 100 L160 108 Z" fill="#8FA376"/>
+  </svg>
+}
+
+function SymmetryDiagram() {
+  return <svg viewBox="0 0 320 170" className="hub" role="img" aria-label="A dragonfly drawn with a vertical line of symmetry through its body">
+    <ellipse cx="110" cy="60" rx="52" ry="14" fill="#E8EBDD" stroke="#B9C2A6"/><ellipse cx="210" cy="60" rx="52" ry="14" fill="#E8EBDD" stroke="#B9C2A6"/>
+    <ellipse cx="115" cy="88" rx="46" ry="12" fill="#E8EBDD" stroke="#B9C2A6"/><ellipse cx="205" cy="88" rx="46" ry="12" fill="#E8EBDD" stroke="#B9C2A6"/>
+    <rect x="155" y="40" width="10" height="110" rx="5" fill="#626F46"/><circle cx="160" cy="38" r="9" fill="#4F5A38"/>
+    <line x1="160" y1="10" x2="160" y2="165" stroke="#6A4E7F" strokeDasharray="4 4"/><text x="200" y="160" fontSize="10" fill="#66756B">Line of symmetry</text>
   </svg>
 }

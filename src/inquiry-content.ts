@@ -20,6 +20,18 @@ export type DeepContent = {
   references: { name: string; about: string; href: string }[]
   reading: ReadingGroup[]
   readingNext?: string[]
+  projects?: {
+    title: string; question: string; disciplines: string[]; audience: string
+    paths: { label: string; sub: string }[]; centre: { label: string; sub: string }
+    observe: { title: string; sub: string; heading: string; questions: string[]; forParent: string }
+    science: { title: string; sub: string; caption: string; activityTitle: string; activity: string; question: string }
+    maths: { title: string; sub: string; question: string; activityTitle: string; activity: string; followUp: string }
+    inventor: { title: string; sub: string; people: { name: string; years?: string; about: string }[]; todayTitle: string; today: string; problemTitle: string; problem: string }
+    studio: { intro: string; prompt: string; options: string[] }
+    reading: { title: string; by: string; about: string }[]
+    inner: string[]
+    closing: string
+  }[]
   inner?: {
     title: string; summary: string
     invitations: { title: string; sub: string; questions: string[]; forParent: string }[]
@@ -100,6 +112,32 @@ export const deepContent: readonly DeepContent[] = [{
       { title: 'From a dragonfly to a wetland', about: 'Explore freshwater habitat loss, wetland restoration, urban biodiversity and conservation close to home.', kind: 'Contemporary reading themes · Specific articles require editorial review' },
     ] },
   ],
+  projects: [{
+    title: 'Nature’s flying machines', question: 'What can a dragonfly teach us about flying?',
+    disciplines: ['Biology', 'Physics', 'Mathematics', 'Engineering'], audience: 'Ages 6–9 · Flexible exploration · Parent and child',
+    centre: { label: 'The wonder', sub: 'How do we fly?' },
+    paths: [{ label: 'Biology', sub: 'Living structures' }, { label: 'Physics', sub: 'Forces & flight' }, { label: 'Engineering', sub: 'Design & invention' }, { label: 'Mathematics', sub: 'Shapes & patterns' }],
+    observe: { title: 'Observe nature', sub: 'Biology · Structure and function', heading: 'Look at the living machine',
+      questions: ['How many wings can you see? Where are they attached? What do you notice about its eyes?', 'Why might a dragonfly need to see in many directions while flying?'],
+      forParent: 'Dragonflies have two pairs of wings that can move with considerable independence. Their large compound eyes and agile flight help them locate and capture prey.' },
+    science: { title: 'Discover the science of flight', sub: 'Physics · Forces and movement', caption: 'A simplified model of forces acting on a flying object. Flapping insect flight is more complex.',
+      activityTitle: 'Feel the invisible air', activity: 'Move a flat piece of paper through the air. Turn it sideways and move it again. Does it feel different?', question: 'What might happen when a wing changes its angle?' },
+    maths: { title: 'Find mathematics in nature', sub: 'Geometry · Symmetry · Measurement', question: 'Can you find triangles, quadrilaterals or other shapes between the wing veins? Are all the shapes identical?',
+      activityTitle: 'Create a symmetrical dragonfly', activity: 'Fold a sheet of paper in half. Draw half a dragonfly, cut it out with adult supervision and unfold it. Compare the two sides.', followUp: 'Are real dragonflies perfectly symmetrical, or can we find small differences?' },
+    inventor: { title: 'Think like an inventor', sub: 'Engineering · History · Human imagination',
+      people: [{ name: 'Leonardo da Vinci', years: '1452–1519', about: 'He studied birds and imagined machines with moving wings. His notebooks reveal a connection between observation and invention.' },
+        { name: 'The Wright brothers', about: 'They studied flight, tested wing designs and worked on the problem of controlling a flying machine.' }],
+      todayTitle: 'Nature-inspired engineering today', today: 'Engineers continue to study insects to develop small, manoeuvrable flying robots.',
+      problemTitle: 'Imagine the inventor’s problem', problem: 'Before flying machines existed, what could people observe in nature? What problems would they have to solve? What could they learn from failure?' },
+    studio: { intro: 'Imagine, design, create and discover.', prompt: 'What would you like to create?', options: ['A paper glider', 'A paper helicopter', 'A dragonfly-inspired model', 'An imaginary flying machine'] },
+    reading: [
+      { title: 'What Do You Do With an Idea?', by: 'Kobi Yamada', about: 'Nurturing imagination and the courage to explore an idea.' },
+      { title: 'The Glorious Flight', by: 'Alice and Martin Provensen · Caldecott Medal', about: 'A historical picture book about experimentation, perseverance and aviation.' },
+      { title: 'Neo Leo', by: 'Gene Barretta', about: 'Connect Leonardo’s imaginative designs with modern inventions.' },
+    ],
+    inner: ['What happens within us when something we create does not work as we imagined?', 'Can an unexpected result help us discover something new?', 'How might our inventions help people while respecting the natural world?'],
+    closing: 'An exploration need not have a predetermined destination.',
+  }],
   inner: {
     title: 'A small life, a larger world',
     summary: 'A dragonfly’s life is woven into the water, the air, the plants and the creatures around it. What might we discover by looking a little more closely?',
