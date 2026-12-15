@@ -487,3 +487,36 @@ img.capture-picture{width:100%;height:auto;object-fit:cover;display:block}
 .world.air{background:#F2EEE3;border-radius:14px 14px 0 0}
 .world.edge{background:linear-gradient(#F2EEE3,#DCE6E1);min-height:0;padding:8px 14px;border-top:2px solid #8FB3AA}
 .world.water{background:#DCE6E1;border-radius:0 0 14px 14px}
+.inner-head{text-align:center;display:grid;justify-items:center;gap:6px}
+.inner-head h1{font:650 2rem/1.15 var(--sans);color:var(--deep-plum);margin:0}
+.inner-head p{color:var(--muted)}
+.inner-card{background:var(--lavender-mist)}
+.inner-card .wonder-card-text strong{color:var(--deep-plum)}
+.inner-q{font-size:1.12rem;color:var(--forest-ink)}
+.for-parent{background:var(--warm-ivory);border-radius:12px;padding:12px 14px}
+.for-parent span{color:var(--muted);font-size:.92rem}
+.for-parent p{margin:4px 0 0}
+.away-card{background:var(--olive-mist);border-radius:20px;padding:18px;display:grid;gap:10px}
+.away-card h2{font:650 1.4rem/1.2 var(--sans);color:#3E4A2E;margin:0}
+.away-card img{width:100%;border-radius:14px;aspect-ratio:16/8;object-fit:cover}
+.comm-card{padding:18px;display:grid;gap:8px}
+.comm-card .new-wonder-title{color:var(--deep-plum);font-size:1.2rem}
+.comm-example{font-style:italic;color:var(--deep-plum)}
+.start-card{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;background:var(--olive-mist);border-radius:18px;padding:12px}
+.start-card img{width:84px;height:84px;border-radius:12px;object-fit:cover}
+.start-card span{color:var(--muted);display:block}
+.start-card strong{font:650 1.35rem/1.25 var(--sans);color:#34402A}
+.map-tabs{display:flex;gap:8px}
+.map-tabs button{min-height:44px;padding:0 16px;border:0;border-radius:22px;background:none;color:var(--muted);font-size:1.02rem}
+.map-tabs button[aria-selected=true]{background:#ECEAE2;color:var(--forest-ink)}
+.map-card{background:var(--still-white);border-radius:20px;padding:12px;text-align:center}
+.map-card .hub{width:100%;max-width:420px;height:auto}
+.map-card p{color:var(--muted)}
+.tool-icon.leaf{background:var(--olive-mist);color:var(--olive)}
+.concepts{color:var(--olive)}
+.doorway-q{font-size:1.12rem;color:#34402A}
+.atlas-link{color:var(--deep-plum)}
+.project-card{padding:16px 18px;display:grid;gap:6px}
+.project-card strong{font-size:1.15rem}
+a.growing{color:var(--deep-plum)}
+a.growing span{color:var(--forest-ink)}

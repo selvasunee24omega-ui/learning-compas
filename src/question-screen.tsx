@@ -13,7 +13,7 @@ import { composeQuestionCollection, type CollectionConcept, type ContentMode, ty
 export type ToolkitItem = { id: string; title: string; instruction: string }
 export type ToolkitGroups = { read: ToolkitItem[]; observe: ToolkitItem[]; express: ToolkitItem[]; art: ToolkitItem[]; watch: ToolkitItem[] }
 
-export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit }: {
+export function QuestionScreen({ words, childLabel, began, released, loadDrafts, toolkit, onRemember, onNewWonder, onFullToolkit, onFollowInquiry }: {
   words: string
   childLabel: string
   began?: string
@@ -23,6 +23,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   onRemember: () => Promise<void>
   onNewWonder: () => void
   onFullToolkit: () => void
+  onFollowInquiry: (question: string) => void
 }) {
   const [drafts, setDrafts] = useState<CollectionConcept[]>()
   useEffect(() => { loadDrafts?.().then(setDrafts).catch(() => setDrafts(undefined)) }, [loadDrafts])
@@ -45,7 +46,8 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     return next
   })
 
-  const [view, setView] = useState<'inquiry' | 'for-you' | 'read' | 'discover'>('inquiry')
+  const [view, setView] = useState<'inquiry' | 'for-you' | 'read' | 'discover' | 'inner' | 'connections'>('inquiry')
+  const [mapTab, setMapTab] = useState<'hub' | 'map'>('hub')
   const [stage, setStage] = useState(0)
   const [explained, setExplained] = useState(false)
   const [guideOpen, setGuideOpen] = useState(true)
@@ -73,6 +75,73 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
       {tags && <em className="wonder-tags">{tags}</em>}
     </div>
   </div>
+
+  if (view === 'inner' && deep?.inner) {
+    const c = deep.inner
+    return <section className="inquiry-screen inner-screen" aria-labelledby="inner-title">
+      <p className="inquiry-crumbs">Living inquiry / {topic} / Inner Compass</p>
+      <header className="inner-head"><span className="tool-icon big" aria-hidden="true"><Heart size={26}/></span><h1 id="inner-title">Inner Compass</h1><p>Discovering the world. Discovering ourselves.</p></header>
+      <p className="draft-label">Founder preview · draft, not yet reviewed</p>
+      <div className="wonder-card inner-card">
+        <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + picture} alt="Watercolour of a dragonfly over a quiet pond"/>
+        <div className="wonder-card-text"><span>From today’s wonder</span><strong>{c.title}</strong><p>{c.summary}</p></div>
+      </div>
+      <p className="step-hint">Choose any invitation, or simply remain with the experience.</p>
+      {c.invitations.map(inv => <div key={inv.title} className="tool-card">
+        <button type="button" className="tool-head" aria-expanded={!open.has('inner-closed:' + inv.title)} onClick={() => toggle('inner-closed:' + inv.title)}>
+          <span className="tool-icon" aria-hidden="true"><Heart size={18}/></span><span className="tool-text"><strong>{inv.title}</strong><span>{inv.sub}</span></span>
+          {open.has('inner-closed:' + inv.title) ? <ChevronDown size={20} aria-hidden="true"/> : <ChevronUp size={20} aria-hidden="true"/>}
+        </button>
+        {!open.has('inner-closed:' + inv.title) && <div className="tool-body">
+          {inv.questions.map(q => <p key={q} className="inner-q">{q}</p>)}
+          <div className="for-parent"><span>For the parent</span><p>{inv.forParent}</p></div>
+        </div>}
+      </div>)}
+      <div className="away-card"><h2>{c.away.title}</h2><img src={import.meta.env.BASE_URL + 'illustrations/meadow.jpg'} alt="Watercolour of green hills, a soft sun and birds in flight"/><p>{c.away.text}</p><p className="step-hint">{c.away.note}</p></div>
+      <div className="tool-card comm-card"><p className="new-wonder-title"><Heart size={18} aria-hidden="true"/> Compassionate Communication</p><p>{c.communication.text}</p><p className="comm-example">{c.communication.example}</p><p className="step-hint">Parent guidance and a private reflection space for you are coming later.</p></div>
+      <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our wonder</button>
+      <p className="away-note">Some discoveries are simply lived.</p>
+    </section>
+  }
+
+  if (view === 'connections' && deep?.connections) {
+    const c = deep.connections
+    return <section className="inquiry-screen" aria-labelledby="conn-title">
+      <p className="inquiry-crumbs">Living inquiry / {topic} / Learning connections</p>
+      <header><h1 id="conn-title" className="page-h1">Learning connections</h1><p className="page-sub">One wonder. Many worlds to discover.</p></header>
+      <p className="draft-label">Founder preview · draft, not yet reviewed</p>
+      <div className="start-card"><img src={import.meta.env.BASE_URL + picture} alt=""/><div><span>Our starting point</span><strong>{words}</strong></div></div>
+      <div className="map-tabs" role="tablist" aria-label="View">
+        <button type="button" role="tab" aria-selected={mapTab === 'hub'} onClick={() => setMapTab('hub')}>Connections</button>
+        <button type="button" role="tab" aria-selected={mapTab === 'map'} onClick={() => setMapTab('map')}>Concept map</button>
+      </div>
+      <div className="map-card">
+        {mapTab === 'hub' ? <HubDiagram centre={topic} nodes={c.hub}/> : <ConceptMap map={c.map}/>}
+        <p>{mapTab === 'hub' ? 'Some of the pathways within this wonder' : c.map.caption}</p>
+      </div>
+      <header><h2 className="inquiry-h2">Explore the disciplines</h2><p className="page-sub">Follow a connection whenever curiosity leads there.</p></header>
+      {c.disciplines.map(d => <div key={d.name} className="tool-card">
+        <button type="button" className="tool-head" aria-expanded={open.has('disc:' + d.name)} onClick={() => toggle('disc:' + d.name)}>
+          <span className="tool-icon leaf" aria-hidden="true"><Network size={18}/></span><span className="tool-text"><strong>{d.name}</strong><span>{d.sub}</span></span>
+          {open.has('disc:' + d.name) ? <ChevronUp size={20} aria-hidden="true"/> : <ChevronDown size={20} aria-hidden="true"/>}
+        </button>
+        {open.has('disc:' + d.name) && <div className="tool-body">
+          <span className="step-hint">Connected concepts</span><p className="concepts">{d.concepts.join(' · ')}</p>
+          <span className="step-hint">A possible doorway</span><p className="doorway-q">{d.doorway}</p>
+          <button type="button" className="text-link" onClick={() => onFollowInquiry(d.doorway)}>Follow this inquiry <ArrowRight size={16}/></button>
+          <a className="text-link atlas-link" href="#parent-explore/domains">Explore in Knowledge Atlas <ChevronRight size={16}/></a>
+        </div>}
+      </div>)}
+      <header><h2 className="inquiry-h2">When worlds come together</h2><p className="page-sub">Interdisciplinary possibilities</p></header>
+      {c.projects.map(pr => <div key={pr.title} className="tool-card project-card">
+        <strong>{pr.title}</strong><p>{pr.question}</p><span className="concepts">{pr.disciplines}</span>
+        <button type="button" className="text-link" onClick={() => onFollowInquiry(pr.question)}>Explore project <ArrowRight size={16}/></button>
+      </div>)}
+      <a className="new-wonder-card growing" href="#library"><strong>Our growing understanding</strong><span>See how this encounter connects with earlier discoveries.</span></a>
+      <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our wonder</button>
+      <p className="away-note">Knowledge is interconnected. Let curiosity lead the way.</p>
+    </section>
+  }
 
   if (view === 'discover' && deep?.discover) {
     const d = deep.discover, s = d.stages[stage]
@@ -222,10 +291,11 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     <Tool id="art" icon={<Music size={20}/>} title="Art & Music" sub="Encounter beauty through different forms." open={open} toggle={toggle}>{list(toolkit.art, 'art or music')}</Tool>
     <Tool id="watch" icon={<PlayCircle size={20}/>} title="Watch & Listen" sub="Visual and auditory discoveries." open={open} toggle={toggle}>{list(toolkit.watch, 'videos or recordings')}</Tool>
     <Tool id="connections" icon={<Network size={20}/>} title="Learning connections" sub="Discover the wider landscape of knowledge." open={open} toggle={toggle}>
-      {deep ? <ul className="tool-list">{deep.beyond.map(b => <li key={b.title}><strong>{b.title}</strong><span>{b.about}</span></li>)}</ul>
+      {deep?.connections ? <><p>{deep.connections.disciplines.map(d => d.name).slice(0, 6).join(' · ')} and more.</p><button type="button" className="text-link" onClick={() => setView('connections')}>Open learning connections <ArrowRight size={16}/></button></>
+        : deep ? <ul className="tool-list">{deep.beyond.map(b => <li key={b.title}><strong>{b.title}</strong><span>{b.about}</span></li>)}</ul>
         : concept ? <ul className="tool-list">{[{ conceptId: concept.concept.conceptId, label: concept.concept.label }, ...concept.related].map(r => <li key={r.conceptId}><strong>{r.label}</strong></li>)}</ul> : gap('connections')}
     </Tool>
-    <Tool id="inner" icon={<Heart size={20}/>} title="Inner Compass" sub="Relationships with life and the living world." open={open} toggle={toggle}>{gap('Inner Compass reflections')}</Tool>
+    <Tool id="inner" icon={<Heart size={20}/>} title="Inner Compass" sub="Relationships with life and the living world." open={open} toggle={toggle}>{deep?.inner ? <><p>{deep.inner.summary}</p><button type="button" className="text-link" onClick={() => setView('inner')}>Open Inner Compass <ArrowRight size={16}/></button></> : gap('Inner Compass reflections')}</Tool>
 
     <div className="new-wonder-card">
       <p className="new-wonder-title"><GitBranch size={20} aria-hidden="true"/> A new wonder?</p>
@@ -258,4 +328,25 @@ function Fold({ id, title, icon, open, onToggle, children }: { id: string; title
     </button>
     {open && <div className="tool-body" id={'fold-' + id}>{children}</div>}
   </div>
+}
+
+function HubDiagram({ centre, nodes }: { centre: string; nodes: { label: string; sub: string }[] }) {
+  const tones = ['#E8EBDD', '#DDE8F3', '#EFEAF3', '#E8EBDD', '#DDE8F3', '#EFEAF3']
+  return <svg viewBox="0 0 320 300" className="hub" role="img" aria-label={centre + ' connects to ' + nodes.map(n => n.label).join(', ')}>
+    {nodes.map((n, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / nodes.length; const x = 160 + 112 * Math.cos(a), y = 150 + 112 * Math.sin(a)
+      return <g key={n.label}><line x1="160" y1="150" x2={x} y2={y} stroke="#B9C2A6"/><rect x={x - 42} y={y - 20} width="84" height="40" rx="10" fill={tones[i % 6]}/>
+        <text x={x} y={y - 3} textAnchor="middle" fontSize="11" fontWeight="600" fill="#34443C">{n.label}</text><text x={x} y={y + 11} textAnchor="middle" fontSize="9" fill="#66756B">{n.sub}</text></g> })}
+    <circle cx="160" cy="150" r="44" fill="#F7F6EF" stroke="#B9C2A6"/>
+    <text x="160" y="148" textAnchor="middle" fontSize="12" fontWeight="600" fill="#34443C">{centre}</text><text x="160" y="163" textAnchor="middle" fontSize="9" fill="#66756B">Living encounter</text>
+  </svg>
+}
+
+function ConceptMap({ map }: { map: { top: string; left: [string, string][]; right: [string, string][]; bottom: [string, string] } }) {
+  const box = (x: number, y: number, [t, s]: [string, string], fill: string) => <g><rect x={x - 66} y={y - 22} width="132" height="44" rx="10" fill={fill}/>
+    <text x={x} y={y - 3} textAnchor="middle" fontSize="11" fontWeight="600" fill="#34443C">{t}</text>{s && <text x={x} y={y + 12} textAnchor="middle" fontSize="9.5" fill="#66756B">{s}</text>}</g>
+  return <svg viewBox="0 0 320 330" className="hub" role="img" aria-label={'Concept map from ' + map.top + ' to ' + map.bottom[0]}>
+    <g stroke="#B9C2A6"><line x1="150" y1="52" x2="88" y2="96"/><line x1="170" y1="52" x2="232" y2="96"/><line x1="88" y1="140" x2="88" y2="172"/><line x1="232" y1="140" x2="232" y2="172"/><line x1="96" y1="216" x2="150" y2="262"/><line x1="224" y1="216" x2="170" y2="262"/></g>
+    {box(160, 36, [map.top, ''], '#E8EBDD')}{box(88, 118, map.left[0], '#DDE8F3')}{box(232, 118, map.right[0], '#EFEAF3')}
+    {box(88, 194, map.left[1], '#DDE8F3')}{box(232, 194, map.right[1], '#EFEAF3')}{box(160, 284, map.bottom, '#E8EBDD')}
+  </svg>
 }

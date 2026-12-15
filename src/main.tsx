@@ -1123,6 +1123,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
         <QuestionScreen key={route} words={inquiryWords} childLabel="Your child" began={wonderBegan(sourceQuestion?.context ?? sourceObservation?.senses)}
           released={releasedConcepts} loadDrafts={loadFounderDrafts} toolkit={inquiryToolkit(inquiryWords, source.kind)}
           onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }} onFullToolkit={() => openFullToolkit(source.kind + '/' + source.id)}
+          onFollowInquiry={question => { setCaptureDraft(question); location.hash = 'capture' }}
           onRemember={() => saveInquiry({id:inquiry?.id ?? crypto.randomUUID(), date:inquiry?.date ?? new Date().toISOString(), source, words:inquiryWords,
             moments:inquiry?.moments ?? [], invitation:inquiry?.invitation ?? null, skipped:inquiry?.skipped ?? [], override:inquiry?.override, parent:inquiry?.parent}, inquiry)}/>
       : section === 'explore' && <>

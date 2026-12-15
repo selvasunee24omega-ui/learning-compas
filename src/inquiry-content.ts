@@ -20,6 +20,18 @@ export type DeepContent = {
   references: { name: string; about: string; href: string }[]
   reading: ReadingGroup[]
   readingNext?: string[]
+  inner?: {
+    title: string; summary: string
+    invitations: { title: string; sub: string; questions: string[]; forParent: string }[]
+    away: { title: string; text: string; note: string }
+    communication: { text: string; example: string }
+  }
+  connections?: {
+    hub: { label: string; sub: string }[]
+    map: { top: string; left: [string, string][]; right: [string, string][]; bottom: [string, string]; caption: string }
+    disciplines: { name: string; sub: string; concepts: string[]; doorway: string }[]
+    projects: { title: string; question: string; disciplines: string }[]
+  }
   discover?: { title: string; intro: string; stages: { name: string; image: string; alt: string; question: string; explanation: string; world: 'water' | 'edge' | 'air'; author: 'founder' | 'claude' }[] }
 }
 
@@ -88,6 +100,42 @@ export const deepContent: readonly DeepContent[] = [{
       { title: 'From a dragonfly to a wetland', about: 'Explore freshwater habitat loss, wetland restoration, urban biodiversity and conservation close to home.', kind: 'Contemporary reading themes · Specific articles require editorial review' },
     ] },
   ],
+  inner: {
+    title: 'A small life, a larger world',
+    summary: 'A dragonfly’s life is woven into the water, the air, the plants and the creatures around it. What might we discover by looking a little more closely?',
+    invitations: [
+      { title: 'A moment of noticing', sub: 'Being present', questions: ['Can we watch the dragonfly quietly for a little while?', 'What do you begin to notice when you are still?'], forParent: 'There is no need to fill the silence with explanations. Simply share the experience.' },
+      { title: 'Discovering ourselves', sub: 'Inquiry into oneself', questions: ['What did you feel when you saw the dragonfly?', 'What happens within you when you discover something unexpected?'], forParent: 'Welcome whatever the child expresses, including uncertainty or silence.' },
+      { title: 'Looking at our thinking', sub: 'Inquiry into thinking', questions: ['Before we explored, what did you imagine a baby dragonfly looked like?', 'Has anything changed in the way you understand it?', 'How did you come to understand something you did not know before?'], forParent: 'Allow the child to recognise how their understanding evolves, without judging their earlier ideas.' },
+      { title: 'Seeing another perspective', sub: 'Understanding relationships', questions: ['What might a pond mean to a dragonfly, a frog and a person?', 'Can the same place be important to different living beings in different ways?'], forParent: 'Explore different needs without assuming that animals experience the world exactly as humans do.' },
+      { title: 'Living with compassion', sub: 'Care and coexistence', questions: ['What could we do if we found a dragonfly resting nearby?', 'How can we observe a living creature without disturbing it?'], forParent: 'Invite sensitivity towards life without imposing a prescribed emotional response.' },
+      { title: 'Living & serving', sub: 'From understanding to action', questions: ['What happens to the creatures that depend on a pond when it becomes polluted?', 'Is there something we would like to do to care for the living world around us?'], forParent: 'Any action should emerge from genuine interest, not obligation. Even careful observation can be meaningful.' },
+    ],
+    away: { title: 'An invitation away from the screen', text: 'Spend a little time together near a pond or garden. Notice the movement, sounds, colours and stillness around you.', note: 'Nothing needs to be recorded. Nothing needs to be achieved.' },
+    communication: { text: 'If your child feels afraid of the dragonfly, there is no need to persuade them to like it.', example: '“I noticed you moved away when it came closer. Would you like to watch it from here?”' },
+  },
+  connections: {
+    hub: [{ label: 'Biology', sub: 'Life cycles' }, { label: 'Physics', sub: 'Flight' }, { label: 'Mathematics', sub: 'Patterns' }, { label: 'Ecology', sub: 'Habitats' }, { label: 'Geography', sub: 'Wetlands' }, { label: 'Engineering', sub: 'Biomimicry' }],
+    map: { top: 'Dragonfly', left: [['Aquatic life', 'Nymph'], ['Respiration', 'Dissolved oxygen']], right: [['Life in air', 'Adult'], ['Flight', 'Forces & wings']], bottom: ['Adaptation', 'Structure & function'], caption: 'A conceptual pathway from life cycles to adaptation' },
+    disciplines: [
+      { name: 'Biology', sub: 'Life, structure and transformation', concepts: ['Life cycles', 'Metamorphosis', 'Respiration', 'Adaptation'], doorway: 'How can the same animal live underwater at one stage and fly through the air at another?' },
+      { name: 'Physics', sub: 'Movement, light and forces', concepts: ['Aerodynamics', 'Lift', 'Motion', 'Light', 'Structural colour'], doorway: 'How does a dragonfly change direction so quickly while flying?' },
+      { name: 'Mathematics', sub: 'Patterns, measurement and relationships', concepts: ['Symmetry', 'Geometry', 'Measurement', 'Estimation', 'Data'], doorway: 'What patterns can you find in the dragonfly’s wings?' },
+      { name: 'Chemistry', sub: 'The invisible world within water', concepts: ['Dissolved oxygen', 'Water quality', 'Pigments', 'Materials'], doorway: 'How can oxygen be present in water when we cannot see it?' },
+      { name: 'Ecology', sub: 'The interconnected living world', concepts: ['Food webs', 'Habitats', 'Biodiversity', 'Interdependence'], doorway: 'What might change in a pond if all its dragonflies disappeared?' },
+      { name: 'Geography', sub: 'Life across landscapes', concepts: ['Wetlands', 'Climate', 'Monsoons', 'Distribution', 'Migration'], doorway: 'Would we find the same kinds of dragonflies in every part of the world?' },
+      { name: 'History & deep time', sub: 'Life across millions of years', concepts: ['Fossils', 'Geological time', 'Ancient ecosystems'], doorway: 'What could fossils tell us about insects that lived before dinosaurs?' },
+      { name: 'Engineering & technology', sub: 'Learning from nature’s designs', concepts: ['Biomimicry', 'Flight control', 'Sensors', 'Lightweight structures'], doorway: 'What could an engineer learn by studying the dragonfly’s wings?' },
+      { name: 'Language & literature', sub: 'Giving words to our discoveries', concepts: ['Description', 'Poetry', 'Metaphor', 'Narration'], doorway: 'How would you describe a dragonfly’s flight to someone who has never seen one?' },
+      { name: 'Art & aesthetics', sub: 'Seeing form, colour and beauty', concepts: ['Natural history illustration', 'Colour', 'Pattern', 'Composition'], doorway: 'How could we capture the transparency of its wings in a painting?' },
+      { name: 'Society & environment', sub: 'Human choices and their consequences', concepts: ['Urbanisation', 'Conservation', 'Pollution', 'Land use'], doorway: 'When a city grows around a pond, what needs should we consider?' },
+    ],
+    projects: [
+      { title: 'Nature’s flying machines', question: 'How does the design of a living creature inspire human invention?', disciplines: 'Biology · Physics · Mathematics · Engineering' },
+      { title: 'A pond is more than water', question: 'What makes a pond a home, and what happens when that home changes?', disciplines: 'Ecology · Chemistry · Geography · Ethics' },
+      { title: 'The travelling dragonfly', question: 'Discover how some dragonflies undertake remarkable long-distance migrations.', disciplines: 'Geography · Biology · Meteorology · Mathematics' },
+    ],
+  },
   discover: { title: 'A life between two worlds', intro: 'Look closely. What story do these pictures tell?', stages: [
     { name: 'Egg', image: 'stage-egg.jpg', alt: 'Watercolour of small round eggs along an underwater plant', world: 'water', author: 'founder',
       question: 'What do you notice about where the eggs are placed? What might happen when they hatch?',
