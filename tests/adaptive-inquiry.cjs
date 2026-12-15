@@ -33,7 +33,9 @@ async function check(browser, width) {
   const errors = []
   page.on('pageerror', error => errors.push(error.message))
   try {
-    const go = route => page.goto(base + '#' + route)
+    // The founder's inquiry screen opens first; these regressions exercise the full toolkit behind it.
+    const full = async () => { const b = page.getByRole('button', { name:'Open the full toolkit' }); try { await b.waitFor({ timeout:3000 }); await b.click() } catch {} }
+    const go = async route => { await page.goto(base + '#' + route); if (route.startsWith('explore/')) await full() }
     const button = name => page.getByRole('button', { name, exact:true })
     const read = () => page.evaluate(key => JSON.parse(localStorage.getItem(key)), key)
     const prompt = text => page.getByRole('heading', { name:text, exact:true, level:2 }).waitFor()
@@ -73,6 +75,7 @@ async function check(browser, width) {
     const observation = (await read()).observations[0]
     assert.equal(observation.title, noticing)
     await openEntry().getByRole('link', { name:'Explore this noticing' }).click()
+    await full()
     await prompt('What catches your eye?')
     await button('Save this moment').click()
     await openEntry().getByRole('link', { name:'Continue this inquiry' }).waitFor()
@@ -120,6 +123,7 @@ async function check(browser, width) {
     await page.getByRole('textbox', { name:'What are we wondering?' }).fill('  Where is the moon hiding?  ')
     await button('Save question').click()
     await openEntry().getByRole('link', { name:'Explore this question' }).click()
+    await full()
     await prompt('What catches your eye?')
     await button('Save this moment').click()
     await openEntry().getByRole('link', { name:'View source question' }).waitFor()
