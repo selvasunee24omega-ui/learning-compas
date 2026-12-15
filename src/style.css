@@ -384,3 +384,57 @@ body{background:var(--warm-ivory)}
 .began label{display:flex;align-items:center;gap:14px;min-height:48px;font-size:1.15rem;color:var(--forest-ink);cursor:pointer}
 .began input{width:22px;height:22px;accent-color:var(--olive);margin:0}
 .closer-hint{margin-top:-8px}
+
+/* C01 Inquiry and C03 For you (founder prototype). */
+.inquiry-screen{max-width:560px;margin:0 auto;display:grid;gap:16px}
+.inquiry-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:1.02rem}
+.inquiry-crumbs{color:var(--muted);font-size:1.02rem;margin:0}
+.inquiry-picture{aspect-ratio:16/9}
+.wonder-tags{font-style:normal;color:var(--olive);font-size:1rem}
+.guide-card,.tool-card{background:var(--still-white);border:1px solid #E4E2D8;border-radius:20px;overflow:hidden}
+.guide-card{padding:4px 20px 18px}
+.guide-head{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;border:0;background:none;padding:10px 0;color:#3E4A2E;font:650 1.55rem/1.2 var(--sans);text-align:left}
+.guide-head svg:first-child{color:var(--olive)}
+.guide-head span{flex:1}
+.guide-sub{color:var(--muted);font-size:1.05rem;margin:0 0 6px}
+.guide-questions{list-style:none;margin:0;padding:0}
+.guide-questions li{padding:16px 0;border-bottom:1px solid #E4E2D8;font-size:1.2rem;line-height:1.45;color:#34402A}
+.guide-questions li:last-child{border-bottom:0}
+.guide-note{background:var(--olive-mist);color:#4F5A38;border-radius:14px;padding:12px 16px;margin:8px 0 4px}
+.guide-visual{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;border:0;background:none;padding:0;color:#4F5A38;font-size:1.08rem;text-align:left}
+.guide-visual span{flex:1}
+.toolkit-head{margin-top:12px}
+.toolkit-head p{color:var(--muted);font-size:1.05rem;margin:4px 0 0}
+.inquiry-h2{font:650 1.6rem/1.2 var(--sans);color:#34402A;margin:8px 0 0}
+.tool-head{display:grid;grid-template-columns:48px 1fr 24px;align-items:center;gap:14px;width:100%;min-height:76px;border:0;background:none;padding:14px 16px;text-align:left;color:var(--forest-ink)}
+.tool-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--lavender-mist);color:var(--deep-plum)}
+.tool-icon.big{width:56px;height:56px;border-radius:50%}
+.tool-text strong{display:block;font:500 1.2rem/1.25 var(--sans);color:#3E4A2E}
+.tool-text span{display:block;color:var(--muted);margin-top:2px}
+.tool-head>svg{color:var(--deep-plum)}
+.tool-body{padding:0 18px 18px;border-top:1px solid #EEECE4;display:grid;gap:10px;padding-top:14px}
+.tool-body p{line-height:1.6}
+.tool-gap{color:var(--muted)}
+.tool-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.tool-list strong{display:block}
+.tool-list span{color:var(--muted)}
+.fold-head{display:grid;grid-template-columns:24px 1fr 24px;align-items:center;gap:12px;width:100%;min-height:60px;border:0;background:none;padding:12px 16px;text-align:left;color:#3E4A2E}
+.fold-head>span{color:var(--olive)}
+.fold-head strong{font:500 1.15rem/1.3 var(--sans)}
+.new-wonder-card{background:var(--lavender-mist);border-radius:20px;padding:20px;display:grid;gap:8px;color:var(--deep-plum)}
+.new-wonder-title{display:flex;align-items:center;gap:10px;font:650 1.4rem/1.2 var(--sans);margin:0}
+.new-wonder-card .text-link{color:var(--deep-plum);font-size:1.08rem;min-height:44px}
+.away-note{text-align:center;color:var(--muted)}
+.for-you-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.for-you-head h1{font:650 2.2rem/1.15 var(--sans);color:#34402A;margin:0}
+.for-you-head p{color:var(--muted);font-size:1.1rem}
+.misconceptions{background:var(--lavender-mist);border-radius:16px;padding:6px 18px}
+.misconceptions p{padding:12px 0;border-bottom:1px solid #DCD3E4;color:var(--deep-plum)}
+.misconceptions p:last-child{border-bottom:0}
+.beyond{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.beyond li{background:var(--still-white);border-radius:14px;padding:14px 16px}
+.for-you-note{display:flex;gap:10px;background:var(--olive-mist);color:#4F5A38;border-radius:16px;padding:14px 16px}
+.for-you-note svg{flex:none;margin-top:3px}
+.continue-button svg{flex:none}
+img.capture-picture{width:100%;height:auto;object-fit:cover;display:block}
+.inquiry-screen,.capture-screen,.today-home{overflow-wrap:anywhere;min-width:0}

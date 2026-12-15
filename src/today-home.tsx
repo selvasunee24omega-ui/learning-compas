@@ -111,7 +111,7 @@ export function CaptureWonder({ childLabel, initial, onContinue, onSave }: {
       <span>A moment with</span>
       <span className="child-pill"><User size={16} aria-hidden="true"/>{childLabel}</span>
     </div>
-    <div className="capture-picture" role="img" aria-label="Space for an illustration"><Sprout size={36} aria-hidden="true"/></div>
+    <img className="capture-picture" src={import.meta.env.BASE_URL + 'illustrations/pond.jpg'} alt="Watercolour of a dragonfly over a quiet pond with reeds and lily pads"/>
     <header className="today-hello">
       <h1>Capture a wonder</h1>
       <p>Learning begins with noticing.</p>
@@ -155,7 +155,7 @@ export function CloserToWonder({ childLabel, words, onExplore, onSkip }: {
       <h1>A little closer to the wonder</h1>
     </header>
     <div className="wonder-card">
-      <div className="capture-picture" role="img" aria-label="Space for an illustration"><Sprout size={36} aria-hidden="true"/></div>
+      <img className="capture-picture" src={import.meta.env.BASE_URL + 'illustrations/pond.jpg'} alt="Watercolour of a dragonfly over a quiet pond with reeds and lily pads"/>
       <div className="wonder-card-text"><span>Your child's wonder</span><strong>{words}</strong></div>
     </div>
     <fieldset className="began">

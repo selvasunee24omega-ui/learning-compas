@@ -246,6 +246,14 @@ const encounterPack = verifiedToolkit ?? pilotPack
 // Question engine on the C01 question screen: families see reviewed (released) knowledge only. The founder
 // preview build (VITE_FOUNDER_PREVIEW=1) adds staged drafts, labelled as drafts; a family build never includes them.
 const releasedConcepts = packConcepts(encounterPack)
+// C01 toolkit categories (founder prototype) drawn from the reviewed resource pack; empty categories say so.
+const toToolkit = (items: readonly Resource[]) => items.map(item => ({id:item.id, title:item.title, instruction:item.instruction}))
+function inquiryToolkit(words: string, kind: InquirySource['kind']) {
+  const composed = composeEncounter({words, kind, moments:[], skipped:[]}, encounterPack)
+  const of = (...kinds: ResourceKind[]) => toToolkit(kinds.flatMap(k => composed.parentToolkit(k)))
+  return { read:of('read'), observe:of('field','experiment'), express:of('creative','project'), art:of('look','listen'), watch:of('online') }
+}
+const wonderBegan = (context?: string) => context?.match(/^Began: (.+)$/m)?.[1]
 const founderDrafts = import.meta.env.VITE_FOUNDER_PREVIEW === '1' ? founderDraftConcepts() : undefined
 const loadFounderDrafts = founderDrafts ? () => Promise.resolve(founderDrafts) : undefined
 const toolkitLabels:Record<ResourceKind,string> = {
@@ -1110,11 +1118,12 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" value={question?.title} required/><Field name="intention" label="What does your child want to discover? (optional)" value={question?.intention} multiline/><Field name="context" label="Where did this question come from? (optional)" value={question?.context} multiline/></Form>}
         {!selected && <section className="collection"><h2>Living Wonders</h2><p>Return whenever curiosity returns. Nothing needs to be completed.</p><label className="field"><span>Recall a question</span><input value={wonderQuery} onChange={e=>setWonderQuery(e.target.value)} /></label><label><input type="checkbox" checked={showArchived} onChange={e=>setShowArchived(e.target.checked)}/> Include archived wonders</label>{(wonderQuery.trim()?recallUnderstanding(journal,wonderQuery,showArchived):findWonders(journal.questions,'',showArchived).map(question=>({question,matching:[],score:0}))).map(({question:q,matching})=><div key={q.id} className="question-rows"><a className="question-row" href={'#library/'+q.id}>{q.title}{q.archived?' (archived)':''}</a>{q.intention&&<p>{q.intention}</p>}{q.context&&<p>{q.context}</p>}{matching.map(e=><p key={e.id}><strong>Earlier {e.kind} · {e.voice}</strong> {e.words}</p>)}<button type="button" onClick={()=>{void commit(j=>setWonderArchived(j,q.id,!q.archived),'wonder',q.archived?'Wonder restored.':'Wonder archived.').catch(()=>setMessage('Could not update wonder. Please try again.'))}}>{q.archived?'Restore':'Archive'}</button></div>)}</section>}
       </>}
-      {section === 'explore' && source?.kind === 'question' && inquiryWords && !legacy && !fullToolkit.has(route) && !(selectedChild && selectedChild.band!=='6-9') ?
-        <QuestionScreen key={route} words={inquiryWords} released={releasedConcepts} loadDrafts={loadFounderDrafts}
-          onMore={() => setFullToolkit(current => new Set(current).add(route))}
-          onRemember={moments => saveInquiry({id:inquiry?.id ?? crypto.randomUUID(), date:inquiry?.date ?? new Date().toISOString(), source, words:inquiryWords,
-            moments:[...(inquiry?.moments ?? []), ...moments], invitation:inquiry?.invitation ?? null, skipped:inquiry?.skipped ?? [], override:inquiry?.override, parent:inquiry?.parent}, inquiry)}/>
+      {section === 'explore' && source && inquiryWords && !legacy && !fullToolkit.has(route) && !(selectedChild && selectedChild.band!=='6-9') ?
+        <QuestionScreen key={route} words={inquiryWords} childLabel="Your child" began={wonderBegan(sourceQuestion?.context ?? sourceObservation?.senses)}
+          released={releasedConcepts} loadDrafts={loadFounderDrafts} toolkit={inquiryToolkit(inquiryWords, source.kind)}
+          onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }}
+          onRemember={() => saveInquiry({id:inquiry?.id ?? crypto.randomUUID(), date:inquiry?.date ?? new Date().toISOString(), source, words:inquiryWords,
+            moments:inquiry?.moments ?? [], invitation:inquiry?.invitation ?? null, skipped:inquiry?.skipped ?? [], override:inquiry?.override, parent:inquiry?.parent}, inquiry)}/>
       : section === 'explore' && <>
         <PageHeading label={editingExploration ? 'Edit exploration' : legacy ? 'Saved exploration' : 'Explore'}
           title={legacy ? question!.title : inquiryWords ?? 'Follow a noticing or a question'}>
