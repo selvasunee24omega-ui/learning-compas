@@ -16,7 +16,7 @@ import { createRoot } from "react-dom/client"
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
 import { BookOpen, ChevronRight, Compass, Eye, Heart, House, Leaf, Library, Menu, MessageCircle, Plus, Sprout, Sun, Telescope, Upload, X } from 'lucide-react'
-import { CaptureWonder, LogoMark, TodayHome } from './today-home'
+import { CaptureWonder, CloserToWonder, LogoMark, TodayHome } from './today-home'
 import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, parseJournalBackup, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
 import type { UnderstandingEntry, Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
 import { facilitationQuestions } from './facilitation'
@@ -39,7 +39,6 @@ import { understandingCompass } from './question-led/understandingCompass'
 import type { EvidenceKind } from './question-led/understandingCompass'
 import type { Depth } from './question-led/conceptualDepth'
 import '@fontsource-variable/inter/wght.css'
-import '@fontsource-variable/lora/wght.css'
 import './style.css'
 
 // Navigation from the founder's mobile mockup (15 Dec 2026): Today, Explore, Journal, Library, Inner Compass.
@@ -49,7 +48,7 @@ const routes = [
   ['today', 'Today', House], ['explore', 'Explore', Compass], ['library', 'Journal', BookOpen],
   ['living-library', 'Library', Library], ['inner-compass', 'Inner Compass', Heart],
 ] as const
-const navOwner: Record<string,string> = {observe:'today', wonder:'today', 'parent-explore':'explore', intentions:'today', capture:'today'}
+const navOwner: Record<string,string> = {observe:'today', wonder:'today', 'parent-explore':'explore', intentions:'today', capture:'today', closer:'today'}
 const getRoute = () => location.hash.slice(1) || 'today'
 const originalText = (data: FormData, key: string) => String(data.get(key) ?? '')
 const readText = (data: FormData, key: string) => originalText(data, key).trim()
@@ -848,6 +847,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
   const [fullToolkit, setFullToolkit] = useState<Set<string>>(() => new Set())
   const [menuOpen, setMenuOpen] = useState(false)
   const [captureDraft, setCaptureDraft] = useState('')
+  const [closer, setCloser] = useState<{words:string;context:string}>()
   const [{ route, legacy }, setNavigation] = useState(() => readNavigation(getRoute(), journal))
   const [filter, setFilter] = useState<Kind>('All')
   const [message, setMessage] = useState('')
@@ -925,7 +925,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
   function keepWonder(words: string, context: string, open: boolean) {
     const asking = /\?\s*$/.test(words) || /^(why|how|what|where|when|who|which|is|are|can|could|do|does|did|will|would|should)\b/i.test(words)
     const notice = open ? 'Wonder saved.' : 'Saved for another time.'
-    setCaptureDraft('')
+    setCaptureDraft(''); setCloser(undefined)
     if (asking) {
       const question = { ...makeQuestion(words), context: context || undefined }
       return commit(latest => ({...latest, questions:[question, ...latest.questions]}), open ? inquiryRoute({kind:'question',id:question.id}) : 'today', notice)
@@ -1066,7 +1066,11 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
       {section === 'today' && <TodayHome childLabel="Your child" onBegin={async words => { setCaptureDraft(words); location.hash = 'capture' }}
         recent={carrying[0] ? {title:carrying[0].title, href:'#' + inquiryRoute({kind:'question',id:carrying[0].id}), photo:carrying[0].photo} : undefined}/>}
       {section === 'capture' && <CaptureWonder key={captureDraft} childLabel="Your child" initial={captureDraft}
-        onContinue={(words, context) => keepWonder(words, context, true)} onSave={(words, context) => keepWonder(words, context, false)}/>}
+        onContinue={async (words, context) => { setCloser({words, context}); location.hash = 'closer' }} onSave={(words, context) => keepWonder(words, context, false)}/>}
+      {section === 'closer' && (closer ? <CloserToWonder key={closer.words} childLabel="Your child" words={closer.words}
+        onExplore={(began, thoughts) => keepWonder(closer.words, [closer.context, 'Began: ' + began, thoughts && 'Child’s thoughts: ' + thoughts].filter(Boolean).join('\n'), true)}
+        onSkip={() => keepWonder(closer.words, closer.context, true)}/>
+        : <p>Start from <a className="text-link" href="#today">Today</a> to capture a wonder.</p>)}
       {section === 'intentions' && <>
         <PageHeading label="Today" title="Our intentions">Follow what matters to us.</PageHeading>
         {journal.questions.some(q => q.intention) ? <div className="question-rows">{journal.questions.filter(q => q.intention).map(q =>
@@ -1153,7 +1157,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           {filter === 'Photos & drawings' && !entries.some(entry => entry.photo || ('hasPhotos' in entry && entry.hasPhotos)) && <p>Photos and pictures of drawings you attach to entries will appear here.</p>}
         </section>
       </>}
-      {!['parent-explore','observe','wonder','capture','intentions'].includes(section) && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
+      {!['parent-explore','observe','wonder','capture','closer','intentions'].includes(section) && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
     </main>
     <footer><div><Compass size={18}/> Learning Compass</div><span>Your journal entries are saved in this browser.</span></footer>
   </>

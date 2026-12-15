@@ -354,3 +354,33 @@ h1,h2,h3{font-weight:500;letter-spacing:-.01em}
 .continue-button:hover:not(:disabled){background:#4A5C3A}
 .save-later{min-height:48px;border:0;background:none;color:var(--muted);font-size:1.08rem}
 .save-later:hover{color:var(--forest-ink)}
+
+
+/* Founder brand sheet (15 Dec 2026): Olive #626F46, Dusty Lavender #A89BB8, Warm Ivory #FAF7EF, Deep Plum #6A4E7F;
+   typography SF Pro / Inter (clean, modern, timeless). These override the earlier charter tokens. */
+:root{--olive:#626F46;--olive-dark:#4F5A38;--dusty-lavender:#A89BB8;--warm-ivory:#FAF7EF;--deep-plum:#6A4E7F;--lavender-mist:#EFEAF3;--olive-mist:#E8EBDD;
+  --morning-light:var(--warm-ivory);--action:var(--olive);--action-hover:var(--olive-dark);
+  --sans:-apple-system,"SF Pro Text","SF Pro Display","Inter Variable","Inter",system-ui,sans-serif;--serif:var(--sans)}
+body{background:var(--warm-ivory)}
+.site-header{background:var(--warm-ivory)}
+.brand{color:var(--olive)}
+.brand small{color:var(--olive)}
+.logo-mark{width:44px;height:auto}
+.child-pill,.intentions-card,.capture-reassure,.world-card.tone-lavender{background:var(--lavender-mist);color:var(--deep-plum)}
+.capture-card,.world-card.tone-leaf{background:var(--olive-mist)}
+.capture-head,.capture-head h2,.capture-label,.today-section-bar a,.capture-tools-row button,.capture-tools button{color:var(--olive)}
+.begin-button,.continue-button{background:var(--olive)}
+.begin-button:hover:not(:disabled),.continue-button:hover:not(:disabled){background:var(--olive-dark)}
+.site-header nav a[aria-current=page]{color:var(--olive)}
+.closer-head p{color:var(--muted);font-size:1.05rem;margin-bottom:6px}
+.closer-head h1{font:650 clamp(1.9rem,6vw,2.3rem)/1.15 var(--sans);color:#3E4A2E;letter-spacing:-.02em;margin:0}
+.wonder-card{border-radius:20px;overflow:hidden;background:var(--olive-mist)}
+.wonder-card .capture-picture{border-radius:0}
+.wonder-card-text{padding:16px 20px 20px;display:grid;gap:6px}
+.wonder-card-text span{color:var(--muted);font-size:1.02rem}
+.wonder-card-text strong{font:650 1.6rem/1.25 var(--sans);color:#3E4A2E}
+.began{border:0;padding:0;margin:0;display:grid;gap:4px}
+.began legend{margin-bottom:8px}
+.began label{display:flex;align-items:center;gap:14px;min-height:48px;font-size:1.15rem;color:var(--forest-ink);cursor:pointer}
+.began input{width:22px;height:22px;accent-color:var(--olive);margin:0}
+.closer-hint{margin-top:-8px}

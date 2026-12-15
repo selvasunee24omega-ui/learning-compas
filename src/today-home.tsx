@@ -82,13 +82,9 @@ export function TodayHome({ childLabel, recent, onBegin }: {
   </div>
 }
 
+// The founder's logo mark (brand sheet, 15 Dec 2026): tree of knowledge rooted in a heart, in a circle.
 export function LogoMark() {
-  return <svg className="logo-mark" viewBox="0 0 48 52" aria-hidden="true">
-    <path d="M24 50 C10 40 2 32 2 22 C2 15 7 11 13 11 C18 11 22 14 24 18 C26 14 30 11 35 11 C41 11 46 15 46 22 C46 32 38 40 24 50Z" fill="#A99BC8"/>
-    <path d="M24 46 V10" stroke="#55703F" strokeWidth="4.5" strokeLinecap="round" fill="none"/>
-    <path d="M24 12 C21 4 13 2 7 5 C10 12 18 14 24 12Z" fill="#55703F"/>
-    <path d="M24 12 C27 4 35 2 41 5 C38 12 30 14 24 12Z" fill="#55703F"/>
-  </svg>
+  return <img className="logo-mark" src={import.meta.env.BASE_URL + 'brand/logo-mark.png'} alt=""/>
 }
 
 // B02 Capture a wonder, built to the founder's interactive mockup (15 Dec 2026). The mockup's picture is a
@@ -132,5 +128,46 @@ export function CaptureWonder({ childLabel, initial, onContinue, onSave }: {
     {error && <p className="error" role="alert">{error}</p>}
     <button type="submit" className="continue-button" disabled={busy}>Continue <ArrowRight size={18} aria-hidden="true"/></button>
     <button type="button" className="save-later" disabled={busy} onClick={() => void run(onSave)}>Save for another time</button>
+  </form>
+}
+
+// B03 A little closer to the wonder, built to the founder's mockup (15 Dec 2026). How the wonder began and the
+// child's own thoughts are both optional; the child's words are kept as said.
+export const beginnings = ['Observed in nature', 'From a book or story', 'During a conversation', 'Something else'] as const
+export function CloserToWonder({ childLabel, words, onExplore, onSkip }: {
+  childLabel: string
+  words: string
+  onExplore: (began: string, thoughts: string) => Promise<void>
+  onSkip: () => Promise<void>
+}) {
+  const [began, setBegan] = useState<string>(beginnings[0])
+  const [thoughts, setThoughts] = useState('')
+  const [error, setError] = useState('')
+  const [busy, setBusy] = useState(false)
+  async function run(action: () => Promise<void>) {
+    setBusy(true); setError('')
+    try { await action() } catch (err) { setError(err instanceof Error ? err.message : 'This could not be saved. Your words are still here.') }
+    finally { setBusy(false) }
+  }
+  return <form className="capture-screen" onSubmit={e => { e.preventDefault(); void run(() => onExplore(began, thoughts.trim())) }}>
+    <header className="closer-head">
+      <p>{childLabel} · Living inquiry</p>
+      <h1>A little closer to the wonder</h1>
+    </header>
+    <div className="wonder-card">
+      <div className="capture-picture" role="img" aria-label="Space for an illustration"><Sprout size={36} aria-hidden="true"/></div>
+      <div className="wonder-card-text"><span>Your child's wonder</span><strong>{words}</strong></div>
+    </div>
+    <fieldset className="began">
+      <legend className="capture-label">How did this wonder begin?</legend>
+      {beginnings.map(option => <label key={option}><input type="radio" name="began" value={option} checked={began === option} onChange={() => setBegan(option)}/>{option}</label>)}
+    </fieldset>
+    <label className="capture-label" htmlFor="closer-thoughts">Has your child shared any thoughts about it?</label>
+    <textarea id="closer-thoughts" className="capture-input" value={thoughts} onChange={e => setThoughts(e.target.value)} rows={3} placeholder="Perhaps something they noticed, imagined or wondered"/>
+    <p className="step-hint closer-hint">Optional · Their own words are enough.</p>
+    <p className="capture-reassure"><Heart size={20} aria-hidden="true"/><span>There is no need to test what your child already knows. We are simply following their curiosity.</span></p>
+    {error && <p className="error" role="alert">{error}</p>}
+    <button type="submit" className="continue-button" disabled={busy}>Explore this wonder <ArrowRight size={18} aria-hidden="true"/></button>
+    <button type="button" className="save-later" disabled={busy} onClick={() => void run(onSkip)}>Skip for now</button>
   </form>
 }
