@@ -6,7 +6,8 @@
 // exists for a category the screen says so plainly instead of inventing content.
 import { useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
-import { ArrowRight, BookOpen, ChevronDown, ChevronUp, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Save, Telescope } from 'lucide-react'
+import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRight, ChevronUp, ExternalLink, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Save, Telescope } from 'lucide-react'
+import { findDeepContent, type DeepContent } from './inquiry-content'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
@@ -31,9 +32,19 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   const concept = result.status === 'collection' ? result : undefined
   const parent = concept?.parent
   const draft = concept?.concept.status === 'draft'
-  const questions = shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
+  const deep: DeepContent | undefined = drafts ? findDeepContent(words) : undefined
+  const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
+  const tags = deep ? deep.tags.join(' · ') : concept?.concept.label
+  const topic = deep?.label ?? concept?.concept.label ?? 'Your wonder'
+  const picture = deep ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
+  const [shelf, setShelf] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem('llc.readingShelf') ?? '[]') } catch { return [] } })
+  const keep = (title: string) => setShelf(current => {
+    const next = current.includes(title) ? current.filter(t => t !== title) : [...current, title]
+    try { localStorage.setItem('llc.readingShelf', JSON.stringify(next)) } catch { /* shelf stays for this visit only */ }
+    return next
+  })
 
-  const [view, setView] = useState<'inquiry' | 'for-you'>('inquiry')
+  const [view, setView] = useState<'inquiry' | 'for-you' | 'read'>('inquiry')
   const [guideOpen, setGuideOpen] = useState(true)
   const [visualOpen, setVisualOpen] = useState(false)
   const [open, setOpen] = useState<Set<string>>(new Set())
@@ -52,18 +63,66 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   }
 
   const wonderCard = (label: string) => <div className="wonder-card">
-    <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + 'illustrations/meadow.jpg'} alt="Watercolour of green hills, a soft sun and birds in flight"/>
+    <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + picture} alt={deep ? 'Watercolour of a dragonfly over a quiet pond' : 'Watercolour of green hills, a soft sun and birds in flight'}/>
     <div className="wonder-card-text">
       <span>{label}</span>
       <strong>{words}</strong>
-      {concept && <em className="wonder-tags">{concept.concept.label}</em>}
+      {tags && <em className="wonder-tags">{tags}</em>}
     </div>
   </div>
+
+  if (view === 'read' && deep) return <section className="inquiry-screen" aria-labelledby="read-title">
+    <p className="inquiry-crumbs">Living inquiry / {topic} / Read &amp; Discover</p>
+    <header><h1 id="read-title" className="page-h1">Read &amp; Discover</h1><p className="page-sub">Let a wonder open the pages of another world.</p></header>
+    <p className="draft-label">Founder preview · draft reading list, not yet reviewed</p>
+    {wonderCard('Connected to your wonder')}
+    {deep.reading.map(group => <Fold key={group.title} id={'read-' + group.title} title={group.title} icon={<BookOpen size={20}/>} open={!open.has('closed:' + group.title)} onToggle={() => toggle('closed:' + group.title)}>
+      {group.intro && <p className="step-hint">{group.intro}</p>}
+      <ul className="read-list">{group.items.map(item => <li key={item.title}>
+        <span className="read-cover" aria-hidden="true"><BookOpen size={22}/></span>
+        <div>
+          <strong>{item.title}</strong>
+          {item.by && <span className="read-by">{item.by}</span>}
+          <p>{item.about}</p>
+          {item.kind && <span className="read-kind">{item.kind}</span>}
+          <div className="read-actions">
+            {item.href ? <a className="text-link" href={item.href} target="_blank" rel="noopener noreferrer">Explore <ExternalLink size={14}/></a> : item.by ? <span className="read-kind">Find it at a library or bookshop</span> : <span/>}
+            <button type="button" className="read-keep" aria-pressed={shelf.includes(item.title)} aria-label={(shelf.includes(item.title) ? 'Remove from' : 'Keep on') + ' our reading shelf: ' + item.title} onClick={() => keep(item.title)}>{shelf.includes(item.title) ? <BookmarkCheck size={20}/> : <Bookmark size={20}/>}</button>
+          </div>
+        </div>
+      </li>)}</ul>
+      {group.items.some(i => i.href) && <p className="step-hint">Hosted outside Living Learning Compass; please preview before sharing.</p>}
+    </Fold>)}
+    {deep.readingNext && <div className="new-wonder-card"><p className="new-wonder-title">Where else could reading take us?</p>
+      <ul className="next-list">{deep.readingNext.map(t => <li key={t}><a href="#parent-explore">{t}<ChevronRight size={18}/></a></li>)}</ul></div>}
+    <div className="tool-card shelf-card"><p><Bookmark size={18} aria-hidden="true"/> <strong>Our reading shelf</strong><span>{shelf.length} saved</span></p><p className="step-hint">Keep something for another day, if you wish.</p></div>
+    <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our wonder</button>
+    <p className="away-note">Read for the joy of discovering.</p>
+  </section>
+
+  if (view === 'for-you' && deep) return <section className="inquiry-screen" aria-labelledby="for-you-title">
+    <p className="inquiry-crumbs">Living inquiry / {topic}</p>
+    <div className="for-you-head"><div><h1 id="for-you-title">For you</h1><p>Deepen your own understanding.</p></div><span className="tool-icon big" aria-hidden="true"><Lightbulb size={26}/></span></div>
+    <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>
+    {wonderCard('Understanding the wonder')}
+    <Fold id="essential" title="The essential understanding" icon={<Lightbulb size={20}/>} open={!open.has('essential-closed')} onToggle={() => toggle('essential-closed')}><p>{deep.essential}</p></Fold>
+    {deep.subtopics.map(t => <Fold key={t.title} id={'sub-' + t.title} title={t.title} icon={<ChevronRight size={18}/>} open={open.has('sub:' + t.title)} onToggle={() => toggle('sub:' + t.title)}>
+      <p>{t.body}</p>{t.author === 'claude' && <p className="draft-label">Drafted by Claude for your review</p>}
+    </Fold>)}
+    <h2 className="inquiry-h2">Common misconceptions</h2>
+    <div className="misconceptions">{deep.misconceptions.map(m => <div key={m.idea}><p className="mis-idea">{m.idea}</p><p className="mis-actually">{m.actually}</p></div>)}</div>
+    <h2 className="inquiry-h2">Beyond the immediate wonder</h2>
+    <ul className="beyond">{deep.beyond.map(b => <li key={b.title}><a href="#parent-explore"><span><strong>{b.title}</strong><span>{b.about}</span></span><ChevronRight size={18} aria-hidden="true"/></a></li>)}</ul>
+    <h2 className="inquiry-h2">Scientific references</h2>
+    <ul className="references">{deep.references.map(r => <li key={r.name}><strong>{r.name}</strong><span>{r.about}</span><a className="text-link" href={r.href} target="_blank" rel="noopener noreferrer">Visit resource <ExternalLink size={14}/></a></li>)}</ul>
+    <p className="for-you-note"><Heart size={18} aria-hidden="true"/><span>This understanding is for you. Your child need not encounter all of it today. Let the conversation grow naturally.</span></p>
+    <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to inquiry</button>
+  </section>
 
   if (view === 'for-you') return <section className="inquiry-screen" aria-labelledby="for-you-title">
     <p className="inquiry-crumbs">Living inquiry / {concept?.concept.label ?? 'Your wonder'}</p>
     <div className="for-you-head"><div><h1 id="for-you-title">For you</h1><p>Deepen your own understanding.</p></div><span className="tool-icon big" aria-hidden="true"><Lightbulb size={26}/></span></div>
-    {draft && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
+    {(draft || deep) && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
     {wonderCard('Understanding the wonder')}
     <Fold id="essential" title="The essential understanding" icon={<Lightbulb size={20}/>} open={!open.has('essential-closed')} onToggle={() => toggle('essential-closed')}>
       <p>{understanding ?? ('note' in (shown?.parent ?? {}) ? shown?.parent.note : 'There is no checked explanation for this exact wonder yet.')}</p>
@@ -90,7 +149,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
 
   return <section className="inquiry-screen" aria-label="Living inquiry">
     <div className="inquiry-top"><span>{childLabel} · Living inquiry</span>{began && <span>{began}</span>}</div>
-    {draft && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
+    {(draft || deep) && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
     {result.status === 'safety' && <p className="notice" role="alert">{result.message}</p>}
     {wonderCard('Today’s wonder')}
 
@@ -112,13 +171,15 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
 
     <header className="toolkit-head"><h2 className="inquiry-h2">Your exploration toolkit</h2><p>Open what feels appropriate for this moment.</p></header>
     <Tool id="for-you" icon={<Lightbulb size={20}/>} title="For you" sub="Understand the science behind the wonder." open={open} toggle={toggle}>
-      <p>{understanding ?? (shown && 'note' in shown.parent ? shown.parent.note : 'There is no checked explanation for this exact wonder yet.')}</p>
+      <p>{deep?.inBrief ?? understanding ?? (shown && 'note' in shown.parent ? shown.parent.note : 'There is no checked explanation for this exact wonder yet.')}</p>
       <button type="button" className="text-link" onClick={() => setView('for-you')}>Explore further <ArrowRight size={16}/></button>
     </Tool>
     <Tool id="words" icon={<Languages size={20}/>} title="Words" sub="Enrich your everyday conversations." open={open} toggle={toggle}>
       {parent?.vocabulary?.length ? <><p className="word-list">{parent.vocabulary.join(' · ')}</p>{parent.conversationExample && <p className="step-hint">“{parent.conversationExample}”</p>}</> : gap('words')}
     </Tool>
-    <Tool id="read" icon={<BookOpen size={20}/>} title="Read & Discover" sub="Books, stories and reference materials." open={open} toggle={toggle}>{list(toolkit.read, 'books or stories')}</Tool>
+    <Tool id="read" icon={<BookOpen size={20}/>} title="Read & Discover" sub="Books, stories and reference materials." open={open} toggle={toggle}>
+      {deep ? <><p>Picture books, knowledge books, free libraries, field guides and poetry connected to this wonder.</p><button type="button" className="text-link" onClick={() => setView('read')}>Open the reading list <ArrowRight size={16}/></button></> : list(toolkit.read, 'books or stories')}
+    </Tool>
     <Tool id="observe" icon={<Telescope size={20}/>} title="Observe & Experience" sub="Discover through real-world encounters." open={open} toggle={toggle}>
       {parent?.tryTogether && <p>{parent.tryTogether}</p>}{(toolkit.observe.length || !parent?.tryTogether) ? list(toolkit.observe, 'experiences') : null}
     </Tool>
@@ -126,7 +187,8 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     <Tool id="art" icon={<Music size={20}/>} title="Art & Music" sub="Encounter beauty through different forms." open={open} toggle={toggle}>{list(toolkit.art, 'art or music')}</Tool>
     <Tool id="watch" icon={<PlayCircle size={20}/>} title="Watch & Listen" sub="Visual and auditory discoveries." open={open} toggle={toggle}>{list(toolkit.watch, 'videos or recordings')}</Tool>
     <Tool id="connections" icon={<Network size={20}/>} title="Learning connections" sub="Discover the wider landscape of knowledge." open={open} toggle={toggle}>
-      {concept ? <ul className="tool-list">{[{ conceptId: concept.concept.conceptId, label: concept.concept.label }, ...concept.related].map(r => <li key={r.conceptId}><strong>{r.label}</strong></li>)}</ul> : gap('connections')}
+      {deep ? <ul className="tool-list">{deep.beyond.map(b => <li key={b.title}><strong>{b.title}</strong><span>{b.about}</span></li>)}</ul>
+        : concept ? <ul className="tool-list">{[{ conceptId: concept.concept.conceptId, label: concept.concept.label }, ...concept.related].map(r => <li key={r.conceptId}><strong>{r.label}</strong></li>)}</ul> : gap('connections')}
     </Tool>
     <Tool id="inner" icon={<Heart size={20}/>} title="Inner Compass" sub="Relationships with life and the living world." open={open} toggle={toggle}>{gap('Inner Compass reflections')}</Tool>
 

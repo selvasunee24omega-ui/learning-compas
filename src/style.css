@@ -438,3 +438,31 @@ body{background:var(--warm-ivory)}
 .continue-button svg{flex:none}
 img.capture-picture{width:100%;height:auto;object-fit:cover;display:block}
 .inquiry-screen,.capture-screen,.today-home{overflow-wrap:anywhere;min-width:0}
+.page-h1{font:650 2.2rem/1.15 var(--sans);color:#34402A;margin:0}
+.page-sub{color:var(--muted);font-size:1.1rem;margin-top:6px}
+.read-list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.read-list li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding-bottom:16px;border-bottom:1px solid #EEECE4}
+.read-list li:last-child{border-bottom:0;padding-bottom:0}
+.read-cover{display:grid;place-items:center;width:64px;height:84px;border-radius:8px;background:var(--olive-mist);color:var(--olive)}
+.read-list strong{display:block;font:500 1.12rem/1.3 var(--sans);color:#34402A}
+.read-by{display:block;color:var(--muted);margin:2px 0 6px}
+.read-list p{margin:0 0 6px;line-height:1.5}
+.read-kind{display:block;color:var(--muted);font-size:.92rem}
+.read-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px}
+.read-keep{width:44px;height:44px;border:0;background:none;color:var(--olive);display:grid;place-items:center}
+.next-list{list-style:none;margin:0;padding:0}
+.next-list a{display:flex;justify-content:space-between;align-items:center;min-height:48px;color:var(--deep-plum);border-bottom:1px solid #DCD3E4}
+.next-list li:last-child a{border-bottom:0}
+.shelf-card{padding:16px 18px}
+.shelf-card p:first-child{display:flex;align-items:center;gap:8px;margin:0}
+.shelf-card p:first-child span{margin-left:auto;color:var(--muted)}
+.mis-idea{font-weight:500;color:var(--deep-plum);border:0!important;padding:12px 0 2px!important}
+.mis-actually{color:#4F4560;border-bottom:1px solid #DCD3E4;padding:0 0 12px!important}
+.misconceptions div:last-child .mis-actually{border-bottom:0}
+.beyond a{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--forest-ink)}
+.beyond a span{display:grid}
+.beyond a span span{color:var(--muted)}
+.references{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.references li{display:grid;gap:2px;padding-bottom:14px;border-bottom:1px solid #E4E2D8}
+.references span{color:var(--muted)}
+.references .text-link{min-height:40px}
