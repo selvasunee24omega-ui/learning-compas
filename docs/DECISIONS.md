@@ -180,3 +180,7 @@ Founder go-ahead after #56. `thinkTogether.ts` reads the parent's paraphrase of 
 ## 2026-12-14 · Preview hosted on GitHub Pages (founder approved)
 
 The founder chose GitHub for hosting. `pages-preview.yml` publishes the browser-local parent app from the integration candidate on every push. GitHub Pages from a public repository is public to anyone with the address, so the site asks search engines not to index it. It holds no accounts, family server, AI or shared storage: journals stay in each visitor's browser. Consequence: the family server, consent and isolation stack are not part of this preview. A private, server-backed preview needs hosting that supports a server and access control, and a security review.
+
+## 2026-12-15 · Founder: keep her design; remove the Claude-designed "Think about it together" panel
+
+The founder reviewed the app and said the panel added on 15 Dec (#63) was not her design. Her design was made with ChatGPT and Codex under the Quiet Wonder charter and the UI/UX Master Specification, and it is the one in the code. #63 is reverted in full. The app returns to her Today, Wonder and inquiry screens exactly as before. Rule from now on: parent-facing UI follows the founder's charter and screen register (one focal module, Breathing Interface, C01–C11 shell). Engineering does not design screens. Any engine output reaches families only through her existing screens and with her direction. The question engine, Think Together logic and draft knowledge stay in the code, behind those screens and unchanged.
