@@ -1,6 +1,6 @@
 import {livingTimeline} from '../.inquiry-test/living-timeline.js'
 import {createServer} from 'node:http'
-import {randomBytes,randomUUID} from 'node:crypto'
+import {randomBytes,randomUUID,createHash} from 'node:crypto'
 import {readFile} from 'node:fs/promises'
 import pg from 'pg'
 import {createIdentityAdapter} from '../.inquiry-test/family-identity-adapter.js'
@@ -21,9 +21,7 @@ if(!role?.runtime||role.rolsuper||role.rolbypassrls)throw Error('A restricted ru
 const store=familyStore(pool)
 const provider=localProviderIdentity(authOrigin,process.env.LLC_LOCAL_PUBLIC_KEY||'local-direct-auth',async(url,options)=>
  fetch(process.env.LLC_AUTH_DIRECT==='1'?String(url).replace('/auth/v1/','/'):url,options))
-const verify=createIdentityAdapter({
- ...provider,
- verifyWithProvider:async token=>{
+const verifiedSubject=async token=>{
   const user=await provider.verifyWithProvider(token)
   if(!user)return null
   // The provider has already verified the signature. Check this deployment's audience and issuer.
@@ -32,9 +30,19 @@ const verify=createIdentityAdapter({
    const issuer=process.env.LLC_AUTH_DIRECT==='1'?new URL(authOrigin).origin:provider.issuer
    return claims.sub===user.subject&&claims.iss===issuer&&claims.aud==='authenticated'&&claims.exp>Date.now()/1000?user:null
   } catch {return null}
- },
- findActiveAccount:store.findActiveAccount,
-},provider.issuer)
+}
+const verify=createIdentityAdapter({...provider,verifyWithProvider:verifiedSubject,findActiveAccount:store.findActiveAccount},provider.issuer)
+// Google sign-in (authorization code with PKCE through the auth provider). Off unless the start script
+// was given a Google OAuth client; the button only shows when it is on.
+const google=process.env.LLC_GOOGLE_SIGNIN==='1'
+const pendingCookie='llc_google_pending'
+const pending=new Map()
+function startSession(res,identity,token,previousId){
+ if(previousId)sessions.delete(previousId)
+ const key=randomBytes(32).toString('hex')
+ sessions.set(key,{token,accountId:identity.accountId,expires:Date.now()+lifetime*1000,tail:Promise.resolve()})
+ return withCookie(key,lifetime)
+}
 
 const cookie='llc_local_session'
 const sessions=new Map()
@@ -83,10 +91,7 @@ async function api(req,res,path) {
   const token=response.ok?(await response.json()).access_token:null
   const identity=await verify(token)
   if(!identity)throw fail(401,'Sign-in failed')
-  if(id)sessions.delete(id)
-  const key=randomBytes(32).toString('hex')
-  sessions.set(key,{token,accountId:identity.accountId,expires:Date.now()+lifetime*1000,tail:Promise.resolve()})
-  res.setHeader('Set-Cookie',withCookie(key,lifetime))
+  res.setHeader('Set-Cookie',startSession(res,identity,token,id))
   return {signedIn:true}
  }
  if(path==='/logout'&&post){
@@ -185,7 +190,49 @@ createServer(async(req,res)=>{
  res.setHeader('Content-Security-Policy',"default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
  try{
   if(req.headers.host!=='127.0.0.1:'+port)throw fail(403,'Loopback host required')
-  const path=new URL(req.url,origin).pathname
+  const url=new URL(req.url,origin)
+  const path=url.pathname
+  if(google&&req.method==='GET'&&path==='/auth/google'){
+   // Step 1: remember a PKCE verifier and state in a short-lived Lax cookie, then hand over to the provider.
+   for(const [k,v] of pending)if(v.expires<=Date.now())pending.delete(k)
+   if(pending.size>200)throw fail(429,'Please wait before trying again')
+   const key=randomBytes(24).toString('hex'),verifier=randomBytes(48).toString('base64url')
+   pending.set(key,{verifier,expires:Date.now()+600_000})
+   const target=authUrl('authorize')
+   target.search=new URLSearchParams({provider:'google',redirect_to:origin+'/auth/callback?flow='+key,
+    code_challenge:createHash('sha256').update(verifier).digest('base64url'),code_challenge_method:'s256'}).toString()
+   res.statusCode=302
+   res.setHeader('Set-Cookie',`${pendingCookie}=${key}; Path=/auth/; HttpOnly; SameSite=Lax; Max-Age=600`)
+   res.setHeader('Location',target.toString())
+   res.end()
+   return
+  }
+  if(google&&req.method==='GET'&&path==='/auth/callback'){
+   // Step 2: the flow key must match this browser's cookie; exchange the code once, verify the token,
+   // and bind a first-time Google parent to a new family.
+   const cookies=req.headers.cookie||''
+   const key=cookies.split(';').map(v=>v.trim()).find(v=>v.startsWith(pendingCookie+'='))?.slice(pendingCookie.length+1)
+   const flow=key&&key===url.searchParams.get('flow')?pending.get(key):undefined
+   if(key)pending.delete(key)
+   const code=url.searchParams.get('code')
+   const back=(result)=>{res.statusCode=302;res.setHeader('Location',result==='google'?'/founder.html':'/founder.html?signin=google-failed');res.end()}
+   const cleared=`${pendingCookie}=; Path=/auth/; HttpOnly; SameSite=Lax; Max-Age=0`
+   if(!flow||flow.expires<=Date.now()||!code||code.length>512){res.setHeader('Set-Cookie',cleared);return back('google-failed')}
+   const response=await fetch(authUrl('token?grant_type=pkce'),{method:'POST',headers:authHeaders,
+    body:JSON.stringify({auth_code:code,code_verifier:flow.verifier}),redirect:'error',signal:AbortSignal.timeout(5000)})
+   const token=response.ok?(await response.json()).access_token:null
+   const subject=token&&await verifiedSubject(token)
+   if(!subject){res.setHeader('Set-Cookie',cleared);return back('google-failed')}
+   let identity=await verify(token)
+   if(!identity){
+    try{await store.registerGoogleParent(provider.issuer,subject.subject)}catch{res.setHeader('Set-Cookie',cleared);return back('google-failed')}
+    identity=await verify(token)
+   }
+   if(!identity){res.setHeader('Set-Cookie',cleared);return back('google-failed')}
+   const previousId=cookies.split(';').map(v=>v.trim()).find(v=>v.startsWith(cookie+'='))?.slice(cookie.length+1)
+   res.setHeader('Set-Cookie',[cleared,startSession(res,identity,token,previousId)])
+   return back('google')
+  }
   if(path.startsWith('/family-api/')){
    res.setHeader('Content-Type','application/json')
    const result=await api(req,res,path.slice('/family-api'.length))
@@ -196,7 +243,7 @@ createServer(async(req,res)=>{
   if(path==='/'||path==='/founder.html'){
    const index=await readFile(new URL('index.html',appRoot),'utf8')
    res.setHeader('Content-Type','text/html; charset=utf-8')
-   res.end(index.replace('</head>','<meta name="llc-mode" content="local-family"></head>'))
+   res.end(index.replace('</head>','<meta name="llc-mode" content="local-family">'+(google?'<meta name="llc-google" content="on">':'')+'</head>'))
    return
   }
   if(path==='/meadow.jpg'||path==='/leaves.jpg'){

@@ -296,3 +296,31 @@ The output, `content/generated/concept-base.json`, has 1,071 concepts and is dra
 - Exposure records (introduced, explored, revisited) per child for the Compass breadth view
 - Navigation-node links to the doorways
 - Independent review of the registry text itself
+
+## 2026-12-15 · Explore headings connected to the Knowledge Atlas
+
+The founder found that headings inside Explore (the 12 knowledge domains and the other three doorways) stopped at subheadings and were not connected to the knowledge. `scripts/build-explore-atlas.mjs` now links each Explore heading to Knowledge Atlas concepts and writes `content/generated/explore-atlas.json`. In the founder preview, each heading lists its concepts as inner topics: understanding, questions and something to try. Any topic opens as a wonder in the inquiry screens, and the screens use the chosen concept rather than the engine's guess.
+
+How the links are made:
+
+- **Knowledge Domains:** subheadings use registry strand and label (for example Astronomy → SCI-ES day and night … cosmology).
+- **Other doorways:** branches use the Notion LLC-88 source-ID navigation crosswalk. Leaves match by label within the branch, then across the Atlas.
+
+All 549 links are candidates. They appear only in the founder preview and stay hidden from families until reviewed. Biotechnology, Modern physics, Indian history and similar headings have no concepts yet and say nothing.
+
+## 2026-12-15 · Google sign-in for parents, many children per family
+
+The founder asked for Google sign-in, with each parent login holding several children. Google is one of the approved account methods, and the family model already lets a parent add, select, export and delete several children.
+
+What changed on the local authenticated path:
+
+- **Sign-in flow:** "Continue with Google" starts an authorization-code flow with PKCE through the auth provider. The verifier and state are kept server-side, tied to this browser by a short-lived Lax cookie and usable once.
+- **First sign-in:** the database function `llc.register_google_parent` creates the parent's account and family, but only for a provider user with a verified Google identity. Later sign-ins reuse the same binding. Children are added inside that family.
+- **Off by default:** Google sign-in stays off until `LLC_GOOGLE_CLIENT_ID` and `LLC_GOOGLE_CLIENT_SECRET` are given to `scripts/start-local-family.sh`.
+
+Still open before real families use it:
+
+- The founder creates the Google Cloud OAuth client.
+- Hosting and India data residency are decided.
+- Privacy wording, consent review and a security review are done.
+- Linking an existing email account to Google is designed.

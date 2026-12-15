@@ -541,3 +541,4 @@ a.growing span{color:var(--forest-ink)}
 .atlas-topic-list summary{min-height:48px;display:flex;align-items:center;font-weight:600;cursor:pointer}
 .atlas-topic-list details[open]{padding-bottom:.8rem}
 .atlas-questions{padding-left:1.2rem;margin:.3rem 0}
+.google-button{display:flex;justify-content:center;align-items:center;min-height:48px;text-decoration:none;margin:1rem 0 .4rem}.or-line{text-align:center;color:var(--muted,#6b6b5f);margin:1rem 0}

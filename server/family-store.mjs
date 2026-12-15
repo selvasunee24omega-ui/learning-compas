@@ -26,6 +26,12 @@ export function familyStore(pool) {
    throw error
   } finally {db.release()}
  }
+ // First Google sign-in creates the parent's account and family (database function checks the Google identity).
+ const registerGoogleParent=async(issuer,subject)=>{
+  const db=await pool.connect()
+  try{return (await db.query('SELECT llc.register_google_parent($1,$2) AS id',[issuer,subject])).rows[0].id}
+  finally{db.release()}
+ }
  const findActiveAccount=(issuer,subject)=>transaction({issuer,subject},async db=>
   (await db.query('SELECT account_id FROM llc.provider_identity')).rows[0]?.account_id??null)
  const family=(account,action)=>transaction({account},async db=>{
@@ -133,5 +139,5 @@ export function familyStore(pool) {
    return null
   })
  }
- return {findActiveAccount,list,create,edit,consent,selection,executeAuthorized}
+ return {findActiveAccount,registerGoogleParent,list,create,edit,consent,selection,executeAuthorized}
 }
