@@ -335,3 +335,22 @@ h1,h2,h3{font-weight:500;letter-spacing:-.01em}
   body{padding-bottom:84px}
   .brand{font-size:26px}
 }
+
+/* B02 Capture a wonder (founder mockup). */
+.capture-screen{max-width:560px;margin:0 auto;display:grid;gap:16px}
+.capture-picture{display:grid;place-items:center;aspect-ratio:16/11;border-radius:20px;background:linear-gradient(160deg,#E6EDDF,#EAE6F0 60%,#F1ECDD);color:#7E9270}
+.capture-label{font:500 1.35rem/1.2 var(--sans);color:#4E6A3E;margin-top:8px}
+.capture-label-row{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px}
+.capture-label-row span{color:var(--muted);font-size:1.05rem}
+.capture-input{width:100%;border:1.5px solid #C9CFC6;border-radius:16px;background:transparent;padding:14px 16px;font:inherit;font-size:1.12rem;color:var(--forest-ink);resize:vertical}
+.capture-input::placeholder{color:#9AA39C}
+.capture-input:focus{border-color:#5B7048;outline:none;box-shadow:0 0 0 3px rgba(91,112,72,.18)}
+.capture-tools-row{display:flex;gap:20px}
+.capture-tools-row button{display:inline-flex;align-items:center;gap:6px;min-height:44px;border:0;background:none;color:#5A7148;font-size:1.02rem;padding:0}
+.capture-tools-row button:disabled{opacity:.75;cursor:default}
+.capture-reassure{display:flex;gap:12px;align-items:flex-start;background:#EDE7F2;color:#5D4F78;border-radius:18px;padding:18px;font-size:1.08rem;line-height:1.5}
+.capture-reassure svg{flex:none;margin-top:3px}
+.continue-button{display:flex;justify-content:center;align-items:center;gap:10px;min-height:56px;border:0;border-radius:16px;background:#5B7048;color:#fff;font-size:1.2rem;font-weight:500}
+.continue-button:hover:not(:disabled){background:#4A5C3A}
+.save-later{min-height:48px;border:0;background:none;color:var(--muted);font-size:1.08rem}
+.save-later:hover{color:var(--forest-ink)}

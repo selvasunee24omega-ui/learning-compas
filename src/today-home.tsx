@@ -3,7 +3,7 @@
 // illustrated doorways of Explore the world, and Our intentions. Wording follows the mockup exactly.
 import { useState } from 'react'
 import type { FormEvent } from 'react'
-import { ArrowRight, Camera, ChevronDown, ChevronRight, Compass, Mic, Sparkles, Sprout, User } from 'lucide-react'
+import { ArrowRight, Camera, ChevronDown, ChevronRight, Compass, Heart, Mic, Sparkles, Sprout, User } from 'lucide-react'
 
 const doorways = [
   { id: 'everyday', label: 'Everyday Life', image: 'everyday.jpg', alt: 'Watercolour of grains, berries and ginger on a table by a window over the fields', tone: 'tone-earth' },
@@ -89,4 +89,48 @@ export function LogoMark() {
     <path d="M24 12 C21 4 13 2 7 5 C10 12 18 14 24 12Z" fill="#55703F"/>
     <path d="M24 12 C27 4 35 2 41 5 C38 12 30 14 24 12Z" fill="#55703F"/>
   </svg>
+}
+
+// B02 Capture a wonder, built to the founder's interactive mockup (15 Dec 2026). The mockup's picture is a
+// third-party (Etsy) image and cannot be used; the frame keeps its place until a rights-cleared illustration
+// is supplied.
+export function CaptureWonder({ childLabel, initial, onContinue, onSave }: {
+  childLabel: string
+  initial: string
+  onContinue: (words: string, context: string) => Promise<void>
+  onSave: (words: string, context: string) => Promise<void>
+}) {
+  const [words, setWords] = useState(initial)
+  const [context, setContext] = useState('')
+  const [error, setError] = useState('')
+  const [busy, setBusy] = useState(false)
+  async function run(action: typeof onContinue) {
+    if (!words.trim()) { setError('Write what happened first.'); return }
+    setBusy(true); setError('')
+    try { await action(words.trim(), context.trim()) } catch (err) { setError(err instanceof Error ? err.message : 'This could not be saved. Your words are still here.') }
+    finally { setBusy(false) }
+  }
+  return <form className="capture-screen" onSubmit={e => { e.preventDefault(); void run(onContinue) }}>
+    <div className="learning-with">
+      <span>A moment with</span>
+      <span className="child-pill"><User size={16} aria-hidden="true"/>{childLabel}</span>
+    </div>
+    <div className="capture-picture" role="img" aria-label="Space for an illustration"><Sprout size={36} aria-hidden="true"/></div>
+    <header className="today-hello">
+      <h1>Capture a wonder</h1>
+      <p>Learning begins with noticing.</p>
+    </header>
+    <label className="capture-label" htmlFor="capture-what">What happened?</label>
+    <textarea id="capture-what" className="capture-input" value={words} onChange={e => setWords(e.target.value)} rows={3}/>
+    <div className="capture-tools-row">
+      <button type="button" disabled title="Coming later"><Mic size={18} aria-hidden="true"/> Speak</button>
+      <button type="button" disabled title="Coming later"><Camera size={18} aria-hidden="true"/> Photo</button>
+    </div>
+    <div className="capture-label-row"><label className="capture-label" htmlFor="capture-context">A little more context</label><span>Optional</span></div>
+    <textarea id="capture-context" className="capture-input" value={context} onChange={e => setContext(e.target.value)} rows={2} placeholder="Where were you? What did your child notice, say or do?"/>
+    <p className="capture-reassure"><Heart size={20} aria-hidden="true"/><span>You don't need to know the answer. Simply begin with what your child noticed.</span></p>
+    {error && <p className="error" role="alert">{error}</p>}
+    <button type="submit" className="continue-button" disabled={busy}>Continue <ArrowRight size={18} aria-hidden="true"/></button>
+    <button type="button" className="save-later" disabled={busy} onClick={() => void run(onSave)}>Save for another time</button>
+  </form>
 }
