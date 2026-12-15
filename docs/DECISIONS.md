@@ -250,3 +250,18 @@ Open:
 - Child names in the pill (no names stored yet).
 - Voice and photo (privacy review).
 - Reviewed content for the toolkit categories.
+
+## 2026-12-15 · Wonder packs as files, with a checker
+
+Following the founder's "Every Wonder: Experience Requirements" doc, the content behind the inquiry screens is now a wonder pack per topic (schema `llc.wonder-pack/1`).
+
+- Reviewed packs live in `content/packs/` and ship in every build.
+- Draft packs live in `content/staging/packs/` and load only in the founder preview build. Family builds are checked to contain none of their text.
+- A pack is matched by its `matchTerms` against the child's words. Reviewed packs win over drafts.
+- `scripts/wonder-pack-check.mjs` enforces the required parts and counts from the requirements doc:
+  - questions, subtopics and misconception pairs
+  - references, reading, Inner Compass and Learning connections
+  - https links only, from no uncleared hosts, and illustrations present
+  - for reviewed packs, a named reviewer and review date
+- `npm test` runs the checker.
+- The dragonfly pack is the first file: draft, reviewer not yet named.

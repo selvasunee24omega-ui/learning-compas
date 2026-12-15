@@ -36,7 +36,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   const concept = result.status === 'collection' ? result : undefined
   const parent = concept?.parent
   const draft = concept?.concept.status === 'draft'
-  const deep: DeepContent | undefined = drafts ? findDeepContent(words) : undefined
+  const deep: DeepContent | undefined = findDeepContent(words, Boolean(drafts))
   const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
   const tags = deep ? deep.tags.join(' · ') : concept?.concept.label
   const topic = deep?.label ?? concept?.concept.label ?? 'Your wonder'
@@ -94,10 +94,10 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     </div>
     return <section className="inquiry-screen" aria-labelledby="project-title">
       <p className="inquiry-crumbs">Living inquiry / Expression Studio / Projects</p>
-      <p className="draft-label">Founder preview · draft, not yet reviewed</p>
+      {deep?.status === "draft" && <p className="draft-label">Founder preview · draft, not yet reviewed</p>}
       <div className="wonder-card">
         <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + 'illustrations/stage-adult.jpg'} alt="Watercolour of a dragonfly resting on a stem"/>
-        <div className="wonder-card-text"><span>An interdisciplinary exploration</span><strong id="project-title">{pr.title}</strong><p>{pr.question}</p>
+        <div className="wonder-card-text"><span>An interdisciplinary exploration</span><h1 id="project-title" className="wonder-title">{pr.title}</h1><p>{pr.question}</p>
           <p className="chips">{pr.disciplines.map(d => <span key={d}>{d}</span>)}</p><span>{pr.audience}</span></div>
       </div>
       <header><h2 className="inquiry-h2">Where curiosity can take us</h2><p className="page-sub">Choose one exploration or return to another on a different day.</p></header>
@@ -141,7 +141,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     return <section className="inquiry-screen inner-screen" aria-labelledby="inner-title">
       <p className="inquiry-crumbs">Living inquiry / {topic} / Inner Compass</p>
       <header className="inner-head"><span className="tool-icon big" aria-hidden="true"><Heart size={26}/></span><h1 id="inner-title">Inner Compass</h1><p>Discovering the world. Discovering ourselves.</p></header>
-      <p className="draft-label">Founder preview · draft, not yet reviewed</p>
+      {deep?.status === "draft" && <p className="draft-label">Founder preview · draft, not yet reviewed</p>}
       <div className="wonder-card inner-card">
         <img className="capture-picture inquiry-picture" src={import.meta.env.BASE_URL + picture} alt="Watercolour of a dragonfly over a quiet pond"/>
         <div className="wonder-card-text"><span>From today’s wonder</span><strong>{c.title}</strong><p>{c.summary}</p></div>
@@ -169,7 +169,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     return <section className="inquiry-screen" aria-labelledby="conn-title">
       <p className="inquiry-crumbs">Living inquiry / {topic} / Learning connections</p>
       <header><h1 id="conn-title" className="page-h1">Learning connections</h1><p className="page-sub">One wonder. Many worlds to discover.</p></header>
-      <p className="draft-label">Founder preview · draft, not yet reviewed</p>
+      {deep?.status === "draft" && <p className="draft-label">Founder preview · draft, not yet reviewed</p>}
       <div className="start-card"><img src={import.meta.env.BASE_URL + picture} alt=""/><div><span>Our starting point</span><strong>{words}</strong></div></div>
       <div className="map-tabs" role="tablist" aria-label="View">
         <button type="button" role="tab" aria-selected={mapTab === 'hub'} onClick={() => setMapTab('hub')}>Connections</button>
@@ -209,7 +209,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
     return <section className="inquiry-screen" aria-labelledby="discover-title">
       <p className="inquiry-crumbs">Living inquiry / {topic} / Discover</p>
       <header><h1 id="discover-title" className="page-h1">{d.title}</h1><p className="page-sub">{d.intro}</p></header>
-      <p className="draft-label">Founder preview · original illustrations; draft text, not yet reviewed</p>
+      {deep?.status === "draft" && <p className="draft-label">Founder preview · original illustrations; draft text, not yet reviewed</p>}
       <div className="stage-panel">
         <div className="stage-grid">{d.stages.map((x, i) => <button key={x.name} type="button" className="stage-card" aria-pressed={i === stage} onClick={() => { setStage(i); setExplained(false) }}>
           <img src={import.meta.env.BASE_URL + 'illustrations/' + x.image} alt={x.alt}/><span>{i + 1}. {x.name}</span>
@@ -237,7 +237,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   if (view === 'read' && deep) return <section className="inquiry-screen" aria-labelledby="read-title">
     <p className="inquiry-crumbs">Living inquiry / {topic} / Read &amp; Discover</p>
     <header><h1 id="read-title" className="page-h1">Read &amp; Discover</h1><p className="page-sub">Let a wonder open the pages of another world.</p></header>
-    <p className="draft-label">Founder preview · draft reading list, not yet reviewed</p>
+    {deep?.status === "draft" && <p className="draft-label">Founder preview · draft reading list, not yet reviewed</p>}
     {wonderCard('Connected to your wonder')}
     {deep.reading.map(group => <Fold key={group.title} id={'read-' + group.title} title={group.title} icon={<BookOpen size={20}/>} open={!open.has('closed:' + group.title)} onToggle={() => toggle('closed:' + group.title)}>
       {group.intro && <p className="step-hint">{group.intro}</p>}
@@ -266,7 +266,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   if (view === 'for-you' && deep) return <section className="inquiry-screen" aria-labelledby="for-you-title">
     <p className="inquiry-crumbs">Living inquiry / {topic}</p>
     <div className="for-you-head"><div><h1 id="for-you-title">For you</h1><p>Deepen your own understanding.</p></div><span className="tool-icon big" aria-hidden="true"><Lightbulb size={26}/></span></div>
-    <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>
+    {deep?.status === "draft" && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
     {wonderCard('Understanding the wonder')}
     <Fold id="essential" title="The essential understanding" icon={<Lightbulb size={20}/>} open={!open.has('essential-closed')} onToggle={() => toggle('essential-closed')}><p>{deep.essential}</p></Fold>
     {deep.subtopics.map(t => <Fold key={t.title} id={'sub-' + t.title} title={t.title} icon={<ChevronRight size={18}/>} open={open.has('sub:' + t.title)} onToggle={() => toggle('sub:' + t.title)}>
@@ -285,7 +285,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   if (view === 'for-you') return <section className="inquiry-screen" aria-labelledby="for-you-title">
     <p className="inquiry-crumbs">Living inquiry / {concept?.concept.label ?? 'Your wonder'}</p>
     <div className="for-you-head"><div><h1 id="for-you-title">For you</h1><p>Deepen your own understanding.</p></div><span className="tool-icon big" aria-hidden="true"><Lightbulb size={26}/></span></div>
-    {(draft || deep) && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
+    {(draft || deep?.status === 'draft') && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
     {wonderCard('Understanding the wonder')}
     <Fold id="essential" title="The essential understanding" icon={<Lightbulb size={20}/>} open={!open.has('essential-closed')} onToggle={() => toggle('essential-closed')}>
       <p>{understanding ?? ('note' in (shown?.parent ?? {}) ? shown?.parent.note : 'There is no checked explanation for this exact wonder yet.')}</p>
@@ -313,7 +313,7 @@ export function QuestionScreen({ words, childLabel, began, released, loadDrafts,
   return <section className="inquiry-screen" aria-label="Living inquiry">
     {parentHref && <a className="text-link" href={parentHref}>Return to previous inquiry</a>}
     <div className="inquiry-top"><span>{childLabel} · Living inquiry</span>{began && <span>{began}</span>}</div>
-    {(draft || deep) && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
+    {(draft || deep?.status === 'draft') && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
     {result.status === 'safety' && <p className="notice" role="alert">{result.message}</p>}
     {wonderCard('Today’s wonder')}
 
