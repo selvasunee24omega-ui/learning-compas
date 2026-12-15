@@ -219,18 +219,3 @@ details[open] summary svg{rotate:90deg}
 .family-status{max-width:70rem;margin:.5rem auto;padding:0 1rem}
 .family-profile{border-block-start:1px solid var(--line);padding:1.1rem 0}
 .family-profile button{margin:.25rem}
-
-/* Think about it together */
-.think-together form{margin-top:8px}
-.founder-toggle{display:flex;gap:8px;align-items:flex-start;margin:4px 0 14px;font-size:.92rem;color:#6b5a45}
-.tt-result{margin-top:22px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fdfbf7}
-.tt-start{font-family:var(--serif,Georgia,serif);font-size:1.45rem;line-height:1.25;margin:4px 0 6px;color:#2f3d2c}
-.tt-follow,.tt-list{margin:8px 0 14px;padding-left:20px;display:grid;gap:7px}
-.tt-follow strong{color:#45523e}
-.tt-parent{padding:4px 6px 14px;display:grid;gap:8px}
-.tt-together{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
-.tt-step{margin:14px 0;padding:14px;border-radius:14px;background:#f3f1ea}
-.tt-reply{margin:0 0 8px}
-.tt-next .tt-start{font-size:1.25rem}
-.tt-trace{margin-top:20px;padding:16px;border-left:3px solid #b9714e;background:#faf4ec;border-radius:0 12px 12px 0}
-.tt-trace h3{margin:0 0 8px;font-size:1.05rem}
