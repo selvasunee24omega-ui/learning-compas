@@ -16,7 +16,7 @@ Read all four project documents. Use the roadmap to understand the current prior
 - Use **Experience → Observe → Wonder → Explore → Understand → Create → Reflect** as a pedagogical reference. Offer one optional invitation at a time and let families change approach, save, or stop. Give the child time to observe and form a question before offering an explanation.
 - Keep prompts open-ended, concrete, and short. Suggest things families can try with ordinary materials or outdoors. Give children room to pause, make a guess, change their minds, or choose another question.
 - Connect sensory observation with making, emotional awareness, and quiet reflection. Make the activity itself the focus of the experience.
-- Use warm ivory, terracotta, sage, and muted earth tones. Favor restrained editorial typography, whitespace, organic shapes, and occasional natural texture. Use the visual language of a field journal. Avoid classroom worksheets, rewards, streaks, and chat-first layouts.
+- Follow the founder's UI/UX Design Charter, "Quiet Wonder & the Breathing Interface" (Notion), and its screen register. Use its tokens in `src/style.css`: Morning Light, Still White, Tender Leaf, Open Sky, Little Sunshine, Quiet Lavender and Warm Earth surfaces, Forest Ink text and the #496650 action colour, with Inter for text and Lora for headings, one focal module per screen, and touch targets of at least 48px. Do not design new screens or panels without founder direction. Use the visual language of a field journal. Avoid classroom worksheets, rewards, streaks, and chat-first layouts.
 - Design for phones and desktops. Use semantic controls, labeled fields, visible focus, and clear feedback when something is saved or needs attention.
 
 ## Technical conventions

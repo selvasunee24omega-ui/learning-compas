@@ -184,3 +184,15 @@ The founder chose GitHub for hosting. `pages-preview.yml` publishes the browser-
 ## 2026-12-15 · Founder: keep her design; remove the Claude-designed "Think about it together" panel
 
 The founder reviewed the app and said the panel added on 15 Dec (#63) was not her design. Her design was made with ChatGPT and Codex under the Quiet Wonder charter and the UI/UX Master Specification, and it is the one in the code. #63 is reverted in full. The app returns to her Today, Wonder and inquiry screens exactly as before. Rule from now on: parent-facing UI follows the founder's charter and screen register (one focal module, Breathing Interface, C01–C11 shell). Engineering does not design screens. Any engine output reaches families only through her existing screens and with her direction. The question engine, Think Together logic and draft knowledge stay in the code, behind those screens and unchanged.
+
+## 2026-12-15 · Apply the founder's Quiet Wonder look
+
+The founder confirmed that the look she designed with ChatGPT is the "Quiet Wonder" look in her UI/UX Design Charter v0.1 (Notion). The app was still using the older look: DM Sans and Playfair fonts with rust and sage colours. This change only restyles; screens, wording and routes are unchanged.
+
+- The charter's colours are now design tokens in `src/style.css`. The quiet workspace styles use the same tokens.
+- Inter and Lora are now self-hosted through @fontsource, so they load offline and in the Claude preview. The Google Fonts import is removed.
+- The primary action colour is #496650, the touch-target minimum is 48px, and focal modules are calm white with a soft lift.
+- The four doorways each take one charter colour: Tender Leaf, Open Sky, Little Sunshine and Quiet Lavender.
+- AGENTS.md now points to the charter instead of the earlier terracotta guidance.
+
+Not yet done: a screen-by-screen check against the Screen Register (A01–K11) for layout differences beyond colour and type.

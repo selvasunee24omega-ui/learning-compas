@@ -34,6 +34,8 @@ import { depths, releasedDepthOptions } from './question-led/conceptualDepth'
 import { understandingCompass } from './question-led/understandingCompass'
 import type { EvidenceKind } from './question-led/understandingCompass'
 import type { Depth } from './question-led/conceptualDepth'
+import '@fontsource-variable/inter/wght.css'
+import '@fontsource-variable/lora/wght.css'
 import './style.css'
 
 const routes = [
