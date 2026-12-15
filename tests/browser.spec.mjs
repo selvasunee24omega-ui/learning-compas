@@ -846,3 +846,23 @@ for (const width of [390,1280]) {
   expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true)
  })
 }
+
+for (const width of [390, 1280]) test('think about it together: start question, child reply, next move and trace at ' + width, async ({page}) => {
+ await page.setViewportSize({width, height: 900})
+ await page.goto('/#wonder')
+ const panel = page.locator('.think-together')
+ await expect(panel.getByRole('heading', {name: 'Think about it together'})).toBeVisible()
+ await expect(panel.getByText('Founder review')).toHaveCount(0)
+ await panel.getByLabel('Your child’s question').fill('Why do leaves change colour in autumn?')
+ await panel.getByRole('button', {name: 'Find questions to ask'}).click()
+ await expect(panel.getByText('Start with',{exact:true})).toBeVisible()
+ await expect(panel.locator('.draft-label')).toHaveCount(0)
+ await panel.getByLabel('What did your child say?').fill('She thinks the leaves get tired')
+ await panel.getByRole('button', {name: 'What next?'}).click()
+ await expect(panel.getByText('Next, you could ask',{exact:true})).toBeVisible()
+ await expect(panel.getByRole('heading',{name:'Your child’s thinking so far'})).toBeVisible()
+ await expect(panel.locator('.tt-trace').getByText('“She thinks the leaves get tired”')).toBeVisible()
+ expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false)
+ await page.reload()
+ await expect(panel.getByRole('heading',{name:'Your child’s thinking so far'})).toHaveCount(0)
+})
