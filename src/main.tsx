@@ -1153,7 +1153,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           {filter === 'Photos & drawings' && !entries.some(entry => entry.photo || ('hasPhotos' in entry && entry.hasPhotos)) && <p>Photos and pictures of drawings you attach to entries will appear here.</p>}
         </section>
       </>}
-      {section !== 'parent-explore' && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
+      {!['parent-explore','observe','wonder'].includes(section) && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
     </main>
     <footer><div><Compass size={18}/> Learning Compass</div><span>Your journal entries are saved in this browser.</span></footer>
   </>
