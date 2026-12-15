@@ -196,3 +196,20 @@ The founder confirmed that the look she designed with ChatGPT is the "Quiet Wond
 - AGENTS.md now points to the charter instead of the earlier terracotta guidance.
 
 Not yet done: a screen-by-screen check against the Screen Register (A01–K11) for layout differences beyond colour and type.
+
+## 2026-12-15 · Founder's layout: Today focal module and Today/Explore/Journal navigation
+
+The founder asked for the layout she designed. It is taken from her UI/UX Design Charter (Stages 4–6, Breathing Interface) and the Screen Register (B01, B02, B05, UX-00).
+
+- **Today (B01).** One heading, one line of guidance, one primary action ("Share a moment") and one optional alternative ("Inspire me").
+  - Choosing either action replaces the module in place instead of stacking a new one. Back restores the module and focus.
+  - "Share a moment" (B02) offers "Something we noticed" or "A question we're carrying", which lead to the existing Observe and Wonder forms.
+  - "Inspire me" (B05) shows one low-preparation invitation, "A little invitation for today", using the existing noticing engine.
+  - The extra Today buttons, the "Our living wonders" link and the second static leaf activity are removed. "Return to a wonder" and the parent guide stay as quiet folds.
+- **Navigation.** The menu is Today, Explore and Journal. The Library is renamed Journal and keeps its #library address (UX-00). Observe and Wonder are capture flows from Today; their routes and deep links are unchanged.
+- The internal practice label "Living Observation Practices" no longer appears to parents.
+
+Not done:
+- **Compass**, the fourth space (learning landscape), has no screen yet, and nothing was invented for it.
+- **Onboarding, child context and settings (A01–A08)** follow the account decision.
+- **Doorway imagery** waits for reviewed images (LLC-87).

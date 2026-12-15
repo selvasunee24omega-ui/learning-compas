@@ -243,3 +243,18 @@ h1,h2,h3{font-weight:500;letter-spacing:-.01em}
 .doorway-grid a:hover{filter:brightness(.97)}
 .notice,.journal-backup,.inquiry-preview{background:var(--tender-leaf)}
 .secondary-button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+
+/* B01 Today: one focal module that changes in place (Breathing Interface). */
+.today-quiet .today-entry>p{margin:-6px 0 20px;color:var(--muted)}
+.today-quiet .today-entry h2:focus{outline:none}
+.today-back{min-height:48px;margin:-8px 0 4px;color:var(--muted)}
+.today-back .flip{rotate:180deg}
+.today-invitation .hero-copy{padding:0}
+.today-invitation .hero-copy>p{margin-bottom:14px}
+@media (prefers-reduced-motion:no-preference){.today-quiet .today-entry{animation:breathe-in .2s ease-out}}
+@keyframes breathe-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.today-invitation .hero-copy{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
+.today-invitation .hero-copy>p{flex-basis:100%}
+.today-invitation .hero-copy>.button{margin:4px 6px 4px 0}
+.today-invitation .hero-copy>button:not(.button),.today-invitation .hero-copy>a.text-link{display:inline-flex;align-items:center;min-height:48px;padding:0 2px;border:0;background:none;color:var(--action);font-weight:600;font-size:.92rem}
+.today-invitation .hero-copy>button:not(.button):hover{text-decoration:underline}

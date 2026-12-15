@@ -38,10 +38,13 @@ import '@fontsource-variable/inter/wght.css'
 import '@fontsource-variable/lora/wght.css'
 import './style.css'
 
+// Charter IA (Quiet Wonder, Stage 4): Today, Explore, Journal. Observe and Wonder are capture
+// flows reached from Today's "Share a moment"; their routes and deep links are unchanged.
+// The Library route keeps its #library address and is labelled Journal (UX-00).
 const routes = [
-  ['today', 'Today', House], ['observe', 'Observe', Eye], ['wonder', 'Wonder', MessageCircle],
-  ['explore', 'Explore', Telescope], ['library', 'Library', BookOpen],
+  ['today', 'Today', House], ['explore', 'Explore', Telescope], ['library', 'Journal', BookOpen],
 ] as const
+const navOwner: Record<string,string> = {observe:'today', wonder:'today', 'parent-explore':'explore'}
 const getRoute = () => location.hash.slice(1) || 'today'
 const originalText = (data: FormData, key: string) => String(data.get(key) ?? '')
 const readText = (data: FormData, key: string) => originalText(data, key).trim()
@@ -60,6 +63,45 @@ function readNavigation(route: string, journal: Journal) {
   return { route, legacy }
 }
 
+// B01 Today focal module (charter Stage 6): one heading, one line of guidance, one primary
+// action (Share a moment) and one optional alternative (Inspire me). Choosing either replaces
+// the module rather than stacking; Back restores the module and focus.
+function TodayFocus() {
+  const [mode,setMode] = useState<'home'|'share'|'inspire'>('home')
+  const heading = useRef<HTMLHeadingElement>(null)
+  const opener = useRef<'share'|'inspire'|null>(null)
+  const home = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (mode !== 'home') heading.current?.focus()
+    else if (opener.current) home.current?.querySelector<HTMLButtonElement>('[data-opens="'+opener.current+'"]')?.focus()
+  }, [mode])
+  const open = (next:'share'|'inspire') => { opener.current = next; setMode(next) }
+  const back = <button type="button" className="text-link today-back" onClick={() => setMode('home')}><ChevronRight size={16} className="flip"/> Back</button>
+  if (mode === 'share') return <section className="today-entry" aria-labelledby="today-share-title">
+    {back}
+    <h2 id="today-share-title" ref={heading} tabIndex={-1}>What would you like to share?</h2>
+    <p>Something your child noticed, or a question they asked, in their own words.</p>
+    <div className="form-actions">
+      <a className="button" href="#observe">Something we noticed</a>
+      <a className="secondary-button" href="#wonder">A question we’re carrying</a>
+    </div>
+  </section>
+  if (mode === 'inspire') return <section className="today-entry today-invitation" aria-labelledby="today-inspire-title">
+    {back}
+    <p className="eyebrow"><Sun size={15}/> A little invitation for today</p>
+    <h2 id="today-inspire-title" ref={heading} tabIndex={-1}>A moment to notice</h2>
+    <MomentToNotice/>
+  </section>
+  return <section className="today-entry" aria-labelledby="today-entry-title" ref={home}>
+    <h2 id="today-entry-title">What are we wondering today?</h2>
+    <p>Begin with something your child noticed or asked. You don’t need to know the answer.</p>
+    <div className="form-actions">
+      <button type="button" className="button" data-opens="share" onClick={() => open('share')}>Share a moment</button>
+      <button type="button" className="secondary-button" data-opens="inspire" onClick={() => open('inspire')}>Inspire me</button>
+    </div>
+  </section>
+}
+
 function MomentToNotice() {
   const [skipped,setSkipped] = useState<string[]>([])
   const [dismissed,setDismissed] = useState(false)
@@ -67,8 +109,6 @@ function MomentToNotice() {
   const [inner,setInner] = useState(false)
   const invitation = composeEncounter({words:'',moments:[],parentNoticing:inner?{lens:'inner',allowInnerOffer:true}:{},skipped:inner?[]:skipped}).invitation
   return <div className="hero-copy">
-    <p className="eyebrow"><Sun size={16}/> Living Observation Practices</p>
-    <h2 id="daily-title">A moment to notice</h2>
     {dismissed || !invitation ? <><p role="status">Nothing needs to be completed.</p><button type="button" onClick={()=>{setSkipped([]);setDismissed(false);setGuidance(false);setInner(false)}}>Show an invitation</button></> : <>
       <p aria-live="polite">{invitation.prompt}</p>
       <p>Enjoy it together. No question or record is needed.</p>
@@ -1025,34 +1065,19 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
   return <>
     <header className="site-header"><div className="header-inner">
       <a className="brand" href="#today"><span className="brand-icon"><Compass size={24} strokeWidth={1.45}/></span><span>Learning Compass<small>A FAMILY FIELD JOURNAL</small></span></a>
-      <nav aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} aria-current={section === id || (section === 'parent-explore' && id === 'explore') ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
+      <nav aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} aria-current={(navOwner[section] ?? section) === id ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
     </div></header>
     <main ref={main} tabIndex={-1} className="shell">
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
       {section === 'parent-explore' && <ParentExplore id={selected}/>}
       {section === 'today' && <div className="today-quiet">
         <header className="welcome"><h1>Hello, curious hearts.</h1></header>
-        <section className="today-entry" aria-labelledby="today-entry-title">
-          <h2 id="today-entry-title">What are we wondering today?</h2>
-          <div className="form-actions">
-            <a className="button" href="#wonder">Bring a question</a>
-            <a className="secondary-button" href="#observe">Share a noticing</a>
-            <a className="secondary-button" href="#parent-explore">Explore the World</a>
-          </div>
-        </section>
-        <details className="today-inspiration today-fold"><summary>I’d love a little inspiration <ChevronRight size={17}/></summary>
-        <section className="hero" aria-labelledby="daily-title">
-          <MomentToNotice/>
-          <img src={import.meta.env.BASE_URL + "meadow.jpg"} alt="Soft morning light across a grassy meadow"/>
-        </section>
-          <aside className="activity"><img src={import.meta.env.BASE_URL + "leaves.jpg"} alt="Green leaves in soft light"/><div><p className="eyebrow"><Leaf size={14}/> A small thing to try</p><h2>A leaf’s hidden lines</h2><p>Place a fallen leaf under paper and rub gently with the side of a crayon. Look closely at the pattern that appears.</p><a className="text-link" href="#observe">Record what you notice</a></div></aside>
-        </details>
-        <a className="today-journal" href="#library"><span>Our living wonders</span><ChevronRight size={17}/></a>
+        <TodayFocus/>
         <details className="today-fold"><summary>Return to a wonder <ChevronRight size={17}/></summary>
           <section className="home-questions"><div className="section-bar"><h2>Questions we’re carrying</h2><a className="text-link" href="#wonder"><Plus size={16}/> Add a question</a></div>
             {carrying.length ? questionRows(carrying.slice(0,3)) : <p>What did you wonder about today?</p>}
           </section>
-        <section className="recent"><div className="section-bar"><h2>Recent discoveries</h2><a className="text-link" href="#library">Open the library <ChevronRight size={16}/></a></div><div className="recent-grid">{recent.map(item => <a key={item.id} href={'#library/' + item.id}><Sprout size={20}/><span className="eyebrow">{item.label} · {readable(item.date)}</span><h3>{item.title}</h3></a>)}</div></section>
+        <section className="recent"><div className="section-bar"><h2>Recent discoveries</h2><a className="text-link" href="#library">Open the journal <ChevronRight size={16}/></a></div><div className="recent-grid">{recent.map(item => <a key={item.id} href={'#library/' + item.id}><Sprout size={20}/><span className="eyebrow">{item.label} · {readable(item.date)}</span><h3>{item.title}</h3></a>)}</div></section>
         </details>
         <details className="collection"><summary>New here? A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day. There is no required lesson or reflection to finish.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them. Keep safety boundaries clear while welcoming questions.</p><p>Recording is optional. Avoid unnecessary personal details and review <a className="text-link" href="#library">journal privacy and backup information</a> before saving family notes or images.</p></details>
       </div>}
@@ -1112,7 +1137,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
         </>}
       </>}
       {section === 'library' && <>
-        <PageHeading label="Discovery library" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
+        <PageHeading label="Journal" title="Our field journal">Revisit the things you noticed, the questions you kept and what you found along the way.</PageHeading>
         <div className="journal-backup">
           <p>This journal is stored in this browser on this device. Anyone with access to this browser profile may be able to read it. Avoid recording identifying or sensitive details that are not needed for learning. Download a copy of your notes and images if you wish, and keep that file private. You can restore a supported backup below after reviewing and confirming replacement. Clearing browser data may erase your journal; exported copies are not erased when you delete a journal entry.</p>
           <button className="secondary-button" onClick={() => { if (!scoped) downloadJournal(store.read()); else void scoped.exportJournal().then(journal=>{if(scoped.active())downloadJournal(journal)}).catch(()=>setMessage('Could not export this child’s journal.')) }}>Download JSON backup</button>
