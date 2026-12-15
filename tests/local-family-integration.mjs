@@ -141,6 +141,7 @@ try{
   await capture('03-consent')
   await card.getByRole('button',{name:'Allow learning records'}).click()
   await card.getByRole('button',{name:/Open .* learning space/}).click()
+  await page.getByRole('heading',{name:'Every day holds a wonder.'}).waitFor()
   await page.evaluate(()=>{location.hash='observe'})
   await page.getByLabel('What did we notice?').fill('The evening sky changed and the sunset moved.')
   await capture('04-observe')
