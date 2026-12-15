@@ -21,6 +21,8 @@ import type { ExpressionKey } from './expression'
 import { composeEncounter, eveningSkyKnowledge, routines } from './encounter'
 import type { InquiryMoment, Invitation, Routine } from './encounter'
 import { pilotPack, resourceKinds } from './pedagogy'
+import { ThinkTogetherPanel } from './think-together-panel'
+import { packConcepts } from './question-led/questionCollection'
 import type { Resource, ResourceKind } from './pedagogy'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import { reproductiveInquiry, bodySafetyInquiry } from './inquiry'
@@ -236,6 +238,11 @@ function ExplorationForm({ entry, editing, save }: {
 }
 
 const encounterPack = verifiedToolkit ?? pilotPack
+// Question collection and Think Together: families get reviewed (approved) content only. The founder review
+// build (VITE_FOUNDER_PREVIEW=1) can also load staged drafts; a family build never includes them.
+const releasedConcepts = packConcepts(encounterPack)
+const loadFounderDrafts = import.meta.env.VITE_FOUNDER_PREVIEW === '1'
+  ? () => import('./question-led/founderDrafts').then(m => m.founderDraftConcepts()) : undefined
 const toolkitLabels:Record<ResourceKind,string> = {
   read:'Read', look:'Look', listen:'Listen', online:'Online',
   experiment:'Small experiments', creative:'Creative activities', project:'Optional projects', field:'Field observations', math:'Mathematics',
@@ -1061,6 +1068,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
       </>}
       {section === 'wonder' && <>
         <PageHeading label="Wonder" title={question ? 'Edit question' : 'Keep a question'}>Write down a question in your child’s own words. You can come back to it anytime.</PageHeading>
+        {!selected && <ThinkTogetherPanel released={releasedConcepts} loadDrafts={loadFounderDrafts}/>}
         {!selected && <section className="collection"><h2>Explore without saving</h2><p>For private or sensitive questions, use this temporary parent preview. Nothing entered here is added to the journal. Clear it before sharing the device.</p><label className="field"><span>Private question</span><textarea value={privateQuestion} onChange={e=>setPrivateQuestion(e.target.value)}/></label>{privateQuestion.trim() && <SubjectKnowledge key={privateQuestion} eveningSky={false} words={privateQuestion}/>}<button type="button" onClick={()=>setPrivateQuestion('')}>Clear private question</button></section>}
         {selected && !question ? <p>That question could not be found. <a className="text-link" href="#library">Open the journal</a></p> :
           <Form key={question?.id ?? 'new'} action={question ? 'Save changes' : 'Save question'} attachments initialPhoto={question?.photo} save={(data, photo) => {

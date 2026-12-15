@@ -168,3 +168,9 @@ Shipped on the integration candidate: inquiry-kind questions, starting question,
 
 - Think Together (#57) merged with founder approval.
 - GitHub Pages preview workflow added (founder approved). It is public but not indexed, and browser-local only. Enabling it takes two one-time repository settings (Pages source "GitHub Actions"; allow the integration branch in the github-pages environment).
+
+## Think about it together in the app (15 Dec 2026)
+
+- The Wonder screen runs the question collection and Think Together. Checked at 390 px and 1280 px in the viewer, plus a CI browser test at both widths.
+- Founder review build: a draft-knowledge switch that loads drafts as a separate file; the family build contains no drafts.
+- Next: keep a Think Together conversation in the journal (needs a planned journal migration), and founder review of the flow on her phone.
