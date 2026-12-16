@@ -39,10 +39,14 @@ export type MathStaging = {
   offerings: readonly { conceptId: string; band: string; triage: string; target: string }[]
 }
 /** Maths concepts with an essential, core or discovery 6–9 offering, as draft collection concepts. */
+// Some maths registry rows are named after their materials ("place-value cards", "fraction strips"), and rows with
+// lower-case names are skipped as representations. Concepts the LLC-45 pilot chose as canonical are kept, under the
+// concept's plain name, so everyday questions can reach them.
+const pilotMathNames: Record<string, string> = { 'math:N18': 'Place value', 'math:N58': 'Fractions', 'math:N41': 'Equal groups' }
 export function mathDraftConcepts(m: MathStaging): CollectionConcept[] {
   const focus = new Map(m.offerings.filter(o => o.band === '6-9' && ['E', 'C', 'D'].includes(o.triage)).map(o => [o.conceptId, o.target]))
-  return m.concepts.filter(c => focus.has(c.id) && /^[A-Z]/.test(c.label)).map(c => ({
-    conceptId: c.id, label: c.label, topic: c.label, status: 'draft' as const, terms: [],
+  return m.concepts.filter(c => focus.has(c.id) && (/^[A-Z]/.test(c.label) || pilotMathNames[c.id])).map(c => ({
+    conceptId: c.id, label: pilotMathNames[c.id] ?? c.label, topic: pilotMathNames[c.id] ?? c.label, status: 'draft' as const, terms: [],
     source: 'Notion Mathematics Essential Foundations Map (draft)', authored: [],
     understanding: `Ages 6–9 focus: ${focus.get(c.id)}.`,
   }))

@@ -408,3 +408,10 @@ The founder's Notion book repository now maps science concepts to books (SCI-EC 
 Result: 753 records, linked to 295 maths and 120 science concepts.
 
 Read & Discover now shows "From our reading repository" for any wonder whose concept has books there, with any activity the repository pairs with each book. Books already on the page are not repeated. They remain discovery candidates (edition and fit not yet checked) and stay in the founder preview.
+
+## 2026-12-16 — Pictures and music from the reading repository (draft)
+
+- `content/staging/registries/art-music.json` holds 36 visual-art, music and sound candidates taken from the founder's Notion Book & Reading Repository (science audits, research tranches, aesthetic and sensory crosswalk).
+- Works and notes are as the founder recorded them. The concept each work is attached to was drafted by Claude from the section it sits in, because the repository marks concept-level mapping as pending.
+- Shown only in founder preview, in the Art & Music row, labelled as discovery candidates. Links only to museum pages the repository names; no images copied. Rights, exact recordings and release approval stay pending.
+- Maths: draft names for N18, N58 and N41 and new everyday aliases (including M27 duration) widen question matching. "Groups of" and tally questions still do not match.

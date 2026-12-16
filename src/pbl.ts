@@ -23,3 +23,8 @@ const sources: Source[] = preview ? Object.values(import.meta.glob<{ records: So
 export const sourceName = (id: string) => sources.find(s => s.id === id)?.name ?? id
 export const resourcesFor = (conceptId?: string) => rank(resources, conceptId)
   .filter(r => sources.find(s => s.id === r.source)?.linkAllowed && r.href.startsWith('https://'))
+
+// Pictures, music and sound from the founder's repository, attached to Atlas concepts (draft, founder preview).
+export type ArtMusic = { id: string; work: string; by: string; kind: string; note: string; conceptIds: string[]; href?: string; parentPreview?: boolean }
+const artMusic: ArtMusic[] = preview ? Object.values(import.meta.glob<{ records: ArtMusic[] }>('../content/staging/registries/art-music.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
+export const artMusicFor = (conceptId?: string) => rank(artMusic, conceptId)

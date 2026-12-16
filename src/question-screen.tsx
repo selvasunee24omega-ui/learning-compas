@@ -10,7 +10,7 @@ import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRigh
 import { findDeepContent, type DeepContent } from './inquiry-content'
 import { conceptBase, type ConceptBase } from './concept-base'
 import { composeLiveWonder, conceptBooks, findLiveReading, keptLiveWonder } from './live-wonder'
-import { problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
+import { artMusicFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
@@ -67,6 +67,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
   const registryProblems = problemsFor(pblConcept)
   const registryProjects = projectsFor(pblConcept)
   const linkedResources = resourcesFor(pblConcept)
+  const artAndMusic = artMusicFor(pblConcept)
   // Books the founder's Notion repository maps to this concept, not already on the page.
   const shownTitles = new Set((deep?.reading ?? []).flatMap(g => g.items.map(i => i.title.toLowerCase())))
   const repoBooks = conceptBooks(pblConcept).filter(b => !shownTitles.has(b.title.toLowerCase())).slice(0, 6)
@@ -441,7 +442,17 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     <Tool id="express" icon={<Palette size={20}/>} title="Expression Studio" sub="Draw, narrate, create and express." open={open} toggle={toggle}>
       {deep?.projects?.length ? <>{deep.projects.map(p => <p key={p.title}><strong>{p.title}</strong> · {p.question}</p>)}<button type="button" className="text-link" onClick={() => { setProject(deep.projects![0].title); setView('project') }}>Open the project <ArrowRight size={16}/></button></> : list(toolkit.express, 'expression ideas')}
     </Tool>
-    <Tool id="art" icon={<Music size={20}/>} title="Art & Music" sub="Encounter beauty through different forms." open={open} toggle={toggle}>{list(toolkit.art, 'art or music')}</Tool>
+    <Tool id="art" icon={<Music size={20}/>} title="Art & Music" sub="Encounter beauty through different forms." open={open} toggle={toggle}>
+      {artAndMusic.length ? <>
+        <p className="step-hint">From our reading repository · discovery candidates; works and notes as recorded, concept match drafted by Claude</p>
+        <ul className="tool-list stack-list">{artAndMusic.slice(0, 6).map(a => <li key={a.id}>
+          <strong>{a.work}</strong><span>{a.by} · {a.kind}</span><span className="step-hint">{a.note}{a.parentPreview ? ' · please preview first' : ''}</span>
+          {a.href && <a className="text-link" href={a.href} target="_blank" rel="noopener noreferrer">View at the museum <ExternalLink size={14}/></a>}
+        </li>)}</ul>
+        <p className="step-hint">Artistic interpretation, not scientific evidence, unless marked as a recording. Listen or look together; there is nothing to answer.</p>
+        {toolkit.art.length > 0 && list(toolkit.art, 'art or music')}
+      </> : list(toolkit.art, 'art or music')}
+    </Tool>
     <Tool id="watch" icon={<PlayCircle size={20}/>} title="Watch & Listen" sub="Visual and auditory discoveries." open={open} toggle={toggle}>{list(toolkit.watch, 'videos or recordings')}</Tool>
     <Tool id="connections" icon={<Network size={20}/>} title="Learning connections" sub="Discover the wider landscape of knowledge." open={open} toggle={toggle}>
       {deep?.connections ? <><p>{deep.connections.disciplines.map(d => d.name).slice(0, 6).join(' · ')} and more.</p><button type="button" className="text-link" onClick={() => setView('connections')}>Open learning connections <ArrowRight size={16}/></button></>

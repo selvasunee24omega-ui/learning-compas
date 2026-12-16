@@ -1049,6 +1049,100 @@
       "rationale": "Fairness in sharing and procedures is justice.",
       "status": "draft",
       "batch": "society-6-9-2026-12-14"
+    },
+    {
+      "conceptId": "math:N18",
+      "aliases": [
+        "tens",
+        "tens and ones",
+        "hundreds and tens",
+        "which digit",
+        "place value"
+      ],
+      "rationale": "Questions about tens, ones and digits are place value (LLC-45 place-value encounter).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N58",
+      "aliases": [
+        "half",
+        "halves",
+        "quarter",
+        "quarters",
+        "fraction",
+        "fractions"
+      ],
+      "rationale": "Halves and quarters are early fractions (LLC-45 fractions encounter).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N41",
+      "aliases": [
+        "groups of",
+        "rows of",
+        "times table",
+        "times tables"
+      ],
+      "rationale": "Equal groups and rows are early multiplication (LLC-45 equal-groups encounter).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:M11",
+      "aliases": [
+        "how long is",
+        "how tall",
+        "how wide",
+        "measure",
+        "measuring",
+        "longer than",
+        "taller than"
+      ],
+      "rationale": "Comparing and measuring length (LLC-45 length encounter); 'how long does it take' is time, not length.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:D07",
+      "aliases": [
+        "tally",
+        "count how many times",
+        "keep count"
+      ],
+      "rationale": "Tallying is recording frequency (LLC-45 tally encounter).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:R02",
+      "aliases": [
+        "double",
+        "doubling",
+        "twice as much",
+        "half as much"
+      ],
+      "rationale": "Doubling and halving amounts, as in scaling a recipe (LLC-45 recipe encounter).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:M34",
+      "aliases": [
+        "rupees",
+        "how much change",
+        "get change",
+        "costs more",
+        "price"
+      ],
+      "rationale": "Prices, paying and change (LLC-45 shopping encounter).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:M27",
+      "aliases": [
+        "how long does it take",
+        "how long will it take",
+        "how many minutes",
+        "how many hours"
+      ],
+      "rationale": "'How long does it take' asks about duration, not length.",
+      "status": "draft"
     }
   ]
 }
