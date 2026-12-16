@@ -8,12 +8,12 @@ import { useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
 import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRight, ChevronUp, ExternalLink, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Puzzle, Save, Telescope } from 'lucide-react'
 import { findDeepContent, type DeepContent } from './inquiry-content'
-import { conceptBase, type ConceptBase } from './concept-base'
+import { conceptBase, type ConceptBase, alongside } from './concept-base'
 import { composeLiveWonder, conceptBooks, findLiveReading, keptLiveWonder } from './live-wonder'
 import { ArtImage, BookCover } from './CoverArt'
 import { savedId, toggleSaved, useSaved, type SavedKind } from './saved-later'
-import { artMusicFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
-import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
+import { artMusicFor, watchListenFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
+import { composeQuestionCollection, domainStarterQuestions, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
 export type ToolkitGroups = { read: ToolkitItem[]; observe: ToolkitItem[]; express: ToolkitItem[]; art: ToolkitItem[]; watch: ToolkitItem[] }
@@ -70,6 +70,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
   const registryProjects = projectsFor(pblConcept)
   const linkedResources = resourcesFor(pblConcept)
   const artAndMusic = artMusicFor(pblConcept)
+  const watchAndListen = watchListenFor(pblConcept)
   // Books the founder's Notion repository maps to this concept, not already on the page.
   const shownTitles = new Set((deep?.reading ?? []).flatMap(g => g.items.map(i => i.title.toLowerCase())))
   const repoBooks = conceptBooks(pblConcept).filter(b => !shownTitles.has(b.title.toLowerCase())).slice(0, 6)
@@ -83,7 +84,10 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
       if (groups?.length) { setLive({ ...deep, reading: [...deep.reading, ...groups] }); setLiveReading('idle') } else setLiveReading('none')
     } catch { setLiveReading('none') }
   }
-  const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : !shown?.questions.length && atlas?.questions.length ? atlas.questions.slice(0, 7).map(q => ({ prompt: q.text })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
+  const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : !shown?.questions.length && atlas?.questions.length ? atlas.questions.slice(0, 7).map(q => ({ prompt: q.text }))
+    : shown?.questions.length ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start)))
+    // Opened from Explore on a concept with no questions of its own (most maths): domain-shaped starters, not science ones.
+    : fromExplore ? domainStarterQuestions(fromExplore.conceptId).map(prompt => ({ prompt })) : []
   const tags = deep ? deep.tags.join(' · ') : concept?.concept.label
   const topic = deep?.label ?? concept?.concept.label ?? (atlas ? atlas.label[0].toUpperCase() + atlas.label.slice(1) : 'Your wonder')
   const picture = deep?.hero ? 'illustrations/' + deep.hero.image : deep && !isLive ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
@@ -457,10 +461,22 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
         {toolkit.art.length > 0 && list(toolkit.art, 'art or music')}
       </> : list(toolkit.art, 'art or music')}
     </Tool>
-    <Tool id="watch" icon={<PlayCircle size={20}/>} title="Watch & Listen" sub="Visual and auditory discoveries." open={open} toggle={toggle}>{list(toolkit.watch, 'videos or recordings')}</Tool>
+    <Tool id="watch" icon={<PlayCircle size={20}/>} title="Watch & Listen" sub="Visual and auditory discoveries." open={open} toggle={toggle}>
+      {watchAndListen.length ? <>
+        <p className="step-hint">From our resource library · links to the makers’ own pages; not yet watched or checked. Please preview before sharing.</p>
+        <ul className="tool-list stack-list">{watchAndListen.slice(0, 6).map(w => <li key={w.id}>
+          <div className="saved-row"><strong>{w.title}</strong><SaveButton kind={w.kind === 'video' ? 'video' : 'music'} title={w.title} by={w.provider} href={w.href}/></div>
+          <span>{w.provider} · {w.kind === 'video' ? 'Video' : 'Listening'}</span>
+          <span className="step-hint">{w.note}{w.parentPreview ? ' · please watch first' : ''}{w.access ? ' · ' + w.access : ''}</span>
+          <a className="text-link" href={w.href} target="_blank" rel="noopener noreferrer">{w.kind === 'video' ? 'Watch on their site' : 'Listen on their site'} <ExternalLink size={14}/></a>
+        </li>)}</ul>
+        <p className="step-hint">Nothing plays here by itself. Choose together whether to watch or listen.</p>
+        {toolkit.watch.length > 0 && list(toolkit.watch, 'videos or recordings')}
+      </> : list(toolkit.watch, 'videos or recordings')}
+    </Tool>
     <Tool id="connections" icon={<Network size={20}/>} title="Learning connections" sub="Discover the wider landscape of knowledge." open={open} toggle={toggle}>
       {deep?.connections ? <><p>{deep.connections.disciplines.map(d => d.name).slice(0, 6).join(' · ')} and more.</p><button type="button" className="text-link" onClick={() => setView('connections')}>Open learning connections <ArrowRight size={16}/></button></>
-        : atlas && (atlas.supportedBy.length || atlas.supports.length || atlas.transfer) ? <AtlasLinks atlas={atlas}/>
+        : atlas ? <AtlasLinks atlas={atlas}/>
         : deep ? <ul className="tool-list">{deep.beyond.map(b => <li key={b.title}><strong>{b.title}</strong><span>{b.about}</span></li>)}</ul>
         : concept ? <ul className="tool-list">{[{ conceptId: concept.concept.conceptId, label: concept.concept.label }, ...concept.related].map(r => <li key={r.conceptId}><strong>{r.label}</strong></li>)}</ul> : gap('connections')}
     </Tool>
@@ -556,10 +572,13 @@ function AtlasRecord({ atlas, open, onToggle }: { atlas: ConceptBase; open: bool
 }
 
 function AtlasLinks({ atlas }: { atlas: ConceptBase }) {
+  const near = alongside(atlas.conceptId)
   return <ul className="tool-list">
     {atlas.supportedBy.length > 0 && <li><strong>Builds on</strong><span>{atlas.supportedBy.map(x => x.label).join(' · ')}</span></li>}
     {atlas.supports.length > 0 && <li><strong>Leads towards</strong><span>{atlas.supports.map(x => x.label).join(' · ')}</span></li>}
     {atlas.transfer && <li><strong>Connects with</strong><span>{atlas.transfer.replace(/;\s*/g, ' · ')}</span></li>}
+    {(atlas.related?.length ?? 0) > 0 && <li><strong>Across the Atlas</strong><span>{atlas.related!.map(x => x.label).join(' · ')}</span></li>}
+    {near.length > 0 && <li><strong>Explored alongside</strong><span>{near.map(x => x.label).join(' · ')}</span></li>}
   </ul>
 }
 

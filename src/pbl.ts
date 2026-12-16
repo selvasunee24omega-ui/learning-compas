@@ -28,3 +28,8 @@ export const resourcesFor = (conceptId?: string) => rank(resources, conceptId)
 export type ArtMusic = { id: string; work: string; by: string; kind: string; note: string; conceptIds: string[]; href?: string; parentPreview?: boolean }
 const artMusic: ArtMusic[] = preview ? Object.values(import.meta.glob<{ records: ArtMusic[] }>('../content/staging/registries/art-music.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
 export const artMusicFor = (conceptId?: string) => rank(artMusic, conceptId)
+
+// Videos and audio from the founder's repositories, attached to Atlas concepts (draft, founder preview). Links only.
+export type WatchListen = { id: string; title: string; provider: string; kind: 'video' | 'audio'; href: string; note: string; conceptIds: string[]; parentPreview?: boolean; access?: string }
+const watchListen: WatchListen[] = preview ? Object.values(import.meta.glob<{ records: WatchListen[] }>('../content/staging/registries/watch-listen.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
+export const watchListenFor = (conceptId?: string) => rank(watchListen, conceptId)

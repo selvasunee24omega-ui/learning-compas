@@ -3,7 +3,7 @@
 // Pictures), each a row of covers that moves sideways. Covers come from Open Library or The Met where they
 // invite it (founder preview); otherwise a plain coloured card. Browser-local, like the rest of the prototype.
 import { useRef, useState } from 'react'
-import { BookOpen, ChevronLeft, ChevronRight, ExternalLink, Image, Music, Search, Trash2 } from 'lucide-react'
+import { BookOpen, ChevronLeft, ChevronRight, ExternalLink, Image, Music, PlayCircle, Search, Trash2 } from 'lucide-react'
 import { metImage, openLibraryCover, useCover } from './covers'
 import { removeSaved, useSaved, type Saved, type SavedKind } from './saved-later'
 
@@ -12,13 +12,14 @@ const shelves: { kind: SavedKind; title: string; icon: typeof BookOpen; empty: s
   { kind: 'book', title: 'Books', icon: BookOpen, empty: 'Books you bookmark in a wonder’s reading list will stand here.' },
   { kind: 'music', title: 'Music and sound', icon: Music, empty: 'Music and recordings you bookmark under Art & Music will wait here.' },
   { kind: 'picture', title: 'Pictures', icon: Image, empty: 'Paintings, prints and photographs you bookmark will hang here.' },
+  { kind: 'video', title: 'Videos', icon: PlayCircle, empty: 'Films and short videos you bookmark under Watch & Listen will wait here.' },
 ]
 
 function Art({ item }: { item: Saved }) {
   const isBook = item.kind === 'book'
   const cover = useCover(isBook ? 'ol:' + item.title + '|' + (item.by ?? '') : 'met:' + (item.href ?? ''),
-    () => isBook ? openLibraryCover(item.title, item.by) : metImage(item.href), isBook || Boolean(item.href))
-  const Icon = isBook ? BookOpen : item.kind === 'music' ? Music : Image
+    () => isBook ? openLibraryCover(item.title, item.by) : metImage(item.href), isBook || item.kind === 'picture')
+  const Icon = isBook ? BookOpen : item.kind === 'music' ? Music : item.kind === 'video' ? PlayCircle : Image
   return <div className={'shelf-art shelf-art-' + item.kind}>
     {cover ? <img src={cover.img} alt="" loading="lazy" onError={e => { e.currentTarget.hidden = true }}/>
       : <span className="shelf-plain" aria-hidden="true"><Icon size={26}/>{isBook && <span>{item.title}</span>}</span>}

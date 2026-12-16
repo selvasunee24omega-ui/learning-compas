@@ -577,3 +577,4 @@ a.growing span{color:var(--forest-ink)}
 .shelf-search{display:flex;align-items:center;gap:8px;margin:0 0 12px;padding:0 14px;min-height:48px;border:1px solid var(--line);border-radius:24px;background:var(--still-white);color:var(--muted)}
 .shelf-search:focus-within{outline:2px solid var(--action);outline-offset:2px}
 .shelf-search input{flex:1;min-width:0;border:0;background:none;font:16px/1.4 var(--sans);color:var(--forest-ink);outline:none;padding:10px 0}
+.shelf-art-video{background:var(--little-sunshine);height:120px}

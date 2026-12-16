@@ -115,6 +115,25 @@ const domains = {
   'domains:12:10': kw('self-inquiry:', ['purpose', 'stillness']),
 }
 
+// Subheadings with no dedicated Atlas concept (16 Dec 2026 audit): linked to the nearest existing concepts by Claude,
+// shown with the same draft label. The basis says so; a dedicated concept stays an Atlas gap for the founder.
+const related = {
+  'domains:01:09': [...pick(L, ['Microorganisms', 'Heredity', 'Variation'])],
+  'domains:02:12': [...pick(WE, ['Electromagnetic spectrum', 'Light']), ...pick(MT, ['Atoms', 'Particle model'])],
+  'domains:05:01': pick('history:', ['Human dispersal', 'Subsistence systems', 'Domestication', 'Archaeological context', 'Material remains']).concat(pick(L, ['Evolution'])),
+  'domains:05:03': pick('history:', ['Material remains', 'Settlement development', 'Urban development', 'Historical chronology', 'Tangible heritage', 'Intangible heritage', 'Oral history']),
+  'domains:07:06': [...pick('science:SCI-SI', ['Data representation', 'Classification']), ...pick('making:', ['Controllers in machines', 'Sensors', 'Feedback control'])],
+  'domains:07:07': [...pick('making:', ['Controllers in machines', 'Feedback control']), ...kw('math:', ['sequence', 'algorithm', 'pattern'])].slice(0, 8),
+  'domains:07:08': pick('making:', ['Sensors', 'Actuators and motors', 'Controllers in machines', 'Feedback control', 'Batteries and storage']),
+  'domains:07:09': [...pick('making:', ['Sensors', 'Controllers in machines', 'Feedback control']), ...pick('science:SCI-SI', ['Data representation', 'Evidence', 'Predictions'])],
+  'domains:08:05': [...pick(HB, ['Homeostasis', 'Growth', 'Nervous system']), ...pick('practical-life:', ['Self care'])],
+  'domains:08:06': [...pick(HB, ['Immunity']), ...pick(L, ['Microorganisms']), ...pick('practical-life:', ['Self care'])],
+  'domains:08:07': [...pick(HB, ['Nutrition', 'Immunity']), ...pick('science:SCI-SI', ['Evidence', 'Questions'])],
+  'domains:08:09': [...pick(HB, ['Circulation', 'Breathing']), ...pick('relationships:', ['Help seeking']), ...pick('practical-life:', ['Self care'])],
+  'domains:10:04': [...pick(L, ['Organism needs', 'Germination', 'Plant structure', 'Photosynthesis']), ...pick(ES, ['Soil', 'Water cycle']), ...pick(E, ['Decomposition'])],
+  'domains:11:08': [...pick(E, ['Conservation and human impacts']), ...pick('history:', ['Geographical sustainability', 'Resource geography']), ...pick('practical-life:', ['Resource stewardship'])],
+}
+
 // Other doorways: branch → candidate endpoints, transcribed from the Notion LLC-88 source-ID crosswalk.
 const crosswalk = {
   'In the Kitchen': 'SCI-MT-004/008/009; SCI-LS-016; SCI-HB-011; M22/M24; R05/R08',
@@ -180,6 +199,81 @@ const expand = spec => spec.split(';').flatMap(part => {
 }).filter(id => byId.has(id))
 const norm = s => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z]+/g, ' ').trim()
 
+
+// Leaf headings in the other doorways that no label match reaches (16 Dec 2026 audit): heading → exact concept labels,
+// chosen by Claude from the Atlas registries (draft). Instruments link to how sound is made and to their tradition.
+const byLabel = new Map(); for (const c of concepts) { const k = c.label.toLowerCase(); if (!byLabel.has(k)) byLabel.set(k, []); byLabel.get(k).push(c.conceptId) }
+const L2 = (...labels) => labels.flatMap(l => byLabel.get(l.toLowerCase()) ?? [])
+const wind = L2('sound source', 'vibration', 'instrument materials', 'pitch'), strings = L2('vibration', 'frequency', 'instrument materials', 'high and low'), drums = L2('vibration', 'tala gestures', 'internal pulse', 'instrument materials'), keys = L2('scales', 'chords', 'simultaneous pitches', 'instrument materials')
+const synonyms = {
+  'ingredients': L2('Food preparation', 'Mixtures', 'Material properties'), 'taste and aroma': L2('Senses'), 'tastes and smells': L2('Senses'),
+  'preservation': L2('Microorganisms', 'Chemical change', 'Resource stewardship'), 'responsibility': L2('Household participation', 'Resource stewardship'),
+  'air': L2('Atmosphere', 'Pressure', 'Breathing'), 'buildings': L2('Arches', 'Beams in structures', 'Foundations', 'Columns and pillars'), 'fabrics': L2('warp and weft', 'plain weave', 'Material properties'),
+  'cleaning': L2('Microorganisms', 'Self care', 'Household participation'), 'furniture': L2('Material strength', 'Wood grain', 'Fasteners'),
+  'insects': L2('Classification', 'Adaptation', 'Biodiversity'), 'small animals': L2('Habitats', 'Classification', 'Organism needs'), 'animals': L2('Classification', 'Adaptation', 'Habitats'),
+  'animal behaviour': L2('Adaptation', 'Habitats', 'Communities'), 'sun': L2('Solar system', 'Day and night', 'Light', 'Stars'), 'planets': L2('Solar system', 'Gravity'),
+  'universe': L2('Galaxies', 'Cosmology', 'Stars'), 'black holes': L2('Gravity', 'Stars', 'Cosmology'), 'eclipses': L2('Moon phases', 'Solar system', 'Light'),
+  'telescopes': L2('Lenses', 'Light', 'Stars'), 'origin of the universe': L2('Cosmology', 'Galaxies'), 'thunder and lightning': L2('Charge', 'Weather', 'Sound'),
+  'roads': L2('Transport networks', 'Friction'), 'sanitation': L2('Microorganisms', 'Public services', 'Water management geography'), 'schools': L2('Public services', 'Social roles'),
+  'healthcare': L2('Public services', 'Immunity', 'Help seeking'), 'workers': L2('Social roles', 'Livelihood geography'), 'packaging': L2('Material properties', 'Resource stewardship'),
+  'consumption': L2('Consumer awareness', 'Scarcity'), 'production': L2('Livelihood geography', 'Resource allocation'), 'vehicles': L2('Wheel and axle', 'Speed', 'Friction'),
+  'routes': L2('Map representation', 'Direction and orientation', 'Transport networks'), 'landscapes': L2('Landform geography', 'Rocks'), 'environment': L2('Environmental interaction', 'Conservation and human impacts'),
+  'journeys': L2('Direction and orientation', 'Relative location', 'Transport networks'), 'stories': L2('Narrative structure and retelling', 'Oral expression'), 'celebrations': L2('Intangible heritage', 'Culture'),
+  'clothing': L2('warp and weft', 'Material culture'), 'rituals': L2('Intangible heritage', 'Comparative religious traditions'), 'beliefs': L2('Comparative religious traditions', 'Values'),
+  'sleep': L2('Homeostasis', 'Growth', 'Self care'), 'hygiene': L2('Microorganisms', 'Immunity', 'Self care'), 'rest': L2('Homeostasis', 'Inner stillness'),
+  'friendship': L2('Belonging', 'Cooperation'), 'disagreements': L2('Conflict and voluntary repair', 'Perspective taking'), 'helping': L2('Help seeking', 'Cooperation'), 'differences': L2('Perspective taking', 'Cultural diversity', 'Variation'),
+  'music': L2('focused listening', 'internal pulse', 'melodic contour'), 'imagination': L2('Written composition', 'melodic invention', 'collaborative invention'),
+  'syllables': L2('Phonological awareness'), 'alliteration': L2('Phonological awareness', 'Poetry and figurative language'), 'onomatopoeia': L2('Poetry and figurative language', 'sound identification'),
+  'becoming a poet': L2('Poetry and figurative language', 'Written composition'), 'creating stories': L2('Written composition', 'Narrative structure and retelling'),
+  'resonance': L2('vibration', 'harmonic spectrum', 'Sound'), 'timbre': L2('harmonic spectrum', 'instrument materials', 'sound identification'), 'acoustics': L2('Sound', 'Reflection', 'Wave properties'),
+  'hearing': L2('Senses', 'Sound', 'focused listening'), 'melody': L2('melodic contour', 'phrase', 'motif'), 'harmony': L2('chords', 'consonance and dissonance', 'simultaneous pitches'),
+  'vocal mechanism': L2('Breathing', 'vibration', 'Sound'), 'speech and singing': L2('Prosody and oral performance', 'intonation', 'Oral expression'), 'lyrics': L2('Poetry and figurative language', 'phrase'),
+  'bansuri': [...wind, ...L2('Hindustani')], 'nadaswaram': [...wind, ...L2('Carnatic')], 'flute': wind, 'shehnai': [...wind, ...L2('Hindustani')], 'clarinet': wind,
+  'veena': [...strings, ...L2('Carnatic')], 'sitar': [...strings, ...L2('Hindustani')], 'violin': strings, 'guitar': strings, 'harp': strings, 'sarangi': [...strings, ...L2('Hindustani')],
+  'mridangam': [...drums, ...L2('Carnatic')], 'tabla': [...drums, ...L2('Hindustani')], 'ghatam': [...drums, ...L2('Carnatic')], 'cajon': drums, 'drums': drums,
+  'piano': keys, 'harmonium': [...keys, ...L2('drone versus chordal accompaniment')], 'keyboard': keys, 'organ': keys,
+  'jazz and blues': L2('responsive improvisation', 'call and response', 'global traditions'), 'african': L2('call and response', 'polyrhythm', 'global traditions'), 'latin american': L2('syncopation', 'global traditions'),
+  'popular': L2('sections', 'repetition and contrast'), 'devotional': L2('Carnatic', 'Hindustani', 'oral transmission'), 'film': L2('musical storytelling', 'sound design'),
+  'songwriting': L2('melodic invention', 'phrase', 'Poetry and figurative language'), 'orchestration': L2('arrangement', 'musical roles'), 'craftsmanship': L2('instrument materials', 'Material properties'),
+  'tuning': L2('frequency', 'intonation', 'octaves'), 'microphones': L2('Sound', 'Sensors'), 'speakers': L2('vibration', 'Magnetism'), 'recording': L2('Sound', 'Data representation'),
+  'electronic music': L2('Circuits', 'sound source'), 'birdwatching': L2('Observation', 'Classification', 'Biodiversity'), 'sky watching': L2('Observation', 'Moon phases', 'Stars'),
+  'measure': L2('Measurement'), 'classify': L2('Classification'), 'clay': L2('pinch forming', 'coil forming', 'slab forming'), 'gardening': L2('Germination', 'Organism needs', 'Soil'),
+  'composting': L2('Decomposition', 'Microorganisms', 'Nutrient cycles'), 'baking': L2('Chemical change', 'Food preparation', 'Heat transfer'), 'photography': L2('Light', 'Lenses', 'cropping and framing'),
+  'drama': L2('character', 'dramatic improvisation'), 'notebooking': L2('Observation', 'Written composition'), 'creative writing': L2('Written composition', 'Poetry and figurative language'),
+  'narration': L2('Narrative structure and retelling', 'Oral expression'), 'discussion': L2('Conversation conventions', 'Argument and rhetoric'), 'interviews': L2('Oral history', 'Conversation conventions'),
+  'elders': L2('Oral history', 'Cultural transmission'), 'farms': L2('Subsistence systems', 'Domestication', 'Organism needs'), 'galleries': L2('audience interpretation', 'observational interpretation'),
+  'natural landscapes': L2('Landform geography', 'Habitats'), 'artisans': L2('craft labour', 'Material culture'), 'musicians': L2('musical roles', 'oral transmission'), 'scientists': L2('Questions', 'Evidence', 'Scientific ethics'),
+  'prototype': L2('design iteration', 'Models'), 'revise': L2('Revision', 'design iteration'), 'improving': L2('design iteration', 'Revision'), 'ecology': L2('Ecosystems', 'Food webs'),
+  'ecological responsibility': L2('Conservation and human impacts', 'Resource stewardship'), 'handmade products': L2('craft labour', 'Entrepreneurship'), 'responsible enterprise': L2('Entrepreneurship', 'Consumer awareness'),
+  'music appreciation': L2('focused listening', 'musical context'), 'imaginative play': L2('dramatic improvisation', 'character'), 'cooperative games': L2('Cooperation', 'Fairness'),
+  'technology': L2('Circuits', 'Sensors'), 'indigenous': L2('oral transmission', 'Tamil folk traditions', 'global traditions'), 'engineering': L2('Beams in structures', 'Gears', 'design iteration'),
+  'software': L2('Controllers in machines', 'Data representation'), 'accessibility': L2('Perspective taking', 'Help seeking'), 'ancient knowledge': L2('oral transmission', 'Historical chronology', 'Intangible heritage'),
+  'biographies': L2('Historical perspective', 'Oral history'), 'discoveries': L2('Evidence', 'Historical significance'), 'professions': L2('Social roles', 'Livelihood geography'),
+  'copyright': L2('Research ethics and citation', 'Fairness'), 'royalties': L2('Fairness', 'Money choices'), 'enterprise': L2('Entrepreneurship', 'Money choices'),
+  'beauty and aesthetics': L2('focused listening', 'unity and variety', 'contrast'), 'aesthetics': L2('unity and variety', 'emphasis and focal point', 'contrast'),
+  'music and mind': L2('focused listening', 'Attention', 'Emotional awareness'), 'nature soundscapes': L2('sound identification', 'layered listening', 'Biodiversity'),
+  'music and spirituality': L2('Inner stillness', 'silence', 'Carnatic'), 'music and wellbeing': L2('Emotional awareness', 'Inner stillness'), 'creativity and imagination': L2('melodic invention', 'responsive improvisation'),
+  'music and society': L2('musical context', 'cultural context', 'Social roles'), 'road': L2('Wheel and axle', 'Friction', 'Transport networks'), 'rail': L2('Wheel and axle', 'Speed', 'Transport networks'),
+  'aviation': L2('Forces', 'Pressure', 'Gravity'), 'aircraft': L2('Forces', 'Pressure', 'Gravity'), 'ships': L2('Buoyancy', 'Density'), 'robots': L2('Sensors', 'Actuators and motors', 'Controllers in machines'),
+  'robotics': L2('Sensors', 'Actuators and motors', 'Controllers in machines'), 'engines': L2('Energy transfer', 'Heat transfer', 'Energy sources'), 'electric vehicles': L2('Batteries and storage', 'Actuators and motors', 'Circuits'),
+  'cars': L2('Wheel and axle', 'Friction', 'Speed'), 'bicycles': L2('Gears', 'Wheel and axle', 'Balance', 'Friction'), 'mechanisms': L2('Gears', 'Levers', 'Linkages', 'Cams', 'Pulleys'),
+  'origami': L2('fold sequence', 'fold symmetry', 'valley and mountain folds'), 'pottery': L2('pinch forming', 'coil forming', 'firing overview'), 'architecture': L2('Arches', 'Beams in structures', 'Triangles in frames', 'symmetry and asymmetry'),
+  'towers': L2('Columns and pillars', 'Foundations', 'Triangles in frames'), 'measures': L2('Measurement'), 'businesses': L2('Entrepreneurship', 'Money choices'), 'cuisines': L2('Food preparation', 'Culture', 'Cultural diversity'),
+  'folklore': L2('Oral history', 'Narrative structure and retelling', 'Intangible heritage'), 'epics': L2('Literary traditions and history', 'Myth and historical narrative'), 'fantasy': L2('Narrative structure and retelling', 'Literary form and technique'),
+  'creation': L2('Myth and historical narrative', 'Comparative religious traditions'), 'publishing': L2('Editorial and publication practice'), 'fairy tales': L2('Narrative structure and retelling', 'Inference and prediction'),
+  'world literature': L2('Literary traditions and history', 'Translation and interpretation'), 'ball games': L2('Forces', 'coordination', 'Gravity'), 'swimming': L2('Buoyancy', 'Breathing', 'coordination'),
+  'equipment': L2('Material properties', 'Friction'), 'biomechanics': L2('Movement', 'Levers', 'balance'), 'choreography': L2('movement motif', 'group composition', 'sequence'),
+  'visitors': L2('Habitats', 'Biodiversity'), 'forests': L2('Ecosystems', 'Habitats', 'Biodiversity'), 'gardens': L2('Germination', 'Organism needs', 'Soil'), 'oceans': L2('Ecosystems', 'Coastal geography', 'Water cycle'),
+  'biomimicry': L2('Adaptation', 'design iteration'), 'logic': kw('math:L', ['']).slice(0, 6), 'codes': L2('Script–sound correspondence', 'repetition and pattern'), 'mysteries': L2('Inference and prediction', 'Evidence'),
+  'riddles': L2('Inference and prediction', 'Lexical semantics'), 'inventors': L2('design iteration', 'Historical significance'), 'responsible innovation': L2('Scientific ethics', 'Conservation and human impacts'),
+  'electronics': L2('Circuits', 'Current', 'Batteries and storage'), 'coding': L2('Controllers in machines', 'Feedback control'), 'prototyping': L2('design iteration', 'Models'),
+  'countries': L2('Geographical region', 'Cultural diversity', 'Map representation'), 'ancient civilizations': L2('Settlement development', 'Urban development', 'Material remains'), 'explorers': L2('Direction and orientation', 'Map representation', 'Historical trade networks'),
+  'shells': L2('Classification', 'Adaptation', 'Coastal geography'), 'stamps': L2('Classification', 'Historical significance', 'Geographical region'),
+  'reference': L2('Informational text', 'Research and source attribution'), 'libraries': L2('Informational text', 'Research and source attribution'), 'local workplaces': L2('Social roles', 'Livelihood geography'),
+  'science centres': L2('Observation', 'Models'), 'professionals': L2('Social roles'), 'imagine': L2('Predictions', 'collaborative invention'),
+  'outdoor exploration': L2('Observation', 'Habitats'), 'nature': L2('Observation', 'Habitats', 'Biodiversity'), 'sky': L2('Day and night', 'Moon phases', 'Weather'),
+}
+
 const links = {}, unmatchedBranches = []
 const leafMatch = (label, pool) => {
   const ws = words(label).filter(w => w.length >= 4).map(w => w.replace(/s$/, ''))
@@ -190,10 +284,12 @@ const leafMatch = (label, pool) => {
 const scienceAndMath = concepts.filter(c => /^(science|math):/.test(c.conceptId))
 function visit(node, branchIds, doorway) {
   if (doorway === 'domains') {
-    if (domains[node.id]) links[node.id] = { conceptIds: [...new Set(domains[node.id])], basis: 'registry strand and label' }
+    if (domains[node.id]?.length) links[node.id] = { conceptIds: [...new Set(domains[node.id])], basis: 'registry strand and label' }
+    else if (related[node.id]?.length) links[node.id] = { conceptIds: [...new Set(related[node.id])], basis: 'no dedicated Atlas concept; nearest related concepts chosen by Claude (draft)' }
   } else if (branchIds) {
     const ids = [...new Set([...leafMatch(node.label, branchIds.map(id => byId.get(id))), ...leafMatch(node.label, concepts)])].slice(0, 8)
     if (ids.length) links[node.id] = { conceptIds: ids, basis: 'label match within the Notion crosswalk branch, then the science and maths registries' }
+    else if (synonyms[node.label.toLowerCase()]?.length) links[node.id] = { conceptIds: [...new Set(synonyms[node.label.toLowerCase()])].slice(0, 8), basis: 'heading matched to related Atlas concepts by Claude (draft)' }
   }
   for (const child of node.children ?? []) {
     let ids = branchIds

@@ -3,7 +3,7 @@
 // ('llc.readingShelf'), whose titles are carried over as books.
 import { useEffect, useState } from 'react'
 
-export type SavedKind = 'book' | 'music' | 'picture'
+export type SavedKind = 'book' | 'music' | 'picture' | 'video'
 export type Saved = { id: string; kind: SavedKind; title: string; by?: string; href?: string; wonder?: string; savedAt: string }
 const KEY = 'llc.savedLater', OLD = 'llc.readingShelf', EVENT = 'llc-saved-later'
 

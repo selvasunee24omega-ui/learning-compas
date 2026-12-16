@@ -851,7 +851,10 @@
         "minister",
         "prime minister",
         "chief minister",
-        "president"
+        "president",
+        "laws",
+        "makes the laws",
+        "make laws"
       ],
       "rationale": "Who runs public decisions starts from government (not one person).",
       "status": "draft",
@@ -1147,6 +1150,154 @@
         "how many hours"
       ],
       "rationale": "'How long does it take' asks about duration, not length.",
+      "status": "draft"
+    },
+    {
+      "conceptId": "art:ART-SUB-004-09",
+      "aliases": [
+        "mix colours",
+        "mixing colours",
+        "mixing paint",
+        "colours make",
+        "colors make",
+        "mix paint",
+        "make orange",
+        "make green",
+        "make purple",
+        "make brown",
+        "colour mixing",
+        "color mixing"
+      ],
+      "rationale": "Children ask which colours make another colour (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "art:ART-SUB-008-02",
+      "aliases": [
+        "draw faces",
+        "draw a face",
+        "drawing faces",
+        "draw people",
+        "draw a person"
+      ],
+      "rationale": "Drawing what you see, starting from outlines (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "art:ART-SUB-006-08",
+      "aliases": [
+        "look far away",
+        "looks far away",
+        "far away in pictures",
+        "faraway hills"
+      ],
+      "rationale": "Why things look far away in pictures (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "craft:ART-SUB-012-06/pinch-forming",
+      "aliases": [
+        "clay pot",
+        "pot out of clay",
+        "make a pot",
+        "clay bowl"
+      ],
+      "rationale": "Making pots by hand (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "craft:ART-SUB-012-04/plain-weave",
+      "aliases": [
+        "weave",
+        "weaving",
+        "woven",
+        "basket",
+        "loom"
+      ],
+      "rationale": "Weaving and baskets (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "music:CAND-MUS-001/steady-pulse",
+      "aliases": [
+        "keep the beat",
+        "keeps the beat",
+        "the beat",
+        "clap the beat"
+      ],
+      "rationale": "Keeping a steady beat (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "movement:CAND-MOV-001/balance",
+      "aliases": [
+        "dancers balance",
+        "keep their balance",
+        "balance when dancing",
+        "balance on one foot"
+      ],
+      "rationale": "Balance in dance and movement (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "theatre:CAND-MOV-005/character",
+      "aliases": [
+        "actors",
+        "actor",
+        "acting",
+        "pretend to be someone",
+        "play a character"
+      ],
+      "rationale": "Taking on a character (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-ES-007",
+      "aliases": [
+        "hot and some cold",
+        "hot places",
+        "cold places",
+        "hotter countries",
+        "colder countries"
+      ],
+      "rationale": "Why places are hot or cold (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "making:P3-sensors",
+      "aliases": [
+        "robots know",
+        "robot know",
+        "robot see",
+        "robots see"
+      ],
+      "rationale": "How robots sense where they are (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "music:CAND-MUS-014/musical-storytelling",
+      "aliases": [
+        "sound happy",
+        "sound sad",
+        "happy song",
+        "sad song",
+        "happy music",
+        "sad music"
+      ],
+      "rationale": "Why music sounds happy or sad (16 Dec audit).",
+      "status": "draft"
+    },
+    {
+      "conceptId": "self-inquiry:CAND-INR-004",
+      "aliases": [
+        "feel angry",
+        "feel sad",
+        "feel upset",
+        "feel scared",
+        "get angry",
+        "get upset"
+      ],
+      "rationale": "A child asking why they feel angry or sad reaches the founder’s own emotional-awareness invitations (authored, no composed prompts), instead of nothing (16 Dec audit).",
       "status": "draft"
     }
   ]

@@ -56,6 +56,7 @@ const domainFiles = [
   ['notion-history-6-9.json', 'History, geography & culture'], ['notion-society-6-9.json', 'Society, ethics & service'],
   ['notion-making-6-9.json', 'Making & technology'], ['notion-language-6-9.json', 'Language & literature'],
   ['rel-inr-lif-question-candidates.json', 'Relationships, self-inquiry & practical life'],
+  ['language-question-candidates.json', 'Language & literature'],
 ]
 for (const [file, domain] of domainFiles) {
   if (!exists(file)) continue
@@ -70,7 +71,11 @@ for (const [file, domain] of domainFiles) {
     b.transfer ??= r.transfer
     b.safety ??= r.safety
     b.readiness ??= r.readiness
-    for (const q of r.questions ?? []) addQuestion(b, q, file)
+    for (const q of r.questions ?? []) addQuestion(b, typeof q === 'string' ? q : q.text, file)
+    // Vocabulary the registries already hold: history 'vocabulary', making 'terms'; a making golden inquiry is a question.
+    const vocab = [r.vocabulary, file === 'notion-making-6-9.json' ? r.terms : undefined].flat().filter(v => typeof v === 'string')
+    for (const v of vocab) for (const t of v.split(/\s*[;,]\s*/)) if (t && t.length < 40) add(b.vocabulary.terms, t)
+    addQuestion(b, r.goldenInquiry, file)
     addQuestion(b, r.parentPrompt, file)
     for (const a of [...(r.aliases ?? []), ...(r.terms ?? [])]) add(b.aliases, a)
     add(b.sources, r.source)
@@ -86,10 +91,26 @@ for (const r of read('founder-encounter-candidates.json').records) {
   if (r.answer) b.answer ??= r.answer
   if (r.representation) b.representation ??= r.representation
 }
+// Cross-domain relationships the founder's matrices name (LLC-88 existing knowledge matrix, LLC-45 pilot edges): 'related'.
+const resolve = raw => {
+  if (base.has(raw)) return [raw]
+  if (/^SCI-/.test(raw)) return base.has('science:' + raw) ? ['science:' + raw] : []
+  if (/^[NAGMDLRX]\d{2}$/.test(raw)) return base.has('math:' + raw) ? ['math:' + raw] : []
+  const m = raw.match(/^CAND-([A-Z]{3})-\d{3}$/)
+  if (m) return [...base.keys()].filter(id => id.split(':')[1]?.startsWith(raw)).slice(0, 2)
+  return []
+}
+const relate = (a, b, why) => { for (const x of resolve(a)) for (const y of resolve(b)) if (x !== y) {
+  const bx = get(x), by = get(y); bx.related ??= []; by.related ??= []
+  if (!bx.related.some(r => r.id === y)) bx.related.push({ id: y, why }); if (!by.related.some(r => r.id === x)) by.related.push({ id: x, why })
+} }
+if (exists('llc88-existing-knowledge-matrix.json')) for (const e of read('llc88-existing-knowledge-matrix.json').edges ?? []) relate(e.from, e.to, e.rationale)
+if (exists('llc45-pilot-matrix-edge-review.json')) for (const e of read('llc45-pilot-matrix-edge-review.json').edges ?? []) relate(e.from, e.to, e.rationale)
 // Resolve labels for relationships
 for (const b of base.values()) {
   b.supports = b.supports.map(id => ({ id, label: base.get(id)?.label ?? id }))
   b.supportedBy = b.supportedBy.map(id => ({ id, label: base.get(id)?.label ?? id }))
+  if (b.related) b.related = b.related.map(r => ({ ...r, label: base.get(r.id)?.label ?? r.id }))
 }
 
 const records = [...base.values()].sort((a, b) => a.conceptId.localeCompare(b.conceptId))
