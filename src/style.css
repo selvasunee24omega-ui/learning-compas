@@ -552,4 +552,25 @@ a.growing span{color:var(--forest-ink)}
 .art-thumb img{width:100%;height:auto;max-height:180px;object-fit:cover;border-radius:6px}
 .read-list-compact{gap:12px}.read-list-compact li{grid-template-columns:48px 1fr;padding-bottom:12px}.read-list-compact .read-cover{width:48px;height:64px}.read-list-compact .read-cover-img img{width:48px}
 .saved-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.saved-row>strong{display:block}
-.saved-heading{display:flex;align-items:center;gap:8px;margin:0 0 10px;font:500 1.1rem/1.3 var(--sans);color:#34402A}
+/* Library shelves (founder, 16 Dec 2026): saved items as rows of covers by type */
+.shelves{display:grid;gap:28px}
+.shelf-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.shelf-head h2{display:flex;align-items:center;gap:8px;margin:0;font:500 1.25rem/1.3 var(--serif);color:var(--forest-ink)}
+.shelf-nav{display:flex;gap:6px}
+.shelf-nav button{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:var(--still-white);color:var(--action);cursor:pointer}
+.shelf-row{list-style:none;margin:0;padding:4px 2px 12px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.shelf-row:focus-visible{outline:2px solid var(--action);outline-offset:4px;border-radius:12px}
+.shelf-item{flex:0 0 152px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;min-width:0}
+.shelf-art{position:relative;height:200px;border-radius:10px;display:grid;place-items:center;overflow:hidden;color:var(--action);box-shadow:0 1px 4px rgba(52,68,60,.12)}
+.shelf-art-book{background:var(--tender-leaf)}.shelf-art-music{background:var(--quiet-lavender);height:152px}.shelf-art-picture{background:var(--open-sky);height:152px}
+.shelf-art img{width:100%;height:100%;object-fit:cover}
+.shelf-credit{position:absolute;left:0;right:0;bottom:0;padding:3px 6px;font-size:.7rem;background:rgba(250,249,246,.88);color:var(--muted);text-align:center}
+.shelf-item strong{font:500 1rem/1.3 var(--sans);color:var(--forest-ink);margin-top:6px;overflow-wrap:anywhere}
+.shelf-by{font-size:.9rem;color:var(--muted)}
+.shelf-from{font-size:.82rem;color:var(--muted);line-height:1.35}
+.shelf-actions{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto}
+.shelf-empty{margin:0;padding:18px;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
+@media (min-width:900px){.shelf-item{flex-basis:172px}.shelf-art-book{height:228px}}
+.shelves{grid-template-columns:minmax(0,1fr);min-width:0;max-width:100%}.shelf{min-width:0}
+.shelf-plain{display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px;text-align:center}
+.shelf-plain span{font:500 .95rem/1.3 var(--serif);color:var(--forest-ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
