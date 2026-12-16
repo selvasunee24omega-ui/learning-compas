@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/436ff1fabf1881ed9ae3de8dd821cd1e as of 2026-12-16T11:26:34.662Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/436ff1fabf1881ed9ae3de8dd821cd1e as of 2026-12-16T12:13:17.878Z:
 <page url="https://app.notion.com/p/436ff1fabf1881ed9ae3de8dd821cd1e" icon="📚">
 <ancestor-path></ancestor-path>
 <properties>
@@ -1979,5 +1979,194 @@ Exact IDs and labels retrieved from Master Mathematics & Science Concept Registr
 | SCI-LS-015 | Classification | The Big Book of Bugs — Yuval Zommer; Animalium — Jenny Broom | Smithsonian collections; group by observable traits, later taxonomy |
 | SCI-LS-016 | Microorganisms | Tiny Creatures: The World of Microbes — Nicola Davies; The Invisible ABCs — Rodney P Anderson (older reference) | Microbiology Society; curd and idli fermentation, no culturing unknown microbes |
 | Additional discovery routes [https://learn.genetics.utah.edu/](https://learn.genetics.utah.edu/) ; [https://evolution.berkeley.edu/](https://evolution.berkeley.edu/) ; [https://www.kew.org/](https://www.kew.org/) ; [https://learninglab.si.edu/](https://learninglab.si.edu/) ; [https://microbiologysociety.org/](https://microbiologysociety.org/) ; [https://openstax.org/](https://openstax.org/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) . Visual culture candidates Maria Sibylla Merian insect metamorphosis illustrations (reproduction/life cycles), Ernst Haeckel Kunstformen der Natur (classification/microscopic forms; historical interpretation), Ustad Mansur botanical and animal studies (structure/variation), Robert Hooke Micrographia cork illustration (cells/history). Music candidate Saint-Saens Carnival of the Animals (artistic animal characterization, not biological evidence); audio leads bird calls and pollinator sound recordings, no forced music per concept. News discovery themes new species descriptions, seed conservation, biodiversity research, microbial fermentation research; no dated articles verified. Indian contexts green gram sprouts, curry leaves, balcony insects, paddy, curd and idli batter, local biodiversity. Exact editions, individual free titles/videos/audio/art assets, news dates, rights and age suitability pending; unresolved titles and direct gaps retained rather than claimed coverage. 16/137 science IDs initially inspected or gap-marked (11.7%); combined mathematics/science 410/531 (77.2%). Next SCI-EC-001–012. No code changes. |  |  |  |
+
+## Science — ecology and ecosystems SCI-EC-001–012 initial audit
+
+Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Reconcile with prior wetlands, marine and biodiversity thematic batches; no duplicate canonical records. Provisional leads, not freshly verified.
+
+| ID | Exact concept | Book candidates | Encounter / digital discovery |
+| --- | --- | --- | --- |
+| SCI-EC-001 | Habitats | Over and Under the Pond — Kate Messner; The Secret Pool — Kimberly Ridley | Compare pond, mangrove, garden; Smithsonian habitat resources |
+| SCI-EC-002 | Populations | The Wolves Are Back — Jean Craighead George (related) | Count organisms of one species; sightings not necessarily distinct individuals |
+| SCI-EC-003 | Communities | The Great Kapok Tree — Lynne Cherry | Identify multiple species in one place |
+| SCI-EC-004 | Ecosystems | The Mangrove Tree — Susan L Roth and Cindy Trumbore; The Brilliant Deep — Kate Messner | Pichavaram mangroves, Pallikaranai marsh; living and nonliving interactions |
+| SCI-EC-005 | Food chains | Who Eats What? — Patricia Lauber | Trace energy from plants to consumers |
+| SCI-EC-006 | Food webs | Who Eats What? (exact web coverage pending); The Great Kapok Tree (related) | Draw interconnected feeding relationships, arrows from food to consumer |
+| SCI-EC-007 | Decomposition | A Log's Life — Wendy Pfeffer; Compost Stew — Mary McKenna Siddals | Observe fallen leaves, no handling unknown fungi or waste |
+| SCI-EC-008 | Nutrient cycles | A Log's Life (precursor); direct comprehensive book gap | Soil nutrients and decomposition; later nitrogen/carbon cycle references |
+| SCI-EC-009 | Biodiversity | The Variety of Life — Nicola Davies; The Big Book of Bugs — Yuval Zommer | Compare local habitat species; IUCN and IPBES parent references |
+| SCI-EC-010 | Symbiosis | Weird Friends: Unlikely Allies in the Animal Kingdom — Jose Aruego and Ariane Dewey | Coral-algal mutualism, lichens; distinguish mutualism, commensalism and parasitism |
+| SCI-EC-011 | Succession | The Dandelion Seed — Joseph Anthony (dispersal precursor only); A Log's Life (related); direct succession book gap | Observe changes in an abandoned patch over time; avoid implying one inevitable endpoint |
+| SCI-EC-012 | Conservation and human impacts | One Plastic Bag — Miranda Paul; The Brilliant Deep; The Great Kapok Tree | Wetland restoration, coral conservation, marine debris; no hazardous waste handling |
+| Digital discovery routes [https://oceanservice.noaa.gov/](https://oceanservice.noaa.gov/) ; [https://www.ramsar.org/](https://www.ramsar.org/) ; [https://indianwetlands.in/](https://indianwetlands.in/) ; [https://www.iucnredlist.org/](https://www.iucnredlist.org/) ; [https://www.ipbes.net/](https://www.ipbes.net/) ; [https://learninglab.si.edu/](https://learninglab.si.edu/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) ; [https://www.incois.gov.in/](https://www.incois.gov.in/) ; [https://dosits.org/](https://dosits.org/) . Exact lessons/assets and rights pending. Visual art candidates Henri Rousseau The Dream (imagined jungle, not ecological evidence), Maria Sibylla Merian insect-host plant illustrations, Hokusai Great Wave (ocean cultural context only), Maya Lin What Is Missing? (conservation art). Audio leads wetland bird calls, reef soundscapes and frog choruses; music candidate Debussy La mer (artistic ocean interpretation). Indian contexts Pichavaram, Pallikaranai, Gulf of Mannar, Chilika, Western Ghats, urban ponds, paddy fields. News discovery themes marine heatwaves, coral bleaching, wetland restoration, mangrove loss, invasive species, marine plastic, species recovery; no dated articles verified in this batch. Optional future deeper inquiry questions remain separate. Direct gaps nutrient cycles and succession, exact editions, free title-level links, individual videos/audio/art/news, licensing and age suitability pending. 28/137 science IDs initially inspected or gap-marked (20.4%); combined 422/531 (79.5%). Next SCI-MT-001–020. No code changes. |  |  |  |
+
+## Science — matter and materials SCI-MT-001–020 initial audit
+
+Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Reconcile prior chemistry/materials/food science batches. Provisional leads, not freshly verified.
+
+| ID | Exact concept | Book candidate / gap | Exploration or digital discovery |
+| --- | --- | --- | --- |
+| SCI-MT-001 | Material properties | What Is the World Made Of? — Kathleen Weidner Zoehfeld (related); The Most Magnificent Thing — Ashley Spires | Compare paper, cotton, wood, metal |
+| SCI-MT-002 | States of matter | What Is the World Made Of? | Observe ice, water and condensation; water vapour invisible |
+| SCI-MT-003 | Particle model | A Drop of Water — Walter Wick (precursor); direct book gap | PhET States of Matter: Basics |
+| SCI-MT-004 | Mixtures | Kitchen Science Lab for Kids — Liz Lee Heinecke (parent preview) | Mix dry grains |
+| SCI-MT-005 | Separation | Kitchen Science Lab for Kids (candidate; exact activity pending) | Sieve grains, filter sand-water; not drinking water purification |
+| SCI-MT-006 | Solutions | Direct book gap | Dissolve sugar in water; PhET Sugar and Salt Solutions discovery |
+| SCI-MT-007 | Solubility | Direct book gap | Compare salt and sand in water; distinguish solubility from rate |
+| SCI-MT-008 | Physical change | What Is the World Made Of? (related) | Melting ice, folding paper |
+| SCI-MT-009 | Chemical change | The Chemistry Book — DK (older reference) | Observe apple browning; no hazardous reagents |
+| SCI-MT-010 | Atoms | The Atom: The Building Block of Everything — Jack Challoner (older reference) | PhET Build an Atom |
+| SCI-MT-011 | Elements | The Elements — Theodore Gray (parent/shared reference) | Periodic table, distinguish elements and materials |
+| SCI-MT-012 | Compounds | Molecules — Theodore Gray (older reference) | PhET Build a Molecule; water model |
+| SCI-MT-013 | Periodicity | The Periodic Table — DK (exact edition pending) | RSC periodic table; patterns later |
+| SCI-MT-014 | Bonding | Molecules (related); direct child book gap | Later OpenStax chemistry; models not literal sticks |
+| SCI-MT-015 | Reactions | The Chemistry Book (older reference) | Observe baking and browning; distinguish chemical reaction from mixing |
+| SCI-MT-016 | Conservation of mass | Direct book gap | Later closed-system model; no sealed gas-producing experiments |
+| SCI-MT-017 | Acids and bases | Kitchen Science Lab for Kids (candidate) | Adult-led food-based indicator demonstration; PhET pH Scale: Basics |
+| SCI-MT-018 | Reaction rates | Direct book gap | Later compare controlled conditions with safe materials; distinguish dissolution |
+| SCI-MT-019 | Equilibrium | Direct child book gap | Later OpenStax chemistry; dynamic equilibrium |
+| SCI-MT-020 | Organic chemistry | Molecules (related, older reference) | Carbon compounds in food and fibres; later formal chemistry |
+| Discovery routes [https://phet.colorado.edu/](https://phet.colorado.edu/) ; [https://www.acs.org/education/whatischemistry/adventures-in-chemistry.html](https://www.acs.org/education/whatischemistry/adventures-in-chemistry.html) ; [https://edu.rsc.org/](https://edu.rsc.org/) ; [https://www.rsc.org/periodic-table](https://www.rsc.org/periodic-table) ; [https://openstax.org/](https://openstax.org/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) . Exact individual lessons, accessibility and rights pending. Indian contexts idli batter, jaggery dissolving, sieving flour, pottery, cotton and silk, bronze casting (observe only), natural dyes, salt pans. Art leads Bernard Palissy ceramics, Chola bronze sculpture, traditional indigo textiles, glass art; exact objects and asset rights pending. Audio/video leads museum craft demonstrations and molecular animations; music not forced. News discovery themes recyclable materials, biodegradable packaging, battery materials, water treatment; no dated articles verified. Adult preview, no tasting experiments, unknown chemical mixtures, heating without supervision, or sealed gas reactions. Direct book gaps and later-band resources retained. 48/137 science IDs inspected or gap-marked (35.0%); combined 442/531 (83.2%). Next SCI-FM-001–014. No code changes. |  |  |  |
+
+## Science — forces and motion SCI-FM-001–014 initial audit
+
+Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Reconcile prior motion, engineering and dragonfly thematic batches. Provisional leads, not freshly verified.
+
+| ID | Exact concept | Book candidate / gap | Encounter or digital discovery |
+| --- | --- | --- | --- |
+| SCI-FM-001 | Position | Rosie's Walk — Pat Hutchins (spatial precursor) | Describe position relative to a reference point |
+| SCI-FM-002 | Speed | Speed — candidate DK title/edition unresolved; Just a Second — Steve Jenkins (related) | Measure toy travel distance and elapsed time |
+| SCI-FM-003 | Velocity | Direct child book gap | Compare speed and direction using arrows; later formal vectors |
+| SCI-FM-004 | Acceleration | Direct child book gap | Observe toy rolling down gentle ramp; later velocity change per time |
+| SCI-FM-005 | Forces | Forces Make Things Move — Kimberly Brubaker Bradley | Push and pull; PhET Forces and Motion: Basics |
+| SCI-FM-006 | Gravity | Gravity — Jason Chin | Drop paper and crumpled paper; distinguish air resistance |
+| SCI-FM-007 | Friction | Forces Make Things Move (related) | Compare toy motion on cloth and smooth surface; bicycle braking observation |
+| SCI-FM-008 | Balance | Balancing Act — Ellen Stoll Walsh | Balance blocks; PhET Balancing Act |
+| SCI-FM-009 | Newton laws | The Way Things Work Now — David Macaulay (related); direct 6–9 comprehensive book gap | Toy cart and gentle push; later formal laws |
+| SCI-FM-010 | Momentum | Direct child book gap | Compare moving toy carts; later mass times velocity |
+| SCI-FM-011 | Pressure | The Way Things Work Now (related; exact coverage pending) | Compare broad and narrow block footprints on soft clay; later force per area |
+| SCI-FM-012 | Buoyancy | What Floats? What Sinks? — Jennifer Boothroyd | Compare clay ball and boat shape in shallow water; PhET Buoyancy discovery |
+| SCI-FM-013 | Simple machines | How Do You Lift a Lion? — Robert E Wells; The Way Things Work Now | Levers, pulleys, ramps, wheel and axle; adult-supervised models |
+| SCI-FM-014 | Circular motion | Direct child book gap | Observe spinning top and wheel; later centripetal acceleration |
+| Digital discovery routes [https://phet.colorado.edu/](https://phet.colorado.edu/) ; [https://www.exploratorium.edu/](https://www.exploratorium.edu/) ; [https://www.grc.nasa.gov/www/k-12/airplane/](https://www.grc.nasa.gov/www/k-12/airplane/) (legacy locator verify) ; [https://openstax.org/](https://openstax.org/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) . Visual culture candidates Giacomo Balla Dynamism of a Dog on a Leash (motion depiction), Eadweard Muybridge Animal Locomotion (sequential motion photographs; select appropriate animal plates), Alexander Calder mobiles (balance), Edgar Degas The Dance Class (posture and motion), Chola Nataraja (cultural depiction of dance, not physics evidence). Music candidates Saint-Saens The Swan and Rimsky-Korsakov Flight of the Bumblebee (artistic motion analogies), Leroy Anderson The Typewriter (rhythmic mechanical motion); exact recordings and rights pending. Indian contexts Bharatanatyam turns and balance, swings, bicycle brakes, bullock carts, pulley wells, paper gliders, dragonfly flight, boats. News themes sustainable transport, flight research, assistive mobility, engineering innovations; no dated articles verified. Optional future resource-linked questions remain separate. No road experiments, high drops, heavy loads, unsafe spinning or unsupervised water activities. Direct book gaps velocity, acceleration, momentum, circular motion and comprehensive Newton laws retained; exact editions, free title-level links, individual videos/audio/art/news, licensing and age suitability pending. 62/137 science IDs inspected or gap-marked (45.3%); combined 456/531 (85.9%). Next SCI-EN-001–011. No code changes. |  |  |  |
+
+## Science — energy SCI-EN-001–011 initial audit
+
+Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Reconcile prior energy, heat, electricity and engineering batches. Provisional discovery leads, not freshly verified.
+
+| ID | Exact concept | Book candidate / gap | Encounter or digital discovery |
+| --- | --- | --- | --- |
+| SCI-EN-001 | Energy transfer | Energy Makes Things Happen — Kimberly Brubaker Bradley; Living Sunlight — Molly Bang and Penny Chisholm | Trace energy from sunlight to plants; PhET Energy Forms and Changes |
+| SCI-EN-002 | Work | How Do You Lift a Lion? — Robert E Wells (precursor) | Compare lifting and holding; formal force-displacement later |
+| SCI-EN-003 | Power | Direct child book gap | Compare equal work over different durations using toy models; distinguish energy from power |
+| SCI-EN-004 | Kinetic energy | Energy Makes Things Happen (related) | Rolling toys; PhET Energy Skate Park: Basics |
+| SCI-EN-005 | Potential energy | Energy Makes Things Happen (related) | Raised toy and gentle ramp; gravitational energy of system |
+| SCI-EN-006 | Conservation of energy | Energy Makes Things Happen (precursor); direct comprehensive book gap | PhET Energy Skate Park; distinguish transfer from disappearance |
+| SCI-EN-007 | Temperature | Hot and Cold — candidate title unresolved; Temperature — Penny Dowdy (edition pending) | Compare room-temperature and cool water with thermometer; no hot liquids |
+| SCI-EN-008 | Heat transfer | Heat — Darlene R Stille (title/edition pending); direct verified book gap | Compare safe insulating materials; conduction, convection, radiation later |
+| SCI-EN-009 | Phase changes | What Is the World Made Of? — Kathleen Weidner Zoehfeld; A Drop of Water — Walter Wick | Ice melting and condensation; PhET States of Matter: Basics |
+| SCI-EN-010 | Efficiency | The Boy Who Harnessed the Wind — William Kamkwamba and Bryan Mealer (engineering context only); direct book gap | Compare useful output and input in a model; later ratios |
+| SCI-EN-011 | Thermodynamics | Direct child book gap; OpenStax Physics/Chemistry later | Energy transfer and thermal equilibrium precursors; formal laws later |
+| Additional book leads The Sun Is Kind of a Big Deal — Nick Seluk; The Magic School Bus and the Electric Field Trip — Joanna Cole; The Solar System — candidate series not exact; The Boy Who Harnessed the Wind picture-book edition; all related extensions, not new registry IDs. Digital discovery routes [https://phet.colorado.edu/](https://phet.colorado.edu/) ; [https://www.eia.gov/kids/](https://www.eia.gov/kids/) ; [https://www.exploratorium.edu/](https://www.exploratorium.edu/) ; [https://mnre.gov.in/](https://mnre.gov.in/) ; [https://openstax.org/](https://openstax.org/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) . Visual art candidates Joseph Wright of Derby An Experiment on a Bird in the Air Pump (parent preview for distressing animal context; history of experiment, not energy evidence), J M W Turner Rain, Steam and Speed (steam transport context), traditional Indian solar drying and pottery photographs, museum steam engine diagrams. Music/audio leads recordings of wind turbines, water wheels and instruments; energy transfer in sound, no forced musical work. Indian contexts rooftop solar, solar cookers (observe with adult), wind farms in Tamil Nadu, insulated tiffin boxes, drying clothes, bicycle motion, cooking and ice melting. News discovery themes renewable power, energy storage, efficient buildings, clean cooking; no dated articles verified. No mains electricity, hot liquids, flames, pressurized containers or unsafe experiments. Exact editions, free title links, individual videos/audio/art/news, licensing and developmental suitability pending; direct gaps power, conservation, heat transfer, efficiency and thermodynamics retained. Light, sound and electricity treated as related themes, not invented EN IDs. 73/137 science IDs inspected or gap-marked (53.3%); combined 467/531 (87.9%). Next SCI-WE-001–016. No code changes. |  |  |  |
+
+## Science — waves and electromagnetism SCI-WE-001–016 initial audit
+
+Correction to prior chat roadmap: WE registry rows are waves/electromagnetism, not weather/environment. Exact labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Provisional leads, not freshly verified; reconcile prior sound/light/electricity batches.
+
+| ID | Exact concept | Book candidate / gap | Exploration / digital lead |
+| --- | --- | --- | --- |
+| SCI-WE-001 | Vibration | Sounds All Around — Wendy Pfeffer | Observe plucked rubber band or instrument string |
+| SCI-WE-002 | Sound | Sounds All Around | PhET Sound Waves; sound through materials |
+| SCI-WE-003 | Pitch | The Science of Sound — candidate title unresolved; Sounds All Around (related) | Compare piano notes, string lengths; distinguish loudness |
+| SCI-WE-004 | Light | Light Is All Around Us — Wendy Pfeffer | Shadows and illumination; no direct Sun viewing |
+| SCI-WE-005 | Reflection | Light Is All Around Us (related) | Mirror and reflected light; PhET Bending Light |
+| SCI-WE-006 | Refraction | A Drop of Water — Walter Wick (related); direct book gap | Pencil in water; PhET Bending Light |
+| SCI-WE-007 | Lenses | The Way Things Work Now — David Macaulay (related) | Magnifier indoors; PhET Geometric Optics; no focusing sunlight |
+| SCI-WE-008 | Wave properties | Direct child book gap | PhET Wave on a String; compare wavelength and frequency later |
+| SCI-WE-009 | Charge | The Magic School Bus and the Electric Field Trip — Joanna Cole (related) | Static balloon demonstration, adult supervision and toddler choking precautions |
+| SCI-WE-010 | Current | The Magic School Bus and the Electric Field Trip | PhET Circuit Construction Kit DC; distinguish current and energy |
+| SCI-WE-011 | Voltage | Direct child book gap | Virtual circuit potential difference; formal explanation later |
+| SCI-WE-012 | Resistance | Direct child book gap | Virtual circuit comparison; avoid heating wires |
+| SCI-WE-013 | Circuits | The Magic School Bus and the Electric Field Trip; The Way Things Work Now | Virtual circuits or adult-supervised enclosed low-voltage educational kit |
+| SCI-WE-014 | Magnetism | What Makes a Magnet? — Franklyn M Branley | Observe compass and magnet; no small loose magnets around toddler |
+| SCI-WE-015 | Induction | The Way Things Work Now (related); direct child book gap | PhET Faraday's Law; generator demonstration video |
+| SCI-WE-016 | Electromagnetic spectrum | The Magic School Bus Inside a Hurricane (not direct; exclude as mapping); direct child book gap | NASA Tour of the Electromagnetic Spectrum, parent-selected; visible rainbow precursor |
+| Discovery routes [https://phet.colorado.edu/](https://phet.colorado.edu/) ; [https://www.exploratorium.edu/](https://www.exploratorium.edu/) ; [https://science.nasa.gov/ems/](https://science.nasa.gov/ems/) ; [https://www.physicsclassroom.com/](https://www.physicsclassroom.com/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) ; [https://openstax.org/](https://openstax.org/) . Exact simulation versions and access pending. Art candidates Georges Seurat A Sunday on La Grande Jatte (colour perception), Claude Monet Rouen Cathedral series (changing illumination), traditional Indian mirror-work textiles (reflection), historical Newton prism diagrams (dispersion), Kandinsky Impression III (Concert) (cross-sensory artistic interpretation, not physics evidence). Music/audio candidates bansuri, veena, mridangam and piano recordings for pitch/timbre/vibration; bird calls and spectrograms; exact recordings and rights pending. Indian encounters rainbow, spectacles, mirrors, kolam colour, musical instruments, compass, doorbell, solar panels and household electrical safety. News discovery themes radio astronomy, optical communications, hearing technology, renewable generators; no dated articles verified. No mains electricity, electrical lines, lasers, direct solar viewing, loose button cells or small magnets. Direct book gaps and advanced-band distinctions retained. Exact editions, free title links, videos/audio/art/news, licensing and suitability pending. 89/137 science IDs inspected or gap-marked (65.0%); combined 483/531 (91.0%). Next SCI-ES-001–018; retrieve actual labels before naming strand. No code changes. |  |  |  |
+
+## Science — Earth and space SCI-ES-001–018 initial audit
+
+Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Reconcile earlier geology, monsoon, ocean, astronomy and climate batches. Provisional discovery leads, not freshly verified.
+
+| ID | Exact concept | Book candidates | Encounter / digital discovery |
+| --- | --- | --- | --- |
+| SCI-ES-001 | Soil | Dirt: The Scoop on Soil — Natalie M Rosinsky; Under Your Feet — RHS/DK (edition pending) | Compare soil texture and drainage safely |
+| SCI-ES-002 | Rocks | A Rock Is Lively — Dianna Hutts Aston; If You Find a Rock — Peggy Christian | Observe local rocks, avoid unknown dust |
+| SCI-ES-003 | Minerals | A Rock Is Lively (related); Rocks and Minerals — DK (edition pending) | Compare lustre and hardness using safe specimens |
+| SCI-ES-004 | Rock cycle | The Rock Factory — Jacqui Bailey | Model processes with drawings; distinguish rock types |
+| SCI-ES-005 | Water cycle | Water Is Water — Miranda Paul; The Drop in My Drink — Meredith Hooper | Observe evaporation and condensation; USGS water cycle diagrams |
+| SCI-ES-006 | Weather | The Cloud Book — Tomie dePaola; The Kids' Book of Weather Forecasting — Mark Breen and Kathleen Friestad | Rain gauge, wind vane, IMD observations; monsoon and ITCZ extensions |
+| SCI-ES-007 | Climate | The Magic School Bus and the Climate Challenge — Joanna Cole; The Tantrum That Saved the World — Megan Herbert and Michael E Mann (parent preview) | Compare long-term patterns with daily weather; NASA climate resources |
+| SCI-ES-008 | Atmosphere | The Air We Breathe — candidate title unresolved; direct comprehensive child book gap | Atmospheric layers, air pressure and circulation; UCAR Center for Science Education |
+| SCI-ES-009 | Plate tectonics | The Street Beneath My Feet — Charlotte Guillain (related); The Pebble in My Pocket — Meredith Hooper (related); direct plate tectonics book gap | USGS plate maps; slow movement, not floating on liquid magma |
+| SCI-ES-010 | Geological time | The Pebble in My Pocket; Older Than the Stars — Karen C Fox (cosmic context) | Timeline scale; distinguish Earth age and universe age |
+| SCI-ES-011 | Fossils | Fossil — Bill Thomson (wordless fiction, not evidence); Fossils Tell of Long Ago — Aliki | Smithsonian fossil collections; observe replicas |
+| SCI-ES-012 | Day and night | What Makes Day and Night — Franklyn M Branley | Globe and lamp model; no direct Sun viewing |
+| SCI-ES-013 | Seasons | The Reasons for Seasons — Gail Gibbons | Tilted globe model; compare Tamil seasonal patterns with temperate examples |
+| SCI-ES-014 | Moon phases | The Moon Seems to Change — Franklyn M Branley; Moon! Earth's Best Friend — Stacy McAnulty (related) | Moon observation journal; distinguish phases from eclipses |
+| SCI-ES-015 | Solar system | The Magic School Bus Lost in the Solar System — Joanna Cole; The Planets — Gail Gibbons (edition currency check) | NASA Solar System Exploration; scale distances and sizes separately |
+| SCI-ES-016 | Stars | The Stuff of Stars — Marion Dane Bauer; Zoo in the Sky — Jacqueline Mitton (constellations) | Star observation; distinguish constellation patterns from physical groups |
+| SCI-ES-017 | Galaxies | There's a Hole in My Galaxy — Ananya Dasgupta (related); The Mysteries of the Universe — Will Gater (shared reference) | NASA galaxy imagery; distinguish solar system and galaxy |
+| SCI-ES-018 | Cosmology | The Stuff of Stars; Older Than the Stars | Big Bang as expansion of space, not explosion into preexisting space; advanced evidence later |
+| Digital discovery routes [https://www.usgs.gov/](https://www.usgs.gov/) ; [https://www.imd.gov.in/](https://www.imd.gov.in/) ; [https://scied.ucar.edu/](https://scied.ucar.edu/) ; [https://science.nasa.gov/](https://science.nasa.gov/) ; [https://spaceplace.nasa.gov/](https://spaceplace.nasa.gov/) ; [https://www.isro.gov.in/](https://www.isro.gov.in/) ; [https://www.esa.int/kids/en/home](https://www.esa.int/kids/en/home) ; [https://learninglab.si.edu/](https://learninglab.si.edu/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) ; [https://www.incois.gov.in/](https://www.incois.gov.in/) . Exact lesson links and rights pending. Visual art candidates Van Gogh The Starry Night (artistic sky), John Constable cloud studies (weather observation), Hiroshige Sudden Shower over Shin-Ohashi Bridge and Atake (rain and human life), Hokusai Great Wave (ocean art not tsunami evidence), historical Indian astronomical instruments and Chandrayaan imagery (exact assets pending). Music/audio candidates Amritavarshini raga recordings (cultural rain association not causal), Vivaldi Four Seasons, Holst The Planets (artistic/astrological inspiration not astronomy), thunder and rain field recordings; exact recordings pending. Indian contexts northeast monsoon Chennai, ITCZ and seasonal winds, Pallikaranai drainage, Deccan basalt, Ariyalur fossils, Karthigai/Krittika sky traditions, Jantar Mantar, Chandrayaan and Aditya-L1. News discovery themes monsoon variability, extreme rainfall, marine heatwaves, lunar science, solar observations and fossil discoveries; no dated articles verified. Direct book gaps atmosphere and plate tectonics, exact editions, free title-level links, multimedia assets, news dates, rights and developmental suitability pending. No direct solar viewing or storm exposure. 107/137 science IDs inspected or gap-marked (78.1%); combined 501/531 (94.4%). Next SCI-HB-001–011. No code changes. |  |  |  |
+
+## Science — human biology SCI-HB-001–011 initial audit
+
+Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Reconcile prior anatomy, health, senses, food and growth batches. Provisional discovery leads, not freshly verified.
+
+| ID | Exact concept | Book candidates | Encounter / digital discovery |
+| --- | --- | --- | --- |
+| SCI-HB-001 | Senses | My Five Senses — Aliki; The Listening Walk — Paul Showers | Notice sounds, textures and colours; include balance and body-position senses, accessible alternatives |
+| SCI-HB-002 | Movement | The Busy Body Book — Lizzy Rockwell; The Way We Work — David Macaulay | Observe joints and muscles during ordinary movement; no strenuous tests |
+| SCI-HB-003 | Digestion | The Magic School Bus Inside the Human Body — Joanna Cole; What Happens to a Hamburger? — Paul Showers | Trace food journey; adapt examples to vegetarian meals |
+| SCI-HB-004 | Breathing | The Way We Work; The Magic School Bus Inside the Human Body | Observe comfortable breathing; no breath-holding challenges |
+| SCI-HB-005 | Circulation | Hear Your Heart — Paul Showers; The Way We Work | Notice heartbeat at rest and after ordinary movement, not diagnostic |
+| SCI-HB-006 | Nervous system | Your Fantastic Elastic Brain — JoAnn Deak (parent preview, avoid overstated brain claims); The Way We Work | Brain, spinal cord and nerves; sensory response and coordination |
+| SCI-HB-007 | Immunity | Germs Make Me Sick! — Melvin Berger; The Magic School Bus Inside Ralphie — Joanna Cole | Handwashing and immune defenses; distinguish microbes from pathogens, no culturing |
+| SCI-HB-008 | Growth | The Growing Story — Ruth Krauss; The Busy Body Book (related) | Observe changing abilities over time, no body comparisons or ranking |
+| SCI-HB-009 | Reproduction | It's Not the Stork! — Robie H Harris (parent preview); What Makes a Baby — Cory Silverberg | Accurate age-appropriate anatomy and development, privacy and family diversity; parent-led |
+| SCI-HB-010 | Homeostasis | The Way We Work (related); direct child book gap | Observe ordinary sweating and thirst; later feedback regulation; no heat/dehydration experiments |
+| SCI-HB-011 | Nutrition | Good Enough to Eat — Lizzy Rockwell; Food Anatomy — Julia Rothman (food context) | Explore diverse foods and nutrients without moral labels, calorie tracking or weight focus |
+| Digital discovery routes [https://kidshealth.org/](https://kidshealth.org/) ; [https://medlineplus.gov/](https://medlineplus.gov/) ; [https://www.nigms.nih.gov/](https://www.nigms.nih.gov/) ; [https://www.niddk.nih.gov/](https://www.niddk.nih.gov/) ; [https://www.who.int/](https://www.who.int/) ; [https://www.nin.res.in/](https://www.nin.res.in/) ; [https://www.ncert.nic.in/](https://www.ncert.nic.in/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) . Exact child-facing pages and rights pending. Additional book leads Illuminatomy — Kate Davies/Carnovsky; Human Body Theater — Maris Wicks; The Human Body: A Pop-Up Guide to Anatomy — exact edition pending. Visual art candidates Leonardo da Vinci anatomical drawings (parent preview), Muybridge animal motion photographs, Bharatanatyam posture and gesture photography, anatomical museum diagrams. Audio leads heartbeat and breathing recordings from educational sources, instrument sounds for hearing, rhythmic movement music; exact assets pending. Indian contexts vegetarian thali, idli fermentation (cross-link LS016), dal and greens, dance, outdoor play, handwashing and family growth stories. News discovery themes vaccine research, accessible health technology, nutrition science and public health; no dated articles verified. No medical diagnosis, personal health disclosure, body shaming, forced sensory tasks or unsafe experiments. Direct homeostasis book gap and indirect mappings retained. Exact editions, individual free links/videos/audio/art/news, licensing and developmental suitability pending. 118/137 science IDs inspected or gap-marked (86.1%); combined 512/531 (96.4%). Next SCI-SI-001–019. No code changes. |  |  |  |
+
+## Science — scientific inquiry SCI-SI-001–019 initial audit and mathematics/science closeout
+
+Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff1fabf1881b7bbcbd358ae1a3c92">Master Mathematics & Science Concept Registry — Extracted Baseline v0.1</mention> . Provisional discovery leads, not freshly verified. Preserve internal inquiry pedagogy; these disciplinary concepts do not create a duplicate visible thinking-practices layer or mandatory scientific method sequence.
+
+| ID | Exact concept | Book candidate / gap | Encounter / exploration |
+| --- | --- | --- | --- |
+| SCI-SI-001 | Observation | What Is a Scientist? — Barbara Lehn; The Listening Walk — Paul Showers | Describe before interpreting |
+| SCI-SI-002 | Classification | The Button Box — Margarette S Reid (precursor); Animalium — Jenny Broom | Group leaves by observable features |
+| SCI-SI-003 | Measurement | Measuring Penny — Loreen Leedy | Compare lengths with consistent units |
+| SCI-SI-004 | Questions | The Why-Why Girl — Mahasweta Devi; What Is a Scientist? | Preserve authentic child questions |
+| SCI-SI-005 | Predictions | What Is a Scientist? (related) | Predict toy ramp outcome before observing |
+| SCI-SI-006 | Hypotheses | Ada Twist, Scientist — Andrea Beaty (related); direct explanatory hypothesis book gap | Propose testable explanation, distinguish prediction |
+| SCI-SI-007 | Variables | The Great Graph Contest — Loreen Leedy (precursor); direct gap | Change one ramp feature while holding others constant |
+| SCI-SI-008 | Comparison | Actual Size — Steve Jenkins | Compare with shared reference |
+| SCI-SI-009 | Controls | Direct child book gap | Compare otherwise similar paper gliders; distinguish control condition and controlled variables |
+| SCI-SI-010 | Sampling | Direct child book gap | Observe selected garden quadrats without disturbing organisms; limits of sample |
+| SCI-SI-011 | Repeatability | The Most Magnificent Thing — Ashley Spires (iteration analogy only); direct gap | Repeat safe toy ramp measurement, record differences |
+| SCI-SI-012 | Data representation | The Great Graph Contest; Tally O'Malley — Stuart J Murphy | Represent rainfall in table and graph |
+| SCI-SI-013 | Uncertainty | Direct child book gap | Compare repeated measurements and instrument resolution |
+| SCI-SI-014 | Models | The Way Things Work Now — David Macaulay | Compare model and actual object, note limitations |
+| SCI-SI-015 | Evidence | The Watcher — Jeanette Winter; Snowflake Bentley — Jacqueline Briggs Martin | Connect claims to observations, distinguish testimony and inference |
+| SCI-SI-016 | Explanation | The Librarian Who Measured the Earth — Kathryn Lasky (related) | Explain using evidence and mechanisms, acknowledge unknowns |
+| SCI-SI-017 | Argument | The True Story of the 3 Little Pigs! — Jon Scieszka (perspective precursor only); direct scientific argument book gap | Compare competing explanations respectfully |
+| SCI-SI-018 | Revision | The Most Magnificent Thing (design analogy); The Book of Mistakes — Corinna Luyken (creative analogy) | Revise explanation when evidence changes |
+| SCI-SI-019 | Scientific ethics | The Watcher (related); One Plastic Bag — Miranda Paul (ethical context); direct comprehensive book gap | Respect living organisms, report honestly, consent and privacy |
+| Digital discovery routes [https://www.exploratorium.edu/](https://www.exploratorium.edu/) ; [https://www.sciencebuddies.org/](https://www.sciencebuddies.org/) ; [https://phet.colorado.edu/](https://phet.colorado.edu/) ; [https://codap.concord.org/](https://codap.concord.org/) ; [https://learninglab.si.edu/](https://learninglab.si.edu/) ; [https://nrich.maths.org/](https://nrich.maths.org/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) . Exact lessons and rights pending. Art/scientific imagery candidates Maria Sibylla Merian insect studies, Galileo lunar drawings, Snowflake Bentley photomicrographs, Anna Atkins cyanotypes, Florence Nightingale polar-area diagram (parent context); exact objects and assets pending. Audio leads bird-call comparison and field recordings; music as optional observation/interpretation context, not evidence of unrelated scientific claims. Indian encounters dragonfly near water, monsoon rain gauge, idli fermentation, balcony biodiversity, paper gliders, shadow observations, safe plant growth observations. News discovery themes new species, changing scientific explanations, replication and corrections, citizen science; no dated articles verified. Preserve child-led questions, parent discretion, no forced experiments or answers, no unsafe testing, no private data disclosure. Exact editions, free title links, individual videos/audio/art/news, licensing and developmental suitability pending. |  |  |  |
+
+### Initial registry audit closeout
+
+Science LS16/16, EC12/12, MT20/20, FM14/14, EN11/11, WE16/16 (waves/electromagnetism), ES18/18, HB11/11, SI19/19 =137/137. Mathematics 394/394. Combined 531/531 initially inspected or gap-marked. This is NOT verified resource coverage, approved mappings, or complete Atlas coverage. Next: retrieve actual Atlas navigation labels and reconcile overlapping disciplinary IDs, then audit remaining knowledge areas by exact source IDs; prioritize language/literature and other undercovered domains. Maintain gap ledger, deduplicate, verify exact assets/editions and per-use rights, distinguish direct from precursor/analogy and age bands. Research/report only, no code changes.
 </content>
 </page>

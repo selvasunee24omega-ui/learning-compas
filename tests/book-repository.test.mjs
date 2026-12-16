@@ -11,10 +11,11 @@ test('the Notion book repository stays a set of discovery candidates', () => {
   assert.ok(repo.records.length > 500)
 })
 
-test('every repository book linked to a concept names a real Atlas maths concept', () => {
-  const linked = repo.records.filter(r => r.conceptId)
+test('every repository book linked to a concept names a real Atlas concept', () => {
+  const linked = repo.records.filter(r => r.conceptIds)
   assert.ok(linked.length > 150)
-  for (const r of linked) assert.ok(ids.has(r.conceptId), r.conceptId)
+  for (const r of linked) for (const id of r.conceptIds) assert.ok(ids.has(id), id)
+  assert.ok(linked.some(r => r.conceptIds.some(id => id.startsWith('science:'))), 'science concepts are linked')
 })
 
 test('repository links are https only and records have titles', () => {

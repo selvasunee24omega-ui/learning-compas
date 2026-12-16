@@ -27,13 +27,20 @@ for (const raw of text.split('\n')) {
     if (!cells.length || cells.every(c => /^:?-{2,}:?$/.test(c))) continue
     const first = plain(cells[0])
     if (skip.test(first) || /^(concept id|title|resource|book|source|id)$/i.test(first)) continue
+    // Concept-mapped rows: maths (N/A/G/M/D/L/R/X + two digits) and science (SCI-XX-nnn); several books may share a cell.
     const math = first.match(/^([NAGMDLRX])(\d{2})$/)
-    if (math) {
-      const book = plain(cells[2] ?? '')
-      if (!book || /direct book gap/i.test(book)) continue
-      const { title, by } = splitTitle(book.replace(/\s*\((related|.*analogy.*)\)\s*$/i, ''))
-      const conceptId = 'math:' + math[1] + math[2]
-      records.push({ title, by, themes: plain(cells[1] ?? ''), activity: plain(cells[3] ?? ''), conceptId: known.has(conceptId) ? conceptId : undefined, related: /\(related/i.test(book) || undefined, section, sub })
+    const sci = first.match(/^(SCI-[A-Z]{2}-\d{3})$/)
+    if (math || sci) {
+      const conceptId = math ? 'math:' + math[1] + math[2] : 'science:' + sci[1]
+      for (const raw of plain(cells[2] ?? '').split(/\s*;\s*/)) {
+        const book = raw.trim()
+        if (!book || /book gap|^direct|^\(|precursor only\)$/i.test(book) && !book.includes(' — ')) continue
+        if (/direct (comprehensive )?(book )?gap/i.test(book)) continue
+        const related = /\((related|[^)]*precursor[^)]*|[^)]*coverage pending[^)]*)\)/i.test(book) || undefined
+        const { title, by } = splitTitle(book.replace(/\s*\([^)]*\)\s*$/g, '').replace(/\s*\([^)]*\)\s*$/g, ''))
+        if (!title) continue
+        records.push({ title, by, themes: plain(cells[1] ?? ''), activity: plain(cells[3] ?? ''), conceptId: known.has(conceptId) ? conceptId : undefined, related, section, sub })
+      }
       continue
     }
     const href = links(cells.join(' | ')).find(u => !/notion\.(so|com)/.test(u))
@@ -63,10 +70,13 @@ for (const raw of text.split('\n')) {
 // One record per title and author; keep the richest.
 const byKey = new Map()
 for (const r of records) {
+  r.conceptIds = r.conceptId ? [r.conceptId] : []
+  delete r.conceptId
+  if (/unresolved|unverified title|do not publish/i.test((r.by ?? '') + ' ' + r.title)) continue     // leads the founder has not resolved
   const k = (r.title + '|' + (r.by ?? '')).toLowerCase().replace(/[^a-z0-9|]+/g, ' ').trim()
   const prev = byKey.get(k)
   if (!prev) byKey.set(k, r)
-  else byKey.set(k, { ...prev, ...Object.fromEntries(Object.entries(r).filter(([, v]) => v)), themes: [prev.themes, r.themes].filter(Boolean).join(' · ') || undefined, conceptId: prev.conceptId ?? r.conceptId })
+  else byKey.set(k, { ...prev, ...Object.fromEntries(Object.entries(r).filter(([, v]) => v)), themes: [...new Set([prev.themes, r.themes].filter(Boolean))].join(' · ') || undefined, conceptIds: [...new Set([...(prev.conceptIds ?? []), ...(r.conceptIds ?? [])])] })
 }
 // Prose fragments and bare links that the table parser picked up as titles stay in Notion.
 const isTitle = r => r.title && r.title.length <= 90 && !/https?:|\bsame\b|^[a-z]/.test(r.title) && !/[.;]$/.test(r.title)
@@ -76,5 +86,7 @@ writeFileSync(new URL('../content/generated/book-repository.json', import.meta.u
   status: 'discovery candidates: edition, ISBN, rights and developmental fit pending; not approved for families',
   records: out,
 }) + '\n')
-const math = out.filter(r => r.conceptId)
-console.log('book repository:', out.length, 'records;', math.length, 'linked to', new Set(math.map(r => r.conceptId)).size, 'maths concepts;', out.filter(r => r.href).length, 'with links')
+for (const r of out) if (!r.conceptIds.length) delete r.conceptIds
+const linked = out.filter(r => r.conceptIds)
+const count = p => new Set(linked.flatMap(r => r.conceptIds).filter(id => id.startsWith(p))).size
+console.log('book repository:', out.length, 'records;', linked.length, 'linked to', count('math:'), 'maths and', count('science:'), 'science concepts;', out.filter(r => r.href).length, 'with links')

@@ -9,7 +9,7 @@ import type { ReactNode } from 'react'
 import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRight, ChevronUp, ExternalLink, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Puzzle, Save, Telescope } from 'lucide-react'
 import { findDeepContent, type DeepContent } from './inquiry-content'
 import { conceptBase, type ConceptBase } from './concept-base'
-import { composeLiveWonder, findLiveReading, keptLiveWonder } from './live-wonder'
+import { composeLiveWonder, conceptBooks, findLiveReading, keptLiveWonder } from './live-wonder'
 import { problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
@@ -67,6 +67,9 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
   const registryProblems = problemsFor(pblConcept)
   const registryProjects = projectsFor(pblConcept)
   const linkedResources = resourcesFor(pblConcept)
+  // Books the founder's Notion repository maps to this concept, not already on the page.
+  const shownTitles = new Set((deep?.reading ?? []).flatMap(g => g.items.map(i => i.title.toLowerCase())))
+  const repoBooks = conceptBooks(pblConcept).filter(b => !shownTitles.has(b.title.toLowerCase())).slice(0, 6)
   const isLive = !packed && Boolean(deep)
   const [liveReading, setLiveReading] = useState<'idle' | 'finding' | 'none'>('idle')
   async function findReading() {
@@ -284,6 +287,15 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
       <button type="button" className="button" disabled={liveReading === 'finding'} onClick={findReading}>{liveReading === 'finding' ? 'Looking…' : 'Find books and stories'}</button>
       {liveReading === 'none' && <p className="step-hint">Nothing checkable was found this time.</p>}
     </div></div>}
+    {repoBooks.length > 0 && <Fold id="read-repository" title="From our reading repository" icon={<BookOpen size={20}/>} open={!open.has('closed:repo')} onToggle={() => toggle('closed:repo')}>
+      <p className="step-hint">Books your Notion repository links to this concept. Discovery candidates: edition and fit not yet checked.</p>
+      <ul className="read-list">{repoBooks.map(b => <li key={b.id}>
+        <span className="read-cover" aria-hidden="true"><BookOpen size={22}/></span>
+        <div><strong>{b.title}</strong>{b.by && <span className="read-by">{b.by}</span>}{b.activity && <p>To try alongside: {b.activity}</p>}
+          <div className="read-actions">{b.href?.startsWith('https://') ? <a className="text-link" href={b.href} target="_blank" rel="noopener noreferrer">Explore <ExternalLink size={14}/></a> : <span className="read-kind">Find it at a library or bookshop</span>}
+          <button type="button" className="read-keep" aria-pressed={shelf.includes(b.title)} aria-label={(shelf.includes(b.title) ? 'Remove from' : 'Keep on') + ' our reading shelf: ' + b.title} onClick={() => keep(b.title)}>{shelf.includes(b.title) ? <BookmarkCheck size={18}/> : <Bookmark size={18}/>}</button></div>
+        </div></li>)}</ul>
+    </Fold>}
     {deep.reading.map(group => <Fold key={group.title} id={'read-' + group.title} title={group.title} icon={<BookOpen size={20}/>} open={!open.has('closed:' + group.title)} onToggle={() => toggle('closed:' + group.title)}>
       {group.intro && <p className="step-hint">{group.intro}</p>}
       <ul className="read-list">{group.items.map(item => <li key={item.title}>
@@ -399,7 +411,9 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
         : atlas?.vocabulary.terms.length ? <><p className="word-list">{atlas.vocabulary.terms.join(' · ')}</p>{atlas.vocabulary.example && <p className="step-hint">“{atlas.vocabulary.example}”</p>}</> : gap('words')}
     </Tool>
     <Tool id="read" icon={<BookOpen size={20}/>} title="Read & Discover" sub="Books, stories and reference materials." open={open} toggle={toggle}>
-      {deep ? <><p>Picture books, knowledge books, free libraries, field guides and poetry connected to this wonder.</p><button type="button" className="text-link" onClick={() => setView('read')}>Open the reading list <ArrowRight size={16}/></button></> : list(toolkit.read, 'books or stories')}
+      {deep ? <><p>Picture books, knowledge books, free libraries, field guides and poetry connected to this wonder.</p><button type="button" className="text-link" onClick={() => setView('read')}>Open the reading list <ArrowRight size={16}/></button></>
+        : repoBooks.length ? <><p className="step-hint">From our reading repository · discovery candidates, not yet checked</p><ul className="tool-list stack-list">{repoBooks.map(b => <li key={b.id}><strong>{b.title}</strong>{b.by && <span>{b.by}</span>}</li>)}</ul></>
+        : list(toolkit.read, 'books or stories')}
     </Tool>
     <Tool id="observe" icon={<Telescope size={20}/>} title="Observe & Experience" sub="Discover through real-world encounters." open={open} toggle={toggle}>
       {parent?.tryTogether && <p>{parent.tryTogether}</p>}

@@ -397,3 +397,14 @@ The founder agreed that common activity ideas (a bottle rain gauge, testing what
 Claude drafted 18 everyday problems and 6 projects for ages 6–9 in LLC's own words, mapped to the Atlas concepts of the LLC-45 pilot encounters. They cover maths, science, kolam, the paper bridge, rhythm and story prediction, and are labelled as drafted by Claude for founder review.
 
 No problems were written for the four relationship and self-inquiry encounters (listening, repair, sensory noticing, private reflection). The Atlas D09/D12 safeguards keep those to their own authored invitations.
+
+## 2026-12-16 · Maths and science books from the Notion repository on every wonder
+
+The founder's Notion book repository now maps science concepts to books (SCI-EC to SCI-SI, alongside the earlier maths tables). The importer:
+
+- reads both kinds of table, splits cells that hold several books, and lets one book serve several concepts;
+- leaves out titles the founder marked as unresolved.
+
+Result: 753 records, linked to 295 maths and 120 science concepts.
+
+Read & Discover now shows "From our reading repository" for any wonder whose concept has books there, with any activity the repository pairs with each book. Books already on the page are not repeated. They remain discovery candidates (edition and fit not yet checked) and stay in the founder preview.

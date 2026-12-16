@@ -23,15 +23,18 @@ export function claudeSample(): Promise<Sample | null> {
 }
 
 // The founder's Notion book repository (discovery candidates), founder preview only.
-type Book = { id: string; title: string; by?: string; kind?: string; themes?: string; activity?: string; href?: string; conceptId?: string; section?: string }
+type Book = { id: string; title: string; by?: string; kind?: string; themes?: string; activity?: string; href?: string; conceptIds?: string[]; section?: string }
 const books: Book[] = import.meta.env.VITE_FOUNDER_PREVIEW === '1'
   ? Object.values(import.meta.glob<{ records: Book[] }>('../content/generated/book-repository.json', { eager: true, import: 'default' }))[0]?.records ?? []
   : []
 const stop = new Set('the and for with from that this what why how does when where which who are was were have has into about your our their them they you can could would will a an of to in on at is it as by or be do'.split(' '))
 const terms = (s: string) => s.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter(w => w.length > 3 && !stop.has(w)).map(w => w.replace(/(ies|es|s)$/, ''))
+/** The books the founder's repository maps to this concept (discovery candidates). */
+export const conceptBooks = (conceptId?: string) => conceptId ? books.filter(b => b.conceptIds?.includes(conceptId)) : []
+
 /** Repository books for a wonder: the concept's own maths books first, then the best word matches. */
 export function repositoryBooks(words: string, atlas?: ConceptBase, max = 24): Book[] {
-  const own = atlas ? books.filter(b => b.conceptId === atlas.conceptId) : []
+  const own = atlas ? books.filter(b => b.conceptIds?.includes(atlas.conceptId)) : []
   const wanted = new Set([...terms(words), ...(atlas ? terms([atlas.label, ...(atlas.aliases ?? []), ...atlas.vocabulary.terms].join(' ')) : [])])
   if (!wanted.size) return own.slice(0, max)
   const scored = books.filter(b => !own.includes(b)).map(b => {
