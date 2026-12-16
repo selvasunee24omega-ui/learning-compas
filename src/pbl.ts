@@ -36,6 +36,7 @@ export const watchListenFor = (conceptId?: string) => rank(watchListen, conceptI
 
 // Spoken family games (founder request, 16 Dec 2026; draft, founder preview). The whole collection is at #games,
 // reached from "Inspire me" on Today; a wonder offers a game only when the game is mapped to its concept.
-export type Game = { id: string; title: string; group: string; invite: string; how: string; gentler: string; further: string; conceptIds: string[]; note?: string; credit?: string }
+export type Game = { id: string; title: string; group: string; invite: string; how: string; gentler: string; further: string; conceptIds: string[]; note?: string; credit?: string; deck: 'secret' | 'four' | 'lean' | 'turns' | 'reveal' | 'plain' | 'none'; cards?: GameCard[]; cardAsk?: string; moreLabel?: string }
+export type GameCard = { t: string; list?: string[]; more?: string; fresh?: boolean }
 export const games: Game[] = preview ? Object.values(import.meta.glob<{ records: Game[] }>('../content/staging/registries/games.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
 export const gamesFor = (conceptId?: string) => rank(games, conceptId)

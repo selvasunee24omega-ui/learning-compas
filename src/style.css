@@ -579,8 +579,38 @@ a.growing span{color:var(--forest-ink)}
 .shelf-search input{flex:1;min-width:0;border:0;background:none;font:16px/1.4 var(--sans);color:var(--forest-ink);outline:none;padding:10px 0}
 .shelf-art-video{background:var(--little-sunshine);height:120px}
 
-/* Games (Inspire me): existing page, row and button styles; only spacing is new. */
-.game-page{max-width:560px;display:grid;gap:18px}
-.game-page p{margin:0}
-.game-page .page-heading p:last-child{margin-top:12px}
+/* Games (Inspire me): a shelf of game cards per kind, and a pile of cards to draw from. Founder palette only. */
+.game-page{max-width:560px;display:grid;gap:20px}
+.game-page>p{margin:0}
+.game-page .page-heading{margin-bottom:0}
 .games-link{min-height:48px}
+.tone-words{--tone:var(--lavender-mist)}.tone-stories{--tone:var(--little-sunshine)}.tone-noticing{--tone:var(--open-sky)}
+.tone-fact{--tone:var(--olive-mist)}.tone-listening{--tone:var(--warm-earth)}.tone-languages{--tone:var(--quiet-lavender)}.tone-heart{--tone:#F3E1DD}
+.game-tile{flex:0 0 150px;scroll-snap-align:start;min-width:0}
+.game-tile a{display:flex;flex-direction:column;height:100%;min-height:214px;padding:16px;border-radius:18px;background:var(--tone);color:var(--forest-ink);text-decoration:none}
+.game-tile a:hover strong{text-decoration:underline}
+.game-tile svg{color:var(--deep-plum);margin-bottom:auto}
+.game-tile strong{font:600 1.08rem/1.25 var(--sans);margin:18px 0 6px;overflow-wrap:anywhere}
+.game-tile span{font-size:.9rem;line-height:1.4}
+.games-inspire{margin-bottom:28px;max-width:560px}
+.game-pile{position:relative;margin:4px 6px 10px 0}
+.game-pile::before,.game-pile::after{content:"";position:absolute;inset:0;border-radius:24px;background:var(--tone);border:1px solid rgba(52,68,60,.14)}
+.game-pile::before{transform:rotate(1.6deg) translate(6px,6px)}.game-pile::after{transform:rotate(-1deg) translate(-1px,5px)}
+.game-card{position:relative;z-index:1;min-height:250px;padding:22px;border-radius:24px;background:var(--tone);border:1px solid rgba(52,68,60,.14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;animation:game-draw .32s ease-out}
+@keyframes game-draw{from{transform:translate(14px,10px) rotate(2deg);opacity:.4}}
+@media (prefers-reduced-motion:reduce){.game-card{animation:none}}
+.game-card p{margin:0}
+.game-ask{font-size:.98rem;color:#50604F}
+.game-big{font:600 1.6rem/1.3 var(--sans);color:var(--forest-ink);overflow-wrap:anywhere}
+.game-card button{min-height:48px;padding:0 18px;border-radius:16px;border:1px solid var(--deep-plum);background:var(--still-white);color:var(--deep-plum);font:600 1rem/1.2 var(--sans)}
+.game-four{list-style:none;margin:0;padding:0;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.game-four li{background:var(--still-white);border-radius:16px;min-height:72px;display:grid;place-items:center;font:600 1.2rem/1.2 var(--sans)}
+.game-avoid{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;margin:0;padding:0}
+.game-avoid li{background:var(--still-white);border-radius:12px;padding:6px 14px;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--deep-plum)}
+.game-lean{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px}
+.game-card .game-lean button{padding:0 10px;border-color:transparent;background:transparent;color:var(--forest-ink);font-size:1.35rem}
+.game-card .game-lean button[aria-pressed=true]{background:var(--deep-plum);color:#fff;font-size:1.7rem}
+.game-fresh{font-size:.85rem;color:#50604F}
+.game-how{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:14px}
+.game-how p{margin:0}
+.game-more{display:flex;flex-wrap:wrap;gap:4px 24px}

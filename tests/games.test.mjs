@@ -21,3 +21,19 @@ test('games carry no scores, winners or timers', () => {
   const list = read('../content/staging/registries/games.json')
   for (const g of list.records) assert.doesNotMatch([g.how, g.gentler, g.further, g.note].join(' '), /\b(points|scores?|winners?|timers?|\d+ seconds)\b/i, g.id)
 })
+
+test('every pile has enough distinct cards of the right shape', () => {
+  const list = read('../content/staging/registries/games.json')
+  for (const g of list.records) {
+    if (g.deck === 'none') { assert.equal(g.cards, undefined, g.id); continue }
+    assert.ok(['secret', 'four', 'lean', 'turns', 'reveal', 'plain'].includes(g.deck), g.id)
+    assert.ok(g.cards.length >= 10, `${g.id}: ${g.cards.length} cards`)
+    assert.equal(new Set(g.cards.map(c => c.t + (c.list ?? []).join())).size, g.cards.length, g.id)
+    for (const c of g.cards) {
+      if (g.deck === 'secret') assert.ok(c.t && c.list.length === 3, g.id)
+      else if (g.deck === 'four') assert.equal(c.list.length, 4, g.id)
+      else assert.ok(c.t, g.id)
+      if (g.deck === 'reveal') assert.ok(c.more, `${g.id}: ${c.t}`)
+    }
+  }
+})
