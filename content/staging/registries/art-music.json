@@ -421,6 +421,100 @@
         "science:SCI-WE-002"
       ],
       "section": "Concept-level aesthetic and sensory crosswalk"
+    },
+    {
+      "id": "AM-0037",
+      "work": "World map",
+      "by": "Al-Idrisi",
+      "kind": "Historical map",
+      "note": "historical geography",
+      "conceptIds": [
+        "history:H2.2-E10",
+        "history:H2.2-O04"
+      ],
+      "section": "Geography, cartography and human geography — provisional resource crosswalk"
+    },
+    {
+      "id": "AM-0038",
+      "work": "Fra Mauro map",
+      "by": "Fra Mauro",
+      "kind": "Historical map",
+      "note": "worldviews",
+      "conceptIds": [
+        "history:H2.2-E10",
+        "history:H2.2-O04"
+      ],
+      "section": "Geography, cartography and human geography — provisional resource crosswalk"
+    },
+    {
+      "id": "AM-0039",
+      "work": "Thirty-six Views of Mount Fuji",
+      "by": "Katsushika Hokusai",
+      "kind": "Woodblock prints",
+      "note": "landscape, perspective",
+      "conceptIds": [
+        "history:H2.2-E12"
+      ],
+      "section": "Geography, cartography and human geography — provisional resource crosswalk"
+    },
+    {
+      "id": "AM-0040",
+      "work": "The Oxbow",
+      "by": "Thomas Cole",
+      "kind": "Painting",
+      "note": "river, land use",
+      "conceptIds": [
+        "history:H2.2-O40",
+        "history:H2.2-E15"
+      ],
+      "section": "Geography, cartography and human geography — provisional resource crosswalk"
+    },
+    {
+      "id": "AM-0041",
+      "work": "Sangam tinai landscapes (kurinji, mullai, marutham, neithal, palai)",
+      "by": "Tamil Sangam literature",
+      "kind": "Literary landscape tradition",
+      "note": "literary ecology, not modern scientific classification",
+      "conceptIds": [
+        "history:H2.2-E12",
+        "history:H2.2-E21"
+      ],
+      "section": "Geography, cartography and human geography — provisional resource crosswalk"
+    },
+    {
+      "id": "AM-0042",
+      "work": "Bhimbetka rock shelters",
+      "by": "Prehistoric rock art, Madhya Pradesh",
+      "kind": "Rock art",
+      "note": "visual lead; exact assets pending",
+      "conceptIds": [
+        "history:H2.2-E05",
+        "history:H2.2-O13"
+      ],
+      "section": "Batch 31 — D05 History, geography and culture"
+    },
+    {
+      "id": "AM-0043",
+      "work": "Indus seals",
+      "by": "Indus civilisation",
+      "kind": "Artefacts",
+      "note": "museum pottery and seals; exact assets pending",
+      "conceptIds": [
+        "history:H2.2-E05",
+        "history:H2.2-O19"
+      ],
+      "section": "Batch 31 — D05 History, geography and culture"
+    },
+    {
+      "id": "AM-0044",
+      "work": "Consented oral histories and traditional storytelling",
+      "by": "Recordings",
+      "kind": "Sound recording",
+      "note": "traditional storytelling distinguished from historical evidence; exact recordings pending",
+      "conceptIds": [
+        "history:H2.2-O12"
+      ],
+      "section": "Batch 31 — D05 History, geography and culture"
     }
   ]
 }

@@ -7,7 +7,10 @@ import { readFileSync, writeFileSync } from 'node:fs'
 
 const text = readFileSync(new URL('../content/staging/notion-book-repository.md', import.meta.url), 'utf8')
 const base = JSON.parse(readFileSync(new URL('../content/generated/concept-base.json', import.meta.url), 'utf8'))
-const known = new Set((Array.isArray(base.records) ? base.records : Object.values(base.records)).map(c => c.conceptId))
+const concepts = Array.isArray(base.records) ? base.records : Object.values(base.records)
+const known = new Set(concepts.map(c => c.conceptId))
+// History rows name the Atlas H2.1 label exactly ("Historical chronology"); they link to the concept with that label.
+const historyByLabel = new Map(concepts.filter(c => c.conceptId.startsWith('history:')).map(c => [c.label.toLowerCase(), c.conceptId]))
 
 const links = s => [...s.matchAll(/\]\((https:\/\/[^)\s]+)\)/g)].map(m => m[1]).concat([...s.matchAll(/(?<![(\[])(https:\/\/[^\s|)\]]+)/g)].map(m => m[1]))
 const plain = s => s.replace(/\[([^\]]*)\]\((https?:[^)]+)\)/g, '$1').replace(/\*\*/g, '').replace(/<[^>]+>/g, '').trim()
@@ -17,6 +20,7 @@ const splitTitle = s => {                                   // "Title — Author
 }
 const skip = /^(direct book gap|title|book|resource|concept|id|source|—|-|)$/i
 const records = []
+const seenTitles = new Map()
 let section = '', sub = ''
 for (const raw of text.split('\n')) {
   const line = raw.trim()
@@ -27,6 +31,27 @@ for (const raw of text.split('\n')) {
     if (!cells.length || cells.every(c => /^:?-{2,}:?$/.test(c))) continue
     const first = plain(cells[0])
     if (skip.test(first) || /^(concept id|title|resource|book|source|id)$/i.test(first)) continue
+    // History rows: position | exact Atlas label | 6–9 offering (E/O/-) | resource lead; books are 'Title — Author' parts.
+    // Language rows: CAND-LAN-nnn | exact label | lead. Leads without an author (collections, toolkits) stay in Notion.
+    const lan = first.match(/^CAND-LAN-(\d{3})$/)
+    const historyId = /^\d{1,3}$/.test(first) ? historyByLabel.get(plain(cells[1] ?? '').toLowerCase()) : undefined
+    if (historyId || lan) {
+      const conceptId = historyId ?? 'language:CAND-LAN-' + lan[1]
+      if (historyId && plain(cells[2] ?? '') === '-') continue
+      const lead = plain(cells[historyId ? 3 : 2] ?? '')
+      for (const part of lead.split(/\s*;\s*/)) {
+        // A later row may name a book already given with its author ('A Street Through Time (related)').
+        const again = seenTitles.get(part.replace(/\s*\([^)]*\)/g, '').trim().toLowerCase())
+        if (again) { records.push({ ...again, themes: plain(cells[1] ?? ''), conceptId: known.has(conceptId) ? conceptId : undefined, related: /\(related/i.test(part) || undefined }); continue }
+        if (!part.includes(' — ') || /gap|unresolved|pending\)?$/i.test(part.split(' — ')[0])) continue
+        const related = /\((related[^)]*|[^)]*analogy[^)]*|[^)]*precursor[^)]*)\)/i.test(part) || undefined
+        const { title, by } = splitTitle(part.replace(/\s*\([^)]*\)/g, ''))
+        if (!title || !by || /^[a-z]/.test(by)) continue                     // 'related identity precursor', 'exact child edition pending'
+        seenTitles.set(title.toLowerCase(), { title, by: by.split(/,\s*/)[0], section, sub })
+        records.push({ title, by: by.split(/,\s*/)[0], themes: plain(cells[1] ?? ''), conceptId: known.has(conceptId) ? conceptId : undefined, related, section, sub })
+      }
+      continue
+    }
     // Concept-mapped rows: maths (N/A/G/M/D/L/R/X + two digits) and science (SCI-XX-nnn); several books may share a cell.
     const math = first.match(/^([NAGMDLRX])(\d{2})$/)
     const sci = first.match(/^(SCI-[A-Z]{2}-\d{3})$/)
@@ -67,6 +92,21 @@ for (const raw of text.split('\n')) {
     records.push({ id: id?.[1], title, by: by && by.length < 120 ? by : undefined, themes: by && by.length >= 120 ? by : undefined, href, section, sub })
   }
 }
+// Geography crosswalk: books listed as 'Title — Author (topics)'. The founder gave topics, not concept IDs, so each topic
+// word that names an Atlas geography label is linked here (drafted by Claude; marked geoTopicMatch for review).
+const geoTopics = [[/\bmap symbols?\b|\bsymbols\b/, 'E11'], [/\bmaps?\b|\bglobes?\b|cartograph/, 'E10'], [/spatial scale|\bscale\b/, 'O27'],
+  [/navigation|direction/, 'E09'], [/landscape|landform|geolog/, 'E12'], [/population|proportion/, 'O37'], [/\btrade\b/, 'O22'],
+  [/water access/, 'O43'], [/cultural diversity|cultures|children's lives|daily lives|countries/, 'E17'], [/urban/, 'O20'], [/\bearth\b/, 'E06']]
+{
+  const i = text.indexOf('## Geography, cartography and human geography'), j = text.indexOf('\n## ', i + 5)
+  const body = i < 0 ? '' : plain(text.slice(i, j).split('Digital routes')[0])
+  for (const m of body.matchAll(/([A-Z][^;:]*?)\s+—\s+([^;(]+?)\s*\(([^)]*)\)/g)) {
+    const [, title, by, topics] = m
+    if (/unresolved|search only/i.test(topics + by)) continue
+    const ids = [...new Set(geoTopics.filter(([re]) => re.test(topics.toLowerCase())).map(([, k]) => 'history:H2.2-' + k))].filter(id => known.has(id))
+    for (const conceptId of ids) records.push({ title: title.replace(/^.*?:\s*/, '').trim(), by: by.trim(), themes: topics, conceptId, geoTopicMatch: true, section: 'Geography, cartography and human geography — provisional resource crosswalk' })
+  }
+}
 // One record per title and author; keep the richest.
 const byKey = new Map()
 for (const r of records) {
@@ -89,4 +129,4 @@ writeFileSync(new URL('../content/generated/book-repository.json', import.meta.u
 for (const r of out) if (!r.conceptIds.length) delete r.conceptIds
 const linked = out.filter(r => r.conceptIds)
 const count = p => new Set(linked.flatMap(r => r.conceptIds).filter(id => id.startsWith(p))).size
-console.log('book repository:', out.length, 'records;', linked.length, 'linked to', count('math:'), 'maths and', count('science:'), 'science concepts;', out.filter(r => r.href).length, 'with links')
+console.log('book repository:', out.length, 'records;', linked.length, 'linked to', count('math:'), 'maths,', count('science:'), 'science,', count('history:'), 'history and', count('language:'), 'language concepts;', out.filter(r => r.href).length, 'with links')

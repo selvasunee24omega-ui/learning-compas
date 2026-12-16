@@ -422,3 +422,14 @@ Read & Discover now shows "From our reading repository" for any wonder whose con
 - `content/staging/math-question-sets.json`: Claude-drafted questions, a short parent explanation, a common idea to watch for, vocabulary and a thing to try for place value, fractions, equal groups, length, duration, tally, doubling and halving, and cost and change. Built on the founder's LLC-45 pilot invitations, which still lead where they exist.
 - Attached to the existing maths concepts (no new IDs), so maths questions no longer fall back to the generic science-style prompts. Founder preview only; founder review pending.
 - Follow-up: the founder's tally invitation ("What kinds of leaves…") keeps its wording and leads for leaf questions; for other tallies (birds, cars) it follows the general tally questions (`questionFocus` in llc45-pilot-encounter-terms.json).
+
+## 2026-12-16 — History and geography books, pictures and sounds
+
+- The book importer now reads the founder's Batch 31 (D05 history, geography and culture) rows by their exact Atlas label, the language batches by CAND-LAN ID, and the geography crosswalk by the topics given for each book (topic-to-concept match drafted by Claude, marked `geoTopicMatch`). 29 history/geography and 18 language concepts now show books.
+- Eight history and geography pictures and sounds added to the Art & Music list (historical maps, Hokusai's Fuji views, The Oxbow, Sangam tinai, Bhimbetka, Indus seals, oral histories).
+- Still empty: history labels the repository has not yet reached (it notes 26 of 96 D05 labels inspected).
+
+## Founder backlog (not started)
+
+- **Child's exploration timeline** (founder, 16 Dec): a timeline of what each child has explored. To design with the founder before building; the existing `living-timeline.ts` places historical events, not the child's own wonders.
+- **Thumbnails for books, music and pictures** (founder, 16 Dec): rights decision pending; see the reply of 16 Dec.

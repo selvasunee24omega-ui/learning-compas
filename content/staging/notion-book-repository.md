@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/436ff1fabf1881ed9ae3de8dd821cd1e as of 2026-12-16T12:13:17.878Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/436ff1fabf1881ed9ae3de8dd821cd1e as of 2026-12-16T12:49:25.805Z:
 <page url="https://app.notion.com/p/436ff1fabf1881ed9ae3de8dd821cd1e" icon="📚">
 <ancestor-path></ancestor-path>
 <properties>
@@ -2168,5 +2168,179 @@ Exact IDs and labels retrieved from <mention url="https://app.notion.com/p/424ff
 ### Initial registry audit closeout
 
 Science LS16/16, EC12/12, MT20/20, FM14/14, EN11/11, WE16/16 (waves/electromagnetism), ES18/18, HB11/11, SI19/19 =137/137. Mathematics 394/394. Combined 531/531 initially inspected or gap-marked. This is NOT verified resource coverage, approved mappings, or complete Atlas coverage. Next: retrieve actual Atlas navigation labels and reconcile overlapping disciplinary IDs, then audit remaining knowledge areas by exact source IDs; prioritize language/literature and other undercovered domains. Maintain gap ledger, deduplicate, verify exact assets/editions and per-use rights, distinguish direct from precursor/analogy and age bands. Research/report only, no code changes.
+
+## Batch 29 — D04 Language and literature, CAND-LAN-001–022
+
+Exact first 22 candidate labels retrieved from Atlas <mention url="https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6">Master Knowledge Atlas — Twelve-Domain Inventory v0.1</mention> ; these are draft IDs, not canonical. Later extensions 023–048 require separate audit. Discovery leads not freshly verified; distinguish independent decoding from shared reading and language-specific instruction.
+
+| ID | Exact label | Book/resource lead and mapping |
+| --- | --- | --- |
+| CAND-LAN-001 | oral comprehension | The Listening Walk — Paul Showers; shared oral narration |
+| CAND-LAN-002 | oral expression | Journey — Aaron Becker; wordless storytelling |
+| CAND-LAN-003 | conversation conventions | The Rabbit Listened — Cori Doerrfeld; turn-taking and listening, cross-link REL not alias |
+| CAND-LAN-004 | phonological awareness | The Cat in the Hat — Dr Seuss (rhyme); nursery rhymes and Tamil oral rhymes, script-independent sound play |
+| CAND-LAN-005 | script sound correspondence | UFLI Foundations free toolbox (English); Tamil-specific sequence gap; no assumption of cross-script equivalence |
+| CAND-LAN-006 | decoding | UFLI decodable passages; Bob Books Set 1 (edition/sequence pending); match taught correspondences |
+| CAND-LAN-007 | word recognition | UFLI irregular-word materials; orthographic mapping rather than picture guessing |
+| CAND-LAN-008 | reading fluency | Frog and Toad Are Friends — Arnold Lobel (readiness dependent); optional repeated reading, no speed pressure |
+| CAND-LAN-009 | vocabulary | The Word Collector — Peter H Reynolds; contextual vocabulary in living books |
+| CAND-LAN-010 | literal comprehension | A Book for Puchku — Deepanjana Pal; recall explicit details in chosen modality |
+| CAND-LAN-011 | inference and prediction | After the Fall — Dan Santat; existing pilot story prediction retained |
+| CAND-LAN-012 | narrative structure and retelling | The Gruffalo — Julia Donaldson; existing pilot retell retained |
+| CAND-LAN-013 | informational text | The Big Book of Bugs — Yuval Zommer; headings, illustrations, facts |
+| CAND-LAN-014 | grammar and syntax | A Mink, a Fink, a Skating Rink — Brian P Cleary (nouns); contextual sentence patterns; Tamil grammar resource gap |
+| CAND-LAN-015 | spelling | UFLI Foundations toolbox; The Spelling Book candidate unresolved; explicit sound-symbol and morphology instruction |
+| CAND-LAN-016 | written composition | The Plot Chickens — Mary Jane and Herm Auch; oral dictation and AAC alternatives |
+| CAND-LAN-017 | revision | The Book of Mistakes — Corinna Luyken (creative analogy); direct writing revision book gap |
+| CAND-LAN-018 | poetry and figurative language | A Child's Garden of Verses — Robert Louis Stevenson; The Crescent Moon — Rabindranath Tagore; The Random House Book of Poetry for Children — Jack Prelutsky editor |
+| CAND-LAN-019 | literary perspective | The True Story of the 3 Little Pigs! — Jon Scieszka; Milo Imagines the World — Matt de la Peña |
+| CAND-LAN-020 | multilingual transfer | StoryWeaver parallel-language editions; A Book for Puchku (language editions pending); compare meaning, not assumed transfer of decoding |
+| CAND-LAN-021 | argument and rhetoric | I Wanna Iguana — Karen Kaufman Orloff; reasons and audience, not compulsory debate |
+| CAND-LAN-022 | critical media reading | The Breaking News — Sarah Lynne Reul (emotional context only); direct media evaluation book gap; parent-selected source comparison |
+| Discovery routes [https://ufli.education.ufl.edu/resources/teaching-resources/](https://ufli.education.ufl.edu/resources/teaching-resources/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) ; [https://prathambooks.org/](https://prathambooks.org/) ; [https://www.readingrockets.org/](https://www.readingrockets.org/) ; [https://www.poetryfoundation.org/](https://www.poetryfoundation.org/) ; [https://www.gutenberg.org/](https://www.gutenberg.org/) ; [https://librivox.org/](https://librivox.org/) ; [https://www.ncert.nic.in/](https://www.ncert.nic.in/) . Exact title/asset and access rights pending. Visual candidates Shaun Tan The Arrival (wordless narrative, shared/later), David Wiesner Flotsam, illustrated manuscript pages and Tamil palm-leaf manuscripts (exact object pending). Audio candidates parent-selected poetry recitations, oral folktales, Tamil rhymes, audiobook narration, speech rhythm; exact recordings and rights pending. News: compare two age-appropriate reports of a local environmental event, distinguish fact/opinion and source/date; no live feed or dated articles verified. Indian contexts Tamil-English oral storytelling, multilingual family vocabulary, Panchatantra retellings with exact edition and cultural preview, Pratham bilingual editions. Preserve English MVP; Tamil family/future research only. No compulsory comprehension questions, fluency timers, accent ranking or personal disclosure. Direct gaps Tamil script-specific sequence, writing revision and critical media literacy; phonics materials require exact readiness and sequence review. 22/48 previously reported D04 candidate records initially inspected in this pass; denominator subject to exact extension reconciliation. No code changes. |  |  |
+
+## Batch 30 — D04 Language and literature CAND-LAN-023–048
+
+Exact labels recovered from Atlas extension tables (<mention url="https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6">Master Knowledge Atlas — Twelve-Domain Inventory v0.1</mention>). All 48 draft IDs now initially inspected; not canonical or verified. Preserve existing readiness matrix, particularly older-band formal linguistics and criticism; 6–9 precursors are not equivalent to formal mastery.
+
+| ID suffix | Exact label | Resource candidate / gap and relevance |
+| --- | --- | --- |
+| 023 | Print concepts | A Book for Puchku; shared book navigation, UFLI print resources |
+| 024 | Letter formation and transcription | Handwriting Without Tears candidate programme; exact edition and Tamil-specific sequence gap; accessible keyboard/dictation |
+| 025 | Morphology | UFLI morphology resources; English play/played, Tamil மரம்/மரங்கள்; Tamil reviewer needed |
+| 026 | Discourse and cohesion | The Plot Chickens — related; connect observations with because and clear referents |
+| 027 | Comprehension monitoring | Reading Rockets comprehension strategies; pause and clarify, no compulsory testing |
+| 028 | Text genres and purpose | The Jolly Postman — Janet and Allan Ahlberg; compare letter, recipe, story and report |
+| 029 | Research and source attribution | Smithsonian Learning Lab; record title and creator of two curated sources; direct book gap |
+| 030 | Literary traditions and history | Tales from the World — Geeta Ramanujam; Panchatantra exact edition pending; compare oral traditions |
+| 031 | Translation and interpretation | StoryWeaver parallel-language editions; compare translations, no literal equivalence assumption |
+| 032 | Register and language variation | The Name Jar — Yangsook Choi (identity context); spoken/written Tamil comparison; direct book gap |
+| 033 | Digital and multimodal composition | The Book of Mistakes — visual precursor; offline illustrated story or audio script |
+| 034 | Summarization and synthesis | Reading Rockets strategies; combine two short sources; direct book gap |
+| 035 | Phonetics and phonology | Sounds of Speech — University of Iowa (older/parent); familiar sound contrasts as precursor, no accent ranking |
+| 036 | Orthographic structure | UFLI English grapheme materials; Tamil Virtual Academy script resources; exact sequence pending |
+| 037 | Lexical semantics | The King Who Rained — Fred Gwynne; multiple meanings and ambiguity |
+| 038 | Pragmatics | Amelia Bedelia — Peggy Parish; literal versus intended meaning, avoid stereotyping communication styles |
+| 039 | Punctuation | Eats, Shoots & Leaves: Why, Commas Really Do Make a Difference! — Lynne Truss; exact edition pending |
+| 040 | Etymology and language change | Oxford English Dictionary etymology (older/parent, access may be paid); direct 6–9 book gap; no invented origins |
+| 041 | Literary form and technique | The Random House Book of Poetry for Children; compare rhyme, repetition and narrative form |
+| 042 | Literary criticism | Voices in the Park — Anthony Browne (perspective precursor); formal criticism older-band; direct gap |
+| 043 | Academic and disciplinary discourse | The Big Book of Bugs and science notebook examples; distinguish description, explanation and evidence |
+| 044 | Research ethics and citation | Creative Commons attribution guidance (parent); direct child book gap; consent and credit |
+| 045 | Editorial and publication practice | The Plot Chickens (precursor); make private family book with optional editing and credits; no public upload |
+| 046 | Language, identity and power | My Name Is Yoon — Helen Recorvits; The Name Jar (identity precursors); formal power analysis older-band |
+| 047 | Information and AI literacy | Common Sense Education media/AI literacy (parent-selected, age and access check); direct child book gap; compare claims to reliable sources |
+| 048 | Prosody and oral performance | The Listening Walk (listening precursor); poetry recitation, Tamil rhymes, dramatic reading; no forced performance |
+| Discovery routes [https://www.tamilvu.org/](https://www.tamilvu.org/) ; [https://ufli.education.ufl.edu/resources/teaching-resources/](https://ufli.education.ufl.edu/resources/teaching-resources/) ; [https://www.readingrockets.org/](https://www.readingrockets.org/) ; [https://storyweaver.org.in/](https://storyweaver.org.in/) ; [https://www.poetryfoundation.org/](https://www.poetryfoundation.org/) ; [https://learninglab.si.edu/](https://learninglab.si.edu/) ; [https://creativecommons.org/](https://creativecommons.org/) ; [https://www.commonsense.org/education](https://www.commonsense.org/education) ; [https://librivox.org/](https://librivox.org/) . Exact lesson, asset, edition, access and rights not freshly verified. Visual candidates Tamil palm-leaf manuscripts, illuminated manuscripts, illustrated bilingual books, Anthony Browne visual narrative; audio candidates Tamil oral tales, recitations, bilingual narration, dramatic readings and prosody examples, consent and exact recording rights pending. News themes language preservation, translation and misinformation; no dated articles verified. Tamil-specific phonology/orthography and literary tradition reviewer needed; English MVP unchanged. Preserve no forced reading, speech, handwriting, performance, personal disclosure or publication. D04 48/48 candidate IDs inspected or gap-marked; combined with 531 math/science =579 identifiers, not unique Atlas coverage or verified resources. Next D05 history/geography/culture exact source labels. No code changes. |  |  |
+
+## Batch 31 — D05 History, geography and culture: historical reasoning and archaeology
+
+Exact first 26 labels from Atlas H2.1 developmental matrix <mention url="https://app.notion.com/p/424ff1fabf18815080f0c49380828fa6">Master Knowledge Atlas — Twelve-Domain Inventory v0.1</mention> . Ordinals below are report positions, not new IDs. E/O/- denote existing proposed 6–9 essential/optional/inactive dedicated offering. Discovery candidates not freshly verified.
+
+| Position | Exact label | 6–9 | Resource lead / relevance |
+| --- | --- | --- | --- |
+| 1 | Historical chronology | E | A Street Through Time — Steve Noon illustrations; sequence changing streets |
+| 2 | Historical duration | E | A Street Through Time; compare time intervals, cross-link math |
+| 3 | Continuity and change | E | The Little House — Virginia Lee Burton; settlement change |
+| 4 | Historical causation | O | The Story of the World vol 1 — Susan Wise Bauer; parent review framing, distinguish causes |
+| 5 | Historical consequences | O | The Story of the World vol 1; compare consequences without single-cause assumptions |
+| 6 | Historical significance | O | A History of the World in 100 Objects — Neil MacGregor (parent reference); why objects matter |
+| 7 | Historical perspective | O | A Street Through Time; compare imagined viewpoints with evidence |
+| 8 | Periodization | - | Usborne history timelines (edition pending); older-band reference only |
+| 9 | Historical interpretation | O | The History of India for Children — candidate edition unresolved; compare accounts; direct book gap |
+| 10 | Historical ethics | O | The Name Jar — related identity precursor; direct historical ethics book gap |
+| 11 | Source classification | E | The Story of Buildings — Patrick Dillon; compare artifact, photograph and written account |
+| 12 | Source provenance | O | British Museum collection records; trace object origin and ownership, direct child book gap |
+| 13 | Source contextualization | O | A Street Through Time; compare object with place/time; illustrated reconstructions not primary sources |
+| 14 | Corroboration | O | Library of Congress primary source sets; compare two curated sources; direct book gap |
+| 15 | Historical inference | O | Archaeologists Dig for Clues — Kate Duke |
+| 16 | Historical uncertainty | O | Archaeologists Dig for Clues (related); distinguish evidence and guess, direct gap |
+| 17 | Oral history | O | The Keeping Quilt — Patricia Polacco; family stories, optional consent, no disclosure required |
+| 18 | Historiography | - | UNESCO General History of Africa (older/parent); no dedicated 6–9 offering |
+| 19 | Archaeological context | O | Archaeologists Dig for Clues; object location and association |
+| 20 | Material remains | E | The Indus Valley — exact child edition pending; museum pottery and seals |
+| 21 | Stratigraphy | O | The Street Beneath My Feet — Charlotte Guillain (geological analogy only); direct archaeology book gap; layered replica model |
+| 22 | Archaeological dating | - | Smithsonian Human Origins dating resources (older/parent); no dedicated 6–9 offering |
+| 23 | Human dispersal | O | The Story of People — Catherine Barr and Steve Williams; Smithsonian Human Origins maps |
+| 24 | Subsistence systems | O | Stone Age Boy — Satoshi Kitamura; distinguish fictional reconstruction from evidence |
+| 25 | Domestication | O | The Story of Food — DK (shared reference, edition pending); compare wild and domesticated plants |
+| 26 | Archaeological reconstruction | O | Stone Age Boy; Archaeologists Dig for Clues; distinguish replica, inference and original artifact |
+| Indian primary-source discovery routes [https://www.tnarch.gov.in/archaeology-excavation](https://www.tnarch.gov.in/archaeology-excavation) ; [https://whc.unesco.org/en/list/1645](https://whc.unesco.org/en/list/1645) (Dholavira); [https://asi.nic.in/](https://asi.nic.in/) ; [https://www.britishmuseum.org/collection](https://www.britishmuseum.org/collection) ; [https://www.loc.gov/classroom-materials/](https://www.loc.gov/classroom-materials/) ; [https://humanorigins.si.edu/](https://humanorigins.si.edu/) ; [https://learninglab.si.edu/](https://learninglab.si.edu/) . Exact object records and rights pending. Tamil contexts Keeladi, Adichanallur, Attirampakkam, historical pottery and inscriptions; excavation dates not occupation dates; avoid contested chronology claims without sources. Visual leads Bhimbetka rock shelters, Indus seals, archaeological site plans, historic photographs; exact assets pending. Audio leads consented oral histories, museum curator narration, traditional storytelling distinguished from historical evidence. News themes excavation findings, heritage conservation, artifact restitution; no dated articles verified. No digging protected sites, handling artifacts or compulsory family history. 26/96 D05 labels initially inspected; remaining 70. No code changes. |  |  |  |
+
+## Tamil resource research — tranche T01 (founder-approved)
+
+Separate original Tamil works, translations, bilingual editions and classical literature; map to existing concepts across all domains, not just D04. English MVP unchanged. Actual catalogue retrieval this turn: Tulika Tamil [https://www.tulikabooks.com/tamil/tamil](https://www.tulikabooks.com/tamil/tamil) ; library set 2024 [https://www.tulikabooks.com/upload/Tulika%20Library%20Set%203%202024.pdf#page=10](https://www.tulikabooks.com/upload/Tulika%20Library%20Set%203%202024.pdf#page=10) ; bilingual order form [https://www.tulikabooks.com/upload/images/pdf/Order%20Form%20-%20Tamil%20Titles.pdf](https://www.tulikabooks.com/upload/images/pdf/Order%20Form%20-%20Tamil%20Titles.pdf) ; author bibliography [https://vizhiyan.wordpress.com/vizhiyan-children-books/](https://vizhiyan.wordpress.com/vizhiyan-children-books/) ; publisher [https://thamizhbooks.com/book-pub/books-for-children/](https://thamizhbooks.com/book-pub/books-for-children/) . Catalogue-confirmed existence only, not full text or rights clearance.
+
+| Tamil edition catalogue title | Concept mapping candidate |
+| --- | --- |
+| Iravu Vaanam (The Night Sky) | ES014–017 astronomy, exact contents pending |
+| Chintu Tholaittha Kandam | geography, continents |
+| Orey Veyil! (bilingual) | EN007, ES006 heat and weather |
+| Dubkikku Oru Veedu | shelter, livelihoods, empathy |
+| Paati Potta Taalam | rhythm, music, oral performance |
+| Kaakkaiyum Vadaiyum | narrative, literary perspective |
+| Malli Sandhaikku Pora (bilingual) | markets, practical life |
+| Auto Driver Asha | occupations, transport |
+| Malainagarin Vannachuvargal | visual arts, community |
+| Periyar Varugiraar! | biography, social history, parent review |
+| Ilhaamin Pirandha Naal | celebrations, relationships |
+| Beeji's Story — Earth's Surface, Tamil ISBN 978-93-5046-300-0 | ES001–004 related, exact scope pending |
+| Bhoomi's Story — Space, Tamil ISBN 978-93-5046-282-9 | ES012–018 related, exact scope pending |
+| Boondi's Story — Water, Tamil ISBN 978-93-5046-264-5 | ES005, fluids |
+| Dhooli's Story — Air, Tamil ISBN 978-93-5046-273-7 | ES008, air |
+| Gitti's Story — Earth, Tamil ISBN 978-93-5046-291-1 | geology, exact scope pending |
+| Line and Circle / Kodum vattamum | geometry, younger precursor |
+| The Seed / Vidhai | plant growth, younger precursor |
+| Dosa / Dosa | food culture, younger precursor |
+| Who Am I? / Naan yaar? | identity, younger precursor |
+| Original Tamil author bibliography confirmed Vizhiyan titles: பென்சில்களின் அட்டகாசம்; அந்தரத்தில் நடந்த அபூர்வக் கதை; டாலும் ழீயும்; மாகடிகாரம்; வளையல்கள் அடித்த லூட்டி; திரு.குரு ஏர்லைன்ஸ். Treat as title-confirmed discovery only; synopsis, age, genre and concept links pending. அக்னி சுடர்கள் explicitly listed as translation; science biography lead. Publisher author discovery: ஆயிஷா இரா. நடராசன், உதயசங்கர், கொ.மா.கோ. இளங்கோ, யூமா வாசுகி, விழியன், ஆதி வள்ளியப்பன். Classical leads பாப்பா பாட்டு, ஆத்திசூடி, selected திருக்குறள்; exact edition and contextual review pending. Free resource phase next: StoryWeaver Tamil exact story URLs, Project Madurai and Tamil Virtual Academy exact texts; no individual free story verified this turn. Tulika digital route [https://tulikabooks.com/info/e-tulika-page](https://tulikabooks.com/info/e-tulika-page) identifies BookBox Tamil animated readalongs; exact video and permission pending. Preserve independent parent-selected categories and future optional inquiry layer. 20 catalogue-confirmed Tamil/bilingual edition leads plus 7 author-bibliography leads; dedup, full text, exact age, original-language provenance and rights pending. No code changes. |  |
+
+## Tamil T02 — free digital discovery and verification checkpoint
+
+Retrieved official Pratham [https://prathambooks.org/websites-and-books/](https://prathambooks.org/websites-and-books/) and [https://prathambooks.org/story-books/](https://prathambooks.org/story-books/) confirming free StoryWeaver access and proficiency-based levels, not age. Individual StoryWeaver Tamil story pages did not surface in search; do not claim title-level free links verified. Author [https://www.santhinigovindan.com/books](https://www.santhinigovindan.com/books) confirms Hunting for Food has two Tamil translations (food chains SCI-EC-005 candidate); exact Tamil titles, translators and direct assets pending. Previously catalogue-confirmed Pratham Tamil editions: Manikantan Has Enough (consumption/needs), Neelu and the Phenomenal Printer (technology/making), There's a Hole in My Galaxy (ES017 related); exact free Tamil digital editions pending. Discovery queue (English work names only, Tamil availability unconfirmed): A Book for Puchku (LAN010), Ajay of Agumbe (biodiversity), Pangolin Protectors (conservation), Hello Sun! (ES012/016), When Sun Sets (ES012), What Dark Sounds Like (HB001), Beauty Is Missing (observation), Dugga (animal relationships), The Red Raincoat (weather), The Runaway Peppercorn (food/story), The Why-Why Girl (SI004; publisher/translation check separately), The Bubble Mystery (matter/observation). Secondary [https://readingcompanion.org/tamil-graded-readers/](https://readingcompanion.org/tamil-graded-readers/) reports thousands of Tamil stories, count not independently verified; no completeness claim. Kathaikal [https://kathaikal.com/shop/](https://kathaikal.com/shop/) states online reading/listening free, printed products paid; children's Kamba Ramayanam retelling lead, exact free text/audio and rights pending. Project Madurai and Tamil Virtual Academy exact classical text locators remain next research targets. Record original work, Tamil expression, translator, publisher, reading level, direct story URL, exact credits, per-use license, concept relevance and review status; distinguish free reading from reuse. No code changes.
+
+## Tamil T03 — original science, ecology and mathematics literature
+
+Actual source retrieval: [https://thamizhbooks.com/product/library-for-every-kid-package-3/](https://thamizhbooks.com/product/library-for-every-kid-package-3/) ; [https://www.panchumittai.com/2021/02/28/post\_368/](https://www.panchumittai.com/2021/02/28/post_368/) ; [https://www.iyal.net/post/book-list](https://www.iyal.net/post/book-list) ; [https://tncwaa.co.in/2021/09/28/booksuggestions\_2/](https://tncwaa.co.in/2021/09/28/booksuggestions_2/) ; [https://www.hindutamil.in/news/literature/87456-.html](https://www.hindutamil.in/news/literature/87456-.html) . Title/author leads confirmed in these lists, not full text, age or rights. Provisional concept mapping based on title/topic, no new IDs.
+
+| Title | Author | Mapping |
+| --- | --- | --- |
+| கிரிக்கெட்டில் சுழலும் கணிதம் | விழியன் | measurement, data, motion |
+| தேநீரில் மிதக்கும் கணிதம் | விழியன் | everyday mathematics |
+| மகிழ் கணிதம் | விழியன் | mathematical exploration, scope pending |
+| வாவுப்பறவை வவ்வால்கள் கற்பிதங்களும் அறிவியல் உண்மைகளும் | ஆதி வள்ளியப்பன் | LS013, SI015, bats |
+| எறும்புகள் ஈக்கள் சிற்றுயிர்கள் ஓர் அறிமுகம் | ஆதி வள்ளியப்பன் | LS015, EC003/009, insects |
+| கடலுக்குள்ளே என்ன இருக்கு? | ஆதி வள்ளியப்பன் | marine ecosystems EC004/009 |
+| அது என்ன பறவை? | ஆதி வள்ளியப்பன் | LS015, observation |
+| பாலூட்டிகள் | ஆதி வள்ளியப்பன் | LS015 |
+| நான் ஆறு | ஆதி வள்ளியப்பன் | freshwater, ES005 related |
+| இது என்ன மரம்? | ஆதி வள்ளியப்பன் | LS005/015 |
+| எப்படிப் பேசினார்கள்? | ஆதி வள்ளியப்பன் | communication, language history |
+| நாம் வாழ உதவுபவர்கள் | ஆதி வள்ளியப்பன் | livelihoods, interdependence, scope pending |
+| உயிரினங்களின் அற்புத உலகில் | எம். கீதாஞ்சலி | biodiversity |
+| சீமைக்கருவேலம்: நம் வளம் தின்னும் தாவரத்தின் கதை | ப. அருண் குமார் | invasive species, EC012; nuanced ecological review |
+| வானவாசிகள் | பெ. சசிக்குமார் | flight, FM forces |
+| தூணிலும் இருப்பான் துரும்பிலும் இருப்பான் | பெ. சசிக்குமார் | LS016 microorganisms |
+| தேநீரில் கலந்திருக்கும் இயற்பியல் | பெர்ஜின் ஞா | EN008, everyday physics |
+| இருட்டு எனக்குப் பிடிக்கும் | ச. தமிழ்ச்செல்வன் | everyday science; exact scope pending |
+| உலகை மாற்றிய விஞ்ஞானிகள் | ஆயிஷா நடராசன் | SI inquiry, biographies |
+| தோன்றியது எப்படி (4 volumes) | வாண்டுமாமா | invention history |
+| மருத்துவம் பிறந்த கதை | வாண்டுமாமா | medicine history; outdated claims review |
+| நமது உடலின் மர்மங்கள் | வாண்டுமாமா | HB human biology |
+| அன்றும் இன்றும் | வாண்டுமாமா | continuity and change |
+| அறிவியல் அ முதல் ஃ வரை | ஆத்மா கே. ரவி | science reference |
+| Translation/free discovery separate: அக்னிச் சுடர்கள் (Arvind Gupta, விழியன் translation); வானியலின் கதை (Uday Patil, மோகனப்பிரியா); இயற்பியலின் கதை (T Padmanabhan, மோகனப்பிரியா); குப்பையிலிருந்து அறிவியல் and அரும்பு அறிவியல் (Arvind Gupta). Listed as free online in Aadhi Valliappan bibliography; direct authorized links not verified. Source list includes older readers; prioritize shared reading and preview, not blanket 6–9 recommendation. 24 title/series leads +5 translation leads; dedup with T01, exact editions and full text pending. Next Tamil living history and fiction. Research only; no code changes. |  |  |
+
+## Tamil T04 — living history, historical fiction and adventure
+
+Source retrieval: [https://www.panchumittai.com/2021/02/28/post\_368/](https://www.panchumittai.com/2021/02/28/post_368/) ; [https://tncwaa.co.in/2021/10/10/aadhi\_suggestions1/](https://tncwaa.co.in/2021/10/10/aadhi_suggestions1/) ; [https://www.hindutamil.in/news/supplements/maya-bazar/children-books-in-2025-explained](https://www.hindutamil.in/news/supplements/maya-bazar/children-books-in-2025-explained) ; [https://tncwaa.co.in/2021/10/10/history\_1/](https://tncwaa.co.in/2021/10/10/history_1/) . Title-list evidence, not full-text verification. Provisional mapping, genre and age review pending.<br />History/nonfiction or historical narrative leads: சிந்து சமவெளி நாகரிகம் — சு. சீனிவாசன் (Indus, material remains); Pratham history series ராஜ ஊர்வலம், வீடு திரும்பிய கப்பல், தண்டி பயணம், ரசா ராஜாவைச் சந்திக்கிறான் (historical context, trade/mobility, independence; exact authors and contents pending); பாட்டிலே காந்தி கதை — அழ. வள்ளியப்பா (biography and poetry); கொடி காட்ட வந்தவன் — ரேவதி (historical context pending); ஜலியான் வாலா பாக் — பீஷம் சாஹ்னி (sensitive violence, parent/older review, not default 6–9); பானை செய்வோம் பயிர் செய்வோம் — காஞ்சா அய்லய்யா, Tamil அருணா ரத்னம் (craft, agriculture, livelihoods; translation).<br />Adventure and fiction leads: தரங்கம்பாடி தங்கப் புதையல் and சங்ககிரிக் கோட்டையின் மர்மம் — பெ. தூரன் (place-based mystery, heritage); சந்திரகிரிக் கோட்டை, காளிக்கோட்டை ரகசியம், காலக்கப்பல் — ஆர்.வி. (forts/time/adventure, fictional not historical evidence); சிற்பியின் மகள், புலவர் மகன், காவேரியின் அன்பு — பூவண்ணன் (art/literature/relationships; exact plots pending); நெருப்புக்கோட்டை, மர்ம மாளிகையில் பலே பாலு, குள்ளன் ஜக்கு — வாண்டுமாமா (adventure, preview suspense); பண்டை உலகில் பறக்கும் பாப்பா — கல்வி கோபாலகிருஷ்ணன் (ancient world, genre and factual accuracy pending); பவளம் தந்த பரிசு — ரேவதி (fiction, theme pending). Anthology 100 சிறந்த சிறார் கதைகள் — editor சுகுமாரன், Discovery Publications (2025 list; broad author discovery). 22 title leads including anthology; no exact age or free-access confirmation. Parent reference பெரியசாமி தூரன் குழந்தைகள் கலைக்களஞ்சியம் ten volumes, listed free online but exact authorized URLs and scientific currency pending. Crosswalk Tamil archaeology Keeladi, Adichanallur, Dholavira, Chola architecture, Kallanai, maritime trade to official TN archaeology/ASI/UNESCO records; direct Tamil child book gaps remain. Separate fictional setting from evidence, no automatic historical claims, no forced identity disclosure. Next contemporary Tamil picture books and chapter books. No code changes.
+
+## Tamil T05 — contemporary fiction, imagination, inclusion and periodicals
+
+Source-checked title/author leads from [https://tncwaa.co.in/2019/02/19/booksuggestion5/](https://tncwaa.co.in/2019/02/19/booksuggestion5/) and [https://tncwaa.co.in/2021/09/28/booksuggestions\_2/](https://tncwaa.co.in/2021/09/28/booksuggestions_2/) ; [https://www.aroo.space/2020/10/17/](https://www.aroo.space/2020/10/17/) (article title சிறார் இலக்கியமும் விளையாட்டுகளும்: இனியனுடன் ஓர் உரையாடல்); [https://www.panchumittai.com/2020/10/17/post\_327/](https://www.panchumittai.com/2020/10/17/post_327/) . Full texts not reviewed; thematic tags provisional, not exact plot claims.<br />Fiction discovery (20): விஷ்ணுபுரம் சரவணன் — வித்தைக்கார சிறுமி, வாத்து ராஜா, ஒற்றைச் சிறகு ஓவியா; உதயசங்கர் — மீன் காய்க்கும் மரம், மாயக்கண்ணாடி, மகிழ்ச்சி மகிழ்ச்சி மகிழ்ச்சி; விழியன் — கிச்சா பச்சா, மலைப் பூ, அனிதாவின் கூட்டாஞ்சோறு; யெஸ். பாலபாரதி — ஆமை காட்டிய அற்புத உலகம், புதையல் டைரி, பூமிக்கு அடியில் ஒரு மர்மம், மரப்பாச்சி சொன்ன ரகசியம்; விஜயபாஸ்கர் விஜய் — பறக்கும் ஹேர் கிளிப்; பஞ்சு மிட்டாய் பிரபு — எனக்குப் பிடிச்ச கலரு; கன்னிகோயில் ராஜா — மூக்கு நீண்ட குருவி; மருதன் — ஒரு பூ ஒரு பூதம்; நீதிமணி — புலி கிலி; சுகுமாரன் — கடற்கன்னி கயல்; எஸ். ராமகிருஷ்ணன் — கால் முளைத்த கதைகள். Map initially D04 narrative, vocabulary, imagination, optional D06 creative expression; further concept links after synopsis/full-text review. Folklore anthology கி.ரா தாத்தா சொல்லும் கிராமியக் கதைகள் — தொகுப்பு கழனியூரன் (oral tradition). Inclusion: சேர்ந்து விளையாடுவோம் — யெஸ். பாலபாரதி; ஸ்கூலுக்கு போகிறாள் சுஸ்கித் — சுஜாதா பத்மநாபன், Tamil உதயசங்கர்; தயாரா? ஆம்! விளையாடு! — அருந்ததி நாத், Tamil ராஜன் ஆனந்த்; listed online by curated bibliography, direct links pending. Translation leads: மந்திர விதைகள் — Mitsumasa Anno, Tamil கொ.மா.கோ. இளங்கோ (math); வங்காரியின் பசுமைத் தூதுவர்கள் — Jeanette Winter, Tamil ஆதி வள்ளியப்பன் (ecology/service); சாலுவின் ப்ளூபெர்ரி — Robert McCloskey, Tamil கொ.மா.கோ. இளங்கோ (nature/family); பினாச்சியோ — Carlo Collodi, Tamil யூமா வாசுகி; மரகத நாட்டு மந்திரவாதி — L Frank Baum, Tamil யூமா வாசுகி. Periodicals discovery குட்டி ஆகாயம், பஞ்சு மிட்டாய், தும்பி, துளிர், சுட்டி யானை; current publication/access not checked. 29 book leads, five periodical leads; dedup pending. Parent research [https://tncwaa.co.in/2025/03/10/about\_children\_literature/](https://tncwaa.co.in/2025/03/10/about_children_literature/) includes award bibliography 2010–2024, history and criticism; use for future intake. Correction flag: earlier T03 இருட்டு எனக்குப் பிடிக்கும் author attribution conflicts with 2019 list (ரமேஷ் வைத்யா); hold record until edition verified. No code changes.
+
+## Tamil T06 — poetry, oral traditions and classical literature
+
+Source checked this turn: Project Madurai official catalogue [https://www.projectmadurai.org/pmworks.html](https://www.projectmadurai.org/pmworks.html) ; classified index [https://tamilnation.org/literature/projectmadurai/indexpmsubject.htm](https://tamilnation.org/literature/projectmadurai/indexpmsubject.htm) ; chronological index [https://tamilnation.org/literature/projectmadurai/indexpm](https://tamilnation.org/literature/projectmadurai/indexpm) ; Tamil Virtual Academy [https://www.tamilvu.org/](https://www.tamilvu.org/) ; Digital Cultural Atlas [https://tamilculturalatlas.in/](https://tamilculturalatlas.in/) . Catalogue identifiers are source locators, not LLC IDs. Free text catalogue entries: PM028 ஐங்குறுநூறு, PM110 குறுந்தொகை, PM221 கலித்தொகை, PM229 அகநானூறு, PM038 பதிற்றுப்பத்து, PM057 புறநானூறு, PM087 பரிபாடல், PM296 நற்றிணை, PM073 குறிஞ்சிப்பாட்டு, PM070 நெடுநல்வாடை, PM071 மதுரைக்காஞ்சி, PM021 பாரதியார் பல்வகைப் பாடல்கள், PM0017 திருக்குறள் bilingual translation by Suddhananda Bharati. PM0001 திருக்குறள் and PM0002 ஆத்திசூடி/கொன்றை வேந்தன்/நல்வழி indexed in secondary catalogue [https://ngmtamil.in/en/complete-list-of-project-madurai-works/](https://ngmtamil.in/en/complete-list-of-project-madurai-works/) . Exact poem selection and edition headers pending. Candidate child poetry: பாப்பா பாட்டு, சின்னஞ்சிறு கிளியே, ஓடி விளையாடு பாப்பா (same work as பாப்பா பாட்டு, dedup), காக்கைச் சிறகினிலே, பாரதிதாசன் selected children's poems, அழ. வள்ளியப்பா selected சிறுவர் பாடல்கள், கவிமணி தேசிக விநாயகம் பிள்ளை selected children's songs; exact edition/recording pending. Map D04 imagery, metaphor, prosody, oral performance; D06 rhythm/melody; D12 reflection; D11 ethics with contextual discussion not obedience. Five landscapes crosswalk: குறிஞ்சி mountains/hill ecology; முல்லை woodland/pastoral livelihoods; மருதம் cultivated river plains/agriculture; நெய்தல் coast/fishing/marine ecology; பாலை arid conditions/travel (not simply a permanent desert biome). These are literary conventions with emotional associations, not modern ecological classifications. Select age-appropriate imagery, avoid forcing adult romantic themes. Cultural Atlas categories verified: folk songs, folklore, traditional sports, local history/oral traditions, handicrafts, paintings, inscriptions, sculpture, performing arts. Exact asset-level links pending; map riddles to reasoning and oral language, lullabies to rhythm and relationships, work songs to livelihoods and coordination, folk games to mathematics/movement, no compulsory performance or disclosure. Music leads Bharathi settings, traditional தாலாட்டு, கும்மி, வில்லுப்பாட்டு; composition and recording rights separately verify, no autoplay. Project Madurai free distribution terms may require intact header; check each edition, do not infer commercial/AI reuse. No code changes.
 </content>
 </page>
