@@ -544,3 +544,10 @@ a.growing span{color:var(--forest-ink)}
 .google-button{display:flex;justify-content:center;align-items:center;min-height:48px;text-decoration:none;margin:1rem 0 .4rem}.or-line{text-align:center;color:var(--muted,#6b6b5f);margin:1rem 0}
 .problem-card p{margin:.35rem 0}.problem-card{padding-bottom:.4rem}
 .stack-list li>strong,.stack-list li>span,.stack-list li>a{display:block}.stack-list li>span+span{margin-top:.15rem}.stack-list li>a{margin-top:.25rem}
+
+.read-cover-img{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;background:none;height:auto}
+.read-cover-img img{width:64px;height:auto;max-height:96px;object-fit:contain;border-radius:4px;box-shadow:0 1px 3px rgba(52,64,42,.18)}
+.read-cover-img small,.art-thumb small{font-size:.72rem;color:#6B7363;line-height:1.2;text-align:center}
+.art-thumb{display:flex!important;flex-direction:column;gap:4px;margin-bottom:8px;text-decoration:none;max-width:220px}
+.art-thumb img{width:100%;height:auto;max-height:180px;object-fit:cover;border-radius:6px}
+.read-list-compact{gap:12px}.read-list-compact li{grid-template-columns:48px 1fr;padding-bottom:12px}.read-list-compact .read-cover{width:48px;height:64px}.read-list-compact .read-cover-img img{width:48px}

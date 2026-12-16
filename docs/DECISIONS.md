@@ -433,3 +433,11 @@ Read & Discover now shows "From our reading repository" for any wonder whose con
 
 - **Child's exploration timeline** (founder, 16 Dec): a timeline of what each child has explored. To design with the founder before building; the existing `living-timeline.ts` places historical events, not the child's own wonders.
 - **Thumbnails for books, music and pictures** (founder, 16 Dec): rights decision pending; see the reply of 16 Dec.
+
+## 2026-12-16 — Book covers from Open Library, artwork images from The Met
+
+- Founder approved showing book covers through Open Library with credit. Open Library's covers guidelines ask sites to point image src at covers.openlibrary.org and appreciate a link back; the cover is looked up by title and author (Open Library search), shown by cover ID (not rate-limited), and shown only when the found title matches and an author surname matches. Each cover links to its Open Library page and is labelled "Open Library".
+- Artworks with a Met collection link show The Met's own image only when The Met's API marks the object public domain (Open Access, CC0), labelled "The Met · public domain".
+- Nothing is copied into the app; results are cached in the parent's browser. Lookups send only a title and author or a Met object number. Founder preview only for now: before families see this, it needs the parent consent and control AGENTS.md asks of any external service.
+- The Claude-hosted preview blocks pictures and requests to other sites, so covers do not appear there; they appear where the app is hosted normally. Verified with Open Library and Met answers stubbed in the browser test.
+- Music: no thumbnails (album art is copyrighted).

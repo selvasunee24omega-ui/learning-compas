@@ -10,6 +10,7 @@ import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRigh
 import { findDeepContent, type DeepContent } from './inquiry-content'
 import { conceptBase, type ConceptBase } from './concept-base'
 import { composeLiveWonder, conceptBooks, findLiveReading, keptLiveWonder } from './live-wonder'
+import { metImage, openLibraryCover, useCover } from './covers'
 import { artMusicFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
@@ -291,7 +292,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     {repoBooks.length > 0 && <Fold id="read-repository" title="From our reading repository" icon={<BookOpen size={20}/>} open={!open.has('closed:repo')} onToggle={() => toggle('closed:repo')}>
       <p className="step-hint">Books your Notion repository links to this concept. Discovery candidates: edition and fit not yet checked.</p>
       <ul className="read-list">{repoBooks.map(b => <li key={b.id}>
-        <span className="read-cover" aria-hidden="true"><BookOpen size={22}/></span>
+        <BookCover title={b.title} by={b.by}/>
         <div><strong>{b.title}</strong>{b.by && <span className="read-by">{b.by}</span>}{b.activity && <p>To try alongside: {b.activity}</p>}
           <div className="read-actions">{b.href?.startsWith('https://') ? <a className="text-link" href={b.href} target="_blank" rel="noopener noreferrer">Explore <ExternalLink size={14}/></a> : <span className="read-kind">Find it at a library or bookshop</span>}
           <button type="button" className="read-keep" aria-pressed={shelf.includes(b.title)} aria-label={(shelf.includes(b.title) ? 'Remove from' : 'Keep on') + ' our reading shelf: ' + b.title} onClick={() => keep(b.title)}>{shelf.includes(b.title) ? <BookmarkCheck size={18}/> : <Bookmark size={18}/>}</button></div>
@@ -413,7 +414,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     </Tool>
     <Tool id="read" icon={<BookOpen size={20}/>} title="Read & Discover" sub="Books, stories and reference materials." open={open} toggle={toggle}>
       {deep ? <><p>Picture books, knowledge books, free libraries, field guides and poetry connected to this wonder.</p><button type="button" className="text-link" onClick={() => setView('read')}>Open the reading list <ArrowRight size={16}/></button></>
-        : repoBooks.length ? <><p className="step-hint">From our reading repository · discovery candidates, not yet checked</p><ul className="tool-list stack-list">{repoBooks.map(b => <li key={b.id}><strong>{b.title}</strong>{b.by && <span>{b.by}</span>}</li>)}</ul></>
+        : repoBooks.length ? <><p className="step-hint">From our reading repository · discovery candidates, not yet checked</p><ul className="read-list read-list-compact">{repoBooks.map(b => <li key={b.id}><BookCover title={b.title} by={b.by}/><div><strong>{b.title}</strong>{b.by && <span className="read-by">{b.by}</span>}</div></li>)}</ul></>
         : list(toolkit.read, 'books or stories')}
     </Tool>
     <Tool id="observe" icon={<Telescope size={20}/>} title="Observe & Experience" sub="Discover through real-world encounters." open={open} toggle={toggle}>
@@ -446,6 +447,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
       {artAndMusic.length ? <>
         <p className="step-hint">From our reading repository · discovery candidates; works and notes as recorded, concept match drafted by Claude</p>
         <ul className="tool-list stack-list">{artAndMusic.slice(0, 6).map(a => <li key={a.id}>
+          <ArtImage href={a.href} work={a.work}/>
           <strong>{a.work}</strong><span>{a.by} · {a.kind}</span><span className="step-hint">{a.note}{a.parentPreview ? ' · please preview first' : ''}</span>
           {a.href && <a className="text-link" href={a.href} target="_blank" rel="noopener noreferrer">View at the museum <ExternalLink size={14}/></a>}
         </li>)}</ul>
@@ -568,4 +570,20 @@ function ProblemCard({ problem, note }: { problem: { title: string; situation: s
     {problem.tryIdeas.length > 0 && <><p className="step-hint">Things to try</p><ul className="atlas-questions">{problem.tryIdeas.map(q => <li key={q}>{q}</li>)}</ul></>}
     <p className="step-hint">Connects: {problem.connects}</p>
   </div>
+}
+
+// Founder preview only (the repository lists load only there). Open Library and The Met invite showing their pictures with credit.
+function BookCover({ title, by }: { title: string; by?: string }) {
+  const cover = useCover('ol:' + title + '|' + (by ?? ''), () => openLibraryCover(title, by))
+  if (!cover) return <span className="read-cover" aria-hidden="true"><BookOpen size={22}/></span>
+  return <a className="read-cover read-cover-img" href={cover.href} target="_blank" rel="noopener noreferrer" title={'Cover from ' + cover.credit}>
+    <img src={cover.img} alt={'Cover of ' + title} loading="lazy" onError={e => { (e.currentTarget.parentElement as HTMLElement).hidden = true }}/>
+    <small>{cover.credit}</small></a>
+}
+function ArtImage({ href, work }: { href?: string; work: string }) {
+  const image = useCover('met:' + (href ?? ''), () => metImage(href), Boolean(href))
+  if (!image) return null
+  return <a className="art-thumb" href={image.href} target="_blank" rel="noopener noreferrer">
+    <img src={image.img} alt={work} loading="lazy" onError={e => { (e.currentTarget.parentElement as HTMLElement).hidden = true }}/>
+    <small>{image.credit}</small></a>
 }
