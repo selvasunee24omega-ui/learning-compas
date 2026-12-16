@@ -382,3 +382,12 @@ Consequences:
 - Registry entries draw from these sources as **links with LLC's own wording**, never copied text.
 - The on-the-spot composer is never given their content.
 - If LLC becomes a paid product, the non-commercial terms (GLOBE, TeachEngineering, Science Buddies, NRICH) need written permission.
+
+## 2026-12-16 · Resources to explore: linked, never copied
+
+The founder agreed that common activity ideas (a bottle rain gauge, testing what floats) need no citation. Sources that allow linking can appear as a list of resources: a short description in LLC's own words and a link that opens the source's own page in a new tab, with nothing copied.
+
+- **The list:** `content/staging/registries/resources.json`, with 8 checked pages from NASA, GLOBE, TeachEngineering, Science Buddies and NRICH, each mapped to Atlas concepts.
+- **The rights check:** `sources.json` now records each source's sites and whether linking is allowed.
+- **The test:** every resource must be https, belong to its source's own site and come from a source that allows linking. NCERT is held back until it gives written permission.
+- **On screen:** the list appears under "Problems & projects" with the note "Hosted outside Living Learning Compass; please preview before sharing". Founder preview only, like the rest of the problem- and project-based learning work.

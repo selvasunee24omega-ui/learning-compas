@@ -14,3 +14,12 @@ const rank = <T extends { conceptIds: string[] }>(list: T[], id?: string) => id
   : []
 export const problemsFor = (conceptId?: string) => rank(problems, conceptId)
 export const projectsFor = (conceptId?: string) => rank(projects, conceptId)
+
+// Resources to explore: pages on other sites that allow linking (rights checked in sources.json).
+export type Resource = { id: string; source: string; title: string; href: string; conceptIds: string[]; about: string; audience?: string }
+type Source = { id: string; name: string; linkAllowed: boolean }
+const resources: Resource[] = preview ? Object.values(import.meta.glob<{ records: Resource[] }>('../content/staging/registries/resources.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
+const sources: Source[] = preview ? Object.values(import.meta.glob<{ records: Source[] }>('../content/staging/registries/sources.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
+export const sourceName = (id: string) => sources.find(s => s.id === id)?.name ?? id
+export const resourcesFor = (conceptId?: string) => rank(resources, conceptId)
+  .filter(r => sources.find(s => s.id === r.source)?.linkAllowed && r.href.startsWith('https://'))
