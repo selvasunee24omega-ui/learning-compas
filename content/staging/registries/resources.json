@@ -96,6 +96,73 @@
       ],
       "about": "An NRICH article for adults on how children come to understand place value, with links to playful tasks.",
       "audience": "Parent reading"
+    },
+    {
+      "id": "RES-0009",
+      "source": "nrich",
+      "title": "Exploring fractions",
+      "href": "https://nrich.maths.org/10496",
+      "conceptIds": [
+        "math:N58"
+      ],
+      "about": "An NRICH article for parents and teachers on why fractions can be tricky, with paper-halving tasks that get children talking about what makes a half.",
+      "audience": "Parent reading"
+    },
+    {
+      "id": "RES-0010",
+      "source": "nrich",
+      "title": "Take one metre",
+      "href": "https://nrich.maths.org/10259",
+      "conceptIds": [
+        "math:M11"
+      ],
+      "about": "Cut a long strip of paper into pieces and work out how long each one is, choosing your own way to measure.",
+      "audience": "Do together"
+    },
+    {
+      "id": "RES-0011",
+      "source": "nrich",
+      "title": "Arrays, multiplication and division",
+      "href": "https://nrich.maths.org/8773",
+      "conceptIds": [
+        "math:N41"
+      ],
+      "about": "An NRICH article showing how arranging things in rows and columns helps children see equal groups, with ideas to try with counters.",
+      "audience": "Parent reading"
+    },
+    {
+      "id": "RES-0012",
+      "source": "sciencebuddies",
+      "title": "Wall marble run",
+      "href": "https://www.sciencebuddies.org/stem-activities/wall-marble-run",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "about": "Build a marble run on a wall from cardboard tubes and other recycled materials, then tinker until the marble reaches the end.",
+      "audience": "Make together"
+    },
+    {
+      "id": "RES-0013",
+      "source": "sciencebuddies",
+      "title": "Build a cooler",
+      "href": "https://www.sciencebuddies.org/stem-activities/build-a-cooler",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "about": "Make a simple cooler from two food boxes and find out which wrapping keeps an ice cube from melting longest.",
+      "audience": "Do together"
+    },
+    {
+      "id": "RES-0014",
+      "source": "globe",
+      "title": "Trees Family Guide (for young children)",
+      "href": "https://observer.globe.gov/do-globe-observer/trees/family-guide/sprouts",
+      "conceptIds": [
+        "science:SCI-LS-005",
+        "science:SCI-EC-009"
+      ],
+      "about": "Family science journeys about the trees near you, for children up to about eight: look closely, draw your trees and talk about who lives in them.",
+      "audience": "Do together"
     }
   ]
 }
