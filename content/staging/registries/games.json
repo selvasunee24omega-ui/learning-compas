@@ -1,0 +1,389 @@
+{
+ "schema": "llc.games/1",
+ "status": "draft",
+ "source": "Founder request, 16 Dec 2026. Seven games adapted from ideas in @jenn.overstreet posts the founder shared; fact-or-judgment idea from the founder; the rest drafted by Claude.",
+ "note": "Spoken family games, ages 6–9. No points, winners, timers or recording. Concept matches drafted by Claude. Not yet tried with children; founder preview only.",
+ "records": [
+  {
+   "id": "GAME-001",
+   "title": "Describe it without naming it",
+   "group": "Words and describing",
+   "invite": "Help someone guess it, without the easy words.",
+   "how": "Pick something in the room. Agree on three words nobody may say, then describe it until the other person guesses. For a pressure cooker: no “cook”, “rice” or “whistle”.",
+   "gentler": "No forbidden words; just don’t say its name.",
+   "further": "Let your child choose the forbidden words for you.",
+   "conceptIds": [
+    "language:CAND-LAN-009",
+    "language:CAND-LAN-002",
+    "language:CAND-LAN-037"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet"
+  },
+  {
+   "id": "GAME-002",
+   "title": "Borrow a sentence",
+   "group": "Stories",
+   "invite": "Keep a lovely sentence’s shape and change what it is about.",
+   "how": "When a sentence in a book makes you both stop, say it aloud twice. Then keep its shape and change what it is about.",
+   "gentler": "Do it entirely by speaking.",
+   "further": "Ask, “What did the writer do that made us stop?”",
+   "conceptIds": [
+    "language:CAND-LAN-014",
+    "language:CAND-LAN-016",
+    "language:CAND-LAN-041"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet"
+  },
+  {
+   "id": "GAME-003",
+   "title": "Back-to-back building",
+   "group": "Words and describing",
+   "invite": "Build the same thing from words alone.",
+   "how": "Sit back to back with the same few blocks, sticks or vessels. One person builds and gives instructions; the other builds from words alone. Turn around and compare.",
+   "gentler": "Use three pieces, and allow questions.",
+   "further": "No questions allowed. Afterwards ask, “Which instruction could have meant two things?”",
+   "conceptIds": [
+    "language:CAND-LAN-002",
+    "language:CAND-LAN-001",
+    "math:L38"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet"
+  },
+  {
+   "id": "GAME-004",
+   "title": "Find the truer word",
+   "group": "Words and describing",
+   "invite": "Warm, steaming or just right? Hunt for the word you mean.",
+   "how": "Take a plain sentence from the day, such as “The dal is hot.” Hunt for the word that says exactly what you mean: warm, steaming, scalding, or just right to eat?",
+   "gentler": "Act out each word.",
+   "further": "Put five words in order from weakest to strongest, and talk about where you disagree.",
+   "conceptIds": [
+    "language:CAND-LAN-009",
+    "language:CAND-LAN-037"
+   ],
+   "note": "The plain word is sometimes the best one.",
+   "credit": "Adapted from an idea shared by @jenn.overstreet"
+  },
+  {
+   "id": "GAME-005",
+   "title": "The short retell",
+   "group": "Stories",
+   "invite": "Tell a story without giving away the ending.",
+   "how": "Tell someone about a story you loved without giving away the ending. Keep it as short as one walk across the room.",
+   "gentler": "Who was in it, and what went wrong?",
+   "further": "Tell it once for a grandparent and once for a toddler. What did you change?",
+   "conceptIds": [
+    "language:CAND-LAN-012",
+    "language:CAND-LAN-034"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet"
+  },
+  {
+   "id": "GAME-006",
+   "title": "Same story, new door",
+   "group": "Stories",
+   "invite": "Tell today’s story again, starting somewhere else.",
+   "how": "Tell something that happened today. Then tell it again: start from a different moment, hide one important fact until late, or speak the conversation aloud.",
+   "gentler": "Change only the beginning.",
+   "further": "Ask the listener which version made them most curious, and why.",
+   "conceptIds": [
+    "language:CAND-LAN-012",
+    "language:CAND-LAN-016",
+    "language:CAND-LAN-041"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet"
+  },
+  {
+   "id": "GAME-007",
+   "title": "One question after a book",
+   "group": "Stories",
+   "invite": "One question, and your own answer too.",
+   "how": "Ask just one. Who turned out to be different from what you first thought? Did someone do something you understood but would not have done? Which small choice changed the whole story?",
+   "gentler": "Ask, “Which part would you like to hear again?”",
+   "further": "Ask, “What did the book leave for us to wonder about?”",
+   "conceptIds": [
+    "language:CAND-LAN-019",
+    "language:CAND-LAN-011",
+    "language:CAND-LAN-010"
+   ],
+   "note": "Share your own answer as well.",
+   "credit": "Adapted from an idea shared by @jenn.overstreet"
+  },
+  {
+   "id": "GAME-008",
+   "title": "Noticed or guessed?",
+   "group": "Noticing and reasoning",
+   "invite": "Did we see it, or work it out?",
+   "how": "Look at something together: a puddle, a leaf, a bicycle. Take turns saying one thing about it. The other person decides: noticed, or guessed? “The leaf has a hole” is noticed. “A caterpillar ate it” is guessed.",
+   "gentler": "You make the statements; your child sorts them.",
+   "further": "For each guess ask, “What could we look for to find out?”",
+   "conceptIds": [
+    "science:SCI-SI-001",
+    "science:SCI-SI-015",
+    "language:CAND-LAN-011"
+   ]
+  },
+  {
+   "id": "GAME-009",
+   "title": "Everyone is the odd one out",
+   "group": "Noticing and reasoning",
+   "invite": "Four things, and each can be the one that doesn’t belong.",
+   "how": "Put out four things, such as a spoon, a key, a coin and a leaf. Find a reason why the spoon does not belong. Then find a reason for each of the others.",
+   "gentler": "Use three things.",
+   "further": "Your child picks four things that make it hard for you.",
+   "conceptIds": [
+    "science:SCI-SI-002",
+    "science:SCI-LS-015",
+    "math:A01",
+    "math:D01",
+    "math:L02"
+   ]
+  },
+  {
+   "id": "GAME-010",
+   "title": "The very literal robot",
+   "group": "Noticing and reasoning",
+   "invite": "The robot does exactly what it is told.",
+   "how": "You are a robot that does exactly what it is told. Your child instructs you to butter a roti or put on a sock. “Put butter on it” may get the whole tub placed on top.",
+   "gentler": "The robot asks, “Which hand?”",
+   "further": "Swap roles, or draw the steps first.",
+   "conceptIds": [
+    "math:L38",
+    "math:X32",
+    "language:CAND-LAN-001"
+   ]
+  },
+  {
+   "id": "GAME-011",
+   "title": "The world without it",
+   "group": "Noticing and reasoning",
+   "invite": "What if there were no shadows for a day?",
+   "how": "Take one thing out of the world for a day: shadows, wheels, glue, the colour green. Follow what happens from morning to night.",
+   "gentler": "Remove something from your kitchen only.",
+   "further": "Ask, “And because of that?” three times in a row.",
+   "conceptIds": []
+  },
+  {
+   "id": "GAME-012",
+   "title": "Narrow it down",
+   "group": "Noticing and reasoning",
+   "invite": "Anything in the world, found by yes or no.",
+   "how": "Think of any thing in the world. The other person may ask only questions with a yes or no answer. Afterwards, find the question that ruled out the most.",
+   "gentler": "Choose from ten things on the table.",
+   "further": "Plan the first three questions before asking any.",
+   "conceptIds": [
+    "science:SCI-SI-002",
+    "math:L02"
+   ]
+  },
+  {
+   "id": "GAME-013",
+   "title": "The visitor from the moon",
+   "group": "Words and describing",
+   "invite": "Explain an umbrella to someone who has never seen rain.",
+   "how": "You have just arrived from the moon and know nothing. Your child explains an umbrella, a birthday or a queue. Keep asking honest questions: “What is wet?”",
+   "gentler": "The visitor asks only two questions.",
+   "further": "Explain something that can’t be pointed at, such as “tomorrow” or “fair”.",
+   "conceptIds": [
+    "language:CAND-LAN-002",
+    "language:CAND-LAN-003"
+   ]
+  },
+  {
+   "id": "GAME-014",
+   "title": "The pot tells the story",
+   "group": "Stories",
+   "invite": "Let an object tell what it saw.",
+   "how": "Retell a family moment or a known tale as an object that was there: the cooking pot, the left shoe, the tree outside.",
+   "gentler": "What did the pot see first?",
+   "further": "What does the pot get wrong, because it could not see everything?",
+   "conceptIds": [
+    "language:CAND-LAN-019",
+    "theatre:CAND-MOV-005/character"
+   ]
+  },
+  {
+   "id": "GAME-015",
+   "title": "Luckily, unluckily",
+   "group": "Stories",
+   "invite": "A story that keeps turning, one sentence each.",
+   "how": "Build a story one sentence each. Each turn begins with “luckily” or “unluckily”, alternating.",
+   "gentler": "You take every “unluckily”.",
+   "further": "Every turn must follow from the last one, with no magic rescues.",
+   "conceptIds": [
+    "language:CAND-LAN-012",
+    "theatre:CAND-MOV-006/dramatic-improvisation"
+   ]
+  },
+  {
+   "id": "GAME-016",
+   "title": "One sentence, many meanings",
+   "group": "Listening and sound",
+   "invite": "Lean on a different word and the meaning changes.",
+   "how": "Say “I didn’t take the mango” five times, leaning on a different word each time. What does each one really say?",
+   "gentler": "Say it happy, sleepy, then cross.",
+   "further": "The listener says what must have been said just before.",
+   "conceptIds": [
+    "language:CAND-LAN-048",
+    "language:CAND-LAN-038"
+   ]
+  },
+  {
+   "id": "GAME-017",
+   "title": "Draw the sounds",
+   "group": "Listening and sound",
+   "invite": "Sit still and map what you hear.",
+   "how": "Sit still for as long as feels comfortable. Put yourself in the middle of a page and mark where each sound came from. Compare maps.",
+   "gentler": "Point to the sounds instead of drawing.",
+   "further": "Invent a mark for each sound, then play the map back with your voices.",
+   "conceptIds": [
+    "science:SCI-WE-002",
+    "music:CAND-MUS-011/focused-listening",
+    "music:CAND-MUS-011/sound-identification"
+   ],
+   "note": "A younger child can join in here."
+  },
+  {
+   "id": "GAME-018",
+   "title": "The word with no twin",
+   "group": "Our languages",
+   "invite": "A word one language has and another doesn’t.",
+   "how": "Find a word in one family language that another has no single word for. Try to explain it without translating it.",
+   "gentler": "Use words for food, relatives or sounds.",
+   "further": "Ask a grandparent for one you don’t know.",
+   "conceptIds": [
+    "language:CAND-LAN-020",
+    "language:CAND-LAN-031"
+   ]
+  },
+  {
+   "id": "GAME-019",
+   "title": "Two languages, one picture",
+   "group": "Our languages",
+   "invite": "What comes to mind in one language and not the other?",
+   "how": "Describe the same picture in two languages. What came to mind in one and not in the other?",
+   "gentler": "Name five things in each.",
+   "further": "Tell a tiny joke in both. Does it still work?",
+   "conceptIds": [
+    "language:CAND-LAN-020",
+    "language:CAND-LAN-031",
+    "language:CAND-LAN-032"
+   ]
+  },
+  {
+   "id": "GAME-020",
+   "title": "Say it back first",
+   "group": "Heart to heart",
+   "invite": "Listen, say it back, then reply.",
+   "how": "One person tells something small from the day. Before replying, the listener says back what they heard and asks, “Did I get it?” Only then do they answer.",
+   "gentler": "The parent listens first, several times, before asking the child to.",
+   "further": "Say back what seemed to matter most to the speaker.",
+   "conceptIds": [
+    "relationships:CAND-REL-004",
+    "language:CAND-LAN-001",
+    "language:CAND-LAN-003"
+   ],
+   "note": "Play this on calm days, not in the middle of a quarrel."
+  },
+  {
+   "id": "GAME-021",
+   "title": "What does the puppet need?",
+   "group": "Heart to heart",
+   "invite": "Wonder together about a puppet’s hard moment.",
+   "how": "A puppet, or a sock, has had a hard moment and shows it without words. Wonder together what it may be feeling and what it might need. The puppet can say, “Not quite.”",
+   "gentler": "Use a moment from a story you both know.",
+   "further": "Find two different things that could meet the same need.",
+   "conceptIds": [
+    "self-inquiry:CAND-INR-004",
+    "relationships:CAND-REL-002"
+   ],
+   "note": "Keep it about the puppet. If your child brings in something of their own, listen and let the game go."
+  },
+  {
+   "id": "GAME-022",
+   "title": "Fact or judgment?",
+   "group": "Fact, judgment and fairness",
+   "invite": "Could we check it, or is it what someone thinks?",
+   "how": "Take turns making a statement. The other person says which it is, and how they know. “This mango weighs more than that one” can be checked. “This mango is the best” is a judgment.",
+   "gentler": "Ask only, “Could we check it?”",
+   "further": "Try tricky ones. “It is cold today” sounds like a fact. Could we turn it into one?",
+   "conceptIds": [
+    "language:CAND-LAN-021",
+    "language:CAND-LAN-022",
+    "language:CAND-LAN-047",
+    "science:SCI-SI-015"
+   ],
+   "note": "A fact is something we could check, even if it turns out to be wrong. Judgments are not bad; the skill is knowing which one we are saying."
+  },
+  {
+   "id": "GAME-023",
+   "title": "What would a camera see?",
+   "group": "Fact, judgment and fairness",
+   "invite": "Turn “He is lazy” into what really happened.",
+   "how": "Say a judgment about a story character, such as “He is lazy.” The other person says only what a camera could have filmed: “He was still in bed at ten.” Then ask, “What else might be true?”",
+   "gentler": "Start with kind judgments, such as “She is helpful.”",
+   "further": "Find three different reasons he was in bed.",
+   "conceptIds": [
+    "relationships:CAND-REL-009",
+    "science:SCI-SI-001",
+    "language:CAND-LAN-038"
+   ],
+   "note": "Use story characters or puppets, never a brother, sister or friend in the room."
+  },
+  {
+   "id": "GAME-024",
+   "title": "True for everyone, or true for me?",
+   "group": "Fact, judgment and fairness",
+   "invite": "Say it so that it is fair.",
+   "how": "Say something about food, music or weather. Stand by the door if it is true for everyone, by the window if it is true for you. Then reword it: “Bitter gourd is horrible” becomes “I don’t enjoy bitter gourd.”",
+   "gentler": "Use favourite foods.",
+   "further": "Find one where you stand in different places, and explain why to each other.",
+   "conceptIds": [
+    "language:CAND-LAN-021",
+    "language:CAND-LAN-038",
+    "relationships:CAND-REL-011"
+   ]
+  },
+  {
+   "id": "GAME-025",
+   "title": "Always, never, sometimes",
+   "group": "Fact, judgment and fairness",
+   "invite": "Find the one that breaks the rule, then mend it.",
+   "how": "Someone says a big sentence: “Birds always fly.” Hunt for one example that breaks it, then mend the sentence so it is true.",
+   "gentler": "Use animals and weather.",
+   "further": "Try sentences people really say, such as “You never listen to me.” What would be truer?",
+   "conceptIds": [
+    "math:L30",
+    "language:CAND-LAN-021"
+   ]
+  },
+  {
+   "id": "GAME-026",
+   "title": "Two reporters",
+   "group": "Fact, judgment and fairness",
+   "invite": "One event, told with judging words and without.",
+   "how": "Tell the same small event twice. The first reporter fills it with judgments: “The rude crow stole the poor boy’s biscuit.” The second reports only what happened. How did each make you feel about the crow?",
+   "gentler": "You tell both, and your child spots the judging words.",
+   "further": "A third reporter speaks for the crow.",
+   "conceptIds": [
+    "language:CAND-LAN-022",
+    "language:CAND-LAN-019",
+    "language:CAND-LAN-032"
+   ]
+  },
+  {
+   "id": "GAME-027",
+   "title": "What makes you say that?",
+   "group": "Fact, judgment and fairness",
+   "invite": "A judgment, and two things to point to.",
+   "how": "Make a judgment about a picture, a story or a building: “This house looks friendly.” Give two things you can point to that support it. The other person may disagree, with two things of their own.",
+   "gentler": "One reason is enough.",
+   "further": "Ask, “What would change your mind?”",
+   "conceptIds": [
+    "art:ART-SUB-013-07",
+    "language:CAND-LAN-021"
+   ],
+   "note": "Judgments can be thoughtful, and some have better reasons than others."
+  }
+ ]
+}

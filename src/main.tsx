@@ -1,6 +1,8 @@
 import { LocalFamily, useLocalChild, type ScopedJournal } from './local-family'
 import { ParentExplore } from './ParentExplore'
 import { SavedLibrary } from './SavedLibrary'
+import { Games } from './games'
+import { games } from './pbl'
 import {contextualLibraryOptions} from './question-led/contextualLibrary'
 import {libraryMedia} from './pedagogy'
 import type {LibraryDetail} from './pedagogy'
@@ -49,7 +51,7 @@ const routes = [
   ['today', 'Today', House], ['explore', 'Explore', Compass], ['library', 'Journal', BookOpen],
   ['living-library', 'Library', Library], ['inner-compass', 'Inner Compass', Heart],
 ] as const
-const navOwner: Record<string,string> = {observe:'today', wonder:'today', 'parent-explore':'explore', intentions:'today', capture:'today', closer:'today'}
+const navOwner: Record<string,string> = {observe:'today', wonder:'today', 'parent-explore':'explore', intentions:'today', games:'today', capture:'today', closer:'today'}
 const getRoute = () => location.hash.slice(1) || 'today'
 const originalText = (data: FormData, key: string) => String(data.get(key) ?? '')
 const readText = (data: FormData, key: string) => originalText(data, key).trim()
@@ -1081,6 +1083,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
         onExplore={(began, thoughts) => keepWonder(closer.words, [closer.context, 'Began: ' + began, thoughts && 'Child’s thoughts: ' + thoughts].filter(Boolean).join('\n'), true)}
         onSkip={() => keepWonder(closer.words, closer.context, true)}/>
         : <p>Start from <a className="text-link" href="#today">Today</a> to capture a wonder.</p>)}
+      {section === 'games' && games.length > 0 && <Games selected={selected}/>}
       {section === 'intentions' && <>
         <PageHeading label="Today" title="Our intentions">Follow what matters to us.</PageHeading>
         {journal.questions.some(q => q.intention) ? <div className="question-rows">{journal.questions.filter(q => q.intention).map(q =>
@@ -1172,7 +1175,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           {filter === 'Photos & drawings' && !entries.some(entry => entry.photo || ('hasPhotos' in entry && entry.hasPhotos)) && <p>Photos and pictures of drawings you attach to entries will appear here.</p>}
         </section>
       </>}
-      {!['parent-explore','observe','wonder','capture','closer','intentions'].includes(section) && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
+      {!['parent-explore','observe','wonder','capture','closer','intentions',...(games.length ? ['games'] : [])].includes(section) && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
     </main>
     <footer><div><Compass size={18}/> Learning Compass</div><span>Your journal entries are saved in this browser.</span></footer>
   </>

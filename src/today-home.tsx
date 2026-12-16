@@ -3,7 +3,8 @@
 // illustrated doorways of Explore the world, and Our intentions. Wording follows the mockup exactly.
 import { useState } from 'react'
 import type { FormEvent } from 'react'
-import { ArrowRight, Camera, ChevronDown, ChevronRight, Compass, Heart, Mic, Sparkles, Sprout, User } from 'lucide-react'
+import { ArrowRight, Camera, ChevronDown, ChevronRight, Compass, Heart, Mic, Puzzle, Sparkles, Sprout, User } from 'lucide-react'
+import { games } from './pbl'
 
 const doorways = [
   { id: 'everyday', label: 'Everyday Life', image: 'everyday.jpg', alt: 'Watercolour of grains, berries and ginger on a table by a window over the fields', tone: 'tone-earth' },
@@ -73,6 +74,12 @@ export function TodayHome({ childLabel, recent, onBegin }: {
         </a>)}
       </div>
     </section>
+
+    {games.length > 0 && <a className="intentions-card" href="#games/inspire">
+      <Puzzle size={28} aria-hidden="true"/>
+      <span><strong>Inspire me</strong><span>A game to play together.</span></span>
+      <ChevronRight size={20} aria-hidden="true"/>
+    </a>}
 
     <a className="intentions-card" href="#intentions">
       <Compass size={28} aria-hidden="true"/>

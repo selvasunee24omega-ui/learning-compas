@@ -12,7 +12,7 @@ import { conceptBase, type ConceptBase, alongside } from './concept-base'
 import { composeLiveWonder, conceptBooks, findLiveReading, keptLiveWonder } from './live-wonder'
 import { ArtImage, BookCover } from './CoverArt'
 import { savedId, toggleSaved, useSaved, type SavedKind } from './saved-later'
-import { artMusicFor, watchListenFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
+import { artMusicFor, gamesFor, watchListenFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
 import { composeQuestionCollection, domainStarterQuestions, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
@@ -71,6 +71,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
   const linkedResources = resourcesFor(pblConcept)
   const artAndMusic = artMusicFor(pblConcept)
   const watchAndListen = watchListenFor(pblConcept)
+  const wonderGames = gamesFor(pblConcept).slice(0, 2)
   // Books the founder's Notion repository maps to this concept, not already on the page.
   const shownTitles = new Set((deep?.reading ?? []).flatMap(g => g.items.map(i => i.title.toLowerCase())))
   const repoBooks = conceptBooks(pblConcept).filter(b => !shownTitles.has(b.title.toLowerCase())).slice(0, 6)
@@ -447,7 +448,8 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
       </> : gap('problems or projects')}
     </Tool>
     <Tool id="express" icon={<Palette size={20}/>} title="Expression Studio" sub="Draw, narrate, create and express." open={open} toggle={toggle}>
-      {deep?.projects?.length ? <>{deep.projects.map(p => <p key={p.title}><strong>{p.title}</strong> · {p.question}</p>)}<button type="button" className="text-link" onClick={() => { setProject(deep.projects![0].title); setView('project') }}>Open the project <ArrowRight size={16}/></button></> : list(toolkit.express, 'expression ideas')}
+      {deep?.projects?.length ? <>{deep.projects.map(p => <p key={p.title}><strong>{p.title}</strong> · {p.question}</p>)}<button type="button" className="text-link" onClick={() => { setProject(deep.projects![0].title); setView('project') }}>Open the project <ArrowRight size={16}/></button></> : (toolkit.express.length > 0 || !wonderGames.length) && list(toolkit.express, 'expression ideas')}
+      {wonderGames.length > 0 && <><p className="step-hint">A game to play</p><ul className="tool-list stack-list">{wonderGames.map(g => <li key={g.id}><strong>{g.title}</strong><span>{g.invite}</span><a className="text-link" href={'#games/' + g.id}>How to play <ArrowRight size={16}/></a></li>)}</ul></>}
     </Tool>
     <Tool id="art" icon={<Music size={20}/>} title="Art & Music" sub="Encounter beauty through different forms." open={open} toggle={toggle}>
       {artAndMusic.length ? <>
