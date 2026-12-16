@@ -363,3 +363,22 @@ The founder's Notion page "Knowledge Atlas — Problem-Based & Project-Based Lea
 - **Inquiry screen:** a "Problems & projects" toolkit row shows the registry entries for the wonder's concept. When none exists, a problem composed by Claude appears instead, labelled as not reviewed.
 - **Release:** as the page requires under SRS-02, all of this stays in the founder preview; families see honest gaps until a release policy is decided.
 - **Next:** the registries start with ages 6–9 and should be populated domain by domain from the candidate sources the page names (NRICH, TeachEngineering, Science Buddies, GLOBE, NCERT, Design for Change and others) after checking each source and its reuse rights.
+
+## 2026-12-16 · Rights check for the problem- and project-based learning sources
+
+The founder asked for each candidate source in the PBL extension page to be checked for reuse rights. The results are recorded in `content/staging/registries/sources.json`, from each organisation's published terms; this is not legal advice.
+
+| Status | Sources |
+|---|---|
+| Usable | NASA STEM, which is a US government work: credit NASA, skip items marked as third-party copyright, never imply endorsement. |
+| Usable if LLC stays non-commercial | GLOBE |
+| Link only | TeachEngineering (adapting needs permission), Science Buddies, NRICH (bars copying elsewhere and use for AI), EiE |
+| Background reference only | PBLWorks (subscriber-only use, no adapting or AI) |
+| Permission needed even to link | NCERT |
+| Ask first | Design for Change (no licence found) |
+
+Consequences:
+
+- Registry entries draw from these sources as **links with LLC's own wording**, never copied text.
+- The on-the-spot composer is never given their content.
+- If LLC becomes a paid product, the non-commercial terms (GLOBE, TeachEngineering, Science Buddies, NRICH) need written permission.
