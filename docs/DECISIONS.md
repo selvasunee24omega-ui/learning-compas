@@ -441,3 +441,9 @@ Read & Discover now shows "From our reading repository" for any wonder whose con
 - Nothing is copied into the app; results are cached in the parent's browser. Lookups send only a title and author or a Met object number. Founder preview only for now: before families see this, it needs the parent consent and control AGENTS.md asks of any external service.
 - The Claude-hosted preview blocks pictures and requests to other sites, so covers do not appear there; they appear where the app is hosted normally. Verified with Open Library and Met answers stubbed in the browser test.
 - Music: no thumbnails (album art is copyrighted).
+
+## 2026-12-16 — Save books, music and pictures for later, in Library
+
+- Founder request: a button beside books, music and pictures to keep them for later. Every book (wonder reading list and repository books) and every Art & Music item now has a bookmark; saved items appear under the Library tab, grouped as Books, Music and sound, and Pictures, each with the wonder it came from and a link where there is one, and a remove button.
+- Browser-local only (`src/saved-later.ts`, key `llc.savedLater`), like the rest of the prototype. The earlier title-only reading shelf (`llc.readingShelf`) is carried over as saved books, so nothing already kept is lost.
+- The Library tab shows this as a plain first list in the existing card styles; the Living Library's full design is still to be done with the founder.

@@ -11,6 +11,7 @@ import { findDeepContent, type DeepContent } from './inquiry-content'
 import { conceptBase, type ConceptBase } from './concept-base'
 import { composeLiveWonder, conceptBooks, findLiveReading, keptLiveWonder } from './live-wonder'
 import { metImage, openLibraryCover, useCover } from './covers'
+import { savedId, toggleSaved, useSaved, type SavedKind } from './saved-later'
 import { artMusicFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
@@ -87,12 +88,13 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
   const topic = deep?.label ?? concept?.concept.label ?? (atlas ? atlas.label[0].toUpperCase() + atlas.label.slice(1) : 'Your wonder')
   const picture = deep?.hero ? 'illustrations/' + deep.hero.image : deep && !isLive ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
   const pictureAlt = deep?.hero?.alt ?? (deep && !isLive ? 'Watercolour of a dragonfly over a quiet pond' : 'Watercolour of green hills, a soft sun and birds in flight')
-  const [shelf, setShelf] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem('llc.readingShelf') ?? '[]') } catch { return [] } })
-  const keep = (title: string) => setShelf(current => {
-    const next = current.includes(title) ? current.filter(t => t !== title) : [...current, title]
-    try { localStorage.setItem('llc.readingShelf', JSON.stringify(next)) } catch { /* shelf stays for this visit only */ }
-    return next
-  })
+  const later = useSaved()
+  const isSaved = (kind: SavedKind, title: string) => later.some(x => x.id === savedId(kind, title))
+  const SaveButton = ({ kind, title, by, href, size = 18 }: { kind: SavedKind; title: string; by?: string; href?: string; size?: number }) => {
+    const on = isSaved(kind, title)
+    return <button type="button" className="read-keep" aria-pressed={on} aria-label={(on ? 'Remove from' : 'Save to') + ' your Library for later: ' + title}
+      onClick={() => toggleSaved({ kind, title, by, href: href?.startsWith('https://') ? href : undefined, wonder: words })}>{on ? <BookmarkCheck size={size}/> : <Bookmark size={size}/>}</button>
+  }
 
   const [view, setView] = useState<'inquiry' | 'for-you' | 'read' | 'discover' | 'inner' | 'connections' | 'project'>('inquiry')
   const [mapTab, setMapTab] = useState<'hub' | 'map'>('hub')
@@ -295,7 +297,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
         <BookCover title={b.title} by={b.by}/>
         <div><strong>{b.title}</strong>{b.by && <span className="read-by">{b.by}</span>}{b.activity && <p>To try alongside: {b.activity}</p>}
           <div className="read-actions">{b.href?.startsWith('https://') ? <a className="text-link" href={b.href} target="_blank" rel="noopener noreferrer">Explore <ExternalLink size={14}/></a> : <span className="read-kind">Find it at a library or bookshop</span>}
-          <button type="button" className="read-keep" aria-pressed={shelf.includes(b.title)} aria-label={(shelf.includes(b.title) ? 'Remove from' : 'Keep on') + ' our reading shelf: ' + b.title} onClick={() => keep(b.title)}>{shelf.includes(b.title) ? <BookmarkCheck size={18}/> : <Bookmark size={18}/>}</button></div>
+          <SaveButton kind="book" title={b.title} by={b.by} href={b.href}/></div>
         </div></li>)}</ul>
     </Fold>}
     {deep.reading.map(group => <Fold key={group.title} id={'read-' + group.title} title={group.title} icon={<BookOpen size={20}/>} open={!open.has('closed:' + group.title)} onToggle={() => toggle('closed:' + group.title)}>
@@ -309,7 +311,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
           {item.kind && <span className="read-kind">{item.kind}</span>}
           <div className="read-actions">
             {item.href ? <a className="text-link" href={item.href} target="_blank" rel="noopener noreferrer">Explore <ExternalLink size={14}/></a> : item.by ? <span className="read-kind">Find it at a library or bookshop</span> : <span/>}
-            <button type="button" className="read-keep" aria-pressed={shelf.includes(item.title)} aria-label={(shelf.includes(item.title) ? 'Remove from' : 'Keep on') + ' our reading shelf: ' + item.title} onClick={() => keep(item.title)}>{shelf.includes(item.title) ? <BookmarkCheck size={20}/> : <Bookmark size={20}/>}</button>
+            <SaveButton kind="book" title={item.title} href={(item as { href?: string }).href} size={20}/>
           </div>
         </div>
       </li>)}</ul>
@@ -317,7 +319,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     </Fold>)}
     {deep.readingNext && <div className="new-wonder-card"><p className="new-wonder-title">Where else could reading take us?</p>
       <ul className="next-list">{deep.readingNext.map(t => <li key={t}><a href="#parent-explore">{t}<ChevronRight size={18}/></a></li>)}</ul></div>}
-    <div className="tool-card shelf-card"><p><Bookmark size={18} aria-hidden="true"/> <strong>Our reading shelf</strong><span>{shelf.length} saved</span></p><p className="step-hint">Keep something for another day, if you wish.</p></div>
+    <div className="tool-card shelf-card"><p><Bookmark size={18} aria-hidden="true"/> <strong>Saved for later</strong><span>{later.length} saved</span></p><p className="step-hint">Keep something for another day, if you wish. Find it under Library.</p></div>
     <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to our wonder</button>
     <p className="away-note">Read for the joy of discovering.</p>
   </section>
@@ -414,7 +416,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     </Tool>
     <Tool id="read" icon={<BookOpen size={20}/>} title="Read & Discover" sub="Books, stories and reference materials." open={open} toggle={toggle}>
       {deep ? <><p>Picture books, knowledge books, free libraries, field guides and poetry connected to this wonder.</p><button type="button" className="text-link" onClick={() => setView('read')}>Open the reading list <ArrowRight size={16}/></button></>
-        : repoBooks.length ? <><p className="step-hint">From our reading repository · discovery candidates, not yet checked</p><ul className="read-list read-list-compact">{repoBooks.map(b => <li key={b.id}><BookCover title={b.title} by={b.by}/><div><strong>{b.title}</strong>{b.by && <span className="read-by">{b.by}</span>}</div></li>)}</ul></>
+        : repoBooks.length ? <><p className="step-hint">From our reading repository · discovery candidates, not yet checked</p><ul className="read-list read-list-compact">{repoBooks.map(b => <li key={b.id}><BookCover title={b.title} by={b.by}/><div className="saved-row"><div><strong>{b.title}</strong>{b.by && <span className="read-by">{b.by}</span>}</div><SaveButton kind="book" title={b.title} by={b.by} href={b.href}/></div></li>)}</ul></>
         : list(toolkit.read, 'books or stories')}
     </Tool>
     <Tool id="observe" icon={<Telescope size={20}/>} title="Observe & Experience" sub="Discover through real-world encounters." open={open} toggle={toggle}>
@@ -448,7 +450,7 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
         <p className="step-hint">From our reading repository · discovery candidates; works and notes as recorded, concept match drafted by Claude</p>
         <ul className="tool-list stack-list">{artAndMusic.slice(0, 6).map(a => <li key={a.id}>
           <ArtImage href={a.href} work={a.work}/>
-          <strong>{a.work}</strong><span>{a.by} · {a.kind}</span><span className="step-hint">{a.note}{a.parentPreview ? ' · please preview first' : ''}</span>
+          <div className="saved-row"><strong>{a.work}</strong><SaveButton kind={/music|sound|song|raga|recording/i.test(a.kind) ? 'music' : 'picture'} title={a.work} by={a.by} href={a.href}/></div><span>{a.by} · {a.kind}</span><span className="step-hint">{a.note}{a.parentPreview ? ' · please preview first' : ''}</span>
           {a.href && <a className="text-link" href={a.href} target="_blank" rel="noopener noreferrer">View at the museum <ExternalLink size={14}/></a>}
         </li>)}</ul>
         <p className="step-hint">Artistic interpretation, not scientific evidence, unless marked as a recording. Listen or look together; there is nothing to answer.</p>

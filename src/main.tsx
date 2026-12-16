@@ -1,5 +1,6 @@
 import { LocalFamily, useLocalChild, type ScopedJournal } from './local-family'
 import { ParentExplore } from './ParentExplore'
+import { SavedLibrary } from './SavedLibrary'
 import {contextualLibraryOptions} from './question-led/contextualLibrary'
 import {libraryMedia} from './pedagogy'
 import type {LibraryDetail} from './pedagogy'
@@ -1087,7 +1088,8 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           : <p>When your child says what they want to discover, it will be kept here.</p>}
       </>}
       {(section === 'living-library' || section === 'inner-compass') && <>
-        <PageHeading label={section === 'inner-compass' ? 'Inner Compass' : 'Library'} title={section === 'inner-compass' ? 'Inner Compass' : 'Living Library'}>This space is being designed with you next.</PageHeading>
+        <PageHeading label={section === 'inner-compass' ? 'Inner Compass' : 'Library'} title={section === 'inner-compass' ? 'Inner Compass' : 'Living Library'}>{section === 'inner-compass' ? 'This space is being designed with you next.' : 'Books, music and pictures you saved from your wonders, kept for another day.'}</PageHeading>
+        {section === 'living-library' && <SavedLibrary/>}
       </>}
       {section === 'observe' && <>
         <PageHeading label="Observe" title={observation ? 'Edit observation' : 'Make a field note'}>Put what you noticed into your own words.</PageHeading>
