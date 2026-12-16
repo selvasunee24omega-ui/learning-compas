@@ -2,11 +2,12 @@
 // Founder direction: the page holds saved items only, laid out as shelves by type (Books, Music and sound,
 // Pictures), each a row of covers that moves sideways. Covers come from Open Library or The Met where they
 // invite it (founder preview); otherwise a plain coloured card. Browser-local, like the rest of the prototype.
-import { useRef } from 'react'
-import { BookOpen, ChevronLeft, ChevronRight, ExternalLink, Image, Music, Trash2 } from 'lucide-react'
+import { useRef, useState } from 'react'
+import { BookOpen, ChevronLeft, ChevronRight, ExternalLink, Image, Music, Search, Trash2 } from 'lucide-react'
 import { metImage, openLibraryCover, useCover } from './covers'
 import { removeSaved, useSaved, type Saved, type SavedKind } from './saved-later'
 
+const SEARCH_FROM = 6
 const shelves: { kind: SavedKind; title: string; icon: typeof BookOpen; empty: string }[] = [
   { kind: 'book', title: 'Books', icon: BookOpen, empty: 'Books you bookmark in a wonder’s reading list will stand here.' },
   { kind: 'music', title: 'Music and sound', icon: Music, empty: 'Music and recordings you bookmark under Art & Music will wait here.' },
@@ -27,18 +28,27 @@ function Art({ item }: { item: Saved }) {
 
 function Shelf({ kind, title, icon: Icon, empty, items }: (typeof shelves)[number] & { items: Saved[] }) {
   const row = useRef<HTMLUListElement>(null)
+  const [query, setQuery] = useState('')
+  // A search box appears once a shelf grows past what fits at a glance; it matches title, maker and wonder.
+  const searchable = items.length > SEARCH_FROM
+  const q = query.trim().toLowerCase()
+  const shown = searchable && q ? items.filter(s => [s.title, s.by, s.wonder].some(v => v?.toLowerCase().includes(q))) : items
   const move = (dir: number) => row.current?.scrollBy({ left: dir * row.current.clientWidth * 0.8, behavior: 'smooth' })
   return <section className="shelf" aria-labelledby={'shelf-' + kind}>
     <div className="shelf-head">
-      <h2 id={'shelf-' + kind}><Icon size={20} aria-hidden="true"/> {title} <span className="step-hint">{items.length}</span></h2>
-      {items.length > 2 && <div className="shelf-nav">
+      <h2 id={'shelf-' + kind}><Icon size={20} aria-hidden="true"/> {title} <span className="step-hint">{shown.length === items.length ? items.length : shown.length + " of " + items.length}</span></h2>
+      {shown.length > 2 && <div className="shelf-nav">
         <button type="button" aria-label={'Scroll ' + title + ' back'} onClick={() => move(-1)}><ChevronLeft size={20}/></button>
         <button type="button" aria-label={'Scroll ' + title + ' on'} onClick={() => move(1)}><ChevronRight size={20}/></button>
       </div>}
     </div>
-    {items.length ? <ul className="shelf-row" ref={row} tabIndex={0} aria-label={title}
+    {searchable && <label className="shelf-search"><Search size={18} aria-hidden="true"/>
+      <span className="sr-only">Search {title.toLowerCase()}</span>
+      <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder={'Search ' + title.toLowerCase() + ' by name, maker or wonder'}/></label>}
+    {searchable && q && !shown.length && <p className="shelf-empty">Nothing on this shelf matches “{query.trim()}”.</p>}
+    {shown.length ? <ul className="shelf-row" ref={row} tabIndex={0} aria-label={title}
       onKeyDown={e => { if (e.key === 'ArrowRight') move(1); if (e.key === 'ArrowLeft') move(-1) }}>
-      {items.map(s => <li key={s.id} className="shelf-item">
+      {shown.map(s => <li key={s.id} className="shelf-item">
         <Art item={s}/>
         <strong>{s.title}</strong>
         {s.by && <span className="shelf-by">{s.by}</span>}
@@ -49,7 +59,7 @@ function Shelf({ kind, title, icon: Icon, empty, items }: (typeof shelves)[numbe
           <button type="button" className="read-keep" aria-label={'Remove from Library: ' + s.title} onClick={() => removeSaved(s.id)}><Trash2 size={18}/></button>
         </div>
       </li>)}
-    </ul> : <p className="shelf-empty">{empty}</p>}
+    </ul> : !items.length && <p className="shelf-empty">{empty}</p>}
   </section>
 }
 
