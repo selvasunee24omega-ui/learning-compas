@@ -391,3 +391,9 @@ The founder agreed that common activity ideas (a bottle rain gauge, testing what
 - **The rights check:** `sources.json` now records each source's sites and whether linking is allowed.
 - **The test:** every resource must be https, belong to its source's own site and come from a source that allows linking. NCERT is held back until it gives written permission.
 - **On screen:** the list appears under "Problems & projects" with the note "Hosted outside Living Learning Compass; please preview before sharing". Founder preview only, like the rest of the problem- and project-based learning work.
+
+## 2026-12-16 · Original problems and projects for the pilot wonders
+
+Claude drafted 18 everyday problems and 6 projects for ages 6–9 in LLC's own words, mapped to the Atlas concepts of the LLC-45 pilot encounters. They cover maths, science, kolam, the paper bridge, rhythm and story prediction, and are labelled as drafted by Claude for founder review.
+
+No problems were written for the four relationship and self-inquiry encounters (listening, repair, sensory noticing, private reflection). The Atlas D09/D12 safeguards keep those to their own authored invitations.

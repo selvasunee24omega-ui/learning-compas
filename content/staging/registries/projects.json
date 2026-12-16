@@ -8,7 +8,11 @@
       "id": "PBL-J-0001",
       "title": "Our local weather researcher",
       "band": "6-9",
-      "conceptIds": ["science:SCI-ES-006", "science:SCI-ES-005", "science:SCI-ES-007"],
+      "conceptIds": [
+        "science:SCI-ES-006",
+        "science:SCI-ES-005",
+        "science:SCI-ES-007"
+      ],
       "question": "What patterns can we find if we observe rainfall, wind, clouds and temperature for a month?",
       "disciplines": "Earth science · Mathematics · Language",
       "expression": "Rain gauge · water-cycle illustration · rainfall graph · a travelling rain cloud story",
@@ -19,7 +23,11 @@
       "id": "PBL-J-0002",
       "title": "A pond is more than water",
       "band": "6-9",
-      "conceptIds": ["science:SCI-EC-004", "science:SCI-EC-009", "science:SCI-EC-001"],
+      "conceptIds": [
+        "science:SCI-EC-004",
+        "science:SCI-EC-009",
+        "science:SCI-EC-001"
+      ],
       "question": "Who lives in and around the pond, how are they connected, and how could we help protect it?",
       "disciplines": "Ecology · Biology · Geography",
       "expression": "A pond map · a web of who-eats-whom · a letter proposing habitat protection",
@@ -30,12 +38,99 @@
       "id": "PBL-J-0003",
       "title": "Nature's flying machines",
       "band": "6-9",
-      "conceptIds": ["science:SCI-FM-005", "science:SCI-LS-013", "science:SCI-EC-001"],
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-LS-013",
+        "science:SCI-EC-001"
+      ],
       "question": "How do dragonfly wings work, and can we design and test a model that glides?",
       "disciplines": "Physics · Biology · Engineering",
       "expression": "Wing sketches · paper and straw models · a test log",
       "author": "founder",
       "provenance": "Founder example (Dragonflies), Notion PBL extension v0.1"
+    },
+    {
+      "id": "PBL-J-0004",
+      "title": "Our family market",
+      "band": "6-9",
+      "conceptIds": [
+        "math:M34",
+        "math:R02"
+      ],
+      "question": "Can we run a pretend market for a week, with price tags, a cash box and a record of what sold?",
+      "disciplines": "Mathematics · Enterprise · Language",
+      "expression": "Price tags · a shop sign · a sales tally",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026; original wording"
+    },
+    {
+      "id": "PBL-J-0005",
+      "title": "A kolam a day",
+      "band": "6-9",
+      "conceptIds": [
+        "craft:ART-SUB-012-10/kolam",
+        "math:G18"
+      ],
+      "question": "Can we design a new kolam each morning for two weeks and find the patterns we like best?",
+      "disciplines": "Art · Mathematics · Culture",
+      "expression": "A kolam sketchbook · a symmetry wall",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026; original wording"
+    },
+    {
+      "id": "PBL-J-0006",
+      "title": "The great paper bridge challenge",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-beams-in-structures",
+        "science:SCI-FM-005"
+      ],
+      "question": "Can we design, test and improve a paper bridge that holds the most coins?",
+      "disciplines": "Engineering · Physics · Mathematics",
+      "expression": "Bridge models · a test chart · a short report",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026; original wording"
+    },
+    {
+      "id": "PBL-J-0007",
+      "title": "Our balcony nature diary",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-009",
+        "math:D07"
+      ],
+      "question": "What lives on or visits our balcony over a month, and does it change if we add water or flowers?",
+      "disciplines": "Ecology · Data · Art",
+      "expression": "A nature diary · a visitor tally · drawings",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026; original wording"
+    },
+    {
+      "id": "PBL-J-0008",
+      "title": "Kitchen orchestra",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-WE-003",
+        "music:CAND-MUS-001/pulse-versus-rhythm"
+      ],
+      "question": "Can we build three kitchen instruments and play a family song together?",
+      "disciplines": "Physics · Music · Making",
+      "expression": "Instruments · a performance · a recording",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026; original wording"
+    },
+    {
+      "id": "PBL-J-0009",
+      "title": "Keep it cool",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "question": "Can we design a container from household materials that keeps water coolest on a hot afternoon?",
+      "disciplines": "Physics · Engineering · Traditional knowledge",
+      "expression": "Container designs · temperature notes",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026; original wording"
     }
   ]
 }

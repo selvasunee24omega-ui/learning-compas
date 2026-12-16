@@ -8,10 +8,21 @@
       "id": "PBL-P-0001",
       "title": "Water for the whole year",
       "band": "6-9",
-      "conceptIds": ["science:SCI-ES-005", "science:SCI-ES-006", "science:SCI-ES-007"],
+      "conceptIds": [
+        "science:SCI-ES-005",
+        "science:SCI-ES-006",
+        "science:SCI-ES-007"
+      ],
       "situation": "A village receives abundant rain for three months but runs short of water in summer. How could it make water available throughout the year?",
-      "investigate": ["Where does the rain go after it falls?", "How much water does a family use in a day?", "What happens to water left out in the sun?"],
-      "tryIdeas": ["Leave two bowls of water, one covered and one open, and compare after a few days", "Measure how much rain one container catches in a week"],
+      "investigate": [
+        "Where does the rain go after it falls?",
+        "How much water does a family use in a day?",
+        "What happens to water left out in the sun?"
+      ],
+      "tryIdeas": [
+        "Leave two bowls of water, one covered and one open, and compare after a few days",
+        "Measure how much rain one container catches in a week"
+      ],
       "connects": "Conservation · evaporation · storage · mathematics · community needs",
       "author": "founder",
       "provenance": "Founder example (Monsoons), Notion PBL extension v0.1"
@@ -20,13 +31,410 @@
       "id": "PBL-P-0002",
       "title": "Where did the dragonflies go?",
       "band": "6-9",
-      "conceptIds": ["science:SCI-EC-001", "science:SCI-EC-009", "science:SCI-EC-004"],
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-EC-009",
+        "science:SCI-EC-004"
+      ],
       "situation": "A neighbourhood pond once had many dragonflies; now few are seen. What changed, how could we investigate, and what might help?",
-      "investigate": ["What does a dragonfly need to live and grow?", "What is different about the pond now?", "Who could we ask about how the pond used to be?"],
-      "tryIdeas": ["Visit the pond at the same time on three days and note what lives there", "Draw a map of the pond and mark where you see dragonflies"],
+      "investigate": [
+        "What does a dragonfly need to live and grow?",
+        "What is different about the pond now?",
+        "Who could we ask about how the pond used to be?"
+      ],
+      "tryIdeas": [
+        "Visit the pond at the same time on three days and note what lives there",
+        "Draw a map of the pond and mark where you see dragonflies"
+      ],
       "connects": "Biology · ecology · geography · mathematics · language",
       "author": "founder",
       "provenance": "Founder example (Dragonflies), Notion PBL extension v0.1"
+    },
+    {
+      "id": "PBL-P-0003",
+      "title": "Counting the jar of beads",
+      "band": "6-9",
+      "conceptIds": [
+        "math:N18",
+        "math:N17",
+        "math:N21"
+      ],
+      "situation": "Grandma has a big jar of beads and wants to know how many there are, but counting one by one keeps going wrong. Is there a quicker way that doesn't lose count?",
+      "investigate": [
+        "What could we do with every ten beads we count?",
+        "How many tens and how many ones did we end up with?",
+        "Would bundles of ten help with a bigger jar?"
+      ],
+      "tryIdeas": [
+        "Count a handful of rajma or buttons into small heaps of ten",
+        "Bundle ice-cream sticks or straws into tens with a rubber band"
+      ],
+      "connects": "Number · place value · patience · checking",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0004",
+      "title": "Sharing the dosa fairly",
+      "band": "6-9",
+      "conceptIds": [
+        "math:N58"
+      ],
+      "situation": "Three children want to share two dosas so that everyone gets the same amount. How could they cut them?",
+      "investigate": [
+        "Is a half the same as one of two pieces, whatever their size?",
+        "How can we check that two pieces are really equal?",
+        "What changes if a fourth friend arrives?"
+      ],
+      "tryIdeas": [
+        "Fold paper rotis in different ways to make halves and quarters",
+        "Share a roti or a piece of paper between three, then check by laying pieces on top of each other"
+      ],
+      "connects": "Fractions · fairness · shape · language",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0005",
+      "title": "Packing laddoos into boxes",
+      "band": "6-9",
+      "conceptIds": [
+        "math:N41"
+      ],
+      "situation": "A sweet shop packs laddoos four to a box. There are 22 laddoos today. How many full boxes can be made, and what happens to the rest?",
+      "investigate": [
+        "How many laddoos fit in 3 boxes? In 5?",
+        "Is there more than one way to arrange 12 laddoos in equal rows?",
+        "What could the shop do with the leftover laddoos?"
+      ],
+      "tryIdeas": [
+        "Pack counters, beads or pebbles into egg-tray cups in equal groups",
+        "Arrange 12 or 24 objects in different rectangles"
+      ],
+      "connects": "Multiplication · equal groups · arrays · enterprise",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0006",
+      "title": "Will the new cupboard fit?",
+      "band": "6-9",
+      "conceptIds": [
+        "math:M11"
+      ],
+      "situation": "The family wants a cupboard that fits between the door and the window. How can we find out how much space there is, without a tape measure?",
+      "investigate": [
+        "What could we use instead of a ruler: hand spans, feet, a string?",
+        "Why might two people get different answers with hand spans?",
+        "How do we make sure everyone measures the same way?"
+      ],
+      "tryIdeas": [
+        "Measure the gap with hand spans, then with a piece of string",
+        "Compare your hand span with a grown-up's and talk about why the numbers differ"
+      ],
+      "connects": "Measurement · units · fairness · home",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0007",
+      "title": "Which birds visit our window?",
+      "band": "6-9",
+      "conceptIds": [
+        "math:D07",
+        "science:SCI-EC-009"
+      ],
+      "situation": "We see birds at the window every morning, but no one agrees which bird comes most often. How could we find out?",
+      "investigate": [
+        "How can we keep count without forgetting?",
+        "How long should we watch each day so that it's fair?",
+        "What could a tally show us after a week?"
+      ],
+      "tryIdeas": [
+        "Keep a tally chart of birds seen for ten minutes each morning",
+        "Turn the tally into a simple picture graph at the end of the week"
+      ],
+      "connects": "Data · tally · nature · patience",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0008",
+      "title": "Cooking for guests",
+      "band": "6-9",
+      "conceptIds": [
+        "math:R02"
+      ],
+      "situation": "Our recipe for lemon rice serves two, but six people are coming for lunch. How much of each ingredient do we need?",
+      "investigate": [
+        "If two people need one cup of rice, how many cups do six people need?",
+        "Does everything in the recipe double, or do some things change differently?",
+        "What would we do if only one person were eating?"
+      ],
+      "tryIdeas": [
+        "Double and then triple a simple recipe on paper with a grown-up",
+        "Use a cup and spoon to measure doubled amounts of dry rice or dal"
+      ],
+      "connects": "Doubling · halving · cooking · planning",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0009",
+      "title": "Twenty rupees at the market",
+      "band": "6-9",
+      "conceptIds": [
+        "math:M34"
+      ],
+      "situation": "You have twenty rupees to buy fruit for the family. How can you choose so that everyone gets something and you know your change?",
+      "investigate": [
+        "Which fruits cost the least, and which last longest?",
+        "How much change will you get if you spend thirteen rupees?",
+        "Is the cheapest choice always the best one?"
+      ],
+      "tryIdeas": [
+        "Play shop at home with price tags and toy or paper coins",
+        "On a real market visit, compare the prices of two fruits together"
+      ],
+      "connects": "Money · subtraction · choices · needs and wants",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0010",
+      "title": "A kolam that looks the same both ways",
+      "band": "6-9",
+      "conceptIds": [
+        "craft:ART-SUB-012-10/kolam",
+        "math:G18",
+        "math:A04"
+      ],
+      "situation": "Amma draws a kolam that looks the same when you turn it around. How could we design one of our own that does the same?",
+      "investigate": [
+        "Where would a fold line or a mirror go?",
+        "What happens to the pattern if we turn it a quarter turn?",
+        "Can we continue someone else's pattern of dots and loops?"
+      ],
+      "tryIdeas": [
+        "Draw a dot grid with chalk or on paper and make a pattern that repeats",
+        "Check a design with a small mirror or by folding the paper"
+      ],
+      "connects": "Symmetry · pattern · art · culture",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0011",
+      "title": "A bridge for a toy car",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-beams-in-structures"
+      ],
+      "situation": "A toy car needs to cross a gap between two books, and we only have paper. How can a flat sheet hold the car up?",
+      "investigate": [
+        "What happens to a flat sheet when the car is placed on it?",
+        "Does folding or rolling the paper change how strong it is?",
+        "How can we test fairly which design holds the most coins?"
+      ],
+      "tryIdeas": [
+        "Try a flat sheet, a folded zigzag and a rolled tube across the same gap",
+        "Count how many coins each design holds before it sags"
+      ],
+      "connects": "Engineering · forces · shape · testing",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0012",
+      "title": "The slowest slide",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "situation": "A toy car rushes down the slide too fast and crashes. How could we make it reach the bottom gently?",
+      "investigate": [
+        "What happens if the ramp is steeper or flatter?",
+        "Does the surface of the ramp change the speed?",
+        "What could we add at the bottom to stop it softly?"
+      ],
+      "tryIdeas": [
+        "Prop a tray or board on books and change the height",
+        "Cover the ramp with cloth, paper or foil and compare"
+      ],
+      "connects": "Forces · friction · design · safety",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0013",
+      "title": "Keeping the curd cool",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "situation": "On a hot day the curd turns sour before evening. What could keep it cool without a fridge?",
+      "investigate": [
+        "What makes something stay cool or warm for longer?",
+        "Which materials at home might slow the heat down?",
+        "How could we test our ideas fairly?"
+      ],
+      "tryIdeas": [
+        "Wrap two cups of cold water differently and feel them after an hour",
+        "Compare a clay pot and a steel tumbler of cold water"
+      ],
+      "connects": "Heat · materials · home · traditional knowledge",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0014",
+      "title": "Life on our balcony",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-009",
+        "science:SCI-EC-001"
+      ],
+      "situation": "Our balcony has a few pots of plants. Who else lives or visits there, and could we make it welcoming for more creatures?",
+      "investigate": [
+        "Which small animals visit, and at what time of day?",
+        "What might they need: water, shade, flowers, hiding places?",
+        "How could we change one thing and see if more visitors come?"
+      ],
+      "tryIdeas": [
+        "Watch the balcony for ten minutes each day and draw what you see",
+        "Put out a shallow dish of water with a stone in it and keep watching"
+      ],
+      "connects": "Ecology · observation · care · data",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0015",
+      "title": "Seeds that would not sprout",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "situation": "We planted seeds in two pots, but only one pot has seedlings. What could have made the difference?",
+      "investigate": [
+        "What was different about the two pots?",
+        "What does a seed need to start growing?",
+        "How could we test one idea at a time?"
+      ],
+      "tryIdeas": [
+        "Soak moong and put some on damp cloth and some on dry cloth",
+        "Keep one pot in the dark and one in light, with everything else the same"
+      ],
+      "connects": "Plants · fair tests · patience · observation",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0016",
+      "title": "Music without instruments",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-WE-003",
+        "science:SCI-WE-001"
+      ],
+      "situation": "The family wants to play a song at a celebration, but there are no instruments at home. How could we make high and low notes from kitchen things?",
+      "investigate": [
+        "What makes one sound higher than another?",
+        "How could we make a set of notes go up in order?",
+        "Can loud and high be different things?"
+      ],
+      "tryIdeas": [
+        "Tap steel tumblers with different amounts of water",
+        "Stretch rubber bands of different thickness over a box"
+      ],
+      "connects": "Sound · music · materials · making",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0017",
+      "title": "Where did the Moon go?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "situation": "Some evenings we look for the Moon and cannot find it. Has it gone somewhere?",
+      "investigate": [
+        "Does the Moon rise at the same time every day?",
+        "What shape was it the last time we saw it?",
+        "How could we keep track of it for a month?"
+      ],
+      "tryIdeas": [
+        "Look for the Moon at the same time each evening and draw it",
+        "Look for the Moon in the daytime too"
+      ],
+      "connects": "Astronomy · patterns · time · observation",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0018",
+      "title": "Which tree gives the best shade?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "situation": "On a hot afternoon, some trees on our street have cool shade and others hardly any. What makes the difference?",
+      "investigate": [
+        "How are the leaves different on the shadiest tree?",
+        "Do leaves high up look different from leaves low down?",
+        "How could we compare the shade fairly?"
+      ],
+      "tryIdeas": [
+        "Collect fallen leaves from two trees and compare their size and shape",
+        "Stand under each tree at the same time and feel the difference"
+      ],
+      "connects": "Plants · leaves · comparison · city life",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0019",
+      "title": "Clapping to the same beat",
+      "band": "6-9",
+      "conceptIds": [
+        "music:CAND-MUS-001/pulse-versus-rhythm"
+      ],
+      "situation": "When the family claps along to a song, everyone ends up at a different speed. How can we all keep together?",
+      "investigate": [
+        "What is the steady beat underneath the song?",
+        "How is the beat different from the pattern of the words?",
+        "What helps a group stay together?"
+      ],
+      "tryIdeas": [
+        "Walk or tap a steady beat while someone else claps a rhythm on top",
+        "Make up a short clapping pattern and pass it around the family"
+      ],
+      "connects": "Music · rhythm · listening · togetherness",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0020",
+      "title": "What happens next?",
+      "band": "6-9",
+      "conceptIds": [
+        "language:CAND-LAN-011",
+        "language:CAND-LAN-012"
+      ],
+      "situation": "We stopped reading a story halfway at bedtime. What do you think happens next, and why?",
+      "investigate": [
+        "What clues in the story so far help us guess?",
+        "Could there be more than one good ending?",
+        "How could we check our guess tomorrow?"
+      ],
+      "tryIdeas": [
+        "Pause a familiar story at an exciting moment and each suggest an ending",
+        "Retell the story the next day using three pictures you draw"
+      ],
+      "connects": "Language · prediction · reasoning · imagination",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
     }
   ]
 }
