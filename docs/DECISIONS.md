@@ -416,3 +416,8 @@ Read & Discover now shows "From our reading repository" for any wonder whose con
 - Shown only in founder preview, in the Art & Music row, labelled as discovery candidates. Links only to museum pages the repository names; no images copied. Rights, exact recordings and release approval stay pending.
 - Maths: draft names for N18, N58 and N41 and new everyday aliases (including M27 duration) widen question matching. "Groups of" and tally questions still do not match.
 - Follow-up: "groups of" / "rows of" now count as equal groups only when a number follows ("3 groups of 4"); "birds fly in groups" does not. Draft aliases "keep a tally", "tally marks", "equal groups" added. Tested in tests/math-matching.test.mjs.
+
+## 2026-12-16 — Maths question sets for the pilot maths concepts (draft)
+
+- `content/staging/math-question-sets.json`: Claude-drafted questions, a short parent explanation, a common idea to watch for, vocabulary and a thing to try for place value, fractions, equal groups, length, duration, tally, doubling and halving, and cost and change. Built on the founder's LLC-45 pilot invitations, which still lead where they exist.
+- Attached to the existing maths concepts (no new IDs), so maths questions no longer fall back to the generic science-style prompts. Founder preview only; founder review pending.

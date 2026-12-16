@@ -12,6 +12,7 @@ import sciencePedagogy from '../../content/staging/science-pedagogy-context-cand
 import math from '../../content/staging/math-v1.json'
 import registry from '../../content/staging/notion-inquiry-registry.json'
 import encounters from '../../content/staging/founder-encounter-candidates.json'
+import mathSets from '../../content/staging/math-question-sets.json'
 import language from '../../content/staging/notion-language-6-9.json'
 import languageQuestions from '../../content/staging/language-question-candidates.json'
 import history from '../../content/staging/notion-history-6-9.json'
@@ -27,7 +28,7 @@ const any = (x: unknown) => x as never
 export function founderDraftConcepts(): CollectionConcept[] {
   return attachQuestionSets(withPilotEncounters(withAliasCandidates([
     ...scienceDraftConcepts(any({ concepts: scienceConcepts, inquiry: scienceInquiry, vocabulary: scienceVocabulary, teaching: scienceTeaching, pedagogy: sciencePedagogy })),
-    ...mathDraftConcepts(any(math)), ...registryDraftConcepts(any(registry)), ...founderEncounterConcepts(any(encounters)),
+    ...mathDraftConcepts(any(math)), ...registryDraftConcepts(any(registry)), ...founderEncounterConcepts(any(encounters)), ...founderEncounterConcepts(any(mathSets)),
     ...languageDraftConcepts(any(language), any(languageQuestions)), ...historyDraftConcepts(any(history)),
     ...candidateQuestionConcepts(any(relInrLif)), ...societyDraftConcepts(any(society)), ...makingDraftConcepts(any(making)),
   ], any(aliases)), any(pilot), any(pilotTerms)))
