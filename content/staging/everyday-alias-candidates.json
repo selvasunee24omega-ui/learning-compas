@@ -1081,7 +1081,9 @@
         "groups of",
         "rows of",
         "times table",
-        "times tables"
+        "times tables",
+        "equal groups",
+        "same number in each"
       ],
       "rationale": "Equal groups and rows are early multiplication (LLC-45 equal-groups encounter).",
       "status": "draft"
@@ -1105,7 +1107,10 @@
       "aliases": [
         "tally",
         "count how many times",
-        "keep count"
+        "keep count",
+        "keep a tally",
+        "tally marks",
+        "make a tally"
       ],
       "rationale": "Tallying is recording frequency (LLC-45 tally encounter).",
       "status": "draft"

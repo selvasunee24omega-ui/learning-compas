@@ -415,3 +415,4 @@ Read & Discover now shows "From our reading repository" for any wonder whose con
 - Works and notes are as the founder recorded them. The concept each work is attached to was drafted by Claude from the section it sits in, because the repository marks concept-level mapping as pending.
 - Shown only in founder preview, in the Art & Music row, labelled as discovery candidates. Links only to museum pages the repository names; no images copied. Rights, exact recordings and release approval stay pending.
 - Maths: draft names for N18, N58 and N41 and new everyday aliases (including M27 duration) widen question matching. "Groups of" and tally questions still do not match.
+- Follow-up: "groups of" / "rows of" now count as equal groups only when a number follows ("3 groups of 4"); "birds fly in groups" does not. Draft aliases "keep a tally", "tally marks", "equal groups" added. Tested in tests/math-matching.test.mjs.

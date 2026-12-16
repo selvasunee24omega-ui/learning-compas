@@ -65,7 +65,18 @@ const genericStems = new Set([...generic].map(w => stem(w)))
 export const contentStems = (text: string) => content(text)
 const content = (text: string) => tokens(text).filter(w => !filler.has(w)).map(stem)
 
+// 'groups of', 'rows of': generic words, but followed by a number they name equal groups ('3 groups of 4').
+const numberWord = /^(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)$/
+function countedPhrase(words: string[], term: string): boolean {
+  const raw = tokens(term)
+  if (raw.length < 2 || raw[raw.length - 1] !== 'of') return false
+  for (let i = 0; i + raw.length < words.length; i++)
+    if (raw.every((t, k) => stem(words[i + k]) === stem(t)) && numberWord.test(words[i + raw.length])) return true
+  return false
+}
+
 function matchTerm(words: string[], stems: string[], term: string, verb = false): { score: number; text: string } | null {
+  if (countedPhrase(words, term)) return { score: 3, text: term }
   const parts = content(term)
   if (!parts.length) return null
   if (parts.length === 1) {
