@@ -378,6 +378,81 @@ def pitch_set(dir):
     pitch_band(dir + '/pitch-band.jpg'); pitch_drum(dir + '/pitch-drum.jpg'); pitch_glasses(dir + '/pitch-glasses.jpg')
     pitch_pipes(dir + '/pitch-pipes.jpg'); pitch_waves(dir + '/pitch-waves.jpg')
 
+def peepal(cv, x, y, s, angle, colour='#7C9456', veins=True):
+    """A heart-shaped leaf with a long drip tip, lying at an angle; light veins painted over it."""
+    def d(ctx):
+        ctx.save(); ctx.translate(x, y); ctx.rotate(angle); ctx.scale(s, s)
+        ctx.move_to(0, 0)
+        ctx.curve_to(-60, -10, -120, 60, -90, 130); ctx.curve_to(-70, 180, -20, 200, 0, 280)
+        ctx.curve_to(20, 200, 70, 180, 90, 130); ctx.curve_to(120, 60, 60, -10, 0, 0)
+        ctx.close_path(); ctx.restore()
+    wash(cv, d, colour, .85, 1.5, .5)
+    wash(cv, leaf(x - math.sin(angle) * -0 , y, 40 * s, angle - math.pi / 2, .03), '#6E5A3A', .8, 1)      # stalk
+    if veins:
+        def vein(t0, t1, w):
+            def d(ctx):
+                ctx.save(); ctx.translate(x, y); ctx.rotate(angle); ctx.scale(s, s)
+                ctx.move_to(*t0); ctx.line_to(*t1); ctx.set_line_width(w); ctx.stroke_preserve(); ctx.restore()
+            return d
+        wash(cv, vein((0, 5), (0, 270), 4), '#E6EBD2', .9, .8, 0, opaque=True)
+        for k in range(6):
+            yy = 30 + k * 34
+            for side in (-1, 1): wash(cv, vein((0, yy), (side * (75 - k * 6), yy + 45), 2.2), '#E6EBD2', .8, .8, 0, opaque=True)
+
+def leaves_shapes(path):
+    cv = table_canvas('#EEF0E6')
+    peepal(cv, 330, 300, .85, .25)
+    for k in range(7): wash(cv, leaf(640, 260 + k * 40, 70, (-.5 if k % 2 else math.pi + .5), .28), '#8DA05E', .85, 1.2)   # neem-like leaflets
+    wash(cv, blade(640, 560, 300, 0, 3), '#6E5A3A', .8, 1)
+    wash(cv, leaf(820, 520, 300, -1.35, .22), '#9AAE6E', .85, 1.5)                    # a long parallel-veined leaf
+    for (lx, ly) in [(1010, 430), (1060, 470), (990, 500)]: wash(cv, leaf(lx, ly, 55, -1.1 + rng.uniform(-.4, .4), .45), '#6F8A4C', .85, 1.2)   # small tulsi-like leaves
+    save(cv, path)
+
+def leaves_veins(path):
+    cv = paper(); wash(cv, band(0, 0, 1, 0, H), '#E9EDE3', .6, 40)
+    peepal(cv, 600, 140, 1.85, 0, '#86A05F')
+    save(cv, path)
+
+def leaves_parallel(path):
+    cv = paper(); wash(cv, band(0, 0, 1, 0, H), '#EDEFE4', .6, 40)
+    wash(cv, leaf(200, 380, 820, 0, .2), '#8FAA62', .85, 1.5)
+    def strip(k, w):
+        def d(ctx):
+            # each vein follows the leaf's own outline, narrowing to the base and the tip
+            pts = [(x, 380 + k * 19 * math.sin(math.pi * (x - 220) / 790) ** .8) for x in range(240, 1000, 10)]
+            ctx.move_to(*pts[0])
+            for pt in pts[1:]: ctx.line_to(*pt)
+            ctx.set_line_width(w); ctx.stroke()   # stroke only: wash() fills whatever path is left
+        return d
+    for k in range(-5, 6): wash(cv, strip(k, 2 if k else 5), '#E4EAD0', .8, .6, 0, opaque=True)
+    save(cv, path)
+
+def leaves_light(path):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), '#E6ECE3', .6, 40)
+    wash(cv, blob(1030, 120, 80, 80, .02), '#F3DFA9', .85, 12)
+    wash(cv, blade(200, H + 20, H + 40, 500, 18), '#7A5A3C', .8, 1.5)               # a branch reaching up to the light
+    for k in range(9):
+        t = (k + 1) / 10; bx = 200 + 500 * t; by = H + 20 - (H + 40) * t
+        wash(cv, leaf(bx, by, 110 + 30 * t, -.6 - rng.uniform(0, .5), .3), '#8DA05E' if t > .5 else '#5F7A44', .85, 1.2)
+        wash(cv, leaf(bx, by, 90 + 30 * t, math.pi + .2 + rng.uniform(0, .5), .3), '#7C9456', .8, 1.2)
+    save(cv, path)
+
+def leaves_fallen(path):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), '#EFE9DC', .6, 40)
+    wash(cv, band(420, 10, 2, .5, H), '#C9B48C', .6, 5)
+    for k in range(14):
+        c = rng.choice(['#D9A54A', '#C98242', '#B8763C', '#9C6B3A', '#C9B04E'])
+        peepal(cv, rng.uniform(80, 1120), rng.uniform(430, 640), rng.uniform(.32, .5), rng.uniform(-2.5, 2.5), c, veins=k % 3 == 0)
+    save(cv, path)
+
+def leaves_set(dir):
+    leaves_shapes(dir + '/leaf-shapes.jpg'); leaves_veins(dir + '/leaf-veins.jpg'); leaves_parallel(dir + '/leaf-parallel.jpg')
+    leaves_light(dir + '/leaf-light.jpg'); leaves_fallen(dir + '/leaf-fallen.jpg')
+
+if __name__ == "__main__" and sys.argv[1] == "leaves":
+    leaves_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "pitch":
     pitch_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "seed":

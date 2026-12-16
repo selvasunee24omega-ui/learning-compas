@@ -1,0 +1,493 @@
+{
+  "schema": "llc.wonder-pack/1",
+  "id": "draft:leaf-observation",
+  "status": "draft",
+  "label": "Looking closely at leaves",
+  "conceptId": "science:SCI-LS-005",
+  "matchTerms": [
+    "leaf",
+    "leaves",
+    "leafs",
+    "leaf shape",
+    "leaf veins",
+    "fallen leaves",
+    "green leaves",
+    "patta",
+    "patte",
+    "ilai",
+    "plant parts"
+  ],
+  "tags": [
+    "Plants",
+    "Looking closely",
+    "Patterns in nature"
+  ],
+  "hero": {
+    "image": "leaf-veins.jpg",
+    "alt": "Watercolour of a large heart-shaped peepal leaf with a long pointed tip and pale branching veins"
+  },
+  "safety": "Collect leaves that have already fallen, and never taste or chew a leaf you do not know. Some plants, such as the milky-sapped aak (Calotropis), can irritate skin and eyes: wash hands after leaf collecting and keep fingers away from eyes.",
+  "questions": [
+    "If we pick up two fallen leaves, what is the same about them, and what is different?",
+    "What do you notice when you hold a leaf up to the light?",
+    "Why do you think most leaves are green?",
+    "Are all the leaves on one tree exactly alike? How could we find out?",
+    "What do you think the lines on a leaf are for?",
+    "Does the top of a leaf feel the same as the underside?",
+    "What do you think a leaf does for its plant?"
+  ],
+  "words": {
+    "list": [
+      "leaf",
+      "stalk",
+      "vein",
+      "edge",
+      "tip",
+      "smooth",
+      "toothed",
+      "underside",
+      "leaflet",
+      "chlorophyll"
+    ],
+    "example": "This leaf has a smooth edge and a long, pointed tip. Can you trace the veins with your finger, from the middle out to the edge?"
+  },
+  "inBrief": "Leaves are a plant's food factories. Their green colour comes from chlorophyll, which uses sunlight, water and air to make the plant's food. Veins carry water in and food out, tiny pores let air in and out, and every kind of plant has its own leaf shape, so leaves are a wonderful place to practise looking closely.",
+  "essential": "A plant's roots, stem and leaves each do different jobs. Leaves catch sunlight: the green chlorophyll inside them uses light to make sugar from water and the carbon dioxide in air, and oxygen is let out. Veins carry water from the stem into the leaf and carry the food it makes to the rest of the plant; they also stiffen the leaf like the ribs of an umbrella. Tiny pores called stomata, mostly on the underside, let air in and water vapour out. Leaves vary enormously, between plants and even on one tree, and noticing those differences carefully is the beginning of science.",
+  "subtopics": [
+    {
+      "title": "The parts of a leaf",
+      "author": "claude",
+      "body": "Most leaves have a flat blade, a stalk that joins it to the stem, a main vein down the middle and smaller veins branching off it. Look for the tip, the base and the edge: is the edge smooth, toothed or wavy?"
+    },
+    {
+      "title": "Why leaves are green",
+      "author": "claude",
+      "body": "Leaves are packed with chlorophyll, a green substance that captures light to make food. Chlorophyll uses red and blue light and sends green light back to our eyes, so leaves look green. Even red or purple leaves contain chlorophyll; other colours simply hide it."
+    },
+    {
+      "title": "Veins: pipes and ribs",
+      "author": "claude",
+      "body": "Veins bring water up from the roots and carry the leaf's food to the rest of the plant. They also hold the leaf open. Hold a leaf up to the window and the veins appear like a map of tiny roads."
+    },
+    {
+      "title": "Net veins and parallel veins",
+      "author": "claude",
+      "body": "Peepal, hibiscus and mango leaves have veins that branch into a net. Banana, grass, maize and bamboo leaves have veins that run side by side from base to tip. This difference matches two big families of flowering plants."
+    },
+    {
+      "title": "One leaf or many leaflets",
+      "author": "claude",
+      "body": "Some leaves are a single blade, like peepal or mango. Others, like neem, curry leaf and tamarind, are made of many small leaflets along one stalk. A good test: a bud sits where a whole leaf joins the stem, not at the base of each leaflet."
+    },
+    {
+      "title": "Tiny breathing holes",
+      "author": "claude",
+      "body": "A leaf's skin has thousands of tiny pores called stomata, usually more on the underside. They open to let carbon dioxide in and oxygen and water vapour out, and close when the plant needs to save water."
+    },
+    {
+      "title": "Sun leaves and shade leaves",
+      "author": "claude",
+      "body": "Leaves on one tree are not all alike. Those in strong sun are often smaller and thicker; those in the shade are often larger and thinner, spreading out to catch more light. Compare leaves from the top and the inside of a bush."
+    },
+    {
+      "title": "When leaves change colour and fall",
+      "author": "claude",
+      "body": "Yellow and orange colours are in leaves all along, hidden by the green. When a leaf stops making chlorophyll, the green fades and the hidden colours show. In much of India many trees drop their leaves in the hot, dry months and grow fresh ones before the rains."
+    }
+  ],
+  "misconceptions": [
+    {
+      "idea": "All the leaves on one tree look the same.",
+      "actually": "Leaves on one plant can differ in size, thickness and even shape, depending on their age and how much light they get."
+    },
+    {
+      "idea": "Red or yellow leaves have no chlorophyll.",
+      "actually": "Many red and purple leaves still contain chlorophyll; other colours cover the green. Yellow shows when chlorophyll breaks down."
+    },
+    {
+      "idea": "Plants take their food from the soil.",
+      "actually": "Plants make their own food in their leaves from sunlight, water and air. Soil gives them water and small amounts of minerals."
+    }
+  ],
+  "beyond": [
+    {
+      "title": "How plants make food",
+      "about": "Sunlight, air and water in a green leaf."
+    },
+    {
+      "title": "Roots and stems",
+      "about": "How water travels from the soil to the highest leaf."
+    },
+    {
+      "title": "Naming plants",
+      "about": "Using leaves, flowers and bark to tell plants apart."
+    },
+    {
+      "title": "Who eats leaves?",
+      "about": "Caterpillars, goats, leaf-cutter ants and food webs."
+    },
+    {
+      "title": "Seasons in the trees",
+      "about": "Why many Indian trees drop their leaves before the summer heat."
+    }
+  ],
+  "references": [
+    {
+      "name": "Frontiers for Young Minds — Leaf diversity and function",
+      "about": "A peer-reviewed article for children on leaf shapes, inner layers, veins and stomata",
+      "href": "https://kids.frontiersin.org/articles/10.3389/frym.2022.659623"
+    },
+    {
+      "name": "The Conversation, Curious Kids — Why are leaves green?",
+      "about": "A botanist answers a six-year-old's question about chlorophyll, striped leaves and red leaves",
+      "href": "https://theconversation.com/curious-kids-why-are-leaves-green-86160"
+    },
+    {
+      "name": "University of Minnesota, The Science of Plants — Inside leaves",
+      "about": "Leaf anatomy, gas exchange and why leaves change colour",
+      "href": "https://open.lib.umn.edu/horticulture/chapter/5-1-inside-leaves/"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Picture books & living books",
+      "intro": "Encounter knowledge through beautiful storytelling.",
+      "items": [
+        {
+          "title": "Leaf Man",
+          "by": "Lois Ehlert · Harcourt (2005)",
+          "about": "A man made of real leaves blows away on the wind, over marshes, orchards and fields, all pictured in leaf collage. Perfect before making your own leaf creatures.",
+          "kind": "Picture book · Read together"
+        }
+      ]
+    },
+    {
+      "title": "Free reading library",
+      "items": [
+        {
+          "title": "So Many Leaves",
+          "by": "Pratham Books",
+          "about": "Tiny leaves and huge ones, sweet and bitter ones: a book about the many kinds of leaves around us. Free on StoryWeaver.",
+          "kind": "Non-fiction story · Open licence"
+        },
+        {
+          "title": "Pratham Books — StoryWeaver",
+          "about": "Freely accessible illustrated books about trees, leaves and plants, in many Indian languages.",
+          "href": "https://storyweaver.org.in"
+        }
+      ]
+    },
+    {
+      "title": "Field guides & references",
+      "items": [
+        {
+          "title": "Frontiers for Young Minds — Leaf diversity and function",
+          "about": "Clear diagrams of leaf shapes, arrangements and the parts inside a leaf.",
+          "href": "https://kids.frontiersin.org/articles/10.3389/frym.2022.659623"
+        }
+      ]
+    },
+    {
+      "title": "The living world today",
+      "items": [
+        {
+          "title": "Trees in our cities",
+          "about": "How street trees cool neighbourhoods, and the people who look after them.",
+          "kind": "Contemporary reading theme · Specific articles require editorial review"
+        }
+      ]
+    }
+  ],
+  "readingNext": [
+    "Trees of our neighbourhood",
+    "Plants we eat",
+    "Caterpillars and the leaves they eat",
+    "Leaf art and printing",
+    "Medicinal plants of India"
+  ],
+  "inner": {
+    "title": "Every leaf is different",
+    "summary": "No two leaves are exactly alike, even on the same tree. Slowing down to notice those differences, without hurrying to name or sort them, is a gentle way to be present together.",
+    "invitations": [
+      {
+        "title": "A moment of noticing",
+        "sub": "Being present",
+        "questions": [
+          "Can we each choose one leaf and look at it for a whole minute?",
+          "What do you notice now that you didn't see at first?"
+        ],
+        "forParent": "Let the looking be slow. There is no need to name the plant."
+      },
+      {
+        "title": "Discovering ourselves",
+        "sub": "Inquiry into oneself",
+        "questions": [
+          "Which leaf did you choose, and what drew you to it?",
+          "How does it feel to hold something so light?"
+        ],
+        "forParent": "Welcome any answer, including 'I just liked it'."
+      },
+      {
+        "title": "Looking at our thinking",
+        "sub": "Inquiry into thinking",
+        "questions": [
+          "What did you see, and what did you guess?",
+          "How could we check our guess?"
+        ],
+        "forParent": "Gently separating what we see from what we think is a lovely early habit of mind."
+      },
+      {
+        "title": "Seeing another perspective",
+        "sub": "Understanding relationships",
+        "questions": [
+          "What might this leaf mean to a caterpillar, a goat or an ant?",
+          "Which leaves does our family use in cooking or in prayer?"
+        ],
+        "forParent": "Tulsi, banana, mango, betel and curry leaves can open family stories."
+      },
+      {
+        "title": "Living with compassion",
+        "sub": "Care and coexistence",
+        "questions": [
+          "Why might it be kinder to collect fallen leaves than to pull them off?",
+          "Who might be living on or under the leaves we found?"
+        ],
+        "forParent": "Invite care for small creatures without making leaf collecting feel wrong."
+      },
+      {
+        "title": "Living & serving",
+        "sub": "From understanding to action",
+        "questions": [
+          "Could we make a leaf book or a leaf picture to give to someone?",
+          "Is there a plant at home or nearby we could water together?"
+        ],
+        "forParent": "Any action should come from genuine interest, not obligation. One shared leaf picture is enough."
+      }
+    ],
+    "away": {
+      "title": "An invitation away from the screen",
+      "text": "Go for a slow walk and each pick up two fallen leaves. At home, lay them side by side and talk about what is alike and what is different.",
+      "note": "Nothing needs to be recorded. Nothing needs to be achieved."
+    },
+    "communication": {
+      "text": "If your child says 'that's a mango leaf' when it isn't, there is no need to correct them straight away.",
+      "example": "“It does look a bit like a mango leaf. What makes you think so? Shall we find a mango leaf and compare?”"
+    }
+  },
+  "connections": {
+    "hub": [
+      {
+        "label": "Biology",
+        "sub": "Plant parts"
+      },
+      {
+        "label": "Chemistry",
+        "sub": "Colours in leaves"
+      },
+      {
+        "label": "Mathematics",
+        "sub": "Shape & symmetry"
+      },
+      {
+        "label": "Art",
+        "sub": "Leaf drawing & prints"
+      },
+      {
+        "label": "Culture",
+        "sub": "Leaves in daily life"
+      },
+      {
+        "label": "Ecology",
+        "sub": "Who lives on leaves"
+      }
+    ],
+    "map": {
+      "top": "A leaf",
+      "left": [
+        [
+          "Sunlight",
+          "Caught by green"
+        ],
+        [
+          "Veins",
+          "Water in, food out"
+        ]
+      ],
+      "right": [
+        [
+          "Shape",
+          "Each plant its own"
+        ],
+        [
+          "Pores",
+          "Air in and out"
+        ]
+      ],
+      "bottom": [
+        "Food",
+        "For the whole plant"
+      ],
+      "caption": "A conceptual pathway from a leaf's parts to how it feeds the plant"
+    },
+    "disciplines": [
+      {
+        "name": "Biology",
+        "sub": "Parts and jobs",
+        "concepts": [
+          "Blade and stalk",
+          "Veins",
+          "Stomata"
+        ],
+        "doorway": "If a plant had no leaves, how would it eat?"
+      },
+      {
+        "name": "Chemistry",
+        "sub": "Colours in leaves",
+        "concepts": [
+          "Chlorophyll",
+          "Pigments",
+          "Colour change"
+        ],
+        "doorway": "Where do the yellow and orange colours come from when a leaf dries?"
+      },
+      {
+        "name": "Mathematics",
+        "sub": "Shape, symmetry and size",
+        "concepts": [
+          "Symmetry",
+          "Area",
+          "Sorting"
+        ],
+        "doorway": "Is the left half of a leaf exactly the same as the right?"
+      },
+      {
+        "name": "Ecology",
+        "sub": "Leaves in the web of life",
+        "concepts": [
+          "Food chains",
+          "Habitats",
+          "Decomposition"
+        ],
+        "doorway": "What happens to a fallen leaf after a few weeks on the ground?"
+      },
+      {
+        "name": "Art & aesthetics",
+        "sub": "Drawing and printing",
+        "concepts": [
+          "Line",
+          "Texture",
+          "Rubbings and prints"
+        ],
+        "doorway": "What happens if we put paper over a leaf and rub gently with a crayon?"
+      },
+      {
+        "name": "History & culture",
+        "sub": "Leaves in daily life",
+        "concepts": [
+          "Banana-leaf meals",
+          "Toran",
+          "Leaf plates"
+        ],
+        "doorway": "Why do you think people eat off banana leaves or leaf plates?"
+      },
+      {
+        "name": "Language & literature",
+        "sub": "Describing what we see",
+        "concepts": [
+          "Describing words",
+          "Comparison",
+          "Names in many languages"
+        ],
+        "doorway": "How many words can we find to describe one leaf?"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Our leaf library",
+        "question": "Can we collect, press and label fallen leaves from our neighbourhood?",
+        "disciplines": "Biology · Art · Language"
+      },
+      {
+        "title": "One tree, many leaves",
+        "question": "Can we measure leaves from the sunny and shady sides of one tree and compare them?",
+        "disciplines": "Biology · Mathematics · Ecology"
+      },
+      {
+        "title": "Leaf prints and rubbings",
+        "question": "Which leaves make the clearest prints, and why?",
+        "disciplines": "Art · Biology · Making"
+      }
+    ]
+  },
+  "discover": {
+    "title": "A leaf, close up",
+    "intro": "Look closely. What can each leaf tell us?",
+    "zones": [
+      {
+        "id": "shape",
+        "label": "SHAPE — EVERY PLANT ITS OWN"
+      },
+      {
+        "id": "inside",
+        "label": "INSIDE — VEINS AND LIGHT"
+      },
+      {
+        "id": "change",
+        "label": "CHANGE — LIGHT, SEASONS AND TIME"
+      }
+    ],
+    "stages": [
+      {
+        "name": "Many shapes",
+        "image": "leaf-shapes.jpg",
+        "alt": "A heart-shaped leaf, a stalk of small paired leaflets, a long narrow leaf and a few small round leaves laid out in a row",
+        "world": "shape",
+        "author": "claude",
+        "question": "Which of these is one leaf, and which is many leaflets on one stalk?",
+        "explanation": "Some leaves are a single blade, like peepal. Others, like neem or curry leaf, are made of many small leaflets along one stalk."
+      },
+      {
+        "name": "A net of veins",
+        "image": "leaf-veins.jpg",
+        "alt": "A peepal leaf with a main vein down the middle and smaller veins branching out to the edges",
+        "world": "inside",
+        "author": "claude",
+        "question": "Where do you think the veins carry water to?",
+        "explanation": "Veins bring water into every part of the leaf and carry the food it makes back to the plant. Branching veins form a net."
+      },
+      {
+        "name": "Veins side by side",
+        "image": "leaf-parallel.jpg",
+        "alt": "A long narrow leaf with many veins running side by side from base to tip",
+        "world": "inside",
+        "author": "claude",
+        "question": "How is this leaf different from the peepal leaf?",
+        "explanation": "In banana, grass and bamboo leaves the veins run side by side. This pattern belongs to a different family of plants."
+      },
+      {
+        "name": "Reaching for light",
+        "image": "leaf-light.jpg",
+        "alt": "A branch reaching up towards the sun, with leaves spread out along it",
+        "world": "change",
+        "author": "claude",
+        "question": "Why do you think the leaves spread out instead of bunching together?",
+        "explanation": "Leaves spread and turn to catch as much sunlight as they can, because light is what powers their food making."
+      },
+      {
+        "name": "Fallen leaves",
+        "image": "leaf-fallen.jpg",
+        "alt": "Yellow, orange and brown leaves lying on the ground",
+        "world": "change",
+        "author": "claude",
+        "question": "Where did the green go?",
+        "explanation": "When a leaf stops making chlorophyll the green fades, and the yellow and orange that were hidden all along begin to show."
+      }
+    ]
+  },
+  "provenance": {
+    "source": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas teaching records SCI-LS-005 (Plant structure) and SCI-LS-007 (Photosynthesis), the LLC-45 pilot encounter 'Leaf observation', Frontiers for Young Minds, The Conversation (Curious Kids), the University of Minnesota Science of Plants, and publisher records (Harcourt; StoryWeaver, Pratham Books)",
+    "draftedBy": "Claude",
+    "reviewer": null,
+    "reviewedOn": null
+  }
+}
