@@ -298,6 +298,88 @@ def seed_set(dir):
     seed_dry(dir + '/seed-dry.jpg'); seed_swollen(dir + '/seed-swollen.jpg'); seed_root(dir + '/seed-root.jpg')
     seed_shoot(dir + '/seed-shoot.jpg'); seedling(dir + '/seedling.jpg')
 
+def table_canvas(sky='#ECE7EF'):
+    """An indoor still life: a soft wall and a wooden table top."""
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), sky, .55, 40)
+    wash(cv, band(500, 4, 1.5, .3, H), '#C9A77E', .6, 3)
+    wash(cv, band(540, 6, 2.5, 1.1, H), '#B48E63', .3, 10)
+    return cv
+
+def rect(x, y, w, h):
+    def d(ctx): ctx.rectangle(x, y, w, h)
+    return d
+
+def wave(x0, x1, y, amp, cycles, width=4, envelope=True):
+    """A wavy line drawn as a thin filled ribbon (for vibrating strings and sound)."""
+    def d(ctx):
+        n = 160
+        pts = [(x0 + (x1 - x0) * i / n, y + amp * math.sin(cycles * 2 * math.pi * i / n) * (math.sin(math.pi * i / n) if envelope else 1)) for i in range(n + 1)]
+        ctx.move_to(pts[0][0], pts[0][1] - width / 2)
+        for px, py in pts[1:]: ctx.line_to(px, py - width / 2)
+        for px, py in reversed(pts): ctx.line_to(px, py + width / 2)
+        ctx.close_path()
+    return d
+
+def pitch_band(path):
+    cv = table_canvas()
+    wash(cv, rect(330, 400, 540, 150), '#C89F6E', .8, 2)                 # a box, seen from the front
+    wash(cv, rect(330, 360, 540, 40), '#DDBF92', .8, 2)                   # its top edge
+    wash(cv, blob(600, 470, 110, 36, .03), '#6E4F33', .75, 2)               # the sound hole
+    for k, (amp, w) in enumerate([(34, 6), (0, 5)]):                      # a plucked band (blurred) and a still one
+        y = 440 + k * 55
+        if amp:
+            for j in range(3): wash(cv, wave(300, 900, y, amp * (1 - j * .35) * (1 if j % 2 == 0 else -1), 1, 6), '#6A4E7F', .55, 1.5, .2)
+        else: wash(cv, rect(300, y - 3, 600, 7), '#6A4E7F', .85, 1.2)
+    save(cv, path)
+
+def pitch_drum(path):
+    cv = table_canvas('#E8EBE3')
+    wash(cv, rect(420, 330, 360, 230), '#B5653F', .75, 2)                   # drum body
+    for k in range(6): wash(cv, rect(440 + k * 62, 330, 6, 230), '#8A4A2E', .55, 1)
+    wash(cv, blob(600, 330, 180, 44, .02), '#F1E4C8', .9, 2, .6)             # drum skin
+    for k in range(16):                                                       # rice grains jumping
+        x = 600 + rng.uniform(-140, 140); y = 330 - rng.uniform(0, 120) * (1 if k % 3 else .2)
+        wash(cv, blob(x, y, 7, 3.5, .05), '#FFFDF6', .95, .8, .4, opaque=True)
+    wash(cv, blade(880, 330, 220, -160, 6), '#7A5A3C', .8, 1.2)              # a stick, mid-tap
+    save(cv, path)
+
+def pitch_glasses(path):
+    cv = table_canvas('#E6ECEF')
+    for k, level in enumerate([.85, .65, .45, .25]):                          # jal tarang: more water, lower note
+        x = 300 + k * 170; top, h = 300, 220
+        wash(cv, rect(x, top + h * (1 - level), 110, h * level), '#9DBFCC', .75, 2)
+        wash(cv, rect(x, top, 110, h), '#DDE7EA', .35, 1.5, .9)
+        wash(cv, blob(x + 55, top + h + 4, 60, 10, .05), '#B8A487', .4, 4)
+    wash(cv, blade(1000, 280, 170, -120, 5), '#7A5A3C', .8, 1.2)              # a spoon to tap with
+    wash(cv, blob(890, 330, 16, 12, .05), '#7A5A3C', .8, 1.2)
+    save(cv, path)
+
+def pitch_pipes(path):
+    cv = table_canvas('#EEE8DE')
+    for k, h in enumerate([340, 290, 245, 205, 170, 140]):                    # bamboo pipes: longer, lower
+        x = 380 + k * 78; base = 520
+        wash(cv, rect(x, base - h, 58, h), '#C7B57A', .85, 2, .5)
+        for j in range(1, 3): wash(cv, rect(x, base - h * j / 3, 58, 5), '#9A8650', .6, 1)
+        wash(cv, blob(x + 29, base - h + 4, 24, 8, .05), '#6E6038', .8, 1)
+    wash(cv, rect(360, 420, 500, 16), '#8C6A44', .8, 1.5)                    # binding cord
+    save(cv, path)
+
+def pitch_waves(path):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), '#ECE9F0', .55, 40)
+    rows = [(190, 26, 3, 'A soft low note'), (380, 80, 3, 'A loud low note'), (570, 26, 9, 'A soft high note')]
+    for y, amp, cyc, _ in rows:
+        wash(cv, rect(120, y - 1, 960, 2), '#C9C2CF', .6, 1, 0)
+        wash(cv, wave(120, 1080, y, amp, cyc, 7, envelope=False), '#6A4E7F', .8, 1.2, .4)
+    save(cv, path)
+
+def pitch_set(dir):
+    pitch_band(dir + '/pitch-band.jpg'); pitch_drum(dir + '/pitch-drum.jpg'); pitch_glasses(dir + '/pitch-glasses.jpg')
+    pitch_pipes(dir + '/pitch-pipes.jpg'); pitch_waves(dir + '/pitch-waves.jpg')
+
+if __name__ == "__main__" and sys.argv[1] == "pitch":
+    pitch_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "seed":
     seed_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "moon":

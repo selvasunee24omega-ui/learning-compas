@@ -1,0 +1,511 @@
+{
+  "schema": "llc.wonder-pack/1",
+  "id": "draft:sound-pitch",
+  "status": "draft",
+  "label": "High notes and low notes",
+  "conceptId": "science:SCI-WE-003",
+  "matchTerms": [
+    "pitch",
+    "high note",
+    "low note",
+    "high sound",
+    "low sound",
+    "squeaky",
+    "deep voice",
+    "jal tarang",
+    "vibration",
+    "vibrate",
+    "twang",
+    "sur",
+    "drum",
+    "drums",
+    "deeper",
+    "deep sound",
+    "sound deeper",
+    "high voice",
+    "low voice",
+    "voice high",
+    "voice low",
+    "squeak",
+    "whistle"
+  ],
+  "tags": [
+    "Sound",
+    "Music",
+    "Making and testing"
+  ],
+  "hero": {
+    "image": "pitch-glasses.jpg",
+    "alt": "Watercolour of four glasses holding different amounts of water in a row on a wooden table, with a spoon ready to tap them"
+  },
+  "safety": "Keep every sound at a comfortable volume and never put anything into the ears. Steel tumblers work as well as glass for the water-glass music; if you use glass, an adult sets them up and taps gently with a wooden spoon.",
+  "questions": [
+    "Can you make a high sound and a low sound with your voice? What feels different in your throat?",
+    "If you put your fingers on your throat while you hum, what do you feel?",
+    "What do you think is moving when a sound is made?",
+    "Can a quiet sound be high, and a loud sound be low?",
+    "If we stretch a rubber band tighter and pluck it, what might change?",
+    "Why do you think a big drum sounds deeper than a small one?",
+    "Which animals do you know with high voices, and which with low voices?"
+  ],
+  "words": {
+    "list": [
+      "sound",
+      "vibrate",
+      "vibration",
+      "pitch",
+      "high",
+      "low",
+      "loud",
+      "soft",
+      "tight",
+      "note"
+    ],
+    "example": "Feel how the band trembles when you pluck it: it's vibrating. When we stretch it tighter it vibrates faster, and the pitch goes higher."
+  },
+  "inBrief": "Every sound starts with something vibrating, moving back and forth very quickly. Fast vibrations sound high; slow vibrations sound low. That is pitch. How loud a sound is depends on how big the vibrations are, which is a different thing: a sound can be high and quiet, or low and loud.",
+  "essential": "Sound is made when something vibrates and passes that shaking on through the air (or water, or a wall) to our ears. Pitch is how high or low a sound seems, and it depends mainly on how many times each second the source vibrates: more vibrations per second sounds higher. Loudness depends on how big the vibrations are. Children often mix the two up, so it helps to play high-soft, high-loud, low-soft and low-loud sounds on purpose. Shorter, tighter, thinner or smaller things usually vibrate faster and sound higher.",
+  "subtopics": [
+    {
+      "title": "Sound begins with a shake",
+      "author": "claude",
+      "body": "Touch your throat while you hum, rest a hand on a speaker or a tabla, or watch rice grains jump on a drum. Whenever there is a sound, something is moving back and forth: vibrating. When the vibrating stops, the sound stops."
+    },
+    {
+      "title": "Fast and slow: high and low",
+      "author": "claude",
+      "body": "A fast vibration makes a high sound and a slow vibration makes a low one. Our ears can hear things vibrating from about 20 times a second, a deep rumble, up to many thousands of times a second, a thin whistle."
+    },
+    {
+      "title": "Loud is not the same as high",
+      "author": "claude",
+      "body": "Loudness comes from how big the vibrations are, not how fast. Pluck a string gently and then strongly: the note stays the same but gets louder. Sing one note softly and then loudly to feel the difference."
+    },
+    {
+      "title": "Strings: tight, thin and short",
+      "author": "claude",
+      "body": "A tighter, thinner or shorter string vibrates faster and sounds higher. That is why a veena or sitar player presses on a string to shorten it, and why instruments are tuned by tightening their pegs."
+    },
+    {
+      "title": "Pipes and glasses",
+      "author": "claude",
+      "body": "In a flute or a set of bamboo pipes, a shorter column of air makes a higher note. Tap glasses or steel tumblers holding different amounts of water and the fuller ones sound lower, because the water makes them vibrate more slowly. This is the idea behind the jal tarang."
+    },
+    {
+      "title": "Drums and voices",
+      "author": "claude",
+      "body": "A small, tight drum skin sounds higher than a big, loose one; mridangam and tabla players tune their drums by tightening the straps. Our voices work the same way: the vocal folds in the throat tighten for high notes. Children's smaller vocal folds give them higher voices than most adults."
+    },
+    {
+      "title": "Notes and scales",
+      "author": "claude",
+      "body": "Music arranges pitches into steps. In Indian music they are the swaras Sa Re Ga Ma Pa Dha Ni, sung against a steady drone; in Western music, do re mi. Each step up is a slightly faster vibration than the one below."
+    },
+    {
+      "title": "Sounds we cannot hear",
+      "author": "claude",
+      "body": "Some vibrations are too fast or too slow for our ears. Bats and dolphins use very high sounds, and elephants rumble so low that people can barely hear them, though other elephants far away can."
+    }
+  ],
+  "misconceptions": [
+    {
+      "idea": "A louder sound is a higher sound.",
+      "actually": "Loudness and pitch are different. Loudness depends on how big the vibrations are; pitch depends on how fast they are."
+    },
+    {
+      "idea": "Sound can travel through empty space.",
+      "actually": "Sound needs something to travel through, such as air, water or a solid. In the near-empty space between planets there is nothing to carry it."
+    },
+    {
+      "idea": "Every vibration makes a sound we can hear.",
+      "actually": "Some vibrations are too slow or too fast for human ears, even though animals such as elephants or bats can hear them."
+    }
+  ],
+  "beyond": [
+    {
+      "title": "How sound travels",
+      "about": "Through air, water, string telephones and walls."
+    },
+    {
+      "title": "Echoes",
+      "about": "Sounds that bounce back from walls and hills."
+    },
+    {
+      "title": "Our ears",
+      "about": "How the ear catches vibrations and how to look after it."
+    },
+    {
+      "title": "Rhythm and beat",
+      "about": "Patterns in time that we clap, dance and play."
+    },
+    {
+      "title": "Animal voices",
+      "about": "Why a mouse squeaks and a lion roars."
+    }
+  ],
+  "references": [
+    {
+      "name": "Science Learning Hub (University of Waikato) — Building science concepts: exploring sound",
+      "about": "Vibration, pitch and volume, with simple graphs of sound waves",
+      "href": "https://www.sciencelearn.org.nz/resources/building-science-concepts-exploring-sound"
+    },
+    {
+      "name": "Wellcome Explorify — Sound: tackle the tricky bits",
+      "about": "Common mix-ups about sound, and how pitch depends on the length, thickness and tightness of strings or the size of a drum",
+      "href": "https://explorify.wellcome.ac.uk/blog/sound-tackle-the-tricky-bits"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Picture books & living books",
+      "intro": "Encounter knowledge through beautiful storytelling.",
+      "items": [
+        {
+          "title": "Sounds All Around",
+          "by": "Wendy Pfeffer · Anna Chernyshova · HarperCollins (2016)",
+          "about": "A Let's-Read-and-Find-Out book about how sounds are made by vibrations and how people and animals use them, with simple experiments at the end.",
+          "kind": "Informational picture book · Read together"
+        }
+      ]
+    },
+    {
+      "title": "Free reading library",
+      "items": [
+        {
+          "title": "Sahana Makes Music",
+          "by": "Ravi Mundoli · Noorain Ahmed · Pratham Books (2018)",
+          "about": "Sahana discovers music in everyday things around the house. A lovely start to a sound hunt of your own. Free to read on StoryWeaver.",
+          "kind": "Story · Open licence (CC BY 4.0)",
+          "href": "https://storyweaver.org.in/stories/51278-sahana-makes-music"
+        },
+        {
+          "title": "Pratham Books — StoryWeaver",
+          "about": "Freely accessible illustrated stories about music, instruments and sounds, in many Indian languages.",
+          "href": "https://storyweaver.org.in"
+        }
+      ]
+    },
+    {
+      "title": "Field guides & references",
+      "items": [
+        {
+          "title": "Science Learning Hub — Exploring sound",
+          "about": "An interactive map of sound ideas, from vibration to pitch and volume.",
+          "href": "https://www.sciencelearn.org.nz/resources/building-science-concepts-exploring-sound"
+        }
+      ]
+    },
+    {
+      "title": "The living world today",
+      "items": [
+        {
+          "title": "Quiet places",
+          "about": "Noise in cities, and how people and animals are affected by it.",
+          "kind": "Contemporary reading theme · Specific articles require editorial review"
+        }
+      ]
+    }
+  ],
+  "readingNext": [
+    "Instruments of India",
+    "How animals hear",
+    "Echoes and caves",
+    "Rhythm and dance",
+    "Silence and listening"
+  ],
+  "inner": {
+    "title": "Listening closely",
+    "summary": "We are surrounded by sounds, high and low, near and far, most of which we never notice. Listening carefully together is a way of slowing down and paying attention to the world and to each other.",
+    "invitations": [
+      {
+        "title": "A moment of noticing",
+        "sub": "Being present",
+        "questions": [
+          "Can we sit quietly and count how many sounds we can hear?",
+          "Which is the highest sound, and which is the lowest?"
+        ],
+        "forParent": "Close your eyes together if that feels comfortable. There is no wrong answer."
+      },
+      {
+        "title": "Discovering ourselves",
+        "sub": "Inquiry into oneself",
+        "questions": [
+          "Which sounds make you feel calm, and which make you feel jumpy?",
+          "Does your voice change when you feel happy, tired or cross?"
+        ],
+        "forParent": "Welcome whatever your child notices about themselves without adding meaning to it."
+      },
+      {
+        "title": "Looking at our thinking",
+        "sub": "Inquiry into thinking",
+        "questions": [
+          "Before we tried, did you think loud and high were the same?",
+          "What helped you hear the difference?"
+        ],
+        "forParent": "Let the earlier idea stand as a step on the way, not as a mistake."
+      },
+      {
+        "title": "Seeing another perspective",
+        "sub": "Understanding relationships",
+        "questions": [
+          "How might a loud sound feel to a baby, a dog or a grandparent?",
+          "Who in our family has a high voice, and who has a low one?"
+        ],
+        "forParent": "Explore how the same sound can feel different to different listeners."
+      },
+      {
+        "title": "Living with compassion",
+        "sub": "Care and coexistence",
+        "questions": [
+          "When might our sounds disturb someone else?",
+          "How can we be gentle with sound when others are resting?"
+        ],
+        "forParent": "Keep it light: noticing others is the aim, not keeping quiet as a rule."
+      },
+      {
+        "title": "Living & serving",
+        "sub": "From understanding to action",
+        "questions": [
+          "Could we make a little instrument and play a tune for someone?",
+          "Is there a song we could sing together for the family?"
+        ],
+        "forParent": "Any action should come from genuine interest, not obligation. One shared song is enough."
+      }
+    ],
+    "away": {
+      "title": "An invitation away from the screen",
+      "text": "Go on a sound hunt around the house together. Tap, pluck, blow and shake things gently, and sort what you find into high sounds and low sounds.",
+      "note": "Nothing needs to be recorded. Nothing needs to be achieved."
+    },
+    "communication": {
+      "text": "If your child says a loud sound is 'higher', there is no need to correct them straight away.",
+      "example": "“Let's try something. I'll sing the same note quietly and then loudly. Did it go up, or did it just get bigger?”"
+    }
+  },
+  "connections": {
+    "hub": [
+      {
+        "label": "Physics",
+        "sub": "Vibration"
+      },
+      {
+        "label": "Music",
+        "sub": "Notes & swaras"
+      },
+      {
+        "label": "Biology",
+        "sub": "Voices & ears"
+      },
+      {
+        "label": "Mathematics",
+        "sub": "Lengths & patterns"
+      },
+      {
+        "label": "Making",
+        "sub": "Instruments"
+      },
+      {
+        "label": "Culture",
+        "sub": "Instruments of India"
+      }
+    ],
+    "map": {
+      "top": "A sound",
+      "left": [
+        [
+          "Vibration",
+          "Back and forth"
+        ],
+        [
+          "Air",
+          "Carries the shake"
+        ]
+      ],
+      "right": [
+        [
+          "Fast or slow",
+          "High or low"
+        ],
+        [
+          "Big or small",
+          "Loud or soft"
+        ]
+      ],
+      "bottom": [
+        "Music",
+        "Notes in order"
+      ],
+      "caption": "A conceptual pathway from a vibration to music"
+    },
+    "disciplines": [
+      {
+        "name": "Physics",
+        "sub": "Vibration and waves",
+        "concepts": [
+          "Vibration",
+          "Frequency",
+          "Amplitude"
+        ],
+        "doorway": "What is actually moving when we hear a sound?"
+      },
+      {
+        "name": "Music",
+        "sub": "Notes and scales",
+        "concepts": [
+          "Swaras",
+          "Drone",
+          "Tuning"
+        ],
+        "doorway": "How does a singer know which note is Sa?"
+      },
+      {
+        "name": "Biology",
+        "sub": "Voices and ears",
+        "concepts": [
+          "Vocal folds",
+          "Eardrum",
+          "Animal hearing"
+        ],
+        "doorway": "Why do children have higher voices than most grown-ups?"
+      },
+      {
+        "name": "Mathematics",
+        "sub": "Measuring and ordering",
+        "concepts": [
+          "Length",
+          "Ordering",
+          "Patterns"
+        ],
+        "doorway": "If we cut straws to different lengths, can we line them up from lowest to highest?"
+      },
+      {
+        "name": "Engineering & making",
+        "sub": "Building instruments",
+        "concepts": [
+          "Strings",
+          "Pipes",
+          "Resonating boxes"
+        ],
+        "doorway": "Why do so many instruments have a hollow box or pot?"
+      },
+      {
+        "name": "History & culture",
+        "sub": "Instruments of India",
+        "concepts": [
+          "Veena",
+          "Mridangam",
+          "Jal tarang"
+        ],
+        "doorway": "What could people make music with long ago, before electricity?"
+      },
+      {
+        "name": "Language & literature",
+        "sub": "Sound words",
+        "concepts": [
+          "Onomatopoeia",
+          "Rhyme",
+          "Voice"
+        ],
+        "doorway": "How many words can we think of that sound like the noise they name?"
+      },
+      {
+        "name": "Nature",
+        "sub": "The sounds of living things",
+        "concepts": [
+          "Birdsong",
+          "Insect calls",
+          "Animal signals"
+        ],
+        "doorway": "Why do you think birds sing so much in the early morning?"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Our kitchen jal tarang",
+        "question": "Can we tune steel tumblers with water to play the first notes of a song we know?",
+        "disciplines": "Music · Physics · Mathematics"
+      },
+      {
+        "title": "A shoebox veena",
+        "question": "Can we build a string instrument from a box and rubber bands and make it play high and low?",
+        "disciplines": "Making · Physics · Music"
+      },
+      {
+        "title": "A sound map of our home",
+        "question": "Can we draw a map of where we hear high, low, loud and soft sounds through a day?",
+        "disciplines": "Geography · Art · Physics"
+      }
+    ]
+  },
+  "discover": {
+    "title": "From a shake to a song",
+    "intro": "Look and listen closely. What is vibrating, and how fast?",
+    "zones": [
+      {
+        "id": "vibration",
+        "label": "VIBRATION — MAKING A SOUND"
+      },
+      {
+        "id": "pitch",
+        "label": "HIGH AND LOW — PITCH"
+      },
+      {
+        "id": "loudness",
+        "label": "LOUD AND SOFT — NOT THE SAME"
+      }
+    ],
+    "stages": [
+      {
+        "name": "A plucked band",
+        "image": "pitch-band.jpg",
+        "alt": "Two rubber bands stretched over a box: one blurred as it vibrates, one still",
+        "world": "vibration",
+        "author": "claude",
+        "question": "Which band is making a sound? How can you tell?",
+        "explanation": "A plucked band moves back and forth so fast it looks blurred. That movement shakes the air and the box, and we hear a sound. A still band is silent."
+      },
+      {
+        "name": "A dancing drum",
+        "image": "pitch-drum.jpg",
+        "alt": "Grains of rice jumping on top of a drum as a stick taps it",
+        "world": "vibration",
+        "author": "claude",
+        "question": "Why do the rice grains jump when we tap the drum?",
+        "explanation": "The drum skin vibrates when it is tapped. We cannot see it move, but the jumping rice shows the shaking that makes the sound."
+      },
+      {
+        "name": "Glasses of water",
+        "image": "pitch-glasses.jpg",
+        "alt": "Four glasses with different water levels lined up from fullest to emptiest",
+        "world": "pitch",
+        "author": "claude",
+        "question": "If we tap each glass, which one do you think will sound lowest?",
+        "explanation": "When tapped, the fullest glass sounds lowest: the water makes it vibrate more slowly. The jal tarang is played this way."
+      },
+      {
+        "name": "Long and short pipes",
+        "image": "pitch-pipes.jpg",
+        "alt": "Six bamboo pipes tied together, from longest to shortest",
+        "world": "pitch",
+        "author": "claude",
+        "question": "Which pipe would make the highest note when we blow across it?",
+        "explanation": "A shorter pipe holds a shorter column of air, which vibrates faster and sounds higher. Longer pipes make lower notes."
+      },
+      {
+        "name": "Soft, loud, high",
+        "image": "pitch-waves.jpg",
+        "alt": "Three wavy lines: a small slow wave, a tall slow wave and a small fast wave",
+        "world": "loudness",
+        "author": "claude",
+        "question": "Which line shows a loud sound, and which shows a high one?",
+        "explanation": "Taller waves are louder; closer-together waves are higher. The top two lines are the same note, soft and then loud. The bottom one is a higher note, played softly."
+      }
+    ]
+  },
+  "provenance": {
+    "source": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas teaching records SCI-WE-001 (Vibration), SCI-WE-002 (Sound) and SCI-WE-003 (Pitch), the LLC-45 pilot encounter 'Sound and pitch', the Science Learning Hub (University of Waikato), Wellcome Explorify, and publisher records (HarperCollins; StoryWeaver, Pratham Books, CC BY 4.0)",
+    "draftedBy": "Claude",
+    "reviewer": null,
+    "reviewedOn": null
+  }
+}
