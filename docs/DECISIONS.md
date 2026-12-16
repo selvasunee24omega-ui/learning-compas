@@ -324,3 +324,30 @@ Still open before real families use it:
 - Hosting and India data residency are decided.
 - Privacy wording, consent review and a security review are done.
 - Linking an existing email account to Google is designed.
+
+## 2026-12-16 · Three layers for answering any wonder
+
+The founder asked how the app can answer any question a child brings, since hand-written packs cannot keep up. She chose three layers and allowed AI to write questions and things to try, the parent explanation, the Inner Compass and reading suggestions.
+
+1. **Reviewed wonder packs** cover the most-asked wonders and give the fullest experience.
+2. **Pages built from the Knowledge Atlas** serve any wonder the engine matches to one of 1,071 concepts. They are instant and use the registry text.
+3. **Pages composed on the spot by Claude** (`src/live-wonder.ts`) serve everything else and fill the sections the Atlas lacks.
+   - Claude reads only the matched Atlas record and the pedagogy rules.
+   - It writes for the parent: questions before answers, no tests, and gentle, optional Inner Compass invitations.
+   - It declines body, health and other topics that need a qualified adult.
+   - It never runs for a safety topic or while the parent still has to choose what the wonder is about.
+   - Every page is labelled "composed just now by Claude from the Knowledge Atlas, not reviewed".
+
+Reading on a composed page comes from two places:
+
+- **The founder's Notion book repository.** `scripts/build-book-repository.mjs` turns the "Book & Reading Repository — Ages 6–9 Discovery Candidates" into `content/generated/book-repository.json`: 725 records, of which 214 are linked to Atlas maths concepts by the founder's maths tables. Claude may choose only titles from that list.
+- **The web, on request.** Claude searches, and only items whose link is a page it actually found are shown.
+
+For now this runs only in the founder preview, through the preview's Claude capability, on the founder's own Claude account. Composed pages are kept on the device (the last 50) for review and promotion to packs.
+
+Still to decide before families use it:
+
+- The hosted AI service.
+- Parent consent for sending the child's words.
+- Cost.
+- A review queue screen.
