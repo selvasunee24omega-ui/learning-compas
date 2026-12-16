@@ -109,6 +109,7 @@ Reply with only one JSON object of this shape (keep every string short; no markd
  "misconceptions": [{"idea": "a common idea", "actually": "what is true"}],
  "beyond": [{"title": "...", "about": "one line"}],
  "readingNext": ["3-5 topics to read about next"],
+ "problem": {"title": "a short title", "situation": "an everyday, observable problem a 6-9-year-old family could investigate, in 1-2 sentences", "investigate": ["2-3 questions to investigate"], "tryIdeas": ["2 safe, simple things to try with ordinary materials"], "connects": "3-5 subjects joined with ' · '"},
  "books": [{"id": "an id from the repository list above", "about": "one sentence on why it suits this wonder"}],
  "inner": {"title": "...", "summary": "2 sentences",
    "invitations": [{"title": "A moment of noticing", "sub": "Being present", "questions": ["...", "..."], "forParent": "one sentence"},
@@ -159,6 +160,7 @@ export async function composeLiveWonder(words: string, atlas: ConceptBase | unde
     reading: chosenBooks(c.books, list),
     readingNext: strings(c.readingNext, 5),
     inner: c.inner?.invitations?.length ? c.inner : undefined,
+    problem: c.problem?.situation ? { title: String(c.problem.title ?? 'A problem to investigate'), situation: String(c.problem.situation), investigate: strings(c.problem.investigate, 3), tryIdeas: strings(c.problem.tryIdeas, 3), connects: String(c.problem.connects ?? '') } : undefined,
     connections: c.connections?.disciplines?.length ? c.connections : undefined,
   }
   keep(words, pack)

@@ -6,10 +6,11 @@
 // exists for a category the screen says so plainly instead of inventing content.
 import { useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
-import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRight, ChevronUp, ExternalLink, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Save, Telescope } from 'lucide-react'
+import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRight, ChevronUp, ExternalLink, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Puzzle, Save, Telescope } from 'lucide-react'
 import { findDeepContent, type DeepContent } from './inquiry-content'
 import { conceptBase, type ConceptBase } from './concept-base'
 import { composeLiveWonder, findLiveReading, keptLiveWonder } from './live-wonder'
+import { problemsFor, projectsFor } from './pbl'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
@@ -61,6 +62,10 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     return () => ctl.abort()
   }, [canCompose, words, atlas?.conceptId])   // eslint-disable-line react-hooks/exhaustive-deps
   const deep: DeepContent | undefined = packed ?? (canCompose ? live : undefined)
+  // Problem- and project-based learning: the registries first, then a problem composed on the spot.
+  const pblConcept = deep?.conceptId && deep.conceptId !== 'none' ? deep.conceptId : atlas?.conceptId ?? concept?.concept.conceptId
+  const registryProblems = problemsFor(pblConcept)
+  const registryProjects = projectsFor(pblConcept)
   const isLive = !packed && Boolean(deep)
   const [liveReading, setLiveReading] = useState<'idle' | 'finding' | 'none'>('idle')
   async function findReading() {
@@ -401,6 +406,14 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
       {atlas?.safety && <p className="notice">{atlas.safety}</p>}
       {(toolkit.observe.length || (!parent?.tryTogether && !atlas?.encounter)) ? list(toolkit.observe, 'experiences') : null}
     </Tool>
+    <Tool id="problems" icon={<Puzzle size={20}/>} title="Problems & projects" sub="Investigate a real problem, or take on a project." open={open} toggle={toggle}>
+      {registryProblems.length || registryProjects.length || deep?.problem ? <>
+        {registryProblems.slice(0, 1).map(pr => <ProblemCard key={pr.id} problem={pr} note="From the problem registry · draft"/>)}
+        {!registryProblems.length && deep?.problem && <ProblemCard problem={deep.problem} note={isLive ? 'Composed just now by Claude · not reviewed' : 'Draft, not yet reviewed'}/>}
+        {registryProjects.length > 0 && <><p className="step-hint">Projects from the project registry · draft</p>
+          <ul className="tool-list">{registryProjects.slice(0, 3).map(pj => <li key={pj.id}><strong>{pj.title}</strong><span>{pj.question}</span><span className="step-hint">{pj.disciplines}{pj.expression ? ' · Make: ' + pj.expression : ''}</span></li>)}</ul></>}
+      </> : gap('problems or projects')}
+    </Tool>
     <Tool id="express" icon={<Palette size={20}/>} title="Expression Studio" sub="Draw, narrate, create and express." open={open} toggle={toggle}>
       {deep?.projects?.length ? <>{deep.projects.map(p => <p key={p.title}><strong>{p.title}</strong> · {p.question}</p>)}<button type="button" className="text-link" onClick={() => { setProject(deep.projects![0].title); setView('project') }}>Open the project <ArrowRight size={16}/></button></> : list(toolkit.express, 'expression ideas')}
     </Tool>
@@ -509,4 +522,15 @@ function AtlasLinks({ atlas }: { atlas: ConceptBase }) {
     {atlas.supports.length > 0 && <li><strong>Leads towards</strong><span>{atlas.supports.map(x => x.label).join(' · ')}</span></li>}
     {atlas.transfer && <li><strong>Connects with</strong><span>{atlas.transfer.replace(/;\s*/g, ' · ')}</span></li>}
   </ul>
+}
+
+// One everyday problem to investigate together (problem-based learning, ages 6–9).
+function ProblemCard({ problem, note }: { problem: { title: string; situation: string; investigate: string[]; tryIdeas: string[]; connects: string }; note: string }) {
+  return <div className="problem-card">
+    <p className="step-hint">{note}</p>
+    <p><strong>{/[.?!]$/.test(problem.title) ? problem.title : problem.title + '.'}</strong> {problem.situation}</p>
+    {problem.investigate.length > 0 && <><p className="step-hint">To investigate together</p><ul className="atlas-questions">{problem.investigate.map(q => <li key={q}>{q}</li>)}</ul></>}
+    {problem.tryIdeas.length > 0 && <><p className="step-hint">Things to try</p><ul className="atlas-questions">{problem.tryIdeas.map(q => <li key={q}>{q}</li>)}</ul></>}
+    <p className="step-hint">Connects: {problem.connects}</p>
+  </div>
 }

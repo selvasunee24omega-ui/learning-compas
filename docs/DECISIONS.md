@@ -351,3 +351,15 @@ Still to decide before families use it:
 - Parent consent for sending the child's words.
 - Cost.
 - A review queue screen.
+
+## 2026-12-16 · Problem- and project-based learning on every wonder
+
+The founder's Notion page "Knowledge Atlas — Problem-Based & Project-Based Learning Extension v0.1" asks every Atlas topic to support problem-based and project-based learning. Referenced resources come first, and content is generated on the spot only when none is suitable.
+
+- **Registries:** problems and projects live in `content/staging/registries/` and map to canonical Atlas IDs; one problem or project can map to many concepts. They are seeded with the founder's two examples:
+  - Monsoons: the problem "Water for the whole year" and the project "Our local weather researcher".
+  - Dragonflies: the problem "Where did the dragonflies go?" and the projects "A pond is more than water" and "Nature's flying machines".
+  - Tests check that every concept ID exists in the Atlas.
+- **Inquiry screen:** a "Problems & projects" toolkit row shows the registry entries for the wonder's concept. When none exists, a problem composed by Claude appears instead, labelled as not reviewed.
+- **Release:** as the page requires under SRS-02, all of this stays in the founder preview; families see honest gaps until a release policy is decided.
+- **Next:** the registries start with ages 6–9 and should be populated domain by domain from the candidate sources the page names (NRICH, TeachEngineering, Science Buddies, GLOBE, NCERT, Design for Change and others) after checking each source and its reuse rights.

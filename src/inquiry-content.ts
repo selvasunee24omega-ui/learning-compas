@@ -51,6 +51,8 @@ export type DeepContent = {
     disciplines: { name: string; sub: string; concepts: string[]; doorway: string }[]
     projects: { title: string; question: string; disciplines: string }[]
   }
+  /** Problem-based learning: an everyday problem to investigate (PBL extension v0.1). */
+  problem?: { title: string; situation: string; investigate: string[]; tryIdeas: string[]; connects: string }
   discover?: { title: string; intro: string; zones?: { id: string; label: string }[]; stages: { name: string; image: string; alt: string; question: string; explanation: string; world: string; author: 'founder' | 'claude' }[] }
 }
 
