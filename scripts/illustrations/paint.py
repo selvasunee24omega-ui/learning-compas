@@ -18,7 +18,7 @@ def paper():
     base = np.array([250, 247, 239], np.float32)
     return np.clip(base[None, None, :] + tex[..., None], 0, 255)
 
-def wash(canvas, draw, colour, alpha=0.55, blur=2.5, edge=0.25):
+def wash(canvas, draw, colour, alpha=0.55, blur=2.5, edge=0.25, opaque=False):
     surf = cairo.ImageSurface(cairo.FORMAT_A8, W, H)
     ctx = cairo.Context(surf); ctx.set_source_rgba(0, 0, 0, 1); draw(ctx); ctx.fill()
     m = np.ndarray((H, surf.get_stride()), np.uint8, surf.get_data())[:, :W].astype(np.float32) / 255
@@ -29,7 +29,8 @@ def wash(canvas, draw, colour, alpha=0.55, blur=2.5, edge=0.25):
     grain = np.asarray(Image.fromarray(np.uint8(np.random.default_rng(rng.randrange(9999)).uniform(0, 255, (H // 4, W // 4)))).resize((W, H), Image.BICUBIC), np.float32) / 255
     a = np.clip(soft * alpha * (0.82 + 0.3 * grain) + rim, 0, 1)[..., None]
     c = np.array(hexrgb(colour), np.float32) * 255
-    canvas[:] = canvas * (1 - a) + (canvas * c / 255) * a   # multiply, like transparent pigment
+    if opaque: canvas[:] = canvas * (1 - a) + c * a        # gouache-like: a light shape over a darker wash (roots, water)
+    else: canvas[:] = canvas * (1 - a) + (canvas * c / 255) * a   # multiply, like transparent pigment
 
 def blob(cx, cy, rx, ry, wob=0.12, n=48):
     def d(ctx):
@@ -224,6 +225,81 @@ def moon_set(dir):
     for name, lit in [('moon-crescent', .2), ('moon-quarter', .5), ('moon-gibbous', .8), ('moon-full', 1), ('moon-waning', -.3)]:
         moon_phase(f'{dir}/{name}.jpg', lit)
 
+
+def soil_canvas():
+    """A cut-away: soft sky above, a band of soil below, so roots and shoots can both be seen."""
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, 420), '#E4ECE2', .7, 30)
+    wash(cv, band(410, 8, 2.5, .7, H), '#C9AE86', .6, 4)
+    wash(cv, band(470, 10, 3.3, 2.0, H), '#B39670', .35, 8)
+    for k in range(70):
+        wash(cv, blob(rng.uniform(0, W), rng.uniform(440, H), rng.uniform(3, 9), rng.uniform(2, 6), .2), rng.choice(['#9C8162', '#C2A983', '#8B7357']), .55, 1, 0)
+    return cv
+
+def bean(cv, x, y, s=1.0, angle=0.0, swollen=False, split=False):
+    rx, ry = (62, 40) if swollen else (50, 30)
+    def d(ctx):
+        ctx.save(); ctx.translate(x, y); ctx.rotate(angle); ctx.scale(s, s)
+        ctx.move_to(-rx, 0)
+        ctx.curve_to(-rx, -ry * 1.3, rx, -ry * 1.3, rx, 0)
+        ctx.curve_to(rx, ry * .9, rx * .25, ry * .7, 0, ry * .45)          # the little dent of the hilum
+        ctx.curve_to(-rx * .25, ry * .7, -rx, ry * .9, -rx, 0)
+        ctx.close_path(); ctx.restore()
+    wash(cv, d, '#D8B48A' if swollen else '#B9895A', .85, 1.4, .5)
+    if split: wash(cv, blob(x - 8 * s, y - 14 * s, 30 * s, 5 * s, .05), '#F2E6CF', .8, 1.2, 0)
+
+def root(cv, x, y, length, lean=0, width=5, hairs=False):
+    wash(cv, blade(x, y, -length, lean, width), '#F4ECDA', .95, 1.0, .2, opaque=True)   # negative height grows downward
+    if hairs:
+        for k in range(10):
+            yy = y + length * (.25 + k * .065); xx = x + lean * (yy - y) / length
+            wash(cv, leaf(xx, yy, rng.uniform(16, 28), rng.choice([.5, math.pi - .5]), .05), '#F4ECDA', .85, .8, 0, opaque=True)
+
+def shoot(cv, x, base, height, lean=0, width=5):
+    wash(cv, blade(x, base, height, lean, width), '#8FA46A', .85, 1.2)
+
+def seed_dry(path):
+    cv = soil_canvas()
+    bean(cv, 600, 560, 2.4, -.15)
+    for k in range(4): wash(cv, blob(rng.uniform(250, 950), rng.uniform(600, 720), 22, 14, .2), '#A98C66', .5, 2)
+    save(cv, path)
+
+def seed_swollen(path):
+    cv = soil_canvas()
+    for k in range(22): wash(cv, blob(600 + rng.uniform(-230, 230), 560 + rng.uniform(-110, 110), 8, 8, 0), '#CFE1E6', .85, 1, 0, opaque=True)   # water around the seed
+    bean(cv, 600, 560, 2.5, -.15, swollen=True, split=True)
+    save(cv, path)
+
+def seed_root(path):
+    cv = soil_canvas()
+    root(cv, 560, 610, 125, -25, 11, hairs=True)
+    bean(cv, 600, 560, 2.4, -.15, swollen=True, split=True)
+    save(cv, path)
+
+def seed_shoot(path):
+    cv = soil_canvas()
+    root(cv, 575, 600, 140, -20, 9, hairs=True)
+    root(cv, 590, 605, 100, 60, 6)
+    shoot(cv, 600, 560, 290, -10, 10)
+    for a in (-.55, math.pi + .55): wash(cv, leaf(590, 280, 120, a, .42), '#A8BC7C', .85, 1.5)       # seed leaves
+    bean(cv, 615, 545, 1.6, .3, swollen=True, split=True)
+    save(cv, path)
+
+def seedling(path):
+    cv = soil_canvas()
+    wash(cv, blob(930, 120, 70, 70, .02), '#F3DFA9', .8, 12)
+    for dx, l, ang in [(-10, 170, -20), (30, 130, 40), (-40, 110, -70), (10, 150, 10)]: root(cv, 600 + dx, 470, l + 40, ang, 7, hairs=dx == -10)
+    shoot(cv, 600, 470, 380, 10, 11)
+    for a in (-.6, math.pi + .6): wash(cv, leaf(602, 300, 70, a, .4), '#B5C49C', .8, 1.5)
+    for (yy, a) in [(220, -.7), (180, math.pi + .7), (130, -.4)]: wash(cv, leaf(608, yy, 170, a, .38), '#7C9456', .85, 1.5)
+    save(cv, path)
+
+def seed_set(dir):
+    seed_dry(dir + '/seed-dry.jpg'); seed_swollen(dir + '/seed-swollen.jpg'); seed_root(dir + '/seed-root.jpg')
+    seed_shoot(dir + '/seed-shoot.jpg'); seedling(dir + '/seedling.jpg')
+
+if __name__ == "__main__" and sys.argv[1] == "seed":
+    seed_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "moon":
     moon_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "stages":

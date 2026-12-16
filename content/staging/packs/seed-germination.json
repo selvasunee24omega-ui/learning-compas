@@ -1,0 +1,519 @@
+{
+  "schema": "llc.wonder-pack/1",
+  "id": "draft:seed-germination",
+  "status": "draft",
+  "label": "How a seed wakes up",
+  "conceptId": "science:SCI-LS-006",
+  "matchTerms": [
+    "seed",
+    "seeds",
+    "sprout",
+    "sprouts",
+    "sprouting",
+    "germinate",
+    "germination",
+    "seedling",
+    "plant a seed",
+    "moong sprouts",
+    "beej"
+  ],
+  "tags": [
+    "Plants",
+    "Growing and changing",
+    "Kitchen science"
+  ],
+  "hero": {
+    "image": "seed-shoot.jpg",
+    "alt": "Watercolour cut-away of a bean seedling: a pale root reaching down into brown soil and two round seed leaves opening above it"
+  },
+  "safety": "Use kitchen seeds such as moong, chana or rajma, not seeds from a garden packet, which may be coated with chemicals. Some seeds, such as castor and the red-and-black gunja, are poisonous: keep them away. Wash hands after handling seeds and soil, and do not eat sprouts that smell sour or look slimy.",
+  "questions": [
+    "What do you think is inside a seed?",
+    "What do you think a seed needs to start growing?",
+    "If we soak some moong overnight, what might be different in the morning?",
+    "Which comes out first, do you think: the root or the shoot?",
+    "If we turn a sprouting seed upside down, which way will the root grow?",
+    "How could we find out whether a seed needs light, or only water?",
+    "What else starts very small and grows?"
+  ],
+  "words": {
+    "list": [
+      "seed",
+      "seed coat",
+      "soak",
+      "swell",
+      "sprout",
+      "germinate",
+      "root",
+      "shoot",
+      "seed leaves",
+      "seedling"
+    ],
+    "example": "Look, the seed has swollen and split its coat. A tiny root is poking out: it's beginning to germinate."
+  },
+  "inBrief": "A seed holds a tiny baby plant and a packed lunch of stored food. When it gets water, air and the right warmth, it swells, its coat splits, a root grows down and a shoot grows up. Once its first leaves open, the young plant starts making its own food from sunlight.",
+  "essential": "A seed is alive but resting. Inside its coat is an embryo, a tiny plant with a root, a shoot and one or two seed leaves that store food. Germination begins when the seed takes up water: it swells, wakes up and uses its stored food, breathing oxygen to release energy. The root comes out first and grows down; then the shoot grows up towards the light. Most seeds need water, oxygen and a suitable temperature to germinate, but not light, and not soil. Light matters later, when the seedling's leaves begin to make food.",
+  "subtopics": [
+    {
+      "title": "What is inside a seed",
+      "author": "claude",
+      "body": "Split a soaked bean gently in two. Inside the seed coat are two thick halves (the seed leaves, full of stored food) and, tucked between them, a tiny curled plant with the beginnings of a root and a shoot. A magnifying glass makes it easy to see."
+    },
+    {
+      "title": "Water wakes it up",
+      "author": "claude",
+      "body": "A dry seed holds very little water and waits. When it soaks up water it swells, often to twice its size, and its coat may wrinkle and crack. Soaking moong or chana overnight shows this clearly: weigh or measure them before and after."
+    },
+    {
+      "title": "Root first, then shoot",
+      "author": "claude",
+      "body": "The first part to push out is usually the root, which anchors the seed and starts drawing in water. The shoot follows. However the seed is lying, the root bends to grow downward and the shoot upward, because plants can sense gravity."
+    },
+    {
+      "title": "Seeds breathe",
+      "author": "claude",
+      "body": "A waking seed uses oxygen from the air to release energy from its stored food. That is why seeds kept completely under water often fail to sprout, and why soil for sowing should be loose and damp rather than soggy. Rice is a famous exception that can begin underwater."
+    },
+    {
+      "title": "Light or no light?",
+      "author": "claude",
+      "body": "Most seeds germinate in the dark, just as they would under the soil. Once the shoot reaches the light, the leaves turn green and begin to make food. Sprouts grown in a dark cupboard become pale and long, stretching to find light: a lovely comparison to try."
+    },
+    {
+      "title": "Above ground or below",
+      "author": "claude",
+      "body": "In beans the stem lifts the two seed leaves up into the air, where they turn green. In peas and chana the seed leaves stay below the soil and only the shoot comes up. Growing both side by side shows two ways of waking up."
+    },
+    {
+      "title": "Sprouts in Indian kitchens",
+      "author": "claude",
+      "body": "Many families sprout moong, matki or chana to eat. Sprouting softens the seed and starts to change its stored food. It is germination happening on the kitchen counter, ready to be watched every day."
+    },
+    {
+      "title": "Waiting for the right moment",
+      "author": "claude",
+      "body": "Some seeds will not sprout straight away even with water. They stay dormant until the season is right: after a cold winter, a fire, or a trip through a bird's stomach. Dormancy helps a seedling start life at a time when it can survive."
+    }
+  ],
+  "misconceptions": [
+    {
+      "idea": "All seeds need light to start growing.",
+      "actually": "Most seeds germinate in the dark. Light matters once the seedling's leaves begin to make food."
+    },
+    {
+      "idea": "Seeds need soil to sprout.",
+      "actually": "Seeds need water, air and warmth. They sprout happily on damp cotton or paper; soil later gives the plant support and nutrients."
+    },
+    {
+      "idea": "A seed is not alive.",
+      "actually": "A seed is alive but resting. It breathes very slowly and wakes up when conditions are right."
+    },
+    {
+      "idea": "A plant's food comes from the soil.",
+      "actually": "The seed's own stored food feeds the sprout at first. After that the plant makes its food from air, water and sunlight; soil provides water and small amounts of minerals."
+    }
+  ],
+  "beyond": [
+    {
+      "title": "Plant parts and what they do",
+      "about": "Roots, stems, leaves, flowers and fruit."
+    },
+    {
+      "title": "How plants make food",
+      "about": "Sunlight, air and water in a green leaf."
+    },
+    {
+      "title": "How seeds travel",
+      "about": "Seeds that fly, float, stick and hitch a ride."
+    },
+    {
+      "title": "Fair tests",
+      "about": "Changing one thing at a time to find out what matters."
+    },
+    {
+      "title": "Food from seeds",
+      "about": "Rice, wheat, dals and spices on our plates."
+    }
+  ],
+  "references": [
+    {
+      "name": "Australian Academy of Science, Curious — Just add water? Weird ways plants germinate",
+      "about": "What seeds need, the steps of germination in order, and seeds that need fire or smoke",
+      "href": "https://science.org.au/curious/node/406"
+    },
+    {
+      "name": "University of Minnesota, The Science of Plants — Introduction to seed germination",
+      "about": "The parts of a bean seed and the two ways seedlings come up (above and below ground)",
+      "href": "https://open.lib.umn.edu/horticulture/chapter/2-2-introduction-to-seed-germination/"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Picture books & living books",
+      "intro": "Encounter knowledge through beautiful storytelling.",
+      "items": [
+        {
+          "title": "A Seed Is Sleepy",
+          "by": "Dianna Hutts Aston · Sylvia Long · Chronicle Books (2007)",
+          "about": "A poetic, finely painted book about seeds that wait, travel and wake. Beautiful to linger over while your own seeds are soaking.",
+          "kind": "Informational picture book · Read together"
+        },
+        {
+          "title": "The Tiny Seed",
+          "by": "Eric Carle",
+          "about": "A small seed travels through the seasons, escaping dangers, until it grows into a giant flower that scatters seeds of its own.",
+          "kind": "Story · Read together"
+        }
+      ]
+    },
+    {
+      "title": "Illustrated knowledge books",
+      "items": [
+        {
+          "title": "From Seed to Plant",
+          "by": "Gail Gibbons · Holiday House",
+          "about": "Clear, labelled pictures of pollination, seeds and germination, with a bean-growing project at the end.",
+          "kind": "Non-fiction · Ages 5–8"
+        }
+      ]
+    },
+    {
+      "title": "Free reading library",
+      "items": [
+        {
+          "title": "Let's Go Seed Collecting!",
+          "by": "Neha Sumitran · Archana Sreenivasan · Pratham Books",
+          "about": "Tooka, Poi and their dog Inji discover that the things they collect are 'tree babies', with Pacha the tamarind tree's guide to seeds from rice to cacao. Free to read on StoryWeaver, in many languages.",
+          "kind": "Story · Open licence (CC BY 4.0)"
+        },
+        {
+          "title": "Pratham Books — StoryWeaver",
+          "about": "Freely accessible illustrated stories about seeds, trees and gardens, in many Indian languages.",
+          "href": "https://storyweaver.org.in"
+        }
+      ]
+    },
+    {
+      "title": "Field guides & references",
+      "items": [
+        {
+          "title": "Curious — How seeds germinate",
+          "about": "An interactive diagram of each step, from the first drink of water to the first true leaves.",
+          "href": "https://science.org.au/curious/node/406"
+        }
+      ]
+    },
+    {
+      "title": "The living world today",
+      "items": [
+        {
+          "title": "Seed banks and seed keepers",
+          "about": "How seed banks and farming families in India save old varieties of rice, millets and vegetables for the future.",
+          "kind": "Contemporary reading theme · Specific articles require editorial review"
+        }
+      ]
+    }
+  ],
+  "readingNext": [
+    "Trees and how they grow",
+    "Flowers and pollinators",
+    "Seeds that travel",
+    "Millets and grains of India",
+    "Gardens and growing food"
+  ],
+  "inner": {
+    "title": "Small beginnings",
+    "summary": "Every tree in the neighbourhood began as something small enough to hold in a palm. Watching a seed wake up slowly, day by day, is a chance to practise patience and wonder together.",
+    "invitations": [
+      {
+        "title": "A moment of noticing",
+        "sub": "Being present",
+        "questions": [
+          "Can we hold a dry seed and a soaked seed, one in each hand?",
+          "What do you notice about their weight, their skin and their smell?"
+        ],
+        "forParent": "Let the senses lead. There is no need to name anything yet."
+      },
+      {
+        "title": "Discovering ourselves",
+        "sub": "Inquiry into oneself",
+        "questions": [
+          "How does it feel to wait for something that grows slowly?",
+          "Is there something you are getting better at, little by little?"
+        ],
+        "forParent": "Welcome whatever comes, including impatience. Waiting is part of the experience."
+      },
+      {
+        "title": "Looking at our thinking",
+        "sub": "Inquiry into thinking",
+        "questions": [
+          "What did you think would come out of the seed first?",
+          "What did the seeds show us that surprised you?"
+        ],
+        "forParent": "Celebrate a guess that turned out differently. It shows real looking."
+      },
+      {
+        "title": "Seeing another perspective",
+        "sub": "Understanding relationships",
+        "questions": [
+          "What might a seed mean to a farmer, a bird or a squirrel?",
+          "Who in our family has grown something from a seed?"
+        ],
+        "forParent": "Grandparents' and neighbours' growing stories are a lovely way in."
+      },
+      {
+        "title": "Living with compassion",
+        "sub": "Care and coexistence",
+        "questions": [
+          "What does a sprouting seed need from us to stay healthy?",
+          "How can we tell if our seedling is thirsty or has too much water?"
+        ],
+        "forParent": "Caring for something small builds attentiveness. Some seeds will not sprout, and that is all right too."
+      },
+      {
+        "title": "Living & serving",
+        "sub": "From understanding to action",
+        "questions": [
+          "Could we grow a seedling to give to someone?",
+          "Which seeds could we save from our food to plant?"
+        ],
+        "forParent": "Any action should come from genuine interest, not obligation. A single shared pot is enough."
+      }
+    ],
+    "away": {
+      "title": "An invitation away from the screen",
+      "text": "Soak a handful of moong tonight. Tomorrow, tip them onto a damp cloth together and peek at them each morning for a few days.",
+      "note": "Nothing needs to be recorded. Nothing needs to be achieved."
+    },
+    "communication": {
+      "text": "If your child keeps digging up the seed to check on it, there is no need to stop them with a rule straight away.",
+      "example": "“You really want to know what's happening down there. Shall we grow one in a glass jar too, so we can watch without disturbing it?”"
+    }
+  },
+  "connections": {
+    "hub": [
+      {
+        "label": "Biology",
+        "sub": "Living things"
+      },
+      {
+        "label": "Chemistry",
+        "sub": "Water & food stores"
+      },
+      {
+        "label": "Mathematics",
+        "sub": "Measuring growth"
+      },
+      {
+        "label": "Food & culture",
+        "sub": "Sprouts & grains"
+      },
+      {
+        "label": "Art",
+        "sub": "Botanical drawing"
+      },
+      {
+        "label": "Earth & seasons",
+        "sub": "Sowing time"
+      }
+    ],
+    "map": {
+      "top": "A seed",
+      "left": [
+        [
+          "Inside",
+          "Tiny plant + food"
+        ],
+        [
+          "Water",
+          "Swells and wakes"
+        ]
+      ],
+      "right": [
+        [
+          "Root",
+          "Grows down"
+        ],
+        [
+          "Shoot",
+          "Grows up"
+        ]
+      ],
+      "bottom": [
+        "Seedling",
+        "Makes its own food"
+      ],
+      "caption": "A conceptual pathway from a resting seed to a young plant"
+    },
+    "disciplines": [
+      {
+        "name": "Biology",
+        "sub": "Life cycles and plant parts",
+        "concepts": [
+          "Embryo",
+          "Root and shoot",
+          "Life cycle"
+        ],
+        "doorway": "Is a seed alive? How could we tell?"
+      },
+      {
+        "name": "Chemistry",
+        "sub": "Water and stored food",
+        "concepts": [
+          "Absorption",
+          "Starch",
+          "Breathing seeds"
+        ],
+        "doorway": "Where does the extra weight of a soaked seed come from?"
+      },
+      {
+        "name": "Physics",
+        "sub": "Up and down",
+        "concepts": [
+          "Gravity",
+          "Light",
+          "Pushing force"
+        ],
+        "doorway": "How does a root know which way is down?"
+      },
+      {
+        "name": "Mathematics",
+        "sub": "Measuring and comparing",
+        "concepts": [
+          "Length",
+          "Counting days",
+          "Simple charts"
+        ],
+        "doorway": "How many millimetres does our root grow each day?"
+      },
+      {
+        "name": "Food & nutrition",
+        "sub": "Seeds we eat",
+        "concepts": [
+          "Grains",
+          "Pulses",
+          "Sprouts"
+        ],
+        "doorway": "Which foods on our plate today were once seeds?"
+      },
+      {
+        "name": "History & culture",
+        "sub": "Farming and festivals",
+        "concepts": [
+          "Sowing seasons",
+          "Harvest festivals",
+          "Seed saving"
+        ],
+        "doorway": "Why do people sow navadhanya or barley sprouts for festivals?"
+      },
+      {
+        "name": "Art & aesthetics",
+        "sub": "Drawing what we see",
+        "concepts": [
+          "Observation",
+          "Shape",
+          "Botanical drawing"
+        ],
+        "doorway": "Can we draw our seed every day and see it change?"
+      },
+      {
+        "name": "Language & literature",
+        "sub": "Words for growing",
+        "concepts": [
+          "Action words",
+          "Sequence",
+          "Metaphor"
+        ],
+        "doorway": "What does it mean when someone says an idea is 'sprouting'?"
+      }
+    ],
+    "projects": [
+      {
+        "title": "A window on the roots",
+        "question": "Can we grow beans against the side of a glass jar and watch the root and shoot appear?",
+        "disciplines": "Biology · Mathematics · Art"
+      },
+      {
+        "title": "What does a seed really need?",
+        "question": "Can we test water, darkness and warmth one at a time with four little pots of moong?",
+        "disciplines": "Biology · Mathematics · Chemistry"
+      },
+      {
+        "title": "Our kitchen seed collection",
+        "question": "How many different seeds can we find in our kitchen, and which ones will sprout?",
+        "disciplines": "Food & culture · Biology · Mathematics"
+      }
+    ]
+  },
+  "discover": {
+    "title": "A seed wakes up",
+    "intro": "Look closely. What changes from one day to the next?",
+    "zones": [
+      {
+        "id": "resting",
+        "label": "RESTING — WAITING"
+      },
+      {
+        "id": "waking",
+        "label": "WAKING — UNDER THE SOIL"
+      },
+      {
+        "id": "growing",
+        "label": "GROWING — INTO THE LIGHT"
+      }
+    ],
+    "stages": [
+      {
+        "name": "A dry seed",
+        "image": "seed-dry.jpg",
+        "alt": "A small brown bean resting in the soil",
+        "world": "resting",
+        "author": "claude",
+        "question": "Is this seed alive? What makes you think so?",
+        "explanation": "A dry seed is alive but resting. Inside its hard coat is a tiny plant and a store of food, waiting for water."
+      },
+      {
+        "name": "Soaking and swelling",
+        "image": "seed-swollen.jpg",
+        "alt": "A larger, paler bean with its coat split, surrounded by drops of water in the soil",
+        "world": "waking",
+        "author": "claude",
+        "question": "Why do you think the seed got bigger?",
+        "explanation": "The seed drinks in water and swells. Its coat softens and splits, and the tiny plant inside wakes up."
+      },
+      {
+        "name": "The first root",
+        "image": "seed-root.jpg",
+        "alt": "A swollen bean with a small white root pushing down into the soil",
+        "world": "waking",
+        "author": "claude",
+        "question": "Which way is the root growing? Would it change if we turned the seed over?",
+        "explanation": "The root comes out first and grows downward, holding the seed in place and drawing in more water."
+      },
+      {
+        "name": "The shoot and seed leaves",
+        "image": "seed-shoot.jpg",
+        "alt": "A bean seedling with roots below the soil and two seed leaves opening above it",
+        "world": "growing",
+        "author": "claude",
+        "question": "Where is the shoot going? What do you think it is looking for?",
+        "explanation": "The shoot grows up into the light. In a bean, it carries the two seed leaves above the soil, where they turn green."
+      },
+      {
+        "name": "A seedling",
+        "image": "seedling.jpg",
+        "alt": "A young plant with several roots, a green stem and new leaves under the sun",
+        "world": "growing",
+        "author": "claude",
+        "question": "Does the seedling still need the seed's stored food?",
+        "explanation": "Its first true leaves open and begin to make food from sunlight, air and water. The seed's food store is nearly used up."
+      }
+    ]
+  },
+  "provenance": {
+    "source": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas teaching record SCI-LS-006 (Germination), the Australian Academy of Science Curious page on germination, the University of Minnesota Science of Plants chapter, and publisher records (Chronicle Books; StoryWeaver, Pratham Books, CC BY 4.0)",
+    "draftedBy": "Claude",
+    "reviewer": null,
+    "reviewedOn": null
+  }
+}
