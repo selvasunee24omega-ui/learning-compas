@@ -145,6 +145,8 @@ export function languageDraftConcepts(s: LanguageStaging, candidates?: LanguageQ
 export type PilotManifest = { encounters: readonly { encounterKey: string; title: string; canonicalCandidate: string | null; invitation: string;
   evidence: string; status: string }[] }
 export type PilotTerms = { attach: Record<string, string>; noComposedPrompts: readonly string[];
+  /** Pilot questions tied to one setting ('leaves') lead only when the family's question mentions it; the founder's wording is kept. */
+  questionFocus?: Record<string, readonly string[]>;
   records: readonly { encounterKey: string; terms: readonly string[]; verbs?: readonly string[] }[] }
 /** The questions an encounter invitation already asks, verbatim; text before a colon is a stage direction. */
 export function invitationQuestions(invitation: string): string[] {
@@ -159,7 +161,8 @@ export function withPilotEncounters(concepts: readonly CollectionConcept[], mani
   const byId = new Map(concepts.map(c => [c.conceptId, c]))
   const extra: CollectionConcept[] = []
   for (const e of manifest.encounters.filter(x => x.status === 'draft')) {
-    const authored = invitationQuestions(e.invitation).map(text => ({ text, purpose: 'LLC-45 pilot encounter (draft)' }))
+    const focus = terms.questionFocus?.[e.encounterKey]
+    const authored = invitationQuestions(e.invitation).map(text => ({ text, purpose: 'LLC-45 pilot encounter (draft)', ...(focus ? { focus } : {}) }))
     const w = words.get(e.encounterKey)
     const target = pilotTarget(e, terms)
     const host = target ? byId.get(target) : undefined

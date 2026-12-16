@@ -143,5 +143,12 @@
         "cost"
       ]
     }
-  ]
+  ],
+  "questionFocus": {
+    "llc45:tally": [
+      "leaf",
+      "leaves"
+    ]
+  },
+  "questionFocusNote": "The tally invitation is about leaves; for other tallies (birds, cars) the founder's question follows the general tally questions instead of leading."
 }

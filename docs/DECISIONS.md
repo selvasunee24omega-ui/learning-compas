@@ -421,3 +421,4 @@ Read & Discover now shows "From our reading repository" for any wonder whose con
 
 - `content/staging/math-question-sets.json`: Claude-drafted questions, a short parent explanation, a common idea to watch for, vocabulary and a thing to try for place value, fractions, equal groups, length, duration, tally, doubling and halving, and cost and change. Built on the founder's LLC-45 pilot invitations, which still lead where they exist.
 - Attached to the existing maths concepts (no new IDs), so maths questions no longer fall back to the generic science-style prompts. Founder preview only; founder review pending.
+- Follow-up: the founder's tally invitation ("What kinds of leaves…") keeps its wording and leads for leaf questions; for other tallies (birds, cars) it follows the general tally questions (`questionFocus` in llc45-pilot-encounter-terms.json).
