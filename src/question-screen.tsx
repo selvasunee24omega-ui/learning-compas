@@ -9,6 +9,7 @@ import type { ReactNode } from 'react'
 import { ArrowRight, Bookmark, BookmarkCheck, BookOpen, ChevronDown, ChevronRight, ChevronUp, ExternalLink, Compass, Eye, GitBranch, Heart, Languages, Lightbulb, Music, Network, Palette, PlayCircle, Save, Telescope } from 'lucide-react'
 import { findDeepContent, type DeepContent } from './inquiry-content'
 import { conceptBase, type ConceptBase } from './concept-base'
+import { composeLiveWonder, findLiveReading, keptLiveWonder } from './live-wonder'
 import { composeQuestionCollection, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
@@ -42,14 +43,39 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
   const parent = concept?.parent
   const draft = concept?.concept.status === 'draft'
   const found = findDeepContent(words, Boolean(drafts))
-  const deep: DeepContent | undefined = fromExplore && found?.conceptId !== atlasId ? undefined : found
+  const packed: DeepContent | undefined = fromExplore && found?.conceptId !== atlasId ? undefined : found
   // The Knowledge Atlas base for this wonder's canonical concept (founder preview): the pack's concept, else the engine's.
-  const atlas: ConceptBase | undefined = fromExplore ?? (drafts ? conceptBase(deep?.conceptId ?? concept?.concept.conceptId) : undefined)
+  const atlas: ConceptBase | undefined = fromExplore ?? (drafts ? conceptBase(packed?.conceptId ?? concept?.concept.conceptId) : undefined)
+  // Layer 3 (founder preview): no pack, so Claude composes the page on the spot from the Atlas record.
+  // Never for a safety topic or while the parent still has to choose what the wonder is about.
+  const canCompose = Boolean(drafts) && !packed && result.status !== 'safety' && result.status !== 'ambiguous'
+  const [live, setLive] = useState<DeepContent | undefined>(() => keptLiveWonder(words))
+  const [liveState, setLiveState] = useState<'idle' | 'composing' | 'ready' | 'none'>(() => keptLiveWonder(words) ? 'ready' : 'idle')
+  useEffect(() => {
+    if (!canCompose || live) return
+    const ctl = new AbortController()
+    setLiveState('composing')
+    composeLiveWonder(words, atlas, ctl.signal)
+      .then(pack => { if (!ctl.signal.aborted) { setLive(pack); setLiveState(pack ? 'ready' : 'none') } })
+      .catch(() => { if (!ctl.signal.aborted) setLiveState('none') })
+    return () => ctl.abort()
+  }, [canCompose, words, atlas?.conceptId])   // eslint-disable-line react-hooks/exhaustive-deps
+  const deep: DeepContent | undefined = packed ?? (canCompose ? live : undefined)
+  const isLive = !packed && Boolean(deep)
+  const [liveReading, setLiveReading] = useState<'idle' | 'finding' | 'none'>('idle')
+  async function findReading() {
+    if (!deep) return
+    setLiveReading('finding')
+    try {
+      const groups = await findLiveReading(deep, new AbortController().signal)
+      if (groups?.length) { setLive({ ...deep, reading: [...deep.reading, ...groups] }); setLiveReading('idle') } else setLiveReading('none')
+    } catch { setLiveReading('none') }
+  }
   const questions = deep?.questions ? deep.questions.map(prompt => ({ prompt })) : !shown?.questions.length && atlas?.questions.length ? atlas.questions.slice(0, 7).map(q => ({ prompt: q.text })) : shown ? [...shown.questions].sort((a, b) => Number(Boolean(b.start)) - Number(Boolean(a.start))) : []
   const tags = deep ? deep.tags.join(' · ') : concept?.concept.label
   const topic = deep?.label ?? concept?.concept.label ?? (atlas ? atlas.label[0].toUpperCase() + atlas.label.slice(1) : 'Your wonder')
-  const picture = deep?.hero ? 'illustrations/' + deep.hero.image : deep ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
-  const pictureAlt = deep?.hero?.alt ?? (deep ? 'Watercolour of a dragonfly over a quiet pond' : 'Watercolour of green hills, a soft sun and birds in flight')
+  const picture = deep?.hero ? 'illustrations/' + deep.hero.image : deep && !isLive ? 'illustrations/pond.jpg' : 'illustrations/meadow.jpg'
+  const pictureAlt = deep?.hero?.alt ?? (deep && !isLive ? 'Watercolour of a dragonfly over a quiet pond' : 'Watercolour of green hills, a soft sun and birds in flight')
   const [shelf, setShelf] = useState<string[]>(() => { try { return JSON.parse(localStorage.getItem('llc.readingShelf') ?? '[]') } catch { return [] } })
   const keep = (title: string) => setShelf(current => {
     const next = current.includes(title) ? current.filter(t => t !== title) : [...current, title]
@@ -247,6 +273,11 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     <header><h1 id="read-title" className="page-h1">Read &amp; Discover</h1><p className="page-sub">Let a wonder open the pages of another world.</p></header>
     {deep?.status === "draft" && <p className="draft-label">Founder preview · draft reading list, not yet reviewed</p>}
     {wonderCard('Connected to your wonder')}
+    {isLive && !deep.reading.some(g => g.title === 'Found for this wonder') && <div className="tool-card"><div className="tool-body">
+      <p>{deep.reading.length ? 'Claude can also look on the web for free stories, poems and books, and show only pages it actually found.' : 'No reviewed reading list for this wonder yet. Claude can look for free stories, poems and books on the web and show only pages it actually found.'}</p>
+      <button type="button" className="button" disabled={liveReading === 'finding'} onClick={findReading}>{liveReading === 'finding' ? 'Looking…' : 'Find books and stories'}</button>
+      {liveReading === 'none' && <p className="step-hint">Nothing checkable was found this time.</p>}
+    </div></div>}
     {deep.reading.map(group => <Fold key={group.title} id={'read-' + group.title} title={group.title} icon={<BookOpen size={20}/>} open={!open.has('closed:' + group.title)} onToggle={() => toggle('closed:' + group.title)}>
       {group.intro && <p className="step-hint">{group.intro}</p>}
       <ul className="read-list">{group.items.map(item => <li key={item.title}>
@@ -285,7 +316,8 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     <h2 className="inquiry-h2">Beyond the immediate wonder</h2>
     <ul className="beyond">{deep.beyond.map(b => <li key={b.title}><a href="#parent-explore"><span><strong>{b.title}</strong><span>{b.about}</span></span><ChevronRight size={18} aria-hidden="true"/></a></li>)}</ul>
     {atlas && <AtlasRecord atlas={atlas} open={open.has('atlas')} onToggle={() => toggle('atlas')}/>}
-    <h2 className="inquiry-h2">Scientific references</h2>
+    {deep.references.length > 0 && <h2 className="inquiry-h2">Scientific references</h2>}
+    {isLive && <p className="step-hint">Composed just now by Claude from the Knowledge Atlas record. Please check anything important before you rely on it.</p>}
     <ul className="references">{deep.references.map(r => <li key={r.name}><strong>{r.name}</strong><span>{r.about}</span><a className="text-link" href={r.href} target="_blank" rel="noopener noreferrer">Visit resource <ExternalLink size={14}/></a></li>)}</ul>
     <p className="for-you-note"><Heart size={18} aria-hidden="true"/><span>This understanding is for you. Your child need not encounter all of it today. Let the conversation grow naturally.</span></p>
     <button type="button" className="continue-button" onClick={() => setView('inquiry')}>Return to inquiry</button>
@@ -326,7 +358,9 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
   return <section className="inquiry-screen" aria-label="Living inquiry">
     {parentHref && <a className="text-link" href={parentHref}>Return to previous inquiry</a>}
     <div className="inquiry-top"><span>{childLabel} · Living inquiry</span>{began && <span>{began}</span>}</div>
-    {(draft || deep?.status === 'draft') && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
+    {isLive ? <p className="draft-label">Founder preview · composed just now by Claude from the Knowledge Atlas, not reviewed</p>
+      : (draft || deep?.status === 'draft') && <p className="draft-label">Founder preview · draft knowledge, not yet reviewed</p>}
+    {liveState === 'composing' && !deep && <p className="step-hint" role="status">Preparing the full wonder from the Knowledge Atlas… this can take a minute.</p>}
     {result.status === 'safety' && <p className="notice" role="alert">{result.message}</p>}
     {wonderCard('Today’s wonder')}
 
