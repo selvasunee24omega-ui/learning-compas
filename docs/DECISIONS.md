@@ -497,3 +497,9 @@ Founder request: check that every knowledge domain and subtopic links to the kno
 - `content/staging/packs/bats-night.json` (draft, founder review): bat questions now open a full page instead of the thin Adaptation topic. It keeps two answers side by side: most small bats use echoes, while India's flying foxes use sight and smell.
 - A safety note sits with the opening questions, from WHO guidance on rabies and Nipah: never touch a bat, throw away bitten fruit, wash a bite or scratch for 15 minutes and see a doctor.
 - Four original pictures painted in code (`paint.py bats`). The two books listed have not been read by Claude.
+
+## 2026-12-17 — A wonder page about the round Earth
+
+- `content/staging/packs/round-earth.json` (draft, founder review): questions about the Earth's shape and about falling off now open their own page instead of Gravity's ball-dropping questions. It is built around clues a family can check, not "because scientists say so".
+- Aryabhata's comparison of the Earth to a kadamba flower (499 CE) carries the idea that living things are all around the Earth.
+- Four original pictures (`paint.py earth`). The boat picture says that its curve is exaggerated.

@@ -580,6 +580,136 @@ def bats_set(dir):
 
 if __name__ == "__main__" and sys.argv[1] == "bats":
     bats_set(sys.argv[2]); sys.exit()
+# --- The round Earth (17 Dec 2026): from space, a boat going over the curve, the shadow on the Moon, and Aryabhata's kadamba flower.
+def disc(cx, cy, r):
+    def d(ctx): ctx.arc(cx, cy, r, 0, 2 * math.pi)
+    return d
+
+def clipped(draw, cx, cy, r):
+    def d(ctx): ctx.arc(cx, cy, r, 0, 2 * math.pi); ctx.clip(); draw(ctx)
+    return d
+
+def poly(points):
+    def d(ctx):
+        n = len(points); mid = lambda a, b: ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+        ctx.move_to(*mid(points[-1], points[0]))
+        for i, p in enumerate(points):
+            q = mid(p, points[(i + 1) % n]); x0, y0 = ctx.get_current_point()
+            ctx.curve_to(x0 + (p[0] - x0) * 2 / 3, y0 + (p[1] - y0) * 2 / 3, q[0] + (p[0] - q[0]) * 2 / 3, q[1] + (p[1] - q[1]) * 2 / 3, *q)
+        ctx.close_path()
+    return d
+
+def night_canvas(colour='#4B4868'):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), colour, .92, 20, .1)
+    for k in range(70): wash(cv, disc(rng.uniform(0, W), rng.uniform(0, H), rng.uniform(1.2, 3.2)), '#FBF1CF', .9, .7, 0, opaque=True)
+    return cv
+
+def globe(cv, cx, cy, r, shade=True):
+    """The Earth turned towards Africa, Arabia and India; the land is a soft, simplified wash, not a map."""
+    P = lambda pts: [(cx + x * r, cy + y * r) for x, y in pts]
+    wash(cv, disc(cx, cy, r), '#8FB4C6', .98, 2.5, .3, opaque=True)
+    africa = P([(-.72, -.36), (-.42, -.46), (-.16, -.38), (-.04, -.14), (.1, -.06), (-.06, .16), (-.12, .42), (-.28, .62), (-.38, .4), (-.42, .12), (-.7, .04), (-.82, -.14)])
+    asia = P([(-.2, -.58), (.06, -.84), (.4, -.8), (.78, -.5), (.86, -.2), (.7, -.12), (.62, -.2), (.5, -.24), (.4, .12), (.3, -.18), (.14, -.24), (.04, -.14), (-.1, -.36)])
+    europe = P([(-.56, -.62), (-.3, -.86), (0, -.88), (-.1, -.6), (-.36, -.52)])
+    madagascar = P([(.02, .3), (.08, .34), (.04, .5), (-.02, .48)])
+    for land in (africa, asia, europe, madagascar): wash(cv, clipped(poly(land), cx, cy, r), '#8DA06B', .95, 2, .3, opaque=True)
+    wash(cv, clipped(poly(P([(-.7, -.3), (-.3, -.4), (-.1, -.3), (-.3, -.2)])), cx, cy, r), '#D8BE86', .8, 6, 0, opaque=True)
+    wash(cv, clipped(lambda c: blob(cx, cy + r * .98, r * .5, r * .12, .1)(c), cx, cy, r), '#FBFAF4', .95, 3, 0, opaque=True)
+    for x, y, a, b in ((-.3, -.1, .3, .05), (.35, .35, .34, .06), (-.2, .72, .36, .06), (.2, -.62, .26, .04), (.6, .1, .2, .04)):
+        wash(cv, clipped(blob(cx + x * r, cy + y * r, a * r, b * r, .3), cx, cy, r), '#FBFAF4', .75, 5, 0, opaque=True)
+    if shade:
+        def side(ctx): ctx.arc(cx, cy, r, 0, 2 * math.pi); ctx.arc_negative(cx - r * .32, cy - r * .1, r * 1.06, 2 * math.pi, 0); ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+        wash(cv, clipped(side, cx, cy, r), '#4F5F7C', .45, r * .05, 0)
+
+def earth_space(path):
+    cv = night_canvas()
+    wash(cv, disc(600, 380, 318), '#B9D2DE', .35, 22, 0, opaque=True)
+    globe(cv, 600, 380, 290)
+    wash(cv, disc(1060, 150, 40), '#EDE6D2', .95, 2, .3, opaque=True)
+    save(cv, path)
+
+def boat(cv, x, y, s, sink):
+    """A wooden sailing boat; `sink` is how much of it the curve of the sea already hides."""
+    def placed(draw):
+        def d(ctx): ctx.rectangle(0, 0, W, y); ctx.clip(); ctx.translate(x, y + sink); ctx.scale(s, s); draw(ctx)
+        return d
+    def hull(ctx): ctx.move_to(-70, -34); ctx.curve_to(-40, -20, 40, -20, 76, -42); ctx.curve_to(60, 0, 40, 6, -40, 6); ctx.curve_to(-58, 0, -66, -16, -70, -34); ctx.close_path()
+    def mast(ctx): ctx.rectangle(-3, -190, 6, 165)
+    def sail(ctx): ctx.move_to(6, -186); ctx.curve_to(70, -140, 84, -90, 80, -46); ctx.line_to(6, -46); ctx.close_path()
+    def jib(ctx): ctx.move_to(-6, -170); ctx.curve_to(-30, -120, -50, -80, -58, -46); ctx.line_to(-6, -46); ctx.close_path()
+    wash(cv, placed(hull), '#7A5A3C', .95, 1.3, .3, opaque=True); wash(cv, placed(mast), '#57483F', .95, .9, 0, opaque=True)
+    wash(cv, placed(sail), '#E2A15E', .95, 1.3, .3, opaque=True); wash(cv, placed(jib), '#F0D3A0', .95, 1.3, .3, opaque=True)
+
+def earth_ship(path):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), '#DDE8EC', .75, 30); wash(cv, blob(260, 170, 230, 60, .3), '#EFE3EC', .5, 34)
+    wash(cv, disc(980, 130, 52), '#F3DFA9', .9, 8)
+    sea = lambda x: 470 + (x - 250) ** 2 / 5200                                   # the sea curves away to the right (much exaggerated)
+    def water(ctx):
+        ctx.move_to(0, H); ctx.line_to(0, sea(250))
+        ctx.line_to(250, sea(250))
+        for x in range(250, W + 20, 10): ctx.line_to(x, sea(x))
+        ctx.line_to(W, H); ctx.close_path()
+    for x, s, sink in ((1010, .62, 74), (790, .78, 40), (520, .95, 0)): boat(cv, x, sea(x) + 4, s, sink)
+    wash(cv, water, '#7FA6B4', .97, 2.5, .3, opaque=True)
+    for k in range(16):
+        x = rng.uniform(40, 1000); wash(cv, blob(x, sea(max(x, 250)) + rng.uniform(40, 220), rng.uniform(40, 110), 3, .05), '#E4EEF0', .7, 1.5, 0, opaque=True)
+    def shore(ctx): ctx.move_to(0, H); ctx.line_to(0, 560); ctx.curve_to(120, 560, 220, 620, 300, H); ctx.close_path()
+    wash(cv, shore, '#E0C896', .97, 3, .3, opaque=True)
+    save(cv, path)
+
+def earth_eclipse(path):
+    cv = night_canvas('#45425F')
+    for x, shadow in ((250, 345), (600, 262), (950, -335)):                        # the curved edge arrives, covers, and leaves
+        wash(cv, disc(x, 375, 134), '#F3EBD2', .97, 2.2, .3, opaque=True)
+        for a, b, r in ((-46, -40, 30), (34, -62, 20), (10, 34, 38), (-58, 48, 18), (62, 30, 16)): wash(cv, clipped(blob(x + a, 375 + b, r, r * .85, .2), x, 375, 134), '#CFC4A6', .5, 5, 0)
+        wash(cv, clipped(disc(x + shadow, 395, 350), x, 375, 134), '#7C4E48', .93, 5, 0, opaque=True)
+    save(cv, path)
+
+def little_tree(cv, cx, cy, r, a, s=1.0):
+    ux, uy = math.cos(a), math.sin(a)
+    def trunk(ctx): ctx.save(); ctx.translate(cx + ux * r, cy + uy * r); ctx.rotate(a + math.pi / 2); ctx.rectangle(-3 * s, -34 * s, 6 * s, 38 * s); ctx.restore()
+    wash(cv, trunk, '#7A5A3C', .95, 1, 0, opaque=True)
+    wash(cv, blob(cx + ux * (r + 46 * s), cy + uy * (r + 46 * s), 24 * s, 24 * s, .2), '#7C9456', .95, 1.5, .3, opaque=True)
+
+def little_person(cv, cx, cy, r, a, colour, s=1.0):
+    def placed(draw):
+        def d(ctx): ctx.save(); ctx.translate(cx + math.cos(a) * r, cy + math.sin(a) * r); ctx.rotate(a + math.pi / 2); ctx.scale(s, s); draw(ctx); ctx.restore()
+        return d
+    def robe(ctx): ctx.move_to(-7, -36); ctx.line_to(7, -36); ctx.line_to(14, 2); ctx.line_to(-14, 2); ctx.close_path()
+    def arms(ctx): ctx.move_to(-22, -44); ctx.line_to(0, -32); ctx.line_to(22, -44); ctx.line_to(22, -39); ctx.line_to(0, -25); ctx.line_to(-22, -39); ctx.close_path()
+    def head(ctx): ctx.arc(0, -47, 8.5, 0, 2 * math.pi)
+    def hair(ctx): ctx.arc(0, -49, 9, math.pi, 2 * math.pi); ctx.close_path()
+    wash(cv, placed(arms), '#9C6B48', .95, .8, 0, opaque=True); wash(cv, placed(robe), colour, .95, 1, .2, opaque=True)
+    wash(cv, placed(head), '#9C6B48', .95, .8, 0, opaque=True); wash(cv, placed(hair), '#3B3038', .95, .7, 0, opaque=True)
+
+def earth_kadamba(path):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), '#EFE9DC', .6, 40); wash(cv, blob(880, 380, 330, 300, .05), '#E3EAF0', .6, 50)
+    cx, cy, r = 300, 350, 118                                                       # the kadamba: a golden ball covered in blossom
+    wash(cv, blade(cx, H + 20, 320, 0, 9), '#6F7F4E', .85, 1.5)
+    wash(cv, leaf(cx, 620, 210, -2.6, .3), '#7C9456', .8, 1.6); wash(cv, leaf(cx, 650, 220, -.5, .3), '#8DA05E', .8, 1.6)
+    for k in range(64):
+        a = 2 * math.pi * k / 64
+        def stalk(ctx, a=a): ctx.save(); ctx.translate(cx, cy); ctx.rotate(a); ctx.rectangle(r - 8, -1.6, 62, 3.2); ctx.restore()
+        wash(cv, stalk, '#F2DFA6', .95, .7, 0, opaque=True)
+        wash(cv, disc(cx + math.cos(a) * (r + 58), cy + math.sin(a) * (r + 58), 5.5), '#FBF6E6', .98, .8, .4, opaque=True)
+    wash(cv, disc(cx, cy, r), '#E5A440', .97, 2, .3, opaque=True)
+    for k in range(120):
+        a = k * 2.39996; d = r * .95 * math.sqrt(k / 120); wash(cv, disc(cx + math.cos(a) * d, cy + math.sin(a) * d, 4.5), '#F6D88C', .9, .9, .2, opaque=True)
+    ex, ey, er = 860, 375, 205                                                      # the Earth, with living things all around it
+    for k, a in enumerate([-math.pi / 2 + 2 * math.pi * i / 10 for i in range(10)]):
+        if k % 2 == 0: little_person(cv, ex, ey, er - 2, a, ('#A0567A', '#C77A3F', '#4F7C8A', '#6A4E7F', '#8C6B2F')[k // 2], 1.35)
+        else: little_tree(cv, ex, ey, er - 2, a, 1.35)
+    globe(cv, ex, ey, er, shade=False)
+    save(cv, path)
+
+def earth_set(dir):
+    for name, fn in (('earth-space', earth_space), ('earth-ship', earth_ship), ('earth-eclipse', earth_eclipse), ('earth-kadamba', earth_kadamba)): fn(f'{dir}/{name}.jpg')
+
+if __name__ == "__main__" and sys.argv[1] == "earth":
+    earth_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "leaves":
     leaves_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "pitch":
