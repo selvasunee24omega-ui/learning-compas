@@ -491,3 +491,9 @@ Founder request: check that every knowledge domain and subtopic links to the kno
 - content/staging/domain-concept-drafts.json: Claude drafted three key words for every language (45), society (29) and practical-life (13) concept, and three questions for each society concept, written to the registry's knowledge note. Founder preview only; review pending.
 - Relationships and self-inquiry stay with the founder's own authored wording (safeguarded domains): no drafted words or questions there. The test fails if a draft is added to them.
 - With this, every domain except relationships and self-inquiry has key words on every concept; only maths topics not marked essential for 6–9 lack them.
+
+## 2026-12-17 — A wonder page about bats
+
+- `content/staging/packs/bats-night.json` (draft, founder review): bat questions now open a full page instead of the thin Adaptation topic. It keeps two answers side by side: most small bats use echoes, while India's flying foxes use sight and smell.
+- A safety note sits with the opening questions, from WHO guidance on rabies and Nipah: never touch a bat, throw away bitten fruit, wash a bite or scratch for 15 minutes and see a doctor.
+- Four original pictures painted in code (`paint.py bats`). The two books listed have not been read by Claude.
