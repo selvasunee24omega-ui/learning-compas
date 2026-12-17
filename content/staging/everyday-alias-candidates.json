@@ -1434,6 +1434,62 @@
       ],
       "rationale": "Asking whether something is true asks what would show it. (17 Dec, language and games.)",
       "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-006",
+      "aliases": [
+        "unkind"
+      ],
+      "rationale": "'Why is he so mean?' is about how someone treats us: what we can say, and asking for space. (17 Dec, founder asked for these gaps to be closed.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "relationships:CAND-REL-009",
+      "aliases": [
+        "why do friends fight?",
+        "why are my friends fighting?"
+      ],
+      "rationale": "Quarrels and repair. (17 Dec, founder asked for these gaps to be closed.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-FM-006",
+      "aliases": [
+        "earth round",
+        "earth flat",
+        "fall off the earth"
+      ],
+      "rationale": "Gravity pulls everything towards the middle, which is why the Earth is nearly round and nobody falls off. (17 Dec, founder asked for these gaps to be closed.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-ES-012",
+      "aliases": [
+        "earth spin",
+        "earth spinning",
+        "earth turn"
+      ],
+      "rationale": "The turning Earth gives day and night. (17 Dec, founder asked for these gaps to be closed.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-013",
+      "aliases": [
+        "bats blind",
+        "bats see",
+        "bats find their way"
+      ],
+      "rationale": "How bats see and use echoes is a feature suited to flying at night. (17 Dec, founder asked for these gaps to be closed.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-LS-015",
+      "aliases": [
+        "bats birds",
+        "bat a bird"
+      ],
+      "rationale": "Whether a bat is a bird is a question of grouping. (17 Dec, founder asked for these gaps to be closed.)",
+      "status": "draft"
     }
   ]
 }

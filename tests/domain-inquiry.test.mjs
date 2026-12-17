@@ -191,3 +191,24 @@ test('everyday words for truth and talk do not pull nature questions away from t
     assert.notEqual(r.concept.conceptId, 'science:SCI-SI-015', question)
   }
 })
+
+// Senses of 'mean', and the Earth and bat gaps (founder, 17 Dec 2026).
+const reach = q => { const r = composeQuestionCollection(q, drafts, 'draft-preview'); return r.status === 'collection' ? r.concept.conceptId : r.status }
+test('mean: unkind, the average and "what does it mean" are told apart', () => {
+  for (const q of ['Why is he so mean?', 'Why are some children mean?', 'Why was she mean to me?', 'He was being mean to me', 'Why are people mean?']) assert.equal(reach(q), 'relationships:CAND-REL-006', q)
+  for (const q of ['What is the mean?', 'What is the mean of these numbers?', 'How do I find the mean?']) assert.equal(reach(q), 'math:D16', q)
+  for (const q of ['What do you mean?', 'What did he mean?', 'What does a red light mean?']) assert.notEqual(reach(q), 'math:D16', q)
+  assert.equal(reach('What does this word mean?'), 'language:CAND-LAN-009')
+})
+test('questions about the round Earth and about bats reach a concept', () => {
+  for (const q of ['Is it true that the earth is round?', 'Is the earth flat?', "Why don't we fall off the earth?"]) assert.equal(reach(q), 'science:SCI-FM-006', q)
+  for (const q of ['Is it true that bats are blind?', 'How do bats see in the dark?', 'How do bats find their way?']) assert.equal(reach(q), 'science:SCI-LS-013', q)
+  assert.equal(reach('Are bats birds?'), 'science:SCI-LS-015')
+  assert.notEqual(reach('What is a cricket bat made of?'), 'science:SCI-LS-013')
+})
+test('"is it true that" is asked back in plain words', () => {
+  for (const q of ['Is it true that bats are blind?', 'Is it true that the earth is round?', 'Is it true that plants sleep at night?', 'Is it true that dinosaurs had feathers?']) {
+    const prompts = composeQuestionCollection(q, drafts, 'draft-preview').questions.map(x => x.prompt).join(' / ')
+    assert.doesNotMatch(prompts, /it true/i, prompts)
+  }
+})

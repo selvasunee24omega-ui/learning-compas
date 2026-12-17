@@ -65,11 +65,28 @@ const thirdPerson = (v: string) => v === 'have' ? 'has' : v === 'do' ? 'does' : 
   : /(?:s|sh|ch|x|z|o)$/.test(v) ? v + 'es' : /[^aeiou]y$/.test(v) ? v.slice(0, -1) + 'ies' : v + 's'
 const pluralWord = (w: string) => /^(people|children|mice|geese|teeth|feet|men|women|sheep|deer|fish|cattle)$/.test(w) || (/[^su]s$/.test(w) && w.length > 3)
 
+/** "bats are blind" -> "are bats blind"; "plants sleep at night" -> "do plants sleep at night". Null when unsure. */
+function claimAsQuestion(claim: string): string | null {
+  const words = claim.trim().split(/\s+/), lower = words.map(x => x.toLowerCase())
+  if (lower[0] === 'we') return null   // 'How could we watch we to find out?'
+  const at = lower.findIndex((x, k) => k > 0 && k <= 4 && (be.has(x) || modals.has(x)))
+  const verb = lower.findIndex((x, k) => k > 0 && k <= 4 && verbs.has(x))
+  if (at > 0 && (verb < 0 || at < verb)) return [lower[at], ...words.slice(0, at), ...words.slice(at + 1)].join(' ')
+  return verb > 0 && pluralWord(lower[verb - 1]) ? ['do', ...words].join(' ') : null
+}
+
 /** Parses a parent-typed child question. Null when it is not a clean, safe-to-repeat question. */
 export function parseInquiry(text: string): ParsedInquiry | null {
   let raw = text.normalize('NFKC').replace(/[’]/g, "'").trim().replace(/[?!.]+$/, '').trim()
   // "Amma, why do..." -> start at the question word.
   raw = raw.replace(/^[a-z]+,\s*/i, '')
+  // "Is it true that bats are blind?" asks "are bats blind?"; read that way, or not repeated at all.
+  const claim = raw.match(/^is it (?:really |actually )?(?:true|a fact) that (.+)$/i)
+  if (claim) {
+    const asked = claimAsQuestion(claim[1])
+    if (!asked) return null
+    raw = asked
+  }
   if (!raw || raw.split(/\n/).length > 1) return null
   if (!/^[A-Za-z' -]+$/.test(raw)) return null
   const original = raw.split(/\s+/)

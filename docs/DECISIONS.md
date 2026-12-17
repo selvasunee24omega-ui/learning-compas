@@ -482,4 +482,6 @@ Founder request: check that every knowledge domain and subtopic links to the kno
 - Everyday phrases added (draft, founder review) so questions such as "What makes a good story?", "What is this called in Hindi?", "Is that true?", "Why do people disagree?" and "Why are jokes funny?" reach an existing Atlas concept instead of nothing.
 - Short common words ("true", "fact", "talk") pulled nature questions away from their own topic, so an everyday phrase written as a question ("is that true?") now matches only when it is the whole question. "Is it true that dinosaurs had feathers?" stays with dinosaurs. Tests cover both directions.
 - "Why do we have different languages?" keeps its Cultural diversity page; the two language games are mapped to it. "Say it back first" is mapped to the listening encounter.
-- Known gap: "Why is he so mean?" still reaches the mathematical mean.
+- "Mean" is now read in three senses: unkind ("Why is he so mean?" opens Boundaries: what to say, asking for space), the average ("the mean"), and "what does it mean" (no longer sent to maths). Choosing Boundaries for unkindness is Claude's, pending founder review; no game is offered there, because games that soften "mean" could dismiss a child who is hurt.
+- The round Earth and not falling off reach Gravity; the spinning Earth reaches Day and night; bats reach Adaptation, or Classification for "Are bats birds?".
+- "Is it true that bats are blind?" is now asked back as "are bats blind?" instead of repeating "it true".
