@@ -1,0 +1,847 @@
+{
+  "status": "draft",
+  "source": "Drafted by Claude, 17 Dec 2026, for the founder's review: key words for language, society and practical-life concepts, and three questions for each society concept (written to the registry's knowledge note). Relationships and self-inquiry are left to the founder's own authored wording.",
+  "records": [
+    {
+      "conceptId": "language:CAND-LAN-001",
+      "vocabulary": [
+        "listen",
+        "understand",
+        "meaning"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-002",
+      "vocabulary": [
+        "tell",
+        "explain",
+        "describe"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-003",
+      "vocabulary": [
+        "take turns",
+        "ask",
+        "reply"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-004",
+      "vocabulary": [
+        "sound",
+        "syllable",
+        "rhyme"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-005",
+      "vocabulary": [
+        "letter",
+        "sound",
+        "script"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-006",
+      "vocabulary": [
+        "sound out",
+        "blend",
+        "word"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-007",
+      "vocabulary": [
+        "sight word",
+        "familiar",
+        "read"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-008",
+      "vocabulary": [
+        "smooth",
+        "expression",
+        "pause"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-009",
+      "vocabulary": [
+        "word",
+        "meaning",
+        "similar"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-010",
+      "vocabulary": [
+        "who",
+        "what",
+        "where"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-011",
+      "vocabulary": [
+        "clue",
+        "guess",
+        "predict"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-012",
+      "vocabulary": [
+        "beginning",
+        "middle",
+        "end"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-013",
+      "vocabulary": [
+        "fact",
+        "heading",
+        "label"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-014",
+      "vocabulary": [
+        "sentence",
+        "order",
+        "naming word"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-015",
+      "vocabulary": [
+        "spell",
+        "letters",
+        "pattern"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-016",
+      "vocabulary": [
+        "write",
+        "reader",
+        "plan"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-017",
+      "vocabulary": [
+        "change",
+        "clearer",
+        "improve"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-018",
+      "vocabulary": [
+        "rhyme",
+        "rhythm",
+        "like"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-019",
+      "vocabulary": [
+        "character",
+        "narrator",
+        "point of view"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-020",
+      "vocabulary": [
+        "language",
+        "translate",
+        "same meaning"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-021",
+      "vocabulary": [
+        "reason",
+        "because",
+        "convince"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-022",
+      "vocabulary": [
+        "who made it",
+        "why",
+        "true"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-023",
+      "vocabulary": [
+        "cover",
+        "page",
+        "left to right"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-024",
+      "vocabulary": [
+        "letter shape",
+        "neat",
+        "space"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-025",
+      "vocabulary": [
+        "root word",
+        "prefix",
+        "ending"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-026",
+      "vocabulary": [
+        "then",
+        "because",
+        "so"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-027",
+      "vocabulary": [
+        "confused",
+        "reread",
+        "check"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-028",
+      "vocabulary": [
+        "story",
+        "instructions",
+        "explanation"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-029",
+      "vocabulary": [
+        "source",
+        "look up",
+        "who said"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-030",
+      "vocabulary": [
+        "old story",
+        "tradition",
+        "poet"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-031",
+      "vocabulary": [
+        "translate",
+        "meaning",
+        "language"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-032",
+      "vocabulary": [
+        "formal",
+        "casual",
+        "dialect"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-033",
+      "vocabulary": [
+        "picture",
+        "sound",
+        "text"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-034",
+      "vocabulary": [
+        "main idea",
+        "short",
+        "summary"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-035",
+      "vocabulary": [
+        "mouth",
+        "tongue",
+        "sound"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-036",
+      "vocabulary": [
+        "script",
+        "letter",
+        "vowel sign"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-037",
+      "vocabulary": [
+        "meaning",
+        "two meanings",
+        "opposite"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-038",
+      "vocabulary": [
+        "hint",
+        "polite",
+        "mean"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-039",
+      "vocabulary": [
+        "full stop",
+        "comma",
+        "question mark"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-041",
+      "vocabulary": [
+        "stanza",
+        "chapter",
+        "repetition"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-043",
+      "vocabulary": [
+        "explain",
+        "evidence",
+        "term"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-044",
+      "vocabulary": [
+        "credit",
+        "quote",
+        "ask first"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-045",
+      "vocabulary": [
+        "draft",
+        "final",
+        "reader"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-047",
+      "vocabulary": [
+        "source",
+        "check",
+        "machine-made"
+      ]
+    },
+    {
+      "conceptId": "language:CAND-LAN-048",
+      "vocabulary": [
+        "pause",
+        "loud",
+        "soft"
+      ]
+    },
+    {
+      "conceptId": "society:R3-attention",
+      "vocabulary": [
+        "notice",
+        "focus",
+        "distraction"
+      ],
+      "questions": [
+        "What did you notice first?",
+        "What makes it hard to pay attention?",
+        "What helps you focus?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-authority",
+      "vocabulary": [
+        "decide",
+        "in charge",
+        "rule"
+      ],
+      "questions": [
+        "Who decides this, and why them?",
+        "What can they decide, and what can they not?",
+        "Who decides at home, at school and in the street?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-citizenship",
+      "vocabulary": [
+        "citizen",
+        "country",
+        "belong"
+      ],
+      "questions": [
+        "What does it mean to belong to a country?",
+        "How is it different from belonging to a family or a street?",
+        "What can citizens do together?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-conflict-resolution",
+      "vocabulary": [
+        "need",
+        "agree",
+        "solution"
+      ],
+      "questions": [
+        "What does each person need?",
+        "What could work for both?",
+        "How could we try it and see?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-counterexample",
+      "vocabulary": [
+        "all",
+        "except",
+        "example"
+      ],
+      "questions": [
+        "Is it true for every single one?",
+        "Can you find one that does not fit?",
+        "What does that one example tell us?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-emotion",
+      "vocabulary": [
+        "feeling",
+        "body",
+        "name"
+      ],
+      "questions": [
+        "What feeling words do we know?",
+        "Where in the body do people feel things?",
+        "How can we tell how someone in a story feels?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-governance",
+      "vocabulary": [
+        "decide together",
+        "vote",
+        "plan"
+      ],
+      "questions": [
+        "How does our family decide things together?",
+        "How could a group decide fairly?",
+        "What happens when people disagree?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-government",
+      "vocabulary": [
+        "government",
+        "law",
+        "service"
+      ],
+      "questions": [
+        "Who looks after roads and schools?",
+        "Who makes the laws, and how?",
+        "What would happen without any rules?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-human-development",
+      "vocabulary": [
+        "grow",
+        "change",
+        "baby"
+      ],
+      "questions": [
+        "What could you do as a baby that you can do now?",
+        "What will you learn as you grow?",
+        "Does everyone grow in the same way?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-human-rights",
+      "vocabulary": [
+        "right",
+        "everyone",
+        "fair"
+      ],
+      "questions": [
+        "What should every person have, wherever they live?",
+        "Why should it be the same for everyone?",
+        "What could we do when it is not?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-inference",
+      "vocabulary": [
+        "clue",
+        "evidence",
+        "conclude"
+      ],
+      "questions": [
+        "What clues do we have?",
+        "What do they tell us?",
+        "Could there be another explanation?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-justice",
+      "vocabulary": [
+        "fair",
+        "equal",
+        "share"
+      ],
+      "questions": [
+        "What do you think would be fair here?",
+        "Is fair always the same as equal?",
+        "How could we decide fairly?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-learning",
+      "vocabulary": [
+        "practise",
+        "learn",
+        "remember"
+      ],
+      "questions": [
+        "What have you learned this week?",
+        "How did you learn it?",
+        "What helps you learn something hard?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-memory",
+      "vocabulary": [
+        "remember",
+        "forget",
+        "recall"
+      ],
+      "questions": [
+        "What helps you remember something?",
+        "Why do we forget some things?",
+        "Can two people remember the same day differently?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-money-functions",
+      "vocabulary": [
+        "money",
+        "exchange",
+        "value"
+      ],
+      "questions": [
+        "Why do we use money instead of swapping things?",
+        "What gives money its value?",
+        "How did people trade before coins?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-moral-reasoning",
+      "vocabulary": [
+        "right",
+        "wrong",
+        "reason"
+      ],
+      "questions": [
+        "What do you think is the right thing to do?",
+        "What is your reason?",
+        "Could someone else see it differently?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-motivation",
+      "vocabulary": [
+        "want",
+        "try",
+        "reason"
+      ],
+      "questions": [
+        "What makes you want to keep trying?",
+        "What helps you start something hard?",
+        "Do we always need a reward?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-opportunity-cost",
+      "vocabulary": [
+        "choose",
+        "give up",
+        "instead"
+      ],
+      "questions": [
+        "If we choose this, what are we giving up?",
+        "Which choice matters more to us?",
+        "Is there a way to have a bit of both?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-perception",
+      "vocabulary": [
+        "see",
+        "hear",
+        "notice"
+      ],
+      "questions": [
+        "Do we all see the same thing in this picture?",
+        "Can our eyes play tricks on us?",
+        "How could we check what is really there?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-political-participation",
+      "vocabulary": [
+        "vote",
+        "speak up",
+        "community"
+      ],
+      "questions": [
+        "How can people help decide things in their town?",
+        "What could children do to be heard?",
+        "Why might people vote?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-power",
+      "vocabulary": [
+        "influence",
+        "decide",
+        "strong"
+      ],
+      "questions": [
+        "Who can change what happens here?",
+        "Is having power the same as being strong?",
+        "How should people use power?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-public-services",
+      "vocabulary": [
+        "school",
+        "hospital",
+        "for everyone"
+      ],
+      "questions": [
+        "Which services in our town help everyone?",
+        "Who pays for them?",
+        "What would happen without them?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-resource-allocation",
+      "vocabulary": [
+        "share",
+        "limited",
+        "decide"
+      ],
+      "questions": [
+        "If there is not enough for everyone, how should we share it?",
+        "Who should get it first, and why?",
+        "Is there a fair way to decide?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-scarcity",
+      "vocabulary": [
+        "not enough",
+        "want",
+        "choose"
+      ],
+      "questions": [
+        "What happens when there is not enough of something?",
+        "How do we decide what to choose?",
+        "Can we make what we have go further?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-social-influence",
+      "vocabulary": [
+        "friends",
+        "copy",
+        "choose"
+      ],
+      "questions": [
+        "Do our friends change what we choose?",
+        "Why do people copy each other?",
+        "How can we choose for ourselves?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-social-norms",
+      "vocabulary": [
+        "custom",
+        "expected",
+        "different"
+      ],
+      "questions": [
+        "What do people usually do at a wedding or a festival?",
+        "Is it the same everywhere?",
+        "Who decides what is usual?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-social-roles",
+      "vocabulary": [
+        "role",
+        "job",
+        "expected"
+      ],
+      "questions": [
+        "What jobs do people do in our family and our street?",
+        "What is expected of each role?",
+        "Can roles change?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-socialization",
+      "vocabulary": [
+        "learn from",
+        "custom",
+        "family"
+      ],
+      "questions": [
+        "How did you learn how to greet people?",
+        "Who teaches us how things are done?",
+        "Do children in other places learn differently?"
+      ]
+    },
+    {
+      "conceptId": "society:R3-testimony",
+      "vocabulary": [
+        "told",
+        "trust",
+        "source"
+      ],
+      "questions": [
+        "How do we know what someone tells us is true?",
+        "Who do you trust to tell you things, and why?",
+        "How could we check?"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-001",
+      "vocabulary": [
+        "wash",
+        "dress",
+        "look after"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-002",
+      "vocabulary": [
+        "chore",
+        "help",
+        "together"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-003",
+      "vocabulary": [
+        "wash",
+        "chop",
+        "mix"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-004",
+      "vocabulary": [
+        "swap",
+        "more",
+        "less"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-005",
+      "vocabulary": [
+        "first",
+        "next",
+        "plan"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-006",
+      "vocabulary": [
+        "save",
+        "reuse",
+        "waste"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-007",
+      "vocabulary": [
+        "need",
+        "want",
+        "choose"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-008",
+      "vocabulary": [
+        "budget",
+        "spend",
+        "plan"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-009",
+      "vocabulary": [
+        "save",
+        "goal",
+        "wait"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-010",
+      "vocabulary": [
+        "price",
+        "label",
+        "compare"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-011",
+      "vocabulary": [
+        "bank",
+        "account",
+        "safe"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-012",
+      "vocabulary": [
+        "make",
+        "sell",
+        "customer"
+      ]
+    },
+    {
+      "conceptId": "practical-life:CAND-LIF-013",
+      "vocabulary": [
+        "risk",
+        "lose",
+        "careful"
+      ]
+    }
+  ]
+}

@@ -476,3 +476,9 @@ Founder request: check that every knowledge domain and subtopic links to the kno
 - Presentation and prompts, founder request 16 Dec (evening): games sit on shelves by kind, in the palette's colours. Each game opens as a pile of cards to draw from: 289 drafted cards across 26 games ("Draw the sounds" needs none), drawn without repeats and reshuffled when the pile ends. Some cards behave like the game: the guesser's card stays hidden until shown, four tiles for the odd one out, words to tap and stress, turns for Luckily, unluckily, and notes that open after talking.
 - "Write fresh cards" asks the page's Claude for about eight more, only on the parent's tap and only where Claude is available. It sends the game's rules and cards already used, nothing about the child. Fresh cards are checked for shape and repeats, labelled not reviewed, and kept on this device (`llc.gameCards`, latest 40 per game).
 - The card layout is Claude's, made on the founder's request for an interesting presentation; her review is pending.
+
+## 2026-12-17 — Drafted key words and society questions (founder review)
+
+- content/staging/domain-concept-drafts.json: Claude drafted three key words for every language (45), society (29) and practical-life (13) concept, and three questions for each society concept, written to the registry's knowledge note. Founder preview only; review pending.
+- Relationships and self-inquiry stay with the founder's own authored wording (safeguarded domains): no drafted words or questions there. The test fails if a draft is added to them.
+- With this, every domain except relationships and self-inquiry has key words on every concept; only maths topics not marked essential for 6–9 lack them.

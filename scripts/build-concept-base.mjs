@@ -38,6 +38,12 @@ if (exists('math-concept-drafts.json')) for (const r of read('math-concept-draft
   for (const t of r.vocabulary) add(b.vocabulary.terms, t)
   for (const q of r.questions) addQuestion(b, q, 'Maths questions drafted by Claude (founder review pending)')
 }
+// Claude's drafted key words (language, society, practical life) and society questions (founder review pending).
+if (exists('domain-concept-drafts.json')) for (const r of read('domain-concept-drafts.json').records) {
+  const b = get(r.conceptId)
+  for (const t of r.vocabulary) add(b.vocabulary.terms, t)
+  for (const q of r.questions ?? []) addQuestion(b, q, 'Questions drafted by Claude (founder review pending)')
+}
 for (const e of [...science.edges, ...math.edges].filter(e => e.type === 'supports')) {
   if (!base.has(e.from) || !base.has(e.to)) continue
   add(get(e.to).supportedBy, e.from); add(get(e.from).supports, e.to)
