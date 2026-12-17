@@ -451,6 +451,135 @@ def leaves_set(dir):
     leaves_shapes(dir + '/leaf-shapes.jpg'); leaves_veins(dir + '/leaf-veins.jpg'); leaves_parallel(dir + '/leaf-parallel.jpg')
     leaves_light(dir + '/leaf-light.jpg'); leaves_fallen(dir + '/leaf-fallen.jpg')
 
+# --- Bats (17 Dec 2026): at dusk, asleep, finding a moth by echo, and a fruit bat at a mango tree.
+def dusk_canvas(top='#B9AEC9', low='#F0D3B8'):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), top, .55, 30)
+    wash(cv, band(360, 20, 1.5, .4, H), low, .6, 60)
+    return cv
+
+def flying_bat(cv, x, y, s=1.0, angle=0.0, colour='#4C4357', skin='#75677F', ears=1.0, snout=0.0):
+    """Front view: two scalloped wings held out by long finger bones, a furry body and ears."""
+    def placed(draw):
+        def d(ctx):
+            ctx.save(); ctx.translate(x, y); ctx.rotate(angle); ctx.scale(s, s); draw(ctx); ctx.restore()
+        return d
+    for m in (-1, 1):
+        def wing(ctx, m=m):
+            ctx.move_to(m * 12, -14); ctx.curve_to(m * 40, -42, m * 70, -66, m * 92, -70)
+            ctx.curve_to(m * 130, -62, m * 176, -30, m * 205, 18)
+            ctx.curve_to(m * 180, 6, m * 160, 14, m * 148, 44)
+            ctx.curve_to(m * 130, 18, m * 108, 20, m * 92, 54)
+            ctx.curve_to(m * 74, 26, m * 48, 26, m * 14, 48); ctx.close_path()
+        wash(cv, placed(wing), skin, .88, 1.6, .35)
+        for tx, ty in ((205, 18), (148, 44), (92, 54)):
+            def bone(ctx, m=m, tx=tx, ty=ty):
+                ctx.move_to(m * 90, -72); ctx.line_to(m * tx, ty); ctx.line_to(m * 95, -66); ctx.close_path()
+            wash(cv, placed(bone), colour, .8, .9, 0)
+        def arm(ctx, m=m):
+            ctx.move_to(m * 10, -16); ctx.line_to(m * 92, -74); ctx.line_to(m * 94, -66); ctx.line_to(m * 12, -4); ctx.close_path()
+        wash(cv, placed(arm), colour, .85, 1, 0)
+        def ear(ctx, m=m):
+            ctx.move_to(m * 3, -44); ctx.line_to(m * 17, -44 - 34 * ears); ctx.line_to(m * 22, -38); ctx.close_path()
+        wash(cv, placed(ear), colour, .9, 1)
+    def body(ctx):
+        ctx.save(); ctx.scale(.62, 1); ctx.arc(0, 12, 42, 0, 2 * math.pi); ctx.restore()
+    def head(ctx): ctx.arc(0, -34, 22, 0, 2 * math.pi)
+    wash(cv, placed(body), colour, .95, 1.4); wash(cv, placed(head), colour, .95, 1.2)
+    if snout:
+        def nose(ctx):
+            ctx.save(); ctx.scale(.7, 1); ctx.arc(0, -22, 13, 0, 2 * math.pi); ctx.restore()
+        wash(cv, placed(nose), '#A67C55', .9, 1, .2, opaque=True)
+    for m in (-1, 1):
+        def eye(ctx, m=m): ctx.arc(m * 9, -38, 3 + 2.2 * snout, 0, 2 * math.pi)
+        wash(cv, placed(eye), '#F6E7BE', .95, .6, 0, opaque=True)
+        def pupil(ctx, m=m): ctx.arc(m * 9, -38, 1.5 + 1.2 * snout, 0, 2 * math.pi)
+        wash(cv, placed(pupil), '#2E2733', .95, .4, 0, opaque=True)
+
+def far_bat(cv, x, y, s, angle=0.0):
+    def d(ctx):
+        ctx.save(); ctx.translate(x, y); ctx.rotate(angle); ctx.scale(s, s)
+        ctx.move_to(0, -6)
+        for m in (1,): ctx.curve_to(14, -22, 34, -22, 60, 2); ctx.curve_to(46, 0, 40, 4, 36, 12); ctx.curve_to(26, 4, 16, 6, 0, 16)
+        ctx.curve_to(-16, 6, -26, 4, -36, 12); ctx.curve_to(-40, 4, -46, 0, -60, 2); ctx.curve_to(-34, -22, -14, -22, 0, -6)
+        ctx.close_path(); ctx.restore()
+    wash(cv, d, '#4C4357', .85, 1, .1)
+
+def bats_dusk(path):
+    cv = dusk_canvas()
+    wash(cv, blob(905, 190, 74, 74, .01), '#FBF1CF', .95, 4, .1, opaque=True)
+    wash(cv, band(540, 30, 1.8, .9, H), '#8D8CA0', .55, 6)
+    wash(cv, band(620, 18, 2.9, .2, H), '#5F6A55', .65, 4)
+    wash(cv, rect(142, 330, 34, 330), '#57483F', .8, 2)
+    for bx, by, r in ((160, 250, 130), (60, 320, 95), (270, 320, 100), (170, 170, 85)): wash(cv, blob(bx, by, r, r * .72, .25), '#556148', .62, 4)
+    flying_bat(cv, 590, 330, 1.15, -.1)
+    for bx, by, s, a in ((380, 180, .8, .2), (960, 440, .75, -.2), (860, 380, .5, .1), (1030, 320, .6, .15), (470, 110, .5, -.15), (720, 120, .55, .1)): far_bat(cv, bx, by, s, a)
+    save(cv, path)
+
+def sleeping_bat(cv, x, y, s, lean=0.0):
+    def placed(draw):
+        def d(ctx):
+            ctx.save(); ctx.translate(x, y); ctx.rotate(lean); ctx.scale(s, s); draw(ctx); ctx.restore()
+        return d
+    for m in (-1, 1):
+        def foot(ctx, m=m): ctx.rectangle(m * 9 - 2.5, -6, 5, 30)
+        wash(cv, placed(foot), '#4C4357', .9, .8, 0)
+    def fur(ctx):
+        ctx.save(); ctx.scale(.55, 1); ctx.arc(0, 92, 68, 0, 2 * math.pi); ctx.restore()
+    wash(cv, placed(fur), '#A06E48', .9, 1.5)
+    for m in (-1, 1):
+        def fold(ctx, m=m):
+            ctx.move_to(m * 4, 24); ctx.curve_to(m * 52, 34, m * 50, 120, m * 2, 168); ctx.curve_to(m * 22, 110, m * 14, 60, m * 4, 24); ctx.close_path()
+        wash(cv, placed(fold), '#5B4F63', .9, 1.4)
+        def ear(ctx, m=m): ctx.move_to(m * 6, 186); ctx.line_to(m * 19, 206); ctx.line_to(m * 20, 180); ctx.close_path()
+        wash(cv, placed(ear), '#4C4357', .9, .9)
+    def head(ctx): ctx.arc(0, 172, 21, 0, 2 * math.pi)
+    wash(cv, placed(head), '#8A5C3B', .95, 1.2)
+    for m in (-1, 1):
+        def lid(ctx, m=m): ctx.rectangle(m * 9 - 5, 173, 10, 2.4)
+        wash(cv, placed(lid), '#2E2733', .9, .5, 0)
+
+def bats_asleep(path):
+    cv = paper()
+    wash(cv, band(0, 0, 1, 0, H), '#E9EBD9', .8, 30)
+    wash(cv, blob(930, 560, 240, 180, .1), '#F3DFA9', .55, 60)
+    for k in range(26): wash(cv, leaf(rng.uniform(0, W), rng.uniform(-10, 150), rng.uniform(60, 110), rng.uniform(.2, 2.8), .34), rng.choice(['#7C8C5A', '#9AA86F', '#8FA376']), .6, 1.6)
+    def branch(ctx):
+        ctx.move_to(0, 150); ctx.curve_to(350, 190, 800, 130, W, 185); ctx.line_to(W, 214); ctx.curve_to(800, 166, 350, 226, 0, 196); ctx.close_path()
+    wash(cv, branch, '#7A6450', .85, 2)
+    for x, y, s, a in ((210, 196, 1.45, .03), (430, 194, 1.25, -.05), (640, 176, 1.6, .02), (860, 170, 1.2, .06), (1040, 182, 1.4, -.03)): sleeping_bat(cv, x, y, s, a)
+    save(cv, path)
+
+def arc_line(cx, cy, r, a0, a1, width=5):
+    def d(ctx):
+        ctx.arc(cx, cy, r + width / 2, a0, a1); ctx.arc_negative(cx, cy, r - width / 2, a1, a0); ctx.close_path()
+    return d
+
+def bats_echo(path):
+    cv = dusk_canvas('#8F8BB0', '#B7AFCB')
+    wash(cv, band(640, 16, 2.6, .5, H), '#56604F', .65, 5)
+    flying_bat(cv, 330, 350, 1.25, .12, ears=1.25)
+    for k in range(5): wash(cv, arc_line(330, 320, 260 + k * 78, -.34, .30, 7), '#FBF3DA', .92, 1.4, 0, opaque=True)      # the call going out
+    for k in range(4): wash(cv, arc_line(985, 330, 92 + k * 62, math.pi - .42, math.pi + .42, 5), '#F0B98C', .95, 1.2, 0, opaque=True)   # the echo coming back
+    for a, l in ((-.75, 62), (.55, 48)):
+        wash(cv, leaf(985, 330, l, a, .5), '#F3E6CF', .95, 1.2, .3, opaque=True); wash(cv, leaf(985, 330, l, math.pi - a, .5), '#F3E6CF', .95, 1.2, .3, opaque=True)
+    wash(cv, blob(985, 338, 8, 26, .03), '#6B5444', .95, 1, .2, opaque=True)
+    save(cv, path)
+
+def bats_fruit(path):
+    cv = dusk_canvas('#C3B7CF', '#F3DCBF')
+    for k in range(20): wash(cv, leaf(rng.uniform(740, 1180), rng.uniform(40, 420), rng.uniform(100, 160), rng.uniform(.6, 2.4), .2), rng.choice(['#6F7F4E', '#7C8C5A', '#8C9A63']), .65, 1.6)
+    for x, y in ((820, 440), (930, 510), (1060, 430)):
+        wash(cv, rect(x - 2, y - 120, 4, 80), '#6F7F4E', .8, 1)
+        wash(cv, blob(x, y, 42, 54, .05), '#F2C46B', .95, 2, .35, opaque=True); wash(cv, blob(x + 12, y - 16, 20, 24, .1), '#E2875A', .5, 6, 0)
+    flying_bat(cv, 410, 370, 1.65, -.06, colour='#6E4A35', skin='#5B4F5E', ears=.55, snout=1)
+    save(cv, path)
+
+def bats_set(dir):
+    for name, fn in (('bats-dusk', bats_dusk), ('bats-asleep', bats_asleep), ('bats-echo', bats_echo), ('bats-fruit', bats_fruit)): fn(f'{dir}/{name}.jpg')
+
+if __name__ == "__main__" and sys.argv[1] == "bats":
+    bats_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "leaves":
     leaves_set(sys.argv[2]); sys.exit()
 if __name__ == "__main__" and sys.argv[1] == "pitch":

@@ -1,0 +1,520 @@
+{
+  "schema": "llc.wonder-pack/1",
+  "id": "draft:bats-night",
+  "status": "draft",
+  "label": "How bats find their way",
+  "conceptId": "science:SCI-LS-013",
+  "matchTerms": [
+    "are bats",
+    "do bats",
+    "can bats",
+    "did bats",
+    "bats are",
+    "bats see",
+    "bats fly",
+    "bats find",
+    "bats hang",
+    "bats sleep",
+    "bats eat",
+    "bats hear",
+    "bats live",
+    "bats have",
+    "bats use",
+    "bats blind",
+    "bats birds",
+    "bats dangerous",
+    "is a bat",
+    "does a bat",
+    "can a bat",
+    "fruit bat",
+    "fruit bats",
+    "flying fox",
+    "flying foxes",
+    "echolocation",
+    "echolocate",
+    "bats come",
+    "bats going"
+  ],
+  "tags": [
+    "Animals",
+    "Night",
+    "Sound and senses"
+  ],
+  "hero": {
+    "image": "bats-dusk.jpg",
+    "alt": "Watercolour of bats flying at dusk past a tree, with a pale moon over the hills"
+  },
+  "safety": "Watch bats from a distance and never touch one, alive or dead, or go into a place where they roost. Throw away fruit that an animal has bitten, and wash and peel fruit before eating. If a bat ever bites, scratches or touches someone, wash the place with soap and water for at least 15 minutes and see a doctor straight away.",
+  "questions": [
+    "What have you noticed about how bats fly?",
+    "If you were out in the dark, how would you know where things were?",
+    "What happens to your voice when you call out in an empty room, a stairwell or near a big wall?",
+    "Why might it help an animal to come out at night?",
+    "Which would help you more at night: very good ears or very good eyes? Why?",
+    "How is a bat like a bird, and how is it different?",
+    "What might a bat wonder about us?"
+  ],
+  "words": {
+    "list": [
+      "echo",
+      "echolocation",
+      "dusk",
+      "roost",
+      "mammal",
+      "wing",
+      "flying fox",
+      "insect",
+      "nocturnal",
+      "seed"
+    ],
+    "example": "Look, it's dusk and the bats are leaving their roost. That little one may be calling out and listening for the echo to find its supper."
+  },
+  "inBrief": "Bats are not blind. All bats can see, and many see well in dim light. Most small, insect-eating bats also call out and listen to the echoes, which tells them where things are even in the dark. The big fruit bats, called flying foxes, mostly do without echoes: they find their way and their food with large eyes and a good sense of smell.",
+  "essential": "Different bats solve the same problem, living at night, in different ways. Most small bats use echolocation: they send out quick, very high calls through the mouth or nose and listen for the echoes that bounce back from trees, walls and insects. From the echoes they can tell where something is and roughly how big it is. Most of these calls are too high for people to hear. India's large flying foxes do not find their way like this. They use sight and smell to look for ripe fruit and flowers. So “How do bats see in the dark?” has more than one good answer, and the first question to ask is: which bat?",
+  "subtopics": [
+    {
+      "title": "Bats are not blind",
+      "author": "claude",
+      "body": "The saying “blind as a bat” is wrong. Bats have working eyes that suit dim light. Small bats add echoes to what they see; large fruit bats rely mainly on their eyes and nose."
+    },
+    {
+      "title": "Finding things with echoes",
+      "author": "claude",
+      "body": "Shout near a big wall and your voice may come back. That is an echo. A small bat makes many quick calls and listens to each echo. A near thing sends its echo back sooner than a far one. Using echoes this way is called echolocation."
+    },
+    {
+      "title": "Calls we cannot hear",
+      "author": "claude",
+      "body": "Most bat calls are higher than any sound our ears can pick up. That is why a garden with hunting bats can seem almost silent. The squeaks we sometimes do hear are often bats calling to one another."
+    },
+    {
+      "title": "The big ones: flying foxes",
+      "author": "claude",
+      "body": "The Indian flying fox is India's largest bat. Its open wings can measure up to about one and a half metres from tip to tip. It has a fox-like face and large eyes, rests in trees by day in noisy groups, and flies out at dusk to look for fruit and flowers."
+    },
+    {
+      "title": "Wings made of hands",
+      "author": "claude",
+      "body": "A bat's wing is a hand. The long thin bones are its fingers, with skin stretched between them. Bats are mammals, like us: they have fur and feed their babies milk. They are the only mammals that can truly fly; “flying” squirrels glide."
+    },
+    {
+      "title": "Upside down all day",
+      "author": "claude",
+      "body": "Bats rest hanging by their feet. Their toes lock around a branch or a ledge, so they do not have to hold tight. To fly, they let go and drop into the air."
+    },
+    {
+      "title": "What bats do for us",
+      "author": "claude",
+      "body": "Insect-eating bats catch moths, beetles, mosquitoes and other insects at night. Fruit and flower bats carry pollen between flowers and drop seeds far from the parent tree, which helps new trees grow."
+    },
+    {
+      "title": "Sharing a place with bats",
+      "author": "claude",
+      "body": "Some bats are losing their old trees and quiet roosts, and people sometimes chase them away out of fear. We can be safe and kind together: watch from far off, leave roosts alone, and never touch a bat."
+    }
+  ],
+  "misconceptions": [
+    {
+      "idea": "Bats are blind.",
+      "actually": "All bats can see. Many small bats use echoes as well as their eyes, because echoes work even when there is no light."
+    },
+    {
+      "idea": "Bats are birds.",
+      "actually": "Bats are mammals. They have fur, not feathers, and feed their babies milk."
+    },
+    {
+      "idea": "Every bat finds its way by echoes.",
+      "actually": "Most small bats do. Flying foxes, the big fruit bats, rely on sight and smell."
+    },
+    {
+      "idea": "Bats drink people's blood.",
+      "actually": "Only three kinds of bat feed on blood. They live in Mexico, Central America and South America, and feed mostly on animals such as cattle or birds. Bats in India eat mostly insects, fruit, nectar or small animals."
+    }
+  ],
+  "beyond": [
+    {
+      "title": "Echoes",
+      "about": "Where we can find them, and why some rooms have none."
+    },
+    {
+      "title": "Animals of the night",
+      "about": "Owls, moths, geckos and who else is awake."
+    },
+    {
+      "title": "Dolphins and whales",
+      "about": "Other animals that use echoes, under water."
+    },
+    {
+      "title": "How seeds travel",
+      "about": "By wind, water, birds, bats and people."
+    },
+    {
+      "title": "Wings",
+      "about": "How insects, birds and bats each came to fly."
+    }
+  ],
+  "references": [
+    {
+      "name": "US Geological Survey — Are bats blind?",
+      "about": "A short answer from bat scientists on how well bats see in low light",
+      "href": "https://www.usgs.gov/faqs/are-bats-blind"
+    },
+    {
+      "name": "Maryland Department of Natural Resources — Bat echolocation",
+      "about": "How the calls work, how high they are, and which other animals use echoes",
+      "href": "https://dnr.maryland.gov/wildlife/pages/plants_wildlife/bats/batelocu.aspx"
+    },
+    {
+      "name": "Animal Diversity Web (University of Michigan) — Indian flying fox",
+      "about": "India's largest bat: food, roosts, and finding the way by sight",
+      "href": "https://animaldiversity.org/accounts/Pteropus_giganteus"
+    },
+    {
+      "name": "Mongabay India — The world's only flying mammal",
+      "about": "Bats of India, what they do for forests and farms, and what threatens them",
+      "href": "https://india.mongabay.com/short-article/2026/08/the-worlds-only-flying-mammal/"
+    },
+    {
+      "name": "World Health Organization — Rabies",
+      "about": "For the adult: what to do after a bite or scratch",
+      "href": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+    },
+    {
+      "name": "World Health Organization — Nipah virus",
+      "about": "For the adult: why bitten fruit is thrown away and roosts are left alone",
+      "href": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Free reading library",
+      "intro": "Stories to read together, at no cost.",
+      "items": [
+        {
+          "title": "Amma, There is a Bat in My Sambar!",
+          "by": "Menaka Raman · Adrija Ghosh · Pratham Books (2019)",
+          "about": "Suppi is frightened when a bat flies into the house at dinner time. He and Amma must help her get home. Search for the title on StoryWeaver.",
+          "kind": "Story · Open licence (CC BY 4.0)",
+          "href": "https://storyweaver.org.in"
+        }
+      ]
+    },
+    {
+      "title": "Picture books & living books",
+      "items": [
+        {
+          "title": "Zipping, Zapping, Zooming Bats",
+          "by": "Ann Earle · Henry Cole · HarperCollins (1995)",
+          "about": "A Let's-Read-and-Find-Out book on where bats live, how they hunt and how they raise their babies. It describes an American bat, so compare it with the ones near you.",
+          "kind": "Informational picture book · Read together"
+        }
+      ]
+    },
+    {
+      "title": "The living world today",
+      "items": [
+        {
+          "title": "Bats and changing towns",
+          "about": "What happens to bats when old trees and buildings go.",
+          "kind": "Contemporary reading theme · Specific articles require editorial review"
+        }
+      ]
+    }
+  ],
+  "readingNext": [
+    "Echoes and caves",
+    "Owls and other night animals",
+    "How seeds travel",
+    "Dolphins",
+    "Mammals and birds"
+  ],
+  "inner": {
+    "title": "Meeting what we do not know",
+    "summary": "Bats have frightened many people, often because so little was known about them. Looking again, calmly and from a safe distance, can change a feeling. It is all right if it does not.",
+    "invitations": [
+      {
+        "title": "A moment of noticing",
+        "sub": "Being present",
+        "questions": [
+          "At dusk, what can we hear before we see anything?",
+          "What changes in the sky as the light goes?"
+        ],
+        "forParent": "Sit by a window or on the terrace together. Nothing has to appear."
+      },
+      {
+        "title": "Discovering ourselves",
+        "sub": "Inquiry into oneself",
+        "questions": [
+          "How do you feel when you think of a bat?",
+          "Is there something you used to be unsure of and now like?"
+        ],
+        "forParent": "Welcome any answer, including “I don't like them”. There is no need to change it."
+      },
+      {
+        "title": "Looking at our thinking",
+        "sub": "Inquiry into thinking",
+        "questions": [
+          "Where did we first hear that bats are blind?",
+          "How could we find out if a saying is true?"
+        ],
+        "forParent": "Say what you used to believe too. It shows that ideas can change."
+      },
+      {
+        "title": "Seeing another perspective",
+        "sub": "Understanding relationships",
+        "questions": [
+          "What might our house look like to a bat?",
+          "What might a bat find strange about us?"
+        ],
+        "forParent": "Let it be playful. This is imagining, not a fact to get right."
+      },
+      {
+        "title": "Living with compassion",
+        "sub": "Care and coexistence",
+        "questions": [
+          "How can we care about an animal without touching it?",
+          "What does a resting animal need from us?"
+        ],
+        "forParent": "Safety and kindness go together here: distance is good for the bat and for us."
+      },
+      {
+        "title": "Living & serving",
+        "sub": "From understanding to action",
+        "questions": [
+          "Is there something true about bats you would like to tell someone?",
+          "How could we look after a big old tree near us?"
+        ],
+        "forParent": "Only if it comes from your child. Telling one person is plenty."
+      }
+    ],
+    "away": {
+      "title": "An invitation away from the screen",
+      "text": "Play bat and moth. In a clear, flat space, the bat closes their eyes and calls “bat”. The moth answers “moth” every time. Can the bat walk slowly towards the voice? Keep a grown-up beside the bat, away from steps and furniture.",
+      "note": "Nothing needs to be recorded. Nothing needs to be achieved."
+    },
+    "communication": {
+      "text": "If your child says bats are scary or dirty, there is no need to argue them out of it.",
+      "example": "“They do look different from the animals we know. Shall we find out one thing about them and see how it feels then?”"
+    }
+  },
+  "connections": {
+    "hub": [
+      {
+        "label": "Biology",
+        "sub": "Mammals that fly"
+      },
+      {
+        "label": "Physics",
+        "sub": "Echoes"
+      },
+      {
+        "label": "Ecology",
+        "sub": "Seeds & insects"
+      },
+      {
+        "label": "Mathematics",
+        "sub": "Near & far"
+      },
+      {
+        "label": "Language",
+        "sub": "Sayings"
+      },
+      {
+        "label": "Geography",
+        "sub": "Roosts & towns"
+      }
+    ],
+    "map": {
+      "top": "A bat at night",
+      "left": [
+        [
+          "A call",
+          "Very high and quick"
+        ],
+        [
+          "An echo",
+          "Bounces back"
+        ]
+      ],
+      "right": [
+        [
+          "Large eyes",
+          "For dim light"
+        ],
+        [
+          "A keen nose",
+          "For ripe fruit"
+        ]
+      ],
+      "bottom": [
+        "Finding the way",
+        "More than one answer"
+      ],
+      "caption": "Two ways of finding the way in the dark"
+    },
+    "disciplines": [
+      {
+        "name": "Biology",
+        "sub": "Bodies suited to a life",
+        "concepts": [
+          "Mammals",
+          "Wings",
+          "Senses"
+        ],
+        "doorway": "What in a bat's body helps it live at night?"
+      },
+      {
+        "name": "Physics",
+        "sub": "Sound and echoes",
+        "concepts": [
+          "Echo",
+          "Pitch",
+          "Reflection"
+        ],
+        "doorway": "Why does an echo from a far wall take longer?"
+      },
+      {
+        "name": "Ecology",
+        "sub": "Who depends on whom",
+        "concepts": [
+          "Pollination",
+          "Seeds",
+          "Food webs"
+        ],
+        "doorway": "What would happen to the trees if the fruit bats went away?"
+      },
+      {
+        "name": "Mathematics",
+        "sub": "Measuring and comparing",
+        "concepts": [
+          "Length",
+          "Time",
+          "Comparison"
+        ],
+        "doorway": "Can we mark one and a half metres on the floor and lie down beside it?"
+      },
+      {
+        "name": "Language & literature",
+        "sub": "Sayings and stories",
+        "concepts": [
+          "Idioms",
+          "Folk tales",
+          "Describing words"
+        ],
+        "doorway": "Which sayings about animals are unfair to the animal?"
+      },
+      {
+        "name": "Geography",
+        "sub": "Places to live",
+        "concepts": [
+          "Roosts",
+          "Towns",
+          "Forests"
+        ],
+        "doorway": "Where near us could a bat rest undisturbed?"
+      },
+      {
+        "name": "Engineering",
+        "sub": "Ideas from nature",
+        "concepts": [
+          "Sensors",
+          "Sonar",
+          "Design"
+        ],
+        "doorway": "How might a robot use echoes so that it does not bump into things?"
+      }
+    ],
+    "projects": [
+      {
+        "title": "An echo hunt",
+        "question": "Which places around us give back an echo, and what do they have in common?",
+        "disciplines": "Physics · Geography · Language"
+      },
+      {
+        "title": "As wide as a flying fox",
+        "question": "Can we make a life-size paper wing and compare it with our own arms?",
+        "disciplines": "Mathematics · Biology · Art"
+      },
+      {
+        "title": "A machine that listens for echoes",
+        "question": "With a grown-up and an ultrasonic distance sensor, can we build something that beeps when a wall is near?",
+        "disciplines": "Electronics · Physics · Making"
+      }
+    ]
+  },
+  "problem": {
+    "title": "Finding the door in the dark",
+    "situation": "The power goes out at night and someone needs to reach the door without bumping into anything.",
+    "investigate": [
+      "Which senses could help when we cannot see?",
+      "How does a room sound different when you are near a wall?"
+    ],
+    "tryIdeas": [
+      "With a grown-up beside you, close your eyes in a clear space and point to where a voice is coming from.",
+      "Speak into a steel pot, then into a pillow, and compare the sounds."
+    ],
+    "connects": "Physics · Biology · Safety · Design"
+  },
+  "discover": {
+    "title": "A day and night with bats",
+    "intro": "Look closely. What is each bat using to find its way?",
+    "zones": [
+      {
+        "id": "rest",
+        "label": "DAY TO DUSK — RESTING, THEN OUT"
+      },
+      {
+        "id": "echo",
+        "label": "SMALL BATS — LISTENING"
+      },
+      {
+        "id": "sight",
+        "label": "FLYING FOXES — LOOKING AND SMELLING"
+      }
+    ],
+    "stages": [
+      {
+        "name": "Asleep upside down",
+        "image": "bats-asleep.jpg",
+        "alt": "Five bats hanging upside down from a branch with their wings folded and eyes closed",
+        "world": "rest",
+        "author": "claude",
+        "question": "What do you notice about how they hold on?",
+        "explanation": "Bats rest by day, hanging from their feet. Their toes lock around the branch, so they do not get tired of holding on."
+      },
+      {
+        "name": "Out at dusk",
+        "image": "bats-dusk.jpg",
+        "alt": "Bats flying out past a tree as the moon rises",
+        "world": "rest",
+        "author": "claude",
+        "question": "Why might dusk be a good time to leave?",
+        "explanation": "As the light goes, many insects come out, flowers open and there are fewer birds to compete with. It is time to look for food."
+      },
+      {
+        "name": "Calling and listening",
+        "image": "bats-echo.jpg",
+        "alt": "A small bat sends out curved lines of sound towards a moth, and fainter lines come back",
+        "world": "echo",
+        "author": "claude",
+        "question": "What do you think the curved lines might be?",
+        "explanation": "The pale lines are the bat's call. The orange lines are the echo bouncing back from the moth. We cannot really see or usually hear them: the picture makes them visible."
+      },
+      {
+        "name": "Following eyes and nose",
+        "image": "bats-fruit.jpg",
+        "alt": "A large brown fruit bat with big eyes flies towards ripe mangoes",
+        "world": "sight",
+        "author": "claude",
+        "question": "How is this bat's face different from the small one's?",
+        "explanation": "A flying fox has large eyes and a longer nose. It looks for trees and smells ripe fruit instead of using echoes."
+      }
+    ]
+  },
+  "provenance": {
+    "source": "Drafted by Claude for founder review, 17 Dec 2026, from the US Geological Survey, Maryland Department of Natural Resources, Animal Diversity Web, Mongabay India, World Health Organization fact sheets (rabies, Nipah virus), and publisher records (HarperCollins; Pratham Books, CC BY 4.0). General bat biology (locking toes, hand-wing, three blood-feeding species) from well-established knowledge, not separately sourced. Books not read. Illustrations painted in code by scripts/illustrations/paint.py",
+    "draftedBy": "Claude",
+    "reviewer": null,
+    "reviewedOn": null
+  }
+}
