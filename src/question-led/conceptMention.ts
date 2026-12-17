@@ -76,6 +76,12 @@ function countedPhrase(words: string[], term: string): boolean {
 }
 
 function matchTerm(words: string[], stems: string[], term: string, verb = false): { score: number; text: string } | null {
+  // An everyday phrase written as a question ('is that true?') matches only when it is the whole question, so
+  // 'Is it true that dinosaurs had feathers?' stays with dinosaurs.
+  if (term.endsWith('?')) {
+    const asked = new Set(words.filter(w => !filler.has(w)).map(stem)), whole = new Set(content(term))
+    return whole.size > 0 && asked.size === whole.size && [...whole].every(w => asked.has(w)) ? { score: 4, text: term } : null
+  }
   if (countedPhrase(words, term)) return { score: 3, text: term }
   const parts = content(term)
   if (!parts.length) return null
@@ -83,6 +89,9 @@ function matchTerm(words: string[], stems: string[], term: string, verb = false)
     const at = stems.indexOf(parts[0])
     if (at < 0 || genericStems.has(parts[0])) return null
     const prev = words[at - 1]
+    if (parts[0] === 'mean' && !['the', 'a', 'arithmetic', 'find', 'calculate'].includes(prev)) return null
+    // 'some children unkind' describes the children; it is not a compound noun.
+    if (parts[0] === 'unkind') return { score: 2, text: term }
     // A preceding noun changes the referent ("dragonfly egg"); a determiner or description does not.
     // A verb's subject may precede it ('bees survive'); only nouns take the compound check.
     if (!verb && prev && !filler.has(prev) && !harmlessModifiers.has(prev) && !/^\d+$/.test(prev)) return null
@@ -94,10 +103,22 @@ function matchTerm(words: string[], stems: string[], term: string, verb = false)
   return { score: 2 + parts.length, text: term }
 }
 
+// 'Mean' has three senses a child uses: unkind ('why is he so mean?'), signify ('what does it mean?') and the
+// average ('the mean'). The unkind sense is read as 'unkind'; the average needs its own cue (see matchTerm).
+const unkindSenses = [
+  /\b(so|being|be|very|really|too|always|sometimes) mean(?:er|est)?\b/g,
+  /\b(is|are|was|were)((?:\s+(?!(?:the|a|this|that|its)\b)\w+){1,3})\s+mean\b/g,
+  /\b((?:he|she|they|you|people|children|kids|friends?|brother|sister) (?:is|are|was|were)) mean\b/g,
+]
+function readSenses(inquiry: string): string {
+  return unkindSenses.reduce((text, sense) => text.replace(sense, (_all, first: string, rest?: string | number) =>
+    first + (typeof rest === 'string' ? rest : '') + ' unkind'), inquiry.toLowerCase())
+}
+
 /** `subject`: stems of what the question is about. A term found there counts for more than one found in
  * the rest of the question ("Do plants sleep at night?" is about plants, not night). */
 export function resolveMention(inquiry: string, concepts: readonly ConceptTerms[], subject?: ReadonlySet<string>): Mention {
-  const words = tokens(inquiry).filter(w => w !== 's')
+  const words = tokens(readSenses(inquiry)).filter(w => w !== 's')
   const stems = words.map(stem)
   const best = new Map<string, MentionMatch>()
   for (const c of concepts) {
