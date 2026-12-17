@@ -1299,6 +1299,141 @@
       ],
       "rationale": "A child asking why they feel angry or sad reaches the founder’s own emotional-awareness invitations (authored, no composed prompts), instead of nothing (16 Dec audit).",
       "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-012",
+      "aliases": [
+        "good story",
+        "stories begin",
+        "story start",
+        "tell stories",
+        "telling the story",
+        "story in my own words"
+      ],
+      "rationale": "Questions about how stories work and why people tell them. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-019",
+      "aliases": [
+        "bad in stories",
+        "villain",
+        "wicked in stories"
+      ],
+      "rationale": "Why a story shows someone as bad is a question about whose view it takes. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-011",
+      "aliases": [
+        "happen next in the story",
+        "happen next in the book"
+      ],
+      "rationale": "Predicting; keeps these ahead of questions about what already happened. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-010",
+      "aliases": [
+        "happened in the book"
+      ],
+      "rationale": "Recalling what a book said. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-020",
+      "aliases": [
+        "say in tamil",
+        "called in tamil",
+        "say in hindi",
+        "called in hindi",
+        "say in telugu",
+        "called in telugu",
+        "say in kannada",
+        "called in kannada",
+        "say in malayalam",
+        "called in malayalam",
+        "say in bengali",
+        "called in bengali",
+        "say in marathi",
+        "called in marathi",
+        "say in sanskrit",
+        "called in sanskrit",
+        "say in english",
+        "called in english"
+      ],
+      "rationale": "Asking for a word in another family language. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-001",
+      "aliases": [
+        "understand what they are saying"
+      ],
+      "rationale": "Not following what is heard. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-002",
+      "aliases": [
+        "why do people talk?",
+        "learn to talk"
+      ],
+      "rationale": "Why and how people speak. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-009",
+      "aliases": [
+        "better word",
+        "another word",
+        "right word"
+      ],
+      "rationale": "Looking for a more exact word. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-021",
+      "aliases": [
+        "opinion",
+        "fact and opinion",
+        "fact or opinion",
+        "disagree",
+        "people disagree"
+      ],
+      "rationale": "Fact, opinion and disagreement belong with reasons and argument. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-038",
+      "aliases": [
+        "joke"
+      ],
+      "rationale": "A joke depends on more than the plain meaning of its words. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "language:CAND-LAN-048",
+      "aliases": [
+        "voice go up",
+        "people sound angry",
+        "people sound bored"
+      ],
+      "rationale": "How the voice carries meaning. (17 Dec, language and games.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-SI-015",
+      "aliases": [
+        "is that true?",
+        "how do we know something is true?",
+        "how do I know what is true?",
+        "is it a fact?",
+        "what is a fact?",
+        "is that really true?"
+      ],
+      "rationale": "Asking whether something is true asks what would show it. (17 Dec, language and games.)",
+      "status": "draft"
     }
   ]
 }

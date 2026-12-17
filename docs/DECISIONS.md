@@ -476,3 +476,10 @@ Founder request: check that every knowledge domain and subtopic links to the kno
 - Presentation and prompts, founder request 16 Dec (evening): games sit on shelves by kind, in the palette's colours. Each game opens as a pile of cards to draw from: 289 drafted cards across 26 games ("Draw the sounds" needs none), drawn without repeats and reshuffled when the pile ends. Some cards behave like the game: the guesser's card stays hidden until shown, four tiles for the odd one out, words to tap and stress, turns for Luckily, unluckily, and notes that open after talking.
 - "Write fresh cards" asks the page's Claude for about eight more, only on the parent's tap and only where Claude is available. It sends the game's rules and cards already used, nothing about the child. Fresh cards are checked for shape and repeats, labelled not reviewed, and kept on this device (`llc.gameCards`, latest 40 per game).
 - The card layout is Claude's, made on the founder's request for an interesting presentation; her review is pending.
+
+## 2026-12-17 — Language, story and truth questions find their topic and a game
+
+- Everyday phrases added (draft, founder review) so questions such as "What makes a good story?", "What is this called in Hindi?", "Is that true?", "Why do people disagree?" and "Why are jokes funny?" reach an existing Atlas concept instead of nothing.
+- Short common words ("true", "fact", "talk") pulled nature questions away from their own topic, so an everyday phrase written as a question ("is that true?") now matches only when it is the whole question. "Is it true that dinosaurs had feathers?" stays with dinosaurs. Tests cover both directions.
+- "Why do we have different languages?" keeps its Cultural diversity page; the two language games are mapped to it. "Say it back first" is mapped to the listening encounter.
+- Known gap: "Why is he so mean?" still reaches the mathematical mean.

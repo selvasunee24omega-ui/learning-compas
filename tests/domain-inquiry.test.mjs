@@ -158,3 +158,36 @@ test('a concept opened from Explore with no questions of its own gets domain-sha
     assert.ok(!qs.some(q => scienceOnly.test(q)), id + ': ' + qs.join(' / '))
   }
 })
+
+// Language, story and truth questions reach a concept that offers a family game (17 Dec 2026).
+const games = load('registries/games.json').records
+for (const [question, title] of [
+  ['What makes a good story?', 'The short retell'],
+  ['Why do people tell stories?', 'Same story, new door'],
+  ['Why is the wolf always bad in stories?', 'The pot tells the story'],
+  ['Why do we have different languages?', 'The word with no twin'],
+  ['What is this called in Hindi?', 'Two languages, one picture'],
+  ['Is that true?', 'Fact or judgment?'],
+  ['What is the difference between a fact and an opinion?', 'Fact or judgment?'],
+  ['Why do people disagree?', 'True for everyone, or true for me?'],
+  ['Why do people sound angry when they talk?', 'One sentence, many meanings'],
+  ["Why won't she listen to me?", 'Say it back first'],
+]) test(`"${question}" can offer "${title}"`, () => {
+  const r = composeQuestionCollection(question, drafts, 'draft-preview')
+  assert.equal(r.status, 'collection', question)
+  const offered = games.filter(g => g.conceptIds.includes(r.concept.conceptId))
+    .sort((a, b) => a.conceptIds.indexOf(r.concept.conceptId) - b.conceptIds.indexOf(r.concept.conceptId)).slice(0, 2).map(g => g.title)
+  assert.ok(offered.includes(title), `${r.concept.conceptId}: ${offered.join(' + ')}`)
+})
+
+test('an angry elephant is about sound, not how people speak', () => {
+  assert.equal(composeQuestionCollection('What sound does an angry elephant make?', drafts, 'draft-preview').concept?.conceptId, 'science:SCI-WE-002')
+})
+
+test('everyday words for truth and talk do not pull nature questions away from their own concept', () => {
+  for (const question of ['Is it true that the moon is following us?', 'Is it true that plants sleep at night?', 'Is it a fact that the sun is a star?', 'Is it true that dinosaurs had feathers?']) {
+    const r = composeQuestionCollection(question, drafts, 'draft-preview')
+    assert.equal(r.status, 'collection', question)
+    assert.notEqual(r.concept.conceptId, 'science:SCI-SI-015', question)
+  }
+})

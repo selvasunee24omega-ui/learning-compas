@@ -1019,7 +1019,8 @@
    "further": "Ask a grandparent for one you don’t know.",
    "conceptIds": [
     "language:CAND-LAN-020",
-    "language:CAND-LAN-031"
+    "language:CAND-LAN-031",
+    "history:H2.2-E17"
    ],
    "deck": "plain",
    "cardAsk": "Hunt for",
@@ -1067,7 +1068,8 @@
    "conceptIds": [
     "language:CAND-LAN-020",
     "language:CAND-LAN-031",
-    "language:CAND-LAN-032"
+    "language:CAND-LAN-032",
+    "history:H2.2-E17"
    ],
    "deck": "plain",
    "cardAsk": "Describe",
@@ -1115,7 +1117,8 @@
    "conceptIds": [
     "relationships:CAND-REL-004",
     "language:CAND-LAN-001",
-    "language:CAND-LAN-003"
+    "language:CAND-LAN-003",
+    "encounter:llc45:listening"
    ],
    "note": "Play this on calm days, not in the middle of a quarrel.",
    "deck": "plain",
@@ -1216,7 +1219,8 @@
     "language:CAND-LAN-021",
     "language:CAND-LAN-022",
     "language:CAND-LAN-047",
-    "science:SCI-SI-015"
+    "science:SCI-SI-015",
+    "society:R3-testimony"
    ],
    "note": "A fact is something we could check, even if it turns out to be wrong. Judgments are not bad; the skill is knowing which one we are saying.",
    "deck": "reveal",

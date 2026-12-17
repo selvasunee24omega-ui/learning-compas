@@ -76,6 +76,12 @@ function countedPhrase(words: string[], term: string): boolean {
 }
 
 function matchTerm(words: string[], stems: string[], term: string, verb = false): { score: number; text: string } | null {
+  // An everyday phrase written as a question ('is that true?') matches only when it is the whole question, so
+  // 'Is it true that dinosaurs had feathers?' stays with dinosaurs.
+  if (term.endsWith('?')) {
+    const asked = new Set(words.filter(w => !filler.has(w)).map(stem)), whole = new Set(content(term))
+    return whole.size > 0 && asked.size === whole.size && [...whole].every(w => asked.has(w)) ? { score: 4, text: term } : null
+  }
   if (countedPhrase(words, term)) return { score: 3, text: term }
   const parts = content(term)
   if (!parts.length) return null

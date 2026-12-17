@@ -13,7 +13,8 @@ test('games are complete, uniquely named drafts mapped only to real Atlas concep
   assert.equal(new Set(list.records.map(g => g.title)).size, list.records.length)
   for (const g of list.records) {
     for (const key of ['title', 'group', 'invite', 'how', 'gentler', 'further']) assert.ok(g[key], `${g.id}: ${key}`)
-    for (const id of g.conceptIds) assert.ok(ids.has(id), `${g.id}: ${id}`)
+    // Pilot encounters are not in the Atlas file; tests/domain-inquiry.test.mjs proves a question reaches them.
+    for (const id of g.conceptIds) assert.ok(ids.has(id) || id.startsWith('encounter:'), `${g.id}: ${id}`)
   }
 })
 
