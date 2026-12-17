@@ -503,3 +503,13 @@ Founder request: check that every knowledge domain and subtopic links to the kno
 - `content/staging/packs/round-earth.json` (draft, founder review): questions about the Earth's shape and about falling off now open their own page instead of Gravity's ball-dropping questions. It is built around clues a family can check, not "because scientists say so".
 - Aryabhata's comparison of the Earth to a kadamba flower (499 CE) carries the idea that living things are all around the Earth.
 - Four original pictures (`paint.py earth`). The boat picture says that its curve is exaggerated.
+
+## 2026-12-17 — Family maths games, and the founder's Notion scenarios and books (drafts, founder review)
+
+- 15 maths games (GAME-028 to 042, 186 cards) on four new shelves: Playing with numbers, Shapes and space, Patterns and proof, Everyday maths. Same rules as the other games: spoken, nothing scored or timed. Games and cards drafted by Claude. One new kind of card shows groups of dots; a test checks that the total written on each card is right.
+- 137 problems and 137 paired projects (PBL-P-1001 and PBL-J-1001 onwards) from the founder's Notion pages: detailed batches 01–05 and 12 (90), then Sociology (15), Civics (16) and Geography (16). Situations are reworded for a six- to nine-year-old to hear; the questions and things to try were partly drafted by Claude, most of all on the last three pages, which give only short seeds.
+- Cautions from Notion are kept in a new `safety` field and shown on the card. "Another problem" steps through the problems for a concept instead of only ever showing the first.
+- Where a Notion problem depends on live local facts (a real election, a named river dispute), the story is made up and nobody real is named.
+- 66 books named on the domain pages were missing from the book repository: `domain-books.json`. Authors, one-line descriptions and concept links come from Claude's general knowledge and are unchecked. No web links were added from Notion, because their rights have not been checked.
+- Everyday phrases added so that questions such as "What is an even number?", "What is a pattern?", "What is a family?" and "What happens to dead leaves?", which reached nothing, now open the concept that holds a game or a problem.
+- Not yet brought in: the other 13 domain pages and batches 06–11. The family's private learning library in Notion is deliberately left out, since this repository is public.

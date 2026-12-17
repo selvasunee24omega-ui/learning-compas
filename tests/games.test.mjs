@@ -27,12 +27,18 @@ test('every pile has enough distinct cards of the right shape', () => {
   const list = read('../content/staging/registries/games.json')
   for (const g of list.records) {
     if (g.deck === 'none') { assert.equal(g.cards, undefined, g.id); continue }
-    assert.ok(['secret', 'four', 'lean', 'turns', 'reveal', 'plain'].includes(g.deck), g.id)
+    assert.ok(['secret', 'four', 'lean', 'turns', 'reveal', 'plain', 'dots'].includes(g.deck), g.id)
     assert.ok(g.cards.length >= 10, `${g.id}: ${g.cards.length} cards`)
     assert.equal(new Set(g.cards.map(c => c.t + (c.list ?? []).join())).size, g.cards.length, g.id)
     for (const c of g.cards) {
       if (g.deck === 'secret') assert.ok(c.t && c.list.length === 3, g.id)
       else if (g.deck === 'four') assert.equal(c.list.length, 4, g.id)
+      else if (g.deck === 'dots') {
+        const total = c.list.reduce((a, n) => a + Number(n), 0)
+        assert.ok(c.list.length >= 2 && c.list.every(n => Number(n) >= 1 && Number(n) <= 6), g.id)
+        const words = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen']
+        assert.ok(c.more.startsWith(words[total]), `${g.id}: ${c.list} is ${total}, card says ${c.more}`)
+      }
       else assert.ok(c.t, g.id)
       if (g.deck === 'reveal') assert.ok(c.more, `${g.id}: ${c.t}`)
     }

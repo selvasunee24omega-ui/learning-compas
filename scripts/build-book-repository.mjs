@@ -107,10 +107,12 @@ const geoTopics = [[/\bmap symbols?\b|\bsymbols\b/, 'E11'], [/\bmaps?\b|\bglobes
     for (const conceptId of ids) records.push({ title: title.replace(/^.*?:\s*/, '').trim(), by: by.trim(), themes: topics, conceptId, geoTopicMatch: true, section: 'Geography, cartography and human geography — provisional resource crosswalk' })
   }
 }
+// Books the founder named on the Knowledge Atlas domain curation pages (17 Dec 2026); see the registry's own note.
+records.push(...JSON.parse(readFileSync(new URL('../content/staging/registries/domain-books.json', import.meta.url), 'utf8')).records)
 // One record per title and author; keep the richest.
 const byKey = new Map()
 for (const r of records) {
-  r.conceptIds = r.conceptId ? [r.conceptId] : []
+  r.conceptIds ??= r.conceptId ? [r.conceptId] : []
   delete r.conceptId
   if (/unresolved|unverified title|do not publish/i.test((r.by ?? '') + ' ' + r.title)) continue     // leads the founder has not resolved
   const k = (r.title + '|' + (r.by ?? '')).toLowerCase().replace(/[^a-z0-9|]+/g, ' ').trim()

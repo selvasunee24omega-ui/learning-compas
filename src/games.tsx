@@ -2,7 +2,7 @@
 // A game opens as a pile of cards to draw from, so the family always has something to begin with. Nothing is
 // scored, timed or recorded. Cards and fresh cards: see game-cards.ts.
 import { useEffect, useRef, useState } from 'react'
-import { ArrowLeftRight, Blocks, Bot, Earth, Camera, ChevronLeft, ChevronRight, CircleHelp, CookingPot, DoorOpen, Ear, Eye, Footprints, Hand, Heart, Languages, Layers, MessageCircle, Moon, Newspaper, Puzzle, Quote, Scale, Search, Shapes, Sparkles, Thermometer, Users, Volume2, Waypoints, type LucideIcon } from 'lucide-react'
+import { ArrowLeftRight, Blocks, BookOpen, Bot, CloudSun, Coins, Dices, Ellipsis, Grid2x2, ListChecks, Pencil, PieChart, Plus, Ruler, Triangle, Earth, Camera, ChevronLeft, ChevronRight, CircleHelp, CookingPot, DoorOpen, Ear, Eye, Footprints, Hand, Heart, Languages, Layers, MessageCircle, Moon, Newspaper, Puzzle, Quote, Scale, Search, Shapes, Sparkles, Thermometer, Users, Volume2, Waypoints, type LucideIcon } from 'lucide-react'
 import { games, type Game, type GameCard } from './pbl'
 import { claudeSample } from './live-wonder'
 import { freshCards, shuffle, writeCards } from './game-cards'
@@ -10,12 +10,15 @@ import { freshCards, shuffle, writeCards } from './game-cards'
 const tones: Record<string, string> = {
   'Words and describing': 'words', 'Stories': 'stories', 'Noticing and reasoning': 'noticing', 'Fact, judgment and fairness': 'fact',
   'Listening and sound': 'listening', 'Our languages': 'languages', 'Heart to heart': 'heart',
+  'Playing with numbers': 'numbers', 'Shapes and space': 'shapes', 'Patterns and proof': 'patterns', 'Everyday maths': 'everyday',
 }
 const icons: Record<string, LucideIcon> = {
   'GAME-001': Puzzle, 'GAME-002': Quote, 'GAME-003': Blocks, 'GAME-004': Thermometer, 'GAME-005': Footprints, 'GAME-006': DoorOpen, 'GAME-007': CircleHelp,
   'GAME-008': Eye, 'GAME-009': Shapes, 'GAME-010': Bot, 'GAME-011': Earth, 'GAME-012': Search, 'GAME-013': Moon, 'GAME-014': CookingPot,
   'GAME-015': ArrowLeftRight, 'GAME-016': Volume2, 'GAME-017': Ear, 'GAME-018': Languages, 'GAME-019': Languages, 'GAME-020': MessageCircle, 'GAME-021': Heart,
   'GAME-022': Scale, 'GAME-023': Camera, 'GAME-024': Users, 'GAME-025': Waypoints, 'GAME-026': Newspaper, 'GAME-027': Hand,
+  'GAME-028': Dices, 'GAME-029': Grid2x2, 'GAME-030': Plus, 'GAME-031': CircleHelp, 'GAME-032': MessageCircle, 'GAME-033': BookOpen, 'GAME-034': Hand,
+  'GAME-035': Pencil, 'GAME-036': Triangle, 'GAME-037': Ellipsis, 'GAME-038': ListChecks, 'GAME-039': Ruler, 'GAME-040': Coins, 'GAME-041': CloudSun, 'GAME-042': PieChart,
 }
 const toneOf = (g: Game) => 'tone-' + (tones[g.group] ?? 'words')
 const anyExcept = (id?: string) => { const rest = games.filter(g => g.id !== id); return rest[Math.floor(Math.random() * rest.length)] }
@@ -36,6 +39,11 @@ function GameShelf({ group }: { group: string }) {
   </section>
 }
 
+/** Groups of dots laid out like the faces of a dice. The total is not read out, since finding it is the game. */
+const spots: Record<number, number[]> = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] }
+const DotGroups = ({ sizes }: { sizes: number[] }) => <div className="game-dots" role="img" aria-label={'Groups of dots: ' + sizes.join(', ')}>
+  {sizes.map((n, i) => <svg key={i} viewBox="0 0 30 30" aria-hidden="true">{(spots[n] ?? []).map(p => <circle key={p} cx={5 + ((p - 1) % 3) * 10} cy={5 + Math.floor((p - 1) / 3) * 10} r="4"/>)}</svg>)}</div>
+
 function Face({ game, card }: { game: Game; card: GameCard }) {
   const [shown, setShown] = useState(false)
   const [lean, setLean] = useState(-1)
@@ -47,7 +55,7 @@ function Face({ game, card }: { game: Game; card: GameCard }) {
   if (game.deck === 'four') return <>{ask}<ul className="game-four">{card.list?.map(w => <li key={w}>{w}</li>)}</ul></>
   if (game.deck === 'lean') return <>{ask}<div className="game-lean">{card.t.split(' ').map((w, i) => <button type="button" key={i} aria-pressed={lean === i} onClick={() => setLean(i)}>{w}</button>)}</div></>
   if (game.deck === 'turns') return <>{ask}<p className="game-big">{card.t}</p><button type="button" aria-live="polite" onClick={() => setLuck(n => n + 1)}>{luck === 0 ? 'Begin the first turn' : luck % 2 ? 'Unluckily…' : 'Luckily…'}</button>{luck > 0 && <p className="game-ask">Finish the sentence, then tap for the next person.</p>}</>
-  return <>{ask}<p className="game-big">{card.t}</p>
+  return <>{ask}{game.deck === 'dots' ? <DotGroups sizes={(card.list ?? []).map(Number)}/> : <p className="game-big">{card.t}</p>}
     {card.more && (shown ? <p aria-live="polite">{card.more}</p> : <button type="button" onClick={() => setShown(true)}>{game.moreLabel ?? 'Talk it over'}</button>)}</>
 }
 

@@ -1,7 +1,7 @@
 {
   "schema": "llc.project-registry/1",
   "status": "draft",
-  "source": "Founder direction, Notion: Knowledge Atlas — Problem-Based & Project-Based Learning Extension v0.1 (438ff1fabf18812db917e36295296b19), 16 Dec 2026",
+  "source": "Founder direction, Notion: Knowledge Atlas — Problem-Based & Project-Based Learning Extension v0.1 (438ff1fabf18812db917e36295296b19) and its detailed batches 01–05 and 12, and the Society, Civics and Geography curation pages, 16–17 Dec 2026",
   "note": "Curated projects with many-to-many concept mappings. Founder preview only until a release policy is decided (SRS-02).",
   "records": [
     {
@@ -131,6 +131,1972 @@
       "expression": "Container designs · temperature notes",
       "author": "claude",
       "provenance": "Drafted by Claude for founder review, 16 Dec 2026; original wording"
+    },
+    {
+      "id": "PBL-J-1001",
+      "title": "Our seven-day weather station",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-006",
+        "science:SCI-SI-003",
+        "math:D06"
+      ],
+      "question": "What can a week of weather notes tell someone planning an outdoor day?",
+      "disciplines": "Weather · Measurement · Planning",
+      "safety": "Watch storms and lightning from indoors.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1002",
+      "title": "A planting calendar with a plan B",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-013",
+        "science:SCI-ES-007",
+        "history:H2.2-O16",
+        "history:H2.2-E15"
+      ],
+      "question": "Can we draw a planting calendar that works in a wet year and in a dry one?",
+      "disciplines": "Seasons · Farming · Planning",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1003",
+      "title": "Our own sundial",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-012",
+        "math:M26",
+        "math:M27",
+        "math:G08"
+      ],
+      "question": "How close to clock time can a shadow clock get?",
+      "disciplines": "Astronomy · Time · Geometry",
+      "safety": "Watch the shadow, never the Sun.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1004",
+      "title": "A dated plant atlas",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-005",
+        "science:SCI-SI-001",
+        "science:SCI-ES-013"
+      ],
+      "question": "How does our neighbourhood change when we keep looking at the same plants?",
+      "disciplines": "Botany · Observation · Drawing",
+      "safety": "Look without picking, and do not touch plants you do not know.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1005",
+      "title": "A library that anyone can use",
+      "band": "6-9",
+      "conceptIds": [
+        "math:A01",
+        "math:A02",
+        "math:L27",
+        "math:D01",
+        "science:SCI-SI-002"
+      ],
+      "question": "Can someone else find and return a book with only our signs?",
+      "disciplines": "Sorting · Sets · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1006",
+      "title": "A garden full of life",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-009",
+        "science:SCI-EC-012",
+        "science:SCI-LS-002"
+      ],
+      "question": "What would we plant, leave or change to welcome more kinds of creatures?",
+      "disciplines": "Ecology · Observation · Design",
+      "safety": "Watch without touching or moving any creature.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1007",
+      "title": "A tiny habitat landscape",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-LS-002",
+        "science:SCI-LS-013"
+      ],
+      "question": "Can we build a model with a good home for four different creatures?",
+      "disciplines": "Habitats · Design",
+      "safety": "Do not catch or move animals.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1008",
+      "title": "A pollinator diary",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-010",
+        "science:SCI-LS-010",
+        "science:SCI-SI-015"
+      ],
+      "question": "Who visits the flowers near us, and when?",
+      "disciplines": "Pollination · Evidence · Farming",
+      "safety": "Watch insects from a little distance.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1009",
+      "title": "A food web you can tug",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-006",
+        "science:SCI-EC-005",
+        "science:SCI-EC-002"
+      ],
+      "question": "What happens to our web when one member changes?",
+      "disciplines": "Food webs · Connections",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1010",
+      "title": "The leaf pile diary",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-007",
+        "science:SCI-EC-008",
+        "science:SCI-LS-016"
+      ],
+      "question": "How does a pile of leaves change, week by week?",
+      "disciplines": "Decomposition · Soil",
+      "safety": "A grown-up turns the pile. Do not handle or breathe in mould, and wash your hands.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1011",
+      "title": "A soil laboratory",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-001",
+        "science:SCI-LS-002",
+        "science:SCI-SI-009"
+      ],
+      "question": "Which soil near us lets water through, and which holds it?",
+      "disciplines": "Soil · Fair testing",
+      "safety": "Use clean garden soil and wash your hands afterwards.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1012",
+      "title": "A pond health guide",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-004",
+        "science:SCI-EC-008",
+        "science:SCI-SI-006"
+      ],
+      "question": "What signs would help a neighbour describe how a pond is doing?",
+      "disciplines": "Water · Evidence · Ecology",
+      "safety": "Look from the edge with a grown-up, and do not touch the water.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1013",
+      "title": "The life of a puddle",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-LS-013",
+        "science:SCI-ES-005"
+      ],
+      "question": "What is the story of one puddle, from rain to dry ground?",
+      "disciplines": "Habitats · Life cycles · Water",
+      "safety": "Only look. Tip out standing water at home so that mosquitoes do not breed.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1014",
+      "title": "A visitor plan for a nesting beach",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-012",
+        "history:H2.2-O33",
+        "society:R3-conflict-resolution"
+      ],
+      "question": "Can we write a plan that people and turtles could both live with?",
+      "disciplines": "Wildlife · Planning · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1015",
+      "title": "A map of green stepping stones",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-EC-010",
+        "history:H2.2-O25"
+      ],
+      "question": "Where could small green places help a butterfly cross our neighbourhood?",
+      "disciplines": "Life cycles · Maps · Plants",
+      "safety": "Choose plants that suit your area, and leave caterpillars where they are.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1016",
+      "title": "A light map of our home",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-007",
+        "science:SCI-LS-002"
+      ],
+      "question": "Which places at home would suit which plants?",
+      "disciplines": "Plants · Light",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1017",
+      "title": "A model of the rain's journey",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O32",
+        "history:H2.2-O31",
+        "science:SCI-ES-005"
+      ],
+      "question": "Where does a raindrop travel from our roof to the sea?",
+      "disciplines": "Watersheds · Maps · Care",
+      "safety": "Look at drains and slopes only when it is dry, and never go near flowing floodwater.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1018",
+      "title": "A town with room for birds",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-012",
+        "history:H2.2-O40",
+        "history:H2.2-O20"
+      ],
+      "question": "What would a neighbourhood for people and wildlife look like?",
+      "disciplines": "Cities · Ecology · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1019",
+      "title": "A garden peace plan",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-005",
+        "science:SCI-EC-006",
+        "science:SCI-EC-004"
+      ],
+      "question": "How could a garden protect its vegetables and keep its helpful insects?",
+      "disciplines": "Ecology · Decisions",
+      "safety": "No pesticides, and do not handle insects you do not know.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1020",
+      "title": "A skeleton that moves",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "making:P1-material-strength"
+      ],
+      "question": "Can we make a model that stands up and still bends?",
+      "disciplines": "Skeleton · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1021",
+      "title": "A hand pulled by strings",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "making:P2-linkages"
+      ],
+      "question": "Can our model hand pick up a paper ball?",
+      "disciplines": "Muscles · Machines",
+      "safety": "Pick up light, soft things only.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1022",
+      "title": "A board of joints",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "making:P2-linkages"
+      ],
+      "question": "How many kinds of joint can we make from card and string?",
+      "disciplines": "Joints · Machines",
+      "safety": "Move gently and never force a joint.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1023",
+      "title": "An illustrated heart diary",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-005",
+        "science:SCI-HB-010"
+      ],
+      "question": "What does my heart do on an ordinary day?",
+      "disciplines": "Heart · Body",
+      "safety": "Ordinary play only. This is for noticing, not for testing or comparing people.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1024",
+      "title": "A delivery map of the body",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-005",
+        "science:SCI-LS-009"
+      ],
+      "question": "Can we draw a network that reaches every part of a body?",
+      "disciplines": "Blood vessels · Networks",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1025",
+      "title": "A breathing model",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-004",
+        "science:SCI-SI-014"
+      ],
+      "question": "What makes air move in and out when nobody is blowing?",
+      "disciplines": "Breathing · Models",
+      "safety": "Breathe normally. No breath-holding, and a grown-up makes any model with balloons.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1026",
+      "title": "The great journey of lunch",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-003",
+        "science:SCI-HB-011"
+      ],
+      "question": "Can we draw the path of one meal through a body?",
+      "disciplines": "Digestion · Food",
+      "safety": "Eat only ordinary food, sitting down.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1027",
+      "title": "A better model mouth",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-003",
+        "science:SCI-LS-013"
+      ],
+      "question": "Can we make clay teeth that each suit a job?",
+      "disciplines": "Teeth · Shape and use",
+      "safety": "Do not bite hard objects.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1028",
+      "title": "A picture of the sorters",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-010",
+        "science:SCI-MT-005"
+      ],
+      "question": "How can we show that a kidney keeps some things as well as removing others?",
+      "disciplines": "Kidneys · Sorting",
+      "safety": "Never drink water from an experiment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1029",
+      "title": "A message game",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-006",
+        "science:SCI-HB-001"
+      ],
+      "question": "Can we act out the journey from eye to hand?",
+      "disciplines": "Nerves · Messages",
+      "safety": "No startling or hurting anyone.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1030",
+      "title": "Signs everyone can read",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-WE-004",
+        "science:SCI-HB-001",
+        "society:R3-perception"
+      ],
+      "question": "What makes a sign work from the back of the room?",
+      "disciplines": "Light · Design · Fairness",
+      "safety": "This is about the room, not about testing anyone's eyes. Do not look at bright lights.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1031",
+      "title": "An exhibit for every sense",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-WE-002",
+        "science:SCI-HB-001",
+        "relationships:CAND-REL-003"
+      ],
+      "question": "Can we tell one animal's story in three different ways?",
+      "disciplines": "Sound · Communication · Fairness",
+      "safety": "Keep sounds soft.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1032",
+      "title": "A library of textures",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-001",
+        "science:SCI-MT-001"
+      ],
+      "question": "Which textures are easiest to tell apart by touch?",
+      "disciplines": "Touch · Materials",
+      "safety": "No sharp, hot, very cold or unknown things, and nothing small near a toddler.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1033",
+      "title": "Our book of flavour words",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-001",
+        "practical-life:CAND-LIF-004"
+      ],
+      "question": "How many words can our family find for smells and tastes?",
+      "disciplines": "Taste and smell · Words",
+      "safety": "Use familiar food that is safe for everyone, and nobody has to taste anything.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1034",
+      "title": "A kind guide to staying well",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-007",
+        "science:SCI-LS-016",
+        "relationships:CAND-REL-008"
+      ],
+      "question": "Can we make a poster that helps without frightening anyone?",
+      "disciplines": "Health · Kindness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1035",
+      "title": "A menu that welcomes everyone",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-011",
+        "practical-life:CAND-LIF-008",
+        "relationships:CAND-REL-011"
+      ],
+      "question": "Can we plan a meal that leaves nobody out?",
+      "disciplines": "Food · Money · Fairness",
+      "safety": "No food is “good” or “bad” here. Take allergies seriously.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1036",
+      "title": "A rhythm for our day",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-010",
+        "practical-life:CAND-LIF-005",
+        "society:R3-human-development"
+      ],
+      "question": "What would a day with room for play, work and rest look like?",
+      "disciplines": "Sleep · Planning",
+      "safety": "Never stay awake as an experiment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1037",
+      "title": "A comfort guide for every season",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-008",
+        "science:SCI-EN-007",
+        "science:SCI-HB-010"
+      ],
+      "question": "How can one place be made comfortable in two different seasons?",
+      "disciplines": "Heat · Body",
+      "safety": "Stay in comfortable temperatures, and drink water on hot days.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1038",
+      "title": "A playground for everyone",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-human-rights",
+        "history:H2.2-O40"
+      ],
+      "question": "What would we add, widen or make quieter?",
+      "disciplines": "Fairness · Design",
+      "safety": "Ask people what they need. Do not guess for them.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1039",
+      "title": "A place that likes to move",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "relationships:CAND-REL-003",
+        "history:H2.2-O40"
+      ],
+      "question": "How could one space suit a grandparent, a toddler and you?",
+      "disciplines": "Movement · Planning",
+      "safety": "This is about joy. No scores or targets.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1040",
+      "title": "A museum of matter",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-002",
+        "science:SCI-SI-002"
+      ],
+      "question": "Which things are hard to sort, and why?",
+      "disciplines": "States of matter · Sorting",
+      "safety": "Use things at room temperature, and stay beside any bowl of water.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1041",
+      "title": "The best ice carrier",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-EN-008",
+        "math:M27"
+      ],
+      "question": "Can our box keep one ice cube for an hour?",
+      "disciplines": "Melting · Fair testing",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1042",
+      "title": "A rainy-day drying plan",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-ES-005",
+        "science:SCI-SI-007"
+      ],
+      "question": "What is the best way to dry clothes without sunshine?",
+      "disciplines": "Evaporation · Fair testing",
+      "safety": "No heaters or irons.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1043",
+      "title": "A coaster that works",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-ES-005"
+      ],
+      "question": "What could stop a puddle forming under a cold glass?",
+      "disciplines": "Condensation · Evidence",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1044",
+      "title": "A dissolving notebook",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-007",
+        "science:SCI-MT-006"
+      ],
+      "question": "Which kitchen things dissolve, and what changes that?",
+      "disciplines": "Dissolving · Observing",
+      "safety": "Nobody drinks the experiment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1045",
+      "title": "A rescue station",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-005",
+        "science:SCI-MT-004",
+        "science:SCI-WE-014"
+      ],
+      "question": "How few steps do we need to get everything back?",
+      "disciplines": "Separating · Planning",
+      "safety": "Work with a grown-up. Keep small things and magnets away from younger children.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1046",
+      "title": "A layered filter",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-005",
+        "science:SCI-ES-005",
+        "history:H2.2-O43"
+      ],
+      "question": "How clear can we make muddy water, and what can we not remove?",
+      "disciplines": "Filtering · Water",
+      "safety": "Never drink the water, however clear it looks.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1047",
+      "title": "A museum of heavy and light",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-001",
+        "math:M38",
+        "making:P1-density"
+      ],
+      "question": "Which things surprise people when they pick them up?",
+      "disciplines": "Density · Comparing",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1048",
+      "title": "A clay cargo boat",
+      "band": "6-9",
+      "conceptIds": [
+        "encounter:boats-float",
+        "science:SCI-FM-012",
+        "science:SCI-SI-018"
+      ],
+      "question": "Which shape carries the most before it sinks?",
+      "disciplines": "Floating · Design",
+      "safety": "Use a shallow tray with a grown-up beside it.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1049",
+      "title": "The thirstiest cloth",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-001",
+        "science:SCI-SI-008",
+        "practical-life:CAND-LIF-006"
+      ],
+      "question": "Which material would we choose for our own kitchen, and why?",
+      "disciplines": "Absorbing · Choices",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1050",
+      "title": "A path that lets rain in",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-001",
+        "history:H2.2-O31",
+        "science:SCI-ES-005"
+      ],
+      "question": "Can we build a small path that is firm and never floods?",
+      "disciplines": "Water · Materials · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1051",
+      "title": "A colour chart from a cabbage",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-017",
+        "science:SCI-MT-009"
+      ],
+      "question": "What can a cabbage tell us about things in our kitchen?",
+      "disciplines": "Acids and bases · Colour",
+      "safety": "A grown-up makes the cabbage water. No cleaning products, and no tasting.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1052",
+      "title": "A notebook of changes",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-015",
+        "science:SCI-MT-009",
+        "science:SCI-SI-015"
+      ],
+      "question": "Which kitchen changes can be undone, and which cannot?",
+      "disciplines": "Reactions · Evidence",
+      "safety": "Small amounts, open bowls only. Never close the lid on a mixture that bubbles.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1053",
+      "title": "A rust detective's map",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-rust-and-corrosion",
+        "science:SCI-MT-009"
+      ],
+      "question": "Where do we find rust near us, and what do those places share?",
+      "disciplines": "Rust · Protection",
+      "safety": "Do not touch rusty or sharp metal.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1054",
+      "title": "A crystal diary",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-007",
+        "science:SCI-MT-008",
+        "science:SCI-EN-009"
+      ],
+      "question": "What do our crystals look like on each day?",
+      "disciplines": "Crystals · Evaporation",
+      "safety": "No heating and no tasting.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1055",
+      "title": "The batter diary",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-016",
+        "science:SCI-MT-009"
+      ],
+      "question": "How does our batter change on warm nights and cool ones?",
+      "disciplines": "Tiny living things · Food",
+      "safety": "Watch ordinary cooking. Do not grow or taste anything that smells spoiled.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1056",
+      "title": "The strongest sheet of paper",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-bending-under-load",
+        "making:P1-material-strength",
+        "math:G14"
+      ],
+      "question": "How many coins can one sheet of paper carry?",
+      "disciplines": "Strength · Geometry",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1057",
+      "title": "Packing that can be used again",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-elasticity",
+        "science:SCI-MT-001"
+      ],
+      "question": "Can we protect a clay model with only things we already have?",
+      "disciplines": "Springiness · Packing",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1058",
+      "title": "The life story of a wrapper",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-007",
+        "practical-life:CAND-LIF-006"
+      ],
+      "question": "Where did this thing come from, and where will it go?",
+      "disciplines": "Decay · Waste",
+      "safety": "Do not bury litter or handle dirty rubbish.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1059",
+      "title": "A small recycling centre",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-005",
+        "science:SCI-SI-002",
+        "practical-life:CAND-LIF-006"
+      ],
+      "question": "Which things in our home are hardest to sort?",
+      "disciplines": "Sorting · Waste",
+      "safety": "Clean packaging only, with no glass or sharp metal.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1060",
+      "title": "A wrapper with a second life",
+      "band": "6-9",
+      "conceptIds": [
+        "practical-life:CAND-LIF-010",
+        "science:SCI-MT-001",
+        "math:X30"
+      ],
+      "question": "Could our shop's packaging be useful twice?",
+      "disciplines": "Packaging · Choices",
+      "safety": "Do not eat food that has been used in a test.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1061",
+      "title": "A guide for lamp makers",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-conductivity",
+        "science:SCI-WE-013",
+        "science:SCI-WE-010"
+      ],
+      "question": "Which materials would we choose for each part of a lamp?",
+      "disciplines": "Electricity · Materials",
+      "safety": "Use an enclosed low-voltage kit with a grown-up. Never sockets or plugs, and never button batteries.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1062",
+      "title": "A moving plan",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-013",
+        "science:SCI-FM-007"
+      ],
+      "question": "What is the easiest way to move a box across the room?",
+      "disciplines": "Forces · Machines",
+      "safety": "Light boxes only.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1063",
+      "title": "A museum of falling",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-006",
+        "science:SCI-FM-005",
+        "science:SCI-SI-007"
+      ],
+      "question": "Which paper shape stays in the air longest?",
+      "disciplines": "Gravity · Air",
+      "safety": "Stand on the floor, not on furniture or a balcony.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1064",
+      "title": "A surface laboratory",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-007",
+        "science:SCI-MT-001",
+        "relationships:CAND-REL-011"
+      ],
+      "question": "Which surface gives grip without being bumpy?",
+      "disciplines": "Friction · Fairness",
+      "safety": "Test with small objects. Do not walk on slippery surfaces.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1065",
+      "title": "A robot's route book",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-001",
+        "math:L38",
+        "math:G01",
+        "math:X32"
+      ],
+      "question": "Can a person who has not seen our map follow our instructions?",
+      "disciplines": "Position · Instructions",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1066",
+      "title": "A speed laboratory",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-002",
+        "math:M37",
+        "math:R13"
+      ],
+      "question": "How can we compare two cars that go different distances?",
+      "disciplines": "Speed · Measuring",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1067",
+      "title": "A gentle ride",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-004",
+        "science:SCI-FM-002",
+        "science:SCI-SI-007"
+      ],
+      "question": "Can we build a track where the car arrives softly?",
+      "disciplines": "Changing speed · Design",
+      "safety": "Low ramps on the floor.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1068",
+      "title": "The gentlest parachute",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-006",
+        "science:SCI-SI-007"
+      ],
+      "question": "What makes our parachute fall slowly?",
+      "disciplines": "Air · Design",
+      "safety": "Light loads, standing on the floor.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1069",
+      "title": "A seesaw rule book",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-008",
+        "science:SCI-FM-013",
+        "making:P2-levers",
+        "math:A10"
+      ],
+      "question": "Can we predict where to put the coins before we try?",
+      "disciplines": "Balance · Patterns",
+      "safety": "Use a tabletop model, not home-made play equipment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1070",
+      "title": "A loading guide",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-008",
+        "making:P2-levers"
+      ],
+      "question": "What is the steadiest way to pack the same load?",
+      "disciplines": "Balance · Planning",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1071",
+      "title": "Levers all around us",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-levers",
+        "science:SCI-FM-013"
+      ],
+      "question": "How many levers can we find and draw at home?",
+      "disciplines": "Levers · Machines",
+      "safety": "Soft, light loads and no sharp tools.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1072",
+      "title": "A treehouse lift",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-pulleys",
+        "science:SCI-FM-013"
+      ],
+      "question": "Can our model lift a basket with one finger?",
+      "disciplines": "Pulleys · Machines",
+      "safety": "A grown-up sets up any string or rope. Light loads, no loops and no climbing.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1073",
+      "title": "A cart that runs straight",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-wheel-and-axle",
+        "science:SCI-FM-007"
+      ],
+      "question": "What makes our cart roll furthest?",
+      "disciplines": "Wheels · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1074",
+      "title": "Two ramps, one step",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-ramps-as-machines",
+        "science:SCI-FM-013",
+        "math:X30"
+      ],
+      "question": "What do we gain and lose with a longer ramp?",
+      "disciplines": "Ramps · Trade-offs",
+      "safety": "Real ramps for people must follow building rules.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1075",
+      "title": "A gear display",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-gears",
+        "math:R05",
+        "science:SCI-FM-013"
+      ],
+      "question": "Can we make one wheel turn exactly twice as fast?",
+      "disciplines": "Gears · Counting",
+      "safety": "Use large, safe gears, and keep fingers out.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1076",
+      "title": "Wedges we live with",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-013",
+        "science:SCI-FM-011"
+      ],
+      "question": "How many wedges can we find in one room?",
+      "disciplines": "Shapes · Forces",
+      "safety": "No blades.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1077",
+      "title": "A platform that rises",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-screws",
+        "science:SCI-FM-013"
+      ],
+      "question": "How much does our platform rise with each turn?",
+      "disciplines": "Screws · Turning",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1078",
+      "title": "The smoothest truck",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-elasticity",
+        "science:SCI-EN-005"
+      ],
+      "question": "Which support keeps the most beads in the cup?",
+      "disciplines": "Springiness · Design",
+      "safety": "Use foam, folded paper or cloth, not metal springs.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1079",
+      "title": "A safe stopping place",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-010",
+        "science:SCI-FM-005"
+      ],
+      "question": "How long should the stopping place be for each cart?",
+      "disciplines": "Moving things · Safety",
+      "safety": "Small, light carts and soft stops.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1080",
+      "title": "A toy that wakes up",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-005",
+        "science:SCI-EN-004",
+        "making:P1-elasticity"
+      ],
+      "question": "Can we make a small toy move with a fold of card?",
+      "disciplines": "Stored energy · Toys",
+      "safety": "No launching things, no tight bands and nothing aimed at anyone.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1081",
+      "title": "An inventor's notebook",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-SI-018",
+        "science:SCI-FM-008"
+      ],
+      "question": "What did each of our gliders teach us?",
+      "disciplines": "Flight · Testing",
+      "safety": "Fly it gently indoors, away from faces.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1082",
+      "title": "A tiny building site",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-013",
+        "science:SCI-EN-002",
+        "making:P2-pulleys"
+      ],
+      "question": "Can one load travel from the ground to the roof using three machines?",
+      "disciplines": "Machines · Choosing",
+      "safety": "Models and light loads only.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1083",
+      "title": "The steadiest tower",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-triangles-in-frames",
+        "making:P2-foundations",
+        "math:G11"
+      ],
+      "question": "Which shape stands best with the same twelve sticks?",
+      "disciplines": "Structures · Shapes",
+      "safety": "Table-sized models, and no climbing.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1084",
+      "title": "A stopping chart",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-007",
+        "science:SCI-FM-010",
+        "science:SCI-FM-002"
+      ],
+      "question": "How far does our car travel before it stops on each surface?",
+      "disciplines": "Friction · Safety",
+      "safety": "Use toys only. Do not test real bicycles or skid.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1085",
+      "title": "A track that goes round",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-014",
+        "science:SCI-FM-005"
+      ],
+      "question": "What does our track need so that the car follows the bend?",
+      "disciplines": "Circles · Forces",
+      "safety": "Nothing swung on a string.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1086",
+      "title": "A seed laboratory",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-006",
+        "science:SCI-SI-009",
+        "science:SCI-SI-006"
+      ],
+      "question": "What do our seeds need before they wake up?",
+      "disciplines": "Seeds · Fair testing",
+      "safety": "Use clean soil and seeds that are safe to handle, and keep them away from toddlers.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1087",
+      "title": "A plant-care corner",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-009",
+        "science:SCI-LS-002",
+        "science:SCI-SI-006"
+      ],
+      "question": "How can we tell what a plant needs before we act?",
+      "disciplines": "Plants · Detective work",
+      "safety": "Do not keep adding water to wet soil.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1088",
+      "title": "A garden with good neighbours",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-EC-010",
+        "science:SCI-SI-015"
+      ],
+      "question": "What could we grow to welcome pollinators?",
+      "disciplines": "Flowers · Evidence",
+      "safety": "Do not disturb the insects.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1089",
+      "title": "A small watering system",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O43",
+        "science:SCI-ES-005",
+        "practical-life:CAND-LIF-006"
+      ],
+      "question": "Which way of watering loses least?",
+      "disciplines": "Farming · Water",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1090",
+      "title": "A museum of travelling seeds",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-LS-013",
+        "science:SCI-EC-010"
+      ],
+      "question": "How many ways can a seed travel?",
+      "disciplines": "Seeds · Evidence",
+      "safety": "Do not handle or eat unknown fruits.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1091",
+      "title": "The long journey of one meal",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O41",
+        "history:H2.2-E13",
+        "society:R3-social-roles"
+      ],
+      "question": "How many people can we find behind one plate of food?",
+      "disciplines": "Work · Connections · Gratitude",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1092",
+      "title": "A book of many families",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O48",
+        "relationships:CAND-REL-001"
+      ],
+      "question": "Can we make up four families and show how they care for each other?",
+      "disciplines": "Families · Care",
+      "safety": "Use families in stories. Nobody has to talk about their own.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1093",
+      "title": "A food atlas",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E17",
+        "history:H2.2-E13",
+        "history:H2.2-O34"
+      ],
+      "question": "Where in the world did our dinner begin?",
+      "disciplines": "Food · Geography · Culture",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1094",
+      "title": "Rules for a tiny community",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-governance",
+        "society:R3-social-norms"
+      ],
+      "question": "Can we write five rules and test them on made-up problems?",
+      "disciplines": "Fairness · Rules",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1095",
+      "title": "A model playground",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-human-rights"
+      ],
+      "question": "What would a playground need so that nobody has to go home?",
+      "disciplines": "Fairness · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1096",
+      "title": "A map of one day's work",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-social-roles",
+        "relationships:CAND-REL-011"
+      ],
+      "question": "Who does what in our made-up home, and how long does it take?",
+      "disciplines": "Work · Fairness",
+      "safety": "Use a made-up family.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1097",
+      "title": "One place, three times",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O19",
+        "history:H2.2-O20",
+        "history:H2.2-E03"
+      ],
+      "question": "Can we build a model of one place long ago, now and in the future?",
+      "disciplines": "Change · Places",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1098",
+      "title": "A welcome guide",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O38",
+        "relationships:CAND-REL-001",
+        "relationships:CAND-REL-005"
+      ],
+      "question": "What would we put in a book for someone who has just arrived?",
+      "disciplines": "Moving · Kindness",
+      "safety": "A story family, not a real one.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1099",
+      "title": "A new toy catalogue",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-social-norms",
+        "relationships:CAND-REL-011",
+        "society:R3-socialization"
+      ],
+      "question": "Can we arrange toys by what people love to do?",
+      "disciplines": "Fairness · Ideas",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1100",
+      "title": "Water for everyone",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-human-rights",
+        "society:R3-justice",
+        "relationships:CAND-REL-011"
+      ],
+      "question": "How would we plan a water place that nobody can be kept from?",
+      "disciplines": "Justice · History",
+      "safety": "A serious subject. Talk about it together, at your child's pace.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1101",
+      "title": "A pretend dig",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O10",
+        "history:H2.2-O13",
+        "history:H2.2-O11"
+      ],
+      "question": "What could someone learn about us from ten of our things?",
+      "disciplines": "Archaeology · Evidence",
+      "safety": "Use a pretend dig with safe objects.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1102",
+      "title": "Follow or ask?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-social-influence",
+        "society:R3-inference"
+      ],
+      "question": "Can we act out four scenes and decide what is wise in each?",
+      "disciplines": "People · Thinking",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1103",
+      "title": "Passed from hand to hand",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E19",
+        "relationships:CAND-REL-007",
+        "history:H2.2-O06"
+      ],
+      "question": "What has our family taught from one generation to the next?",
+      "disciplines": "Knowledge · Permission",
+      "safety": "Always ask before recording or sharing.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1104",
+      "title": "The journey of a wrapper",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "math:X34",
+        "practical-life:CAND-LIF-006"
+      ],
+      "question": "Where could this journey be made shorter?",
+      "disciplines": "Systems · Community",
+      "safety": "Count, but do not handle, the rubbish. Do not name neighbours.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1105",
+      "title": "A young researcher's survey",
+      "band": "6-9",
+      "conceptIds": [
+        "math:D02",
+        "math:D06",
+        "math:D27"
+      ],
+      "question": "What can we learn from ten answers, and what can we not?",
+      "disciplines": "Questions · Data",
+      "safety": "Ask people you know, and only if they are happy to answer. No names.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1106",
+      "title": "A playground constitution",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-governance",
+        "relationships:CAND-REL-011"
+      ],
+      "question": "Would our rules work on a very busy day?",
+      "disciplines": "Rules · Freedom",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1107",
+      "title": "A garden election",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-political-participation",
+        "society:R3-citizenship"
+      ],
+      "question": "How can we hold an election that feels fair even to those who lose?",
+      "disciplines": "Choosing · Responsibility",
+      "safety": "Use made-up candidates.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1108",
+      "title": "One room, two needs",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-moral-reasoning",
+        "relationships:CAND-REL-008"
+      ],
+      "question": "How could this room work for all twelve?",
+      "disciplines": "Fairness · Voting",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1109",
+      "title": "The island's book of rules",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-government",
+        "society:R3-power",
+        "society:R3-authority"
+      ],
+      "question": "Which five rules would keep everyone safe and free?",
+      "disciplines": "Laws · Power",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1110",
+      "title": "Who does what in our town?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "society:R3-citizenship"
+      ],
+      "question": "Can we draw a map of who looks after which shared things?",
+      "disciplines": "Community · Services",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1111",
+      "title": "A town budget",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-resource-allocation",
+        "math:N32",
+        "math:X30",
+        "practical-life:CAND-LIF-008"
+      ],
+      "question": "Can three people agree on how to spend 100 tokens?",
+      "disciplines": "Choices · Number",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1112",
+      "title": "The case of the open question",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-inference",
+        "society:R3-testimony",
+        "society:R3-justice"
+      ],
+      "question": "How can we look into something without blaming anyone too soon?",
+      "disciplines": "Evidence · Fairness",
+      "safety": "Use a made-up story, and never accuse a real person.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1113",
+      "title": "A truly welcoming library",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "relationships:CAND-REL-011",
+        "society:R3-human-rights"
+      ],
+      "question": "What would our library have so that the sign is true?",
+      "disciplines": "Fairness · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1114",
+      "title": "A shared money box",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "society:R3-resource-allocation",
+        "practical-life:CAND-LIF-008"
+      ],
+      "question": "Can we run a pretend fund and show everyone how it was spent?",
+      "disciplines": "Sharing · Money",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1115",
+      "title": "A town meeting",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-governance",
+        "practical-life:CAND-LIF-010",
+        "math:X30"
+      ],
+      "question": "Can we write a plan that the shopkeepers and the neighbours could both accept?",
+      "disciplines": "Laws · Different views",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1116",
+      "title": "A river agreement",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O43",
+        "relationships:CAND-REL-008",
+        "society:R3-resource-allocation"
+      ],
+      "question": "Can two teams agree on a fair way to share one jug?",
+      "disciplines": "Sharing · Water",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1117",
+      "title": "The children's plan",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-human-rights",
+        "society:R3-political-participation"
+      ],
+      "question": "What would a park look like if children helped to plan it?",
+      "disciplines": "Rights · Listening",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1118",
+      "title": "Stop and check",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-testimony",
+        "society:R3-inference"
+      ],
+      "question": "Can we make a poster that helps people pause before they share?",
+      "disciplines": "Truth · Messages",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1119",
+      "title": "A forest plan",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O46",
+        "history:H2.2-O42",
+        "society:R3-conflict-resolution"
+      ],
+      "question": "How could a forest be cared for with the people who live beside it?",
+      "disciplines": "Nature · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1120",
+      "title": "The quiet agreement",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-conflict-resolution",
+        "relationships:CAND-REL-003",
+        "relationships:CAND-REL-009"
+      ],
+      "question": "Can two people work out an answer that neither had at the start?",
+      "disciplines": "Peace · Listening",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1121",
+      "title": "A meeting of the oceans",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O41",
+        "history:H2.2-O46",
+        "relationships:CAND-REL-008"
+      ],
+      "question": "What would four countries promise one another?",
+      "disciplines": "Oceans · Cooperation",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1122",
+      "title": "A map that works",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E10",
+        "history:H2.2-E11",
+        "history:H2.2-E09",
+        "math:G01"
+      ],
+      "question": "Can a person who has never been there find the treasure?",
+      "disciplines": "Maps · Symbols",
+      "safety": "Use a made-up house, not your address.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1123",
+      "title": "One room, three ways",
+      "band": "6-9",
+      "conceptIds": [
+        "math:G17",
+        "history:H2.2-E10",
+        "math:G04"
+      ],
+      "question": "Can we draw the same model from the top, the front and the side?",
+      "disciplines": "Shapes · Views",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1124",
+      "title": "Our street, shrunk",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O28",
+        "math:M36",
+        "math:R32"
+      ],
+      "question": "If one centimetre stands for ten steps, what does our map look like?",
+      "disciplines": "Scale · Measuring",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1125",
+      "title": "An orange-peel world",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E10",
+        "math:G14",
+        "history:H2.2-O28"
+      ],
+      "question": "Which parts of our world changed when we made it flat?",
+      "disciplines": "Globes · Maps",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1126",
+      "title": "A land made of clay",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O32",
+        "history:H2.2-O31"
+      ],
+      "question": "Where would you build a house on our model, and where would you not?",
+      "disciplines": "Water · Land",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1127",
+      "title": "A map made of counters",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O37",
+        "history:H2.2-E15",
+        "math:D15"
+      ],
+      "question": "What can a map with dots show us that a list of numbers cannot?",
+      "disciplines": "People · Maps · Number",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1128",
+      "title": "Two rain calendars",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-007",
+        "history:H2.2-O34",
+        "math:D11"
+      ],
+      "question": "How different is the rainy year in two places we know?",
+      "disciplines": "Monsoon · Maps",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1129",
+      "title": "The best place for a school",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O40",
+        "history:H2.2-O36",
+        "math:X30"
+      ],
+      "question": "How can we explain our choice to someone who disagrees?",
+      "disciplines": "Choosing · Maps",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1130",
+      "title": "A beach in a tray",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O33",
+        "science:SCI-ES-004",
+        "history:H2.2-O36"
+      ],
+      "question": "What slows our sand down, and what makes it worse?",
+      "disciplines": "Coasts · Change",
+      "safety": "Use a tray at home. Keep back from real waves.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1131",
+      "title": "A crop atlas",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O34",
+        "history:H2.2-E13",
+        "history:H2.2-O35"
+      ],
+      "question": "Which crops would grow well where we live?",
+      "disciplines": "Farming · Places",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1132",
+      "title": "The story of one river",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O32",
+        "science:SCI-EC-012",
+        "history:H2.2-O43"
+      ],
+      "question": "What would the river say about each place it passes?",
+      "disciplines": "Rivers · Connections",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1133",
+      "title": "An atlas of one word",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E17",
+        "history:H2.2-O25"
+      ],
+      "question": "How does one word change as we cross the country?",
+      "disciplines": "Languages · Maps",
+      "safety": "No place has only one kind of person.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1134",
+      "title": "Near and far",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E14",
+        "math:G26",
+        "math:M37"
+      ],
+      "question": "What would a map look like if it showed minutes instead of kilometres?",
+      "disciplines": "Distance · Journeys",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1135",
+      "title": "Then and now, from above",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O40",
+        "history:H2.2-E03",
+        "history:H2.2-O11"
+      ],
+      "question": "What questions do two pictures of one place leave us with?",
+      "disciplines": "Change · Evidence",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1136",
+      "title": "A world clock",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-012",
+        "math:M28",
+        "history:H2.2-E08"
+      ],
+      "question": "What are children doing in four places at this very minute?",
+      "disciplines": "Earth · Time",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-J-1137",
+      "title": "Two plans for one place",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O40",
+        "history:H2.2-O46",
+        "science:SCI-EC-012"
+      ],
+      "question": "Which plan would a family choose, and which would a frog?",
+      "disciplines": "Planning · Nature",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
     }
   ]
 }
