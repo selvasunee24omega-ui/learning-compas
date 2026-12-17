@@ -1,0 +1,1115 @@
+{
+  "status": "draft",
+  "purpose": "Maths-shaped questions and things to try for the LLC-45 pilot maths concepts, replacing generic science-style prompts in founder preview. Drafted by Claude; founder review pending.",
+  "records": [
+    {
+      "id": "mathset:N18",
+      "topic": "place value",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:N18",
+      "label": "Place value",
+      "answer": "A digit’s value depends on where it sits. In 47 the 4 stands for four tens (forty) and the 7 for seven ones. Ten ones can always be swapped for one ten, so 47 can also be 3 tens and 17 ones: the amount stays the same.",
+      "misconception": "The 4 in 47 is ‘just four’, or a number can only be split one way.",
+      "vocabulary": [
+        "tens",
+        "ones",
+        "digit",
+        "place value",
+        "exchange"
+      ],
+      "tryTogether": "Bundle 34 sticks or matchsticks into tens with a rubber band. How many bundles and how many loose? Then undo one bundle: is it still 34?",
+      "questions": [
+        {
+          "text": "How could we show this number with bundles of ten and loose sticks?",
+          "practice": "LTP-07",
+          "purpose": "Build it with your hands",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "handsOn": true,
+          "focus": [
+            "tens",
+            "ones",
+            "digit",
+            "hundreds",
+            "place"
+          ]
+        },
+        {
+          "text": "What does each digit stand for in this number?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath the digits",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "tens",
+            "ones",
+            "digit",
+            "hundreds",
+            "place"
+          ]
+        },
+        {
+          "text": "If we open one bundle of ten, is it still the same number?",
+          "practice": "LTP-04",
+          "purpose": "Imagine it another way",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "tens",
+            "ones",
+            "digit",
+            "hundreds",
+            "place"
+          ]
+        },
+        {
+          "text": "Where do we see tens and ones at home, like rupee notes and coins?",
+          "practice": "LTP-05",
+          "purpose": "Connect to everyday life",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "tens",
+            "ones",
+            "digit",
+            "hundreds",
+            "place"
+          ]
+        },
+        {
+          "text": "What would change if we swapped the two digits around?",
+          "practice": "LTP-04",
+          "purpose": "Imagine possibilities",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "tens",
+            "ones",
+            "digit",
+            "hundreds",
+            "place"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathset:N58",
+      "topic": "fractions",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:N58",
+      "label": "Fractions",
+      "answer": "A fraction names equal parts of one whole. Half means the whole is shared into two equal parts; a quarter means four equal parts. The parts must be equal in amount, though not always the same shape, and more pieces means each piece is smaller.",
+      "misconception": "Any two pieces are halves, or a quarter is bigger than a half because 4 is bigger than 2.",
+      "vocabulary": [
+        "half",
+        "quarter",
+        "equal parts",
+        "whole"
+      ],
+      "tryTogether": "Fold two identical paper rectangles: one into halves, one into quarters, in different ways. Lay the pieces on top of each other to compare.",
+      "questions": [
+        {
+          "text": "What is the whole thing we are sharing here?",
+          "practice": "LTP-01",
+          "purpose": "Notice the whole",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "half",
+            "halves",
+            "quarter",
+            "quarters",
+            "fraction",
+            "share",
+            "equal"
+          ]
+        },
+        {
+          "text": "How could we check that the two parts are really equal?",
+          "practice": "LTP-07",
+          "purpose": "Test it",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "half",
+            "halves",
+            "quarter",
+            "quarters",
+            "fraction",
+            "share",
+            "equal"
+          ]
+        },
+        {
+          "text": "Which is bigger, a half or a quarter of the same roti, and why?",
+          "practice": "LTP-02",
+          "purpose": "Trace your thinking",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "half",
+            "halves",
+            "quarter",
+            "quarters",
+            "fraction",
+            "share",
+            "equal"
+          ]
+        },
+        {
+          "text": "Can two halves look different and still be halves?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "half",
+            "halves",
+            "quarter",
+            "quarters",
+            "fraction",
+            "share",
+            "equal"
+          ]
+        },
+        {
+          "text": "Where else do we share things into equal parts?",
+          "practice": "LTP-05",
+          "purpose": "Connect to everyday life",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "half",
+            "halves",
+            "quarter",
+            "quarters",
+            "fraction",
+            "share",
+            "equal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathset:N41",
+      "topic": "equal groups",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:N41",
+      "label": "Equal groups",
+      "answer": "When every group has the same number, we can count by groups instead of one by one. 3 groups of 4 is 4 + 4 + 4, which is 12, and we can write it as 3 × 4. Arranging the groups in rows makes an array, which shows the same total at a glance.",
+      "misconception": "Groups do not need to be equal, or 3 groups of 4 and 4 groups of 3 must give different totals.",
+      "vocabulary": [
+        "equal groups",
+        "rows",
+        "altogether",
+        "times",
+        "array"
+      ],
+      "tryTogether": "Arrange four plates with three objects each. How could you find the total? Then lay them out as rows and columns.",
+      "questions": [
+        {
+          "text": "Can we lay out the groups with real things and count them?",
+          "practice": "LTP-07",
+          "purpose": "Build it with your hands",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "handsOn": true,
+          "focus": [
+            "group",
+            "groups",
+            "row",
+            "rows",
+            "times",
+            "each",
+            "altogether"
+          ]
+        },
+        {
+          "text": "Is there a faster way to count than one by one?",
+          "practice": "LTP-02",
+          "purpose": "Trace your thinking",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "group",
+            "groups",
+            "row",
+            "rows",
+            "times",
+            "each",
+            "altogether"
+          ]
+        },
+        {
+          "text": "How can we check that every group has the same number?",
+          "practice": "LTP-01",
+          "purpose": "Notice closely",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "group",
+            "groups",
+            "row",
+            "rows",
+            "times",
+            "each",
+            "altogether"
+          ]
+        },
+        {
+          "text": "What if each group had one more?",
+          "practice": "LTP-04",
+          "purpose": "Imagine possibilities",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "group",
+            "groups",
+            "row",
+            "rows",
+            "times",
+            "each",
+            "altogether"
+          ]
+        },
+        {
+          "text": "Would 4 groups of 3 give the same total as 3 groups of 4?",
+          "practice": "LTP-07",
+          "purpose": "Test an idea",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "group",
+            "groups",
+            "row",
+            "rows",
+            "times",
+            "each",
+            "altogether"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathset:M11",
+      "topic": "length",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:M11",
+      "label": "Length",
+      "answer": "Length is how far it is from one end to the other. We can compare two things directly by lining up their ends, or measure each with the same unit, such as hand spans or centimetres on a ruler starting from zero.",
+      "misconception": "The ruler’s edge is always zero, or a longer-looking thing is longer even when the ends are not lined up.",
+      "vocabulary": [
+        "length",
+        "longer",
+        "shorter",
+        "measure",
+        "centimetre"
+      ],
+      "tryTogether": "Which ribbon is longer, and how much longer? Compare them directly, then measure with a ruler starting at the zero mark.",
+      "questions": [
+        {
+          "text": "How could we find out which one is longer?",
+          "practice": "LTP-07",
+          "purpose": "Try and discover",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "handsOn": true,
+          "focus": [
+            "long",
+            "longer",
+            "tall",
+            "taller",
+            "wide",
+            "measure",
+            "length"
+          ]
+        },
+        {
+          "text": "Where should we start measuring from, and why?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "long",
+            "longer",
+            "tall",
+            "taller",
+            "wide",
+            "measure",
+            "length"
+          ]
+        },
+        {
+          "text": "What could we use to measure if we had no ruler?",
+          "practice": "LTP-04",
+          "purpose": "Imagine possibilities",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "long",
+            "longer",
+            "tall",
+            "taller",
+            "wide",
+            "measure",
+            "length"
+          ]
+        },
+        {
+          "text": "Why might two people get different answers with hand spans?",
+          "practice": "LTP-08",
+          "purpose": "Through other eyes",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "long",
+            "longer",
+            "tall",
+            "taller",
+            "wide",
+            "measure",
+            "length"
+          ]
+        },
+        {
+          "text": "How much longer is one than the other?",
+          "practice": "LTP-02",
+          "purpose": "Trace your thinking",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "long",
+            "longer",
+            "tall",
+            "taller",
+            "wide",
+            "measure",
+            "length"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathset:M27",
+      "topic": "duration",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:M27",
+      "label": "Duration",
+      "answer": "Duration is how much time passes from the start of something to its end. We can measure it with a clock or timer in minutes and hours, or compare it with something we know, like how long a song lasts.",
+      "misconception": "Something that feels long took a long time, or the time on the clock is the same as how long something took.",
+      "vocabulary": [
+        "minutes",
+        "hours",
+        "start",
+        "end",
+        "how long"
+      ],
+      "tryTogether": "Guess how long it takes to put on your shoes, then time it with a timer. How close was the guess?",
+      "questions": [
+        {
+          "text": "Before we time it, how long do you guess it will take?",
+          "practice": "LTP-03",
+          "purpose": "Find your wonder",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "long",
+            "take",
+            "minutes",
+            "hours",
+            "time",
+            "takes"
+          ]
+        },
+        {
+          "text": "How could we measure the time from start to finish?",
+          "practice": "LTP-07",
+          "purpose": "Try and discover",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "long",
+            "take",
+            "minutes",
+            "hours",
+            "time",
+            "takes"
+          ]
+        },
+        {
+          "text": "Why might waiting feel longer than playing, even for the same time?",
+          "practice": "LTP-10",
+          "purpose": "Listen within",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "long",
+            "take",
+            "minutes",
+            "hours",
+            "time",
+            "takes"
+          ]
+        },
+        {
+          "text": "What could make it take less time, or more?",
+          "practice": "LTP-04",
+          "purpose": "Imagine possibilities",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "long",
+            "take",
+            "minutes",
+            "hours",
+            "time",
+            "takes"
+          ]
+        },
+        {
+          "text": "What else takes about the same time?",
+          "practice": "LTP-05",
+          "purpose": "Make connections",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "long",
+            "take",
+            "minutes",
+            "hours",
+            "time",
+            "takes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathset:D07",
+      "topic": "tally and frequency",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:D07",
+      "label": "Tally and frequency",
+      "answer": "A tally is a quick way to keep count: one mark for each thing, with every fifth mark crossing the four before it, so we can count in fives. Choosing clear groups first, and counting each thing only once, makes the count trustworthy.",
+      "misconception": "It does not matter if something is counted twice, or the tally marks don’t need groups.",
+      "vocabulary": [
+        "tally",
+        "count",
+        "group of five",
+        "total",
+        "how many"
+      ],
+      "tryTogether": "Choose a small area to watch. Decide on two or three groups first (for example crows, pigeons, other birds), then tally each one you see, in groups of five.",
+      "questions": [
+        {
+          "text": "What groups should we count, so each thing fits in just one?",
+          "practice": "LTP-01",
+          "purpose": "Notice and sort",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "tally",
+            "count",
+            "keep",
+            "how many times"
+          ]
+        },
+        {
+          "text": "How could we make sure we don’t count the same one twice?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "tally",
+            "count",
+            "keep",
+            "how many times"
+          ]
+        },
+        {
+          "text": "Why might we cross every fifth mark?",
+          "practice": "LTP-02",
+          "purpose": "Trace your thinking",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "tally",
+            "count",
+            "keep",
+            "how many times"
+          ]
+        },
+        {
+          "text": "Which group had the most, and did that surprise you?",
+          "practice": "LTP-09",
+          "purpose": "Revisit your understanding",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "tally",
+            "count",
+            "keep",
+            "how many times"
+          ]
+        },
+        {
+          "text": "Would we get the same count at a different time of day?",
+          "practice": "LTP-04",
+          "purpose": "Imagine possibilities",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "tally",
+            "count",
+            "keep",
+            "how many times"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathset:R02",
+      "topic": "doubling and halving",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:R02",
+      "label": "Doubling and halving",
+      "answer": "Doubling means making two of the same amount; halving means sharing into two equal amounts. In a recipe, to feed twice as many people we double every ingredient, so the mixture stays the same. Adding the same amount to each ingredient would change the taste.",
+      "misconception": "Adding one more of everything is the same as doubling.",
+      "vocabulary": [
+        "double",
+        "half",
+        "twice as much",
+        "same mixture"
+      ],
+      "tryTogether": "A cold recipe serves two with one cup curd and two spoons water. What changes for four? Double both with adult measuring support.",
+      "questions": [
+        {
+          "text": "If we cook for twice as many people, what should happen to each ingredient?",
+          "practice": "LTP-02",
+          "purpose": "Trace your thinking",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "double",
+            "doubling",
+            "twice",
+            "half",
+            "recipe",
+            "more"
+          ]
+        },
+        {
+          "text": "What would happen if we added just one more spoon of everything?",
+          "practice": "LTP-04",
+          "purpose": "Imagine possibilities",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "double",
+            "doubling",
+            "twice",
+            "half",
+            "recipe",
+            "more"
+          ]
+        },
+        {
+          "text": "How could we check the doubled recipe tastes the same?",
+          "practice": "LTP-07",
+          "purpose": "Try and discover",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "double",
+            "doubling",
+            "twice",
+            "half",
+            "recipe",
+            "more"
+          ]
+        },
+        {
+          "text": "What is half of this amount, and how could we show it?",
+          "practice": "LTP-06",
+          "purpose": "Look beneath",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "double",
+            "doubling",
+            "twice",
+            "half",
+            "recipe",
+            "more"
+          ]
+        },
+        {
+          "text": "Where else do we double or halve things?",
+          "practice": "LTP-05",
+          "purpose": "Make connections",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "double",
+            "doubling",
+            "twice",
+            "half",
+            "recipe",
+            "more"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathset:M34",
+      "topic": "cost and change",
+      "terms": [],
+      "source": "Claude-drafted maths question set for ages 6–9, built on the LLC-45 pilot encounters (founder review pending)",
+      "status": "draft",
+      "attachTo": "math:M34",
+      "label": "Cost and change",
+      "answer": "Cost is what something takes to buy; change is what comes back when we pay with more than the cost. If a notebook costs ₹30 and we pay ₹50, we get ₹20 back. Choosing well means comparing cost with how useful and long-lasting something is, and sometimes deciding not to buy.",
+      "misconception": "The cheapest thing is always the best choice.",
+      "vocabulary": [
+        "rupees",
+        "cost",
+        "change",
+        "budget",
+        "save"
+      ],
+      "tryTogether": "Imagine two same-size notebooks costing ₹30 and ₹45, with a pretend ₹60 to spend. Which would you choose and why? Use play coins to work out the change.",
+      "safety": "Use pretend amounts only; no real family finances.",
+      "questions": [
+        {
+          "text": "If we pay with more than it costs, how much should come back?",
+          "practice": "LTP-02",
+          "purpose": "Trace your thinking",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "start": true,
+          "focus": [
+            "rupees",
+            "change",
+            "cost",
+            "costs",
+            "price",
+            "buy",
+            "money"
+          ]
+        },
+        {
+          "text": "How could we work it out with play coins?",
+          "practice": "LTP-07",
+          "purpose": "Try and discover",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "handsOn": true,
+          "focus": [
+            "rupees",
+            "change",
+            "cost",
+            "costs",
+            "price",
+            "buy",
+            "money"
+          ]
+        },
+        {
+          "text": "Why might the cheaper one not always be the better choice?",
+          "practice": "LTP-08",
+          "purpose": "Through other eyes",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "rupees",
+            "change",
+            "cost",
+            "costs",
+            "price",
+            "buy",
+            "money"
+          ]
+        },
+        {
+          "text": "What else could we do with the money we don’t spend?",
+          "practice": "LTP-04",
+          "purpose": "Imagine possibilities",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "rupees",
+            "change",
+            "cost",
+            "costs",
+            "price",
+            "buy",
+            "money"
+          ]
+        },
+        {
+          "text": "How would a shopkeeper check the change is right?",
+          "practice": "LTP-08",
+          "purpose": "Through other eyes",
+          "followUps": [
+            {
+              "when": "They give an answer",
+              "ask": "How did you work that out?"
+            },
+            {
+              "when": "They say they don’t know",
+              "ask": "Shall we try it with real things first?"
+            }
+          ],
+          "focus": [
+            "rupees",
+            "change",
+            "cost",
+            "costs",
+            "price",
+            "buy",
+            "money"
+          ]
+        }
+      ]
+    }
+  ]
+}

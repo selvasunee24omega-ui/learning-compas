@@ -14,7 +14,10 @@
     "import:language": "node scripts/import-notion-language.mjs",
     "import:history": "node scripts/import-notion-history.mjs",
     "import:society": "node scripts/import-notion-society.mjs",
-    "import:making": "node scripts/import-notion-making.mjs"
+    "import:making": "node scripts/import-notion-making.mjs",
+    "build:concept-base": "node scripts/build-concept-base.mjs",
+    "check:packs": "node scripts/wonder-pack-check.mjs",
+    "build:explore-atlas": "node scripts/build-explore-atlas.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",

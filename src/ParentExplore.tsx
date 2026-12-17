@@ -6,6 +6,7 @@ import { VerifiedVisual } from './VerifiedVisual'
 import verifiedToolkit from 'virtual:compass-toolkit'
 import type { BrowseNode } from './question-led/browseRegistry'
 import type { ResourceKind } from './pedagogy'
+import { exploreConcepts, type ConceptBase } from './concept-base'
 
 const doorwayIcons = { everyday:House, domains:BookOpen, interests:Compass, experiences:FolderOpen }
 const resourceLabels: Record<ResourceKind, string> = {
@@ -56,7 +57,38 @@ function ConceptResources({ node }: {node: BrowseNode}) {
   </section>
 }
 
-export function ParentExplore({ id }: {id?: string}) {
+// Inner topics: the Knowledge Atlas concepts behind a heading (founder preview, candidate links).
+function AtlasTopics({ path, onWonder }: { path: BrowseNode[]; onWonder?: (words: string, context: string) => void }) {
+  const node = path.at(-1)!
+  const own = exploreConcepts(node.id)
+  const inherited = !own?.concepts.length ? [...path].reverse().slice(1).map(n => exploreConcepts(n.id)).find(x => x?.concepts.length) : undefined
+  const found = own?.concepts.length ? own : inherited
+  const [all, setAll] = useState(false)
+  if (!found) return null
+  const shown = all ? found.concepts : found.concepts.slice(0, 12)
+  const where = path.map(n => n.label).join(' › ')
+  return <section className="atlas-topics" aria-labelledby="atlas-topics-title">
+    <h2 id="atlas-topics-title">{inherited ? 'In this part of the Knowledge Atlas' : 'Inside ' + node.label}</h2>
+    <p className="draft-label">Founder preview · draft links to the Knowledge Atlas, not yet reviewed</p>
+    {inherited && <p className="step-hint">No concept is linked to {node.label} itself yet. These belong to the wider heading.</p>}
+    <ul className="atlas-topic-list">{shown.map(c => <AtlasTopic key={c.conceptId} concept={c} where={where} onWonder={onWonder}/>)}</ul>
+    {shown.length < found.concepts.length && <button type="button" className="text-link" onClick={() => setAll(true)}>Show all {found.concepts.length}</button>}
+  </section>
+}
+function AtlasTopic({ concept, where, onWonder }: { concept: ConceptBase; where: string; onWonder?: (words: string, context: string) => void }) {
+  const question = concept.questions[0]?.text
+  const about = concept.offering69 ?? concept.understanding ?? concept.answer
+  return <li><details>
+    <summary>{concept.label[0].toUpperCase() + concept.label.slice(1)}</summary>
+    {about && <p>{about}</p>}
+    {concept.questions.length > 0 && <ul className="atlas-questions">{concept.questions.slice(0, 3).map(q => <li key={q.text}>{q.text}</li>)}</ul>}
+    {concept.encounter && <p className="step-hint">To try: {concept.encounter}</p>}
+    {!about && !concept.questions.length && <p className="step-hint">The Atlas holds this concept, but its teaching record is not written yet.</p>}
+    {onWonder && <button type="button" className="text-link" onClick={() => onWonder(question ?? concept.label, 'Began: Explore › ' + where + ' › ' + concept.label + '\nAtlas concept: ' + concept.conceptId)}>Explore this as a wonder</button>}
+  </details></li>
+}
+
+export function ParentExplore({ id, onWonder }: {id?: string; onWonder?: (words: string, context: string) => void}) {
   const [query,setQuery] = useState('')
   const heading = useRef<HTMLHeadingElement>(null)
   const expanded = useRef(new Set<string>())
@@ -106,6 +138,7 @@ export function ParentExplore({ id }: {id?: string}) {
           <ul>{child.children.map(item => <li key={item.id}><a href={href(item.id)}>{item.label}</a></li>)}</ul>
         </details>
       : <a className="browse-leaf" key={child.id} href={href(child.id)}>{child.label}</a>)}
+    {node && <AtlasTopics key={node.id} path={path} onWonder={onWonder}/>}
     {node && (!node.children?.length || node.conceptIds?.length) && <ConceptResources node={node}/>}
     {id && !node && <a className="text-link" href={href()}>See all exploration pathways</a>}
   </section>

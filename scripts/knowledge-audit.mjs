@@ -1,0 +1,75 @@
+// Knowledge coverage audit (founder request, 16 Dec 2026). For every Explore doorway and Knowledge Atlas domain:
+// are headings linked to concepts, and does each concept have questions, vocabulary and connections? Then runs the
+// inquiry engine on each concept's own question (or a plain question built from its label) and checks what comes back.
+// Writes docs/KNOWLEDGE_COVERAGE.md. Run after `npm run compile:content`.
+import { readFileSync, writeFileSync } from 'node:fs'
+import { composeQuestionCollection } from '../.inquiry-test/question-led/questionCollection.js'
+import * as D from '../.inquiry-test/question-led/draftKnowledge.js'
+
+const load = f => JSON.parse(readFileSync(new URL('../content/staging/' + f, import.meta.url)))
+const gen = f => JSON.parse(readFileSync(new URL('../content/generated/' + f, import.meta.url)))
+const drafts = D.attachQuestionSets(D.withPilotEncounters(D.withAliasCandidates([...D.scienceDraftConcepts({
+  concepts: load('science-concepts-v1.json'), inquiry: load('science-inquiry-consolidated-v1.json'),
+  vocabulary: load('science-parent-vocabulary-consolidated-v1.json'), teaching: load('science-teaching-records-v1.json'),
+  pedagogy: load('science-pedagogy-context-candidates.json'),
+}), ...D.mathDraftConcepts(load('math-v1.json'), D.mathDraftNames(load('math-concept-drafts.json'))), ...D.registryDraftConcepts(load('notion-inquiry-registry.json')),
+  ...D.founderEncounterConcepts(load('founder-encounter-candidates.json')), ...D.founderEncounterConcepts(load('math-question-sets.json')),
+  ...D.languageDraftConcepts(load('notion-language-6-9.json'), load('language-question-candidates.json')), ...D.historyDraftConcepts(load('notion-history-6-9.json')),
+  ...D.candidateQuestionConcepts(load('rel-inr-lif-question-candidates.json')), ...D.societyDraftConcepts(load('notion-society-6-9.json')),
+  ...D.makingDraftConcepts(load('notion-making-6-9.json'))], load('everyday-alias-candidates.json')), load('llc45-pilot-review-manifest.json'), load('llc45-pilot-encounter-terms.json')))
+
+const base = gen('concept-base.json').records, atlas = gen('explore-atlas.json').links
+const nav = readFileSync(new URL('../src/parent-navigation.ts', import.meta.url), 'utf8')
+const labels = {}, parents = new Set()
+for (const m of nav.matchAll(/"id":"([^"]+)","label":"([^"]+)"(,"children")?/g)) { labels[m[1]] = m[2]; if (m[3]) parents.add(m[1]) }
+const inExplore = new Set(Object.values(atlas).flatMap(l => l.conceptIds))
+
+// Words that only fit the natural sciences; a maths, arts, history or language page should not lead with them.
+const scienceOnly = /cannot see|safely check|what might be happening|how do you think it happens/i
+const ns = id => id.split(':')[0]
+const domainName = { science: 'Science (nature and physical world)', math: 'Mathematics', history: 'History, geography & culture', language: 'Language & literature',
+  art: 'Visual arts', craft: 'Craft', music: 'Music', movement: 'Movement & dance', theatre: 'Theatre', making: 'Making & technology', society: 'Society, ethics & service',
+  relationships: 'Relationships & Compassionate Communication', 'self-inquiry': 'Self-inquiry & inner awareness', 'practical-life': 'Practical life & financial literacy' }
+
+const rows = [], problems = []
+for (const [prefix, name] of Object.entries(domainName)) {
+  const cs = base.filter(c => ns(c.conceptId) === prefix)
+  let resolved = 0, sameDomain = 0, scienceWords = 0, empty = 0
+  for (const c of cs) {
+    const ask = c.questions[0]?.text ?? `Can we find out about ${c.label.toLowerCase()} together?`
+    const r = composeQuestionCollection(ask, drafts, 'draft-preview')
+    if (r.status !== 'collection') { if (r.status === 'gap') empty++; continue }
+    resolved++
+    if (ns(r.concept.conceptId) === prefix || r.concept.conceptId.startsWith('encounter:') || r.concept.conceptId.startsWith('mathset:')) sameDomain++
+    const lead = r.questions.slice(0, 3).map(q => q.prompt)
+    if (prefix !== 'science' && lead.some(q => scienceOnly.test(q))) { scienceWords++; if (problems.length < 60) problems.push(`${name} · ${c.label}: “${ask}” → ${lead.join(' / ')}`) }
+  }
+  const has = f => cs.filter(f).length
+  rows.push({ name, n: cs.length, explore: has(c => inExplore.has(c.conceptId)), q: has(c => c.questions.length), v: has(c => c.vocabulary.terms.length),
+    conn: has(c => c.supports.length || c.supportedBy.length || c.related?.length || inExplore.has(c.conceptId)), und: has(c => c.understanding || c.offering69), resolved, sameDomain, scienceWords })
+}
+const leaves = d => Object.keys(labels).filter(id => id.startsWith(d + ':') && !parents.has(id))
+const doors = ['domains', 'everyday', 'interests', 'experiences'].map(d => ({ d, n: leaves(d).length, linked: leaves(d).filter(id => atlas[id]?.conceptIds.length).length,
+  drafted: leaves(d).filter(id => /by Claude/.test(atlas[id]?.basis ?? '')).length }))
+const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '–'
+const md = `# Knowledge coverage audit
+
+Generated by \`scripts/knowledge-audit.mjs\` on ${new Date().toISOString().slice(0, 10)}. Draft knowledge, founder preview only.
+
+## Explore headings linked to the Knowledge Atlas
+
+| Doorway | Leaf headings | Linked | Linked by Claude's related-concept match (draft) |
+| --- | --- | --- | --- |
+${doors.map(x => `| ${x.d} | ${x.n} | ${x.linked} (${pct(x.linked, x.n)}) | ${x.drafted} |`).join('\n')}
+
+## Concept pages by domain
+
+Questions, vocabulary and the teaching note come from the founder's Notion registries. Connections count Atlas relationships, cross-domain matrix links, or headings shared in Explore. The engine columns type each concept's own first registry question (or "Can we find out about ⟨label⟩ together?") as if a family had asked it with no context. Many registry questions lean on something in front of the child ("these surfaces", "this leaf"), so a low figure there means the words alone do not name the concept, not that its page is empty: a page opened from Explore always stays on its own concept and uses its own questions, or domain-shaped starters when it has none. \`tests/domain-inquiry.test.mjs\` checks 31 everyday questions, at least one per domain.
+
+| Domain | Concepts | In Explore | Own questions | Vocabulary | Connections | Teaching note | Engine answered | Stayed in domain | Lead questions in science wording |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+${rows.map(r => `| ${r.name} | ${r.n} | ${pct(r.explore, r.n)} | ${pct(r.q, r.n)} | ${pct(r.v, r.n)} | ${pct(r.conn, r.n)} | ${pct(r.und, r.n)} | ${pct(r.resolved, r.n)} | ${pct(r.sameDomain, r.resolved)} | ${r.scienceWords} |`).join('\n')}
+
+${problems.length ? `## Typed questions that land on a science concept\n\nThese read as science when typed alone; the engine routes them to the science concept and asks its questions. Opened from Explore, each stays on its own page.\n\n${problems.map(p => '- ' + p).join('\n')}\n` : '## Pages still leading with science wording\n\nNone.\n'}`
+writeFileSync(new URL('../docs/KNOWLEDGE_COVERAGE.md', import.meta.url), md)
+console.log(md)

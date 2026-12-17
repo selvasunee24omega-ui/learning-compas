@@ -1,0 +1,148 @@
+{
+  "schema": "llc.pbl-sources/1",
+  "checkedOn": "2026-12-16",
+  "checkedBy": "Claude (from each organisation's published terms; not legal advice)",
+  "note": "How Living Learning Compass may use each candidate source for problem- and project-based learning. 'link' = point families to the page on the source's own site; 'adapt' = copy or rewrite its content into LLC; 'ai' = feed its content to an AI system. LLC's own commercial status decides several rows: a paid product needs written permission from every source marked noncommercial.",
+  "records": [
+    {
+      "id": "nasa",
+      "name": "NASA STEM",
+      "url": "https://www.nasa.gov/learning-resources/",
+      "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rights": "US government works are generally not copyrighted; educational and informational use allowed without permission. Third-party items marked copyright excluded; no use of the NASA name or logo implying endorsement.",
+      "link": "yes",
+      "adapt": "yes, credit NASA; check each item for a third-party copyright mark",
+      "ai": "yes for NASA-authored items",
+      "status": "usable",
+      "hosts": [
+        "nasa.gov",
+        "climatekids.nasa.gov",
+        "science.nasa.gov",
+        "spaceplace.nasa.gov"
+      ],
+      "linkAllowed": true
+    },
+    {
+      "id": "globe",
+      "name": "GLOBE Program",
+      "url": "https://www.globe.gov/",
+      "terms": "https://globe.gov/about/privacy/terms-of-use",
+      "rights": "Materials may be used for non-commercial, non-profit research or educational purposes without fee; some materials carry their own terms.",
+      "link": "yes",
+      "adapt": "non-commercial educational use only; check each item's own terms",
+      "ai": "unclear: ask",
+      "status": "usable if LLC stays non-commercial",
+      "hosts": [
+        "globe.gov",
+        "observer.globe.gov"
+      ],
+      "linkAllowed": true
+    },
+    {
+      "id": "teachengineering",
+      "name": "TeachEngineering",
+      "url": "https://www.teachengineering.org/",
+      "terms": "https://www.teachengineering.org/policies/termsofuse",
+      "rights": "Free use (including adapting) for 'Academic Users': educators and K-12 organisations on a non-profit, non-commercial, internal basis; copyright notices must stay. Other uses need permission through their contact form.",
+      "link": "yes",
+      "adapt": "only with written permission (an app is outside 'Academic Users')",
+      "ai": "only with permission",
+      "status": "link only; request permission",
+      "hosts": [
+        "teachengineering.org"
+      ],
+      "linkAllowed": true
+    },
+    {
+      "id": "sciencebuddies",
+      "name": "Science Buddies",
+      "url": "https://www.sciencebuddies.org/",
+      "terms": "https://www.sciencebuddies.org/about/terms-and-conditions-of-fair-use",
+      "rights": "Free for personal and classroom use; linking allowed without permission; copying or framing content on another website not permitted; use in developing software or training AI needs prior written consent; commercial use needs a licence.",
+      "link": "yes",
+      "adapt": "no",
+      "ai": "no, without written consent",
+      "status": "link only",
+      "hosts": [
+        "sciencebuddies.org"
+      ],
+      "linkAllowed": true
+    },
+    {
+      "id": "nrich",
+      "name": "NRICH (University of Cambridge)",
+      "url": "https://nrich.maths.org/",
+      "terms": "https://nrich.maths.org/terms",
+      "rights": "Personal non-commercial study and classroom copies allowed; may not be posted or mirrored elsewhere online, extracted into another website, database or program, or text-mined, including for training AI; no commercial use.",
+      "link": "yes (terms are silent on linking; no copying)",
+      "adapt": "no, without written permission",
+      "ai": "no",
+      "status": "link only",
+      "hosts": [
+        "nrich.maths.org"
+      ],
+      "linkAllowed": true
+    },
+    {
+      "id": "eie",
+      "name": "Engineering is Elementary (Museum of Science, Boston)",
+      "url": "https://www.eie.org/",
+      "terms": "No open licence found; materials are 'All rights reserved' © Museum of Science",
+      "rights": "Free family and educator activities exist (EiE Families, Learn.EiE with a free account), but the curriculum is copyright Museum of Science with permission required to copy.",
+      "link": "yes",
+      "adapt": "no, without written permission",
+      "ai": "no, without permission",
+      "status": "link only",
+      "hosts": [
+        "eie.org",
+        "families.eie.org"
+      ],
+      "linkAllowed": true
+    },
+    {
+      "id": "pblworks",
+      "name": "PBLWorks (Buck Institute for Education)",
+      "url": "https://www.pblworks.org/",
+      "terms": "https://www.pblworks.org/terms",
+      "rights": "Materials are for subscribers' own educational use; copying, adapting, translating, redistributing and recording with AI tools are barred unless explicitly granted; no commercial exploitation.",
+      "link": "yes, to public pages",
+      "adapt": "no; general PBL ideas only, in LLC's own words",
+      "ai": "no",
+      "status": "background reference only",
+      "hosts": [
+        "pblworks.org"
+      ],
+      "linkAllowed": true
+    },
+    {
+      "id": "ncert",
+      "name": "NCERT",
+      "url": "https://ncert.nic.in/",
+      "terms": "https://ncert.nic.in/vocational.php (copyright notice)",
+      "rights": "Textbooks are copyrighted: downloading for use or reference is allowed, republication prohibited, no website may host them, and even links need written permission from NCERT.",
+      "link": "only with NCERT's written permission",
+      "adapt": "no",
+      "ai": "no",
+      "status": "curriculum alignment reference only; request permission to link",
+      "hosts": [
+        "ncert.nic.in"
+      ],
+      "linkAllowed": false
+    },
+    {
+      "id": "dfc",
+      "name": "Design for Change",
+      "url": "https://www.dfcworld.com/",
+      "terms": "No licence found on its sites; one third-party listing calls its material open source",
+      "rights": "Unverified. The FIDS (Feel, Imagine, Do, Share) idea can be described in LLC's own words with credit; toolkits and cards should not be copied until DFC confirms a licence.",
+      "link": "yes",
+      "adapt": "not until DFC confirms a licence",
+      "ai": "not until confirmed",
+      "status": "ask DFC",
+      "hosts": [
+        "dfcworld.com"
+      ],
+      "linkAllowed": true
+    }
+  ]
+}

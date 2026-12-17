@@ -213,3 +213,303 @@ Not done:
 - **Compass**, the fourth space (learning landscape), has no screen yet, and nothing was invented for it.
 - **Onboarding, child context and settings (A01–A08)** follow the account decision.
 - **Doorway imagery** waits for reviewed images (LLC-87).
+
+## 2026-12-15 · Founder's screens built to her own mockups
+
+The founder shared her ChatGPT mockups and brand sheet. Built exactly to them:
+
+- **Today (B01):** Learning with, Every day holds a wonder, Capture a wonder with Begin inquiry, Continue discovering, Explore the world (the four illustrated doorways) and Our intentions.
+- **Capture a wonder (B02).**
+- **A little closer to the wonder (B03):** how it began, the child's own thoughts. Both are optional and kept with the question's context.
+- **Inquiry (C01):** wonder card, Guide me with the engine's questions, the exploration toolkit with every category independent, A new wonder?, Remember this moment.
+- **For you (C03):** essential understanding, subtopics, misconception pairs, beyond, references.
+- **Read & Discover (E01):** reading groups and a reading shelf.
+- **Discover through a visual:** life-cycle stages, look closely, see the connections.
+- **Navigation:** Today, Explore, Journal, Library, Inner Compass.
+- **Brand:** her logo; Olive #626F46, Dusty Lavender #A89BB8, Warm Ivory #FAF7EF, Deep Plum #6A4E7F; SF Pro / Inter.
+
+Images:
+
+- The mockups' third-party pictures (Etsy, National Geographic) are not used.
+- Original watercolour illustrations are painted in code (`scripts/illustrations/paint.py`).
+- The doorway pictures are cropped from the founder's own images.
+
+Content:
+
+- Families see reviewed knowledge only. Each toolkit category with nothing reviewed says so.
+- Deeper content (`src/inquiry-content.ts`) is draft and appears only in the founder preview, labelled. The dragonfly record transcribes her prototype; texts Claude wrote are marked for her review.
+
+What changed for existing features:
+
+- The earlier toolkit and Think Together stay reachable through "Open the full toolkit" on the inquiry, and the browser regressions use that path.
+- The noticing invitation (MomentToNotice and its private inner offer) is no longer on Today, because her Today mockup has no place for it. The component is kept.
+
+Open:
+
+- Library and Inner Compass screens.
+- Child names in the pill (no names stored yet).
+- Voice and photo (privacy review).
+- Reviewed content for the toolkit categories.
+
+## 2026-12-15 · Wonder packs as files, with a checker
+
+Following the founder's "Every Wonder: Experience Requirements" doc, the content behind the inquiry screens is now a wonder pack per topic (schema `llc.wonder-pack/1`).
+
+- Reviewed packs live in `content/packs/` and ship in every build.
+- Draft packs live in `content/staging/packs/` and load only in the founder preview build. Family builds are checked to contain none of their text.
+- A pack is matched by its `matchTerms` against the child's words. Reviewed packs win over drafts.
+- `scripts/wonder-pack-check.mjs` enforces the required parts and counts from the requirements doc:
+  - questions, subtopics and misconception pairs
+  - references, reading, Inner Compass and Learning connections
+  - https links only, from no uncleared hosts, and illustrations present
+  - for reviewed packs, a named reviewer and review date
+- `npm test` runs the checker.
+- The dragonfly pack is the first file: draft, reviewer not yet named.
+
+## 2026-12-15 · Wonder packs merged with the Notion knowledge system
+
+The founder asked that wonder packs build on the detailed Notion knowledge system (Master Knowledge Atlas registries and matrices) rather than sit beside it.
+
+**Concept base.** `scripts/build-concept-base.mjs` assembles one record per canonical concept from the Notion imports already in `content/staging`:
+
+- science teaching records and supports edges
+- maths concepts, their 6–9 offerings and edges
+- the history, language, making, society and relationships/inner/practical-life registries
+- the twelve-domain inquiry registry
+- science vocabulary and parent vocabulary
+- everyday aliases and the founder encounter sets
+
+The output, `content/generated/concept-base.json`, has 1,071 concepts and is draft. It loads in the founder preview build only.
+
+**Packs as offering views.** Every wonder pack must name its canonical `conceptId` (Moon: science:SCI-ES-014; dragonflies: science:SCI-EC-001), and the pack checker refuses unknown IDs. A pack is the 6–9 offering view of that concept, adding only what the registries do not hold: the Inner Compass, reading, projects, illustrations and Discover.
+
+**Screens.** The inquiry screens fill from the concept base wherever no pack exists:
+
+- questions, words and the encounter with its guidance and representation
+- misconception paired with understanding
+- relationships: builds on, leads towards, connects with
+- "From the Knowledge Atlas" in For you: understanding, the 6–9 offering, and observable evidence shown as something to notice, never a test
+
+**Still open:**
+
+- Topic, claim and curriculum layers of the editorial record contract
+- Exposure records (introduced, explored, revisited) per child for the Compass breadth view
+- Navigation-node links to the doorways
+- Independent review of the registry text itself
+
+## 2026-12-15 · Explore headings connected to the Knowledge Atlas
+
+The founder found that headings inside Explore (the 12 knowledge domains and the other three doorways) stopped at subheadings and were not connected to the knowledge. `scripts/build-explore-atlas.mjs` now links each Explore heading to Knowledge Atlas concepts and writes `content/generated/explore-atlas.json`. In the founder preview, each heading lists its concepts as inner topics: understanding, questions and something to try. Any topic opens as a wonder in the inquiry screens, and the screens use the chosen concept rather than the engine's guess.
+
+How the links are made:
+
+- **Knowledge Domains:** subheadings use registry strand and label (for example Astronomy → SCI-ES day and night … cosmology).
+- **Other doorways:** branches use the Notion LLC-88 source-ID navigation crosswalk. Leaves match by label within the branch, then across the Atlas.
+
+All 549 links are candidates. They appear only in the founder preview and stay hidden from families until reviewed. Biotechnology, Modern physics, Indian history and similar headings have no concepts yet and say nothing.
+
+## 2026-12-15 · Google sign-in for parents, many children per family
+
+The founder asked for Google sign-in, with each parent login holding several children. Google is one of the approved account methods, and the family model already lets a parent add, select, export and delete several children.
+
+What changed on the local authenticated path:
+
+- **Sign-in flow:** "Continue with Google" starts an authorization-code flow with PKCE through the auth provider. The verifier and state are kept server-side, tied to this browser by a short-lived Lax cookie and usable once.
+- **First sign-in:** the database function `llc.register_google_parent` creates the parent's account and family, but only for a provider user with a verified Google identity. Later sign-ins reuse the same binding. Children are added inside that family.
+- **Off by default:** Google sign-in stays off until `LLC_GOOGLE_CLIENT_ID` and `LLC_GOOGLE_CLIENT_SECRET` are given to `scripts/start-local-family.sh`.
+
+Still open before real families use it:
+
+- The founder creates the Google Cloud OAuth client.
+- Hosting and India data residency are decided.
+- Privacy wording, consent review and a security review are done.
+- Linking an existing email account to Google is designed.
+
+## 2026-12-16 · Three layers for answering any wonder
+
+The founder asked how the app can answer any question a child brings, since hand-written packs cannot keep up. She chose three layers and allowed AI to write questions and things to try, the parent explanation, the Inner Compass and reading suggestions.
+
+1. **Reviewed wonder packs** cover the most-asked wonders and give the fullest experience.
+2. **Pages built from the Knowledge Atlas** serve any wonder the engine matches to one of 1,071 concepts. They are instant and use the registry text.
+3. **Pages composed on the spot by Claude** (`src/live-wonder.ts`) serve everything else and fill the sections the Atlas lacks.
+   - Claude reads only the matched Atlas record and the pedagogy rules.
+   - It writes for the parent: questions before answers, no tests, and gentle, optional Inner Compass invitations.
+   - It declines body, health and other topics that need a qualified adult.
+   - It never runs for a safety topic or while the parent still has to choose what the wonder is about.
+   - Every page is labelled "composed just now by Claude from the Knowledge Atlas, not reviewed".
+
+Reading on a composed page comes from two places:
+
+- **The founder's Notion book repository.** `scripts/build-book-repository.mjs` turns the "Book & Reading Repository — Ages 6–9 Discovery Candidates" into `content/generated/book-repository.json`: 725 records, of which 214 are linked to Atlas maths concepts by the founder's maths tables. Claude may choose only titles from that list.
+- **The web, on request.** Claude searches, and only items whose link is a page it actually found are shown.
+
+For now this runs only in the founder preview, through the preview's Claude capability, on the founder's own Claude account. Composed pages are kept on the device (the last 50) for review and promotion to packs.
+
+Still to decide before families use it:
+
+- The hosted AI service.
+- Parent consent for sending the child's words.
+- Cost.
+- A review queue screen.
+
+## 2026-12-16 · Problem- and project-based learning on every wonder
+
+The founder's Notion page "Knowledge Atlas — Problem-Based & Project-Based Learning Extension v0.1" asks every Atlas topic to support problem-based and project-based learning. Referenced resources come first, and content is generated on the spot only when none is suitable.
+
+- **Registries:** problems and projects live in `content/staging/registries/` and map to canonical Atlas IDs; one problem or project can map to many concepts. They are seeded with the founder's two examples:
+  - Monsoons: the problem "Water for the whole year" and the project "Our local weather researcher".
+  - Dragonflies: the problem "Where did the dragonflies go?" and the projects "A pond is more than water" and "Nature's flying machines".
+  - Tests check that every concept ID exists in the Atlas.
+- **Inquiry screen:** a "Problems & projects" toolkit row shows the registry entries for the wonder's concept. When none exists, a problem composed by Claude appears instead, labelled as not reviewed.
+- **Release:** as the page requires under SRS-02, all of this stays in the founder preview; families see honest gaps until a release policy is decided.
+- **Next:** the registries start with ages 6–9 and should be populated domain by domain from the candidate sources the page names (NRICH, TeachEngineering, Science Buddies, GLOBE, NCERT, Design for Change and others) after checking each source and its reuse rights.
+
+## 2026-12-16 · Rights check for the problem- and project-based learning sources
+
+The founder asked for each candidate source in the PBL extension page to be checked for reuse rights. The results are recorded in `content/staging/registries/sources.json`, from each organisation's published terms; this is not legal advice.
+
+| Status | Sources |
+|---|---|
+| Usable | NASA STEM, which is a US government work: credit NASA, skip items marked as third-party copyright, never imply endorsement. |
+| Usable if LLC stays non-commercial | GLOBE |
+| Link only | TeachEngineering (adapting needs permission), Science Buddies, NRICH (bars copying elsewhere and use for AI), EiE |
+| Background reference only | PBLWorks (subscriber-only use, no adapting or AI) |
+| Permission needed even to link | NCERT |
+| Ask first | Design for Change (no licence found) |
+
+Consequences:
+
+- Registry entries draw from these sources as **links with LLC's own wording**, never copied text.
+- The on-the-spot composer is never given their content.
+- If LLC becomes a paid product, the non-commercial terms (GLOBE, TeachEngineering, Science Buddies, NRICH) need written permission.
+
+## 2026-12-16 · Resources to explore: linked, never copied
+
+The founder agreed that common activity ideas (a bottle rain gauge, testing what floats) need no citation. Sources that allow linking can appear as a list of resources: a short description in LLC's own words and a link that opens the source's own page in a new tab, with nothing copied.
+
+- **The list:** `content/staging/registries/resources.json`, with 8 checked pages from NASA, GLOBE, TeachEngineering, Science Buddies and NRICH, each mapped to Atlas concepts.
+- **The rights check:** `sources.json` now records each source's sites and whether linking is allowed.
+- **The test:** every resource must be https, belong to its source's own site and come from a source that allows linking. NCERT is held back until it gives written permission.
+- **On screen:** the list appears under "Problems & projects" with the note "Hosted outside Living Learning Compass; please preview before sharing". Founder preview only, like the rest of the problem- and project-based learning work.
+
+## 2026-12-16 · Original problems and projects for the pilot wonders
+
+Claude drafted 18 everyday problems and 6 projects for ages 6–9 in LLC's own words, mapped to the Atlas concepts of the LLC-45 pilot encounters. They cover maths, science, kolam, the paper bridge, rhythm and story prediction, and are labelled as drafted by Claude for founder review.
+
+No problems were written for the four relationship and self-inquiry encounters (listening, repair, sensory noticing, private reflection). The Atlas D09/D12 safeguards keep those to their own authored invitations.
+
+## 2026-12-16 · Maths and science books from the Notion repository on every wonder
+
+The founder's Notion book repository now maps science concepts to books (SCI-EC to SCI-SI, alongside the earlier maths tables). The importer:
+
+- reads both kinds of table, splits cells that hold several books, and lets one book serve several concepts;
+- leaves out titles the founder marked as unresolved.
+
+Result: 753 records, linked to 295 maths and 120 science concepts.
+
+Read & Discover now shows "From our reading repository" for any wonder whose concept has books there, with any activity the repository pairs with each book. Books already on the page are not repeated. They remain discovery candidates (edition and fit not yet checked) and stay in the founder preview.
+
+## 2026-12-16 — Pictures and music from the reading repository (draft)
+
+- `content/staging/registries/art-music.json` holds 36 visual-art, music and sound candidates taken from the founder's Notion Book & Reading Repository (science audits, research tranches, aesthetic and sensory crosswalk).
+- Works and notes are as the founder recorded them. The concept each work is attached to was drafted by Claude from the section it sits in, because the repository marks concept-level mapping as pending.
+- Shown only in founder preview, in the Art & Music row, labelled as discovery candidates. Links only to museum pages the repository names; no images copied. Rights, exact recordings and release approval stay pending.
+- Maths: draft names for N18, N58 and N41 and new everyday aliases (including M27 duration) widen question matching. "Groups of" and tally questions still do not match.
+- Follow-up: "groups of" / "rows of" now count as equal groups only when a number follows ("3 groups of 4"); "birds fly in groups" does not. Draft aliases "keep a tally", "tally marks", "equal groups" added. Tested in tests/math-matching.test.mjs.
+
+## 2026-12-16 — Maths question sets for the pilot maths concepts (draft)
+
+- `content/staging/math-question-sets.json`: Claude-drafted questions, a short parent explanation, a common idea to watch for, vocabulary and a thing to try for place value, fractions, equal groups, length, duration, tally, doubling and halving, and cost and change. Built on the founder's LLC-45 pilot invitations, which still lead where they exist.
+- Attached to the existing maths concepts (no new IDs), so maths questions no longer fall back to the generic science-style prompts. Founder preview only; founder review pending.
+- Follow-up: the founder's tally invitation ("What kinds of leaves…") keeps its wording and leads for leaf questions; for other tallies (birds, cars) it follows the general tally questions (`questionFocus` in llc45-pilot-encounter-terms.json).
+
+## 2026-12-16 — History and geography books, pictures and sounds
+
+- The book importer now reads the founder's Batch 31 (D05 history, geography and culture) rows by their exact Atlas label, the language batches by CAND-LAN ID, and the geography crosswalk by the topics given for each book (topic-to-concept match drafted by Claude, marked `geoTopicMatch`). 29 history/geography and 18 language concepts now show books.
+- Eight history and geography pictures and sounds added to the Art & Music list (historical maps, Hokusai's Fuji views, The Oxbow, Sangam tinai, Bhimbetka, Indus seals, oral histories).
+- Still empty: history labels the repository has not yet reached (it notes 26 of 96 D05 labels inspected).
+
+## Founder backlog (not started)
+
+- **Child's exploration timeline** (founder, 16 Dec): a timeline of what each child has explored. To design with the founder before building; the existing `living-timeline.ts` places historical events, not the child's own wonders.
+- **Thumbnails for books, music and pictures** (founder, 16 Dec): rights decision pending; see the reply of 16 Dec.
+
+## 2026-12-16 — Book covers from Open Library, artwork images from The Met
+
+- Founder approved showing book covers through Open Library with credit. Open Library's covers guidelines ask sites to point image src at covers.openlibrary.org and appreciate a link back; the cover is looked up by title and author (Open Library search), shown by cover ID (not rate-limited), and shown only when the found title matches and an author surname matches. Each cover links to its Open Library page and is labelled "Open Library".
+- Artworks with a Met collection link show The Met's own image only when The Met's API marks the object public domain (Open Access, CC0), labelled "The Met · public domain".
+- Nothing is copied into the app; results are cached in the parent's browser. Lookups send only a title and author or a Met object number. Founder preview only for now: before families see this, it needs the parent consent and control AGENTS.md asks of any external service.
+- The Claude-hosted preview blocks pictures and requests to other sites, so covers do not appear there; they appear where the app is hosted normally. Verified with Open Library and Met answers stubbed in the browser test.
+- Music: no thumbnails (album art is copyrighted).
+
+## 2026-12-16 — Save books, music and pictures for later, in Library
+
+- Founder request: a button beside books, music and pictures to keep them for later. Every book (wonder reading list and repository books) and every Art & Music item now has a bookmark; saved items appear under the Library tab, grouped as Books, Music and sound, and Pictures, each with the wonder it came from and a link where there is one, and a remove button.
+- Browser-local only (`src/saved-later.ts`, key `llc.savedLater`), like the rest of the prototype. The earlier title-only reading shelf (`llc.readingShelf`) is carried over as saved books, so nothing already kept is lost.
+- The Library tab shows this as a plain first list in the existing card styles; the Living Library's full design is still to be done with the founder.
+- Library layout, founder direction 16 Dec: the page holds saved items only (E08), as shelves by type (Books, Music and sound, Pictures). Each shelf is a sideways row of covers with arrow buttons and keyboard arrows; books show their Open Library cover where one is found, otherwise a plain card with the title; music and pictures use soft coloured cards (Met image for public-domain pictures). Each item keeps its wonder, an Open link where there is one, and remove. Browsing everything by type, things to try and search were not chosen for now.
+- Library search, founder 16 Dec: once a shelf holds more than six items it gets its own search box, matching title, maker or the wonder it came from; the count shows "2 of 7" while filtering, and an empty result says so.
+
+## 2026-12-16 — Knowledge coverage audit, domain-shaped questions, video and audio
+
+Founder request: check that every knowledge domain and subtopic links to the knowledge, that connections, vocabulary and the inquiry engine work in every domain with appropriate questions, and populate video and audio. Report: docs/KNOWLEDGE_COVERAGE.md (scripts/knowledge-audit.mjs).
+
+- Explore: every leaf heading in all four doorways now links to Atlas concepts (737 leaves). 14 Knowledge Domains subtopics with no dedicated Atlas concept (Biotechnology, Modern physics, Human origins, Indian history, Computing, Coding, Robotics, AI, Sleep, Hygiene, Health literacy, First aid, Gardening, Sustainability) and 235 headings in the other doorways link to the nearest related concepts, chosen by Claude and labelled as such in their basis. Dedicated concepts for those remain Atlas gaps.
+- Questions: concepts with no questions of their own used the science fallbacks ("What might be happening that we cannot see?") even for maths, art or history. The engine now uses domain-shaped fallbacks for maths, the arts, history, society and language, and a page opened from Explore on a concept with no questions (most maths) shows those starters instead of an empty list.
+- Wiring: language question candidates, history and making vocabulary, making golden inquiries, and the cross-domain links in the LLC-88 knowledge matrix and LLC-45 pilot edges now reach the concept pages. Learning connections also show concepts that share a Knowledge Domains heading ("Explored alongside").
+- Everyday phrases (draft aliases) added so ordinary questions reach every domain: colour mixing, drawing faces, far away in pictures, clay pots, weaving, keeping the beat, happy or sad music, dancers' balance, acting, hot and cold places, laws, robots, and feelings (to the founder's own emotional-awareness invitations, which have no composed prompts). tests/domain-inquiry.test.mjs checks 31 such questions.
+- Video and audio: 49 items (43 videos, 6 listening) from the founder's LR-05 video crosswalk and the repository's sound, music, ocean, animal and deep-time sections, in content/staging/registries/watch-listen.json, shown in Watch & Listen as links to the makers' own pages (nothing embedded, no autoplay), with save to a new Videos shelf in Library. Concept matches drafted by Claude; not watched; preview, India access and rights pending. StoryBots (Netflix subscription) and Hindi-only items left out.
+- Still open (needs founder content): vocabulary for maths, language, society, relationships, self-inquiry and practical life; own questions for maths and society; teaching notes for the arts and relationships domains.
+
+## 2026-12-17 — Drafted maths names, key words and questions (founder review)
+
+- content/staging/math-concept-drafts.json: for each of the 305 maths concepts marked essential (E) for ages 6–9 in math-v1, Claude drafted three key words and three questions written to the founder's 6–9 target for that concept (e.g. N05 Subitizing, target "explain structured ten-frame quantity": "How many dots can you see without counting one by one?"). 25 concepts whose registry label is a material ("fraction strips", "idli trays") get a clear name (Fractions, Bundling tens); the material label is kept as `material`.
+- Shown in founder preview on Explore pages (questions, Words) and used by the engine for names. Draft status; founder review pending. Maths now has its own questions and words on 305 of 394 concepts (the other 89 are not essential at 6–9).
+- tests/math-concept-drafts.test.mjs checks every essential concept is covered, with single questions and at least three key words.
+## 2026-12-16 — Family games and "Inspire me"
+
+- Founder request: spoken family games like those in posts she shared (@jenn.overstreet), games that tell facts from judgments, and more. Placement chosen by the founder: a collection families can browse; a wonder page shows a game only when it is pertinent (for example language wonders); otherwise "Inspire me" offers a game.
+- 27 games in `content/staging/registries/games.json` (draft, founder preview only). Seven adapt ideas from the posts in our own words, with credit; fact or judgment is the founder's idea; the rest were drafted by Claude. No points, winners, timers or recording. Not yet tried with children.
+- `#games` lists them by kind; `#games/inspire` offers one at random, with "Another game". Today has an "Inspire me" card in the existing Our intentions card style, placed above it. Existing page, row and button styles only.
+- A wonder shows at most two games, inside Expression Studio, and only where the game is mapped to that wonder's concept (mapping by Claude). The moon, dragonfly, seed and leaf wonders show none.
+- Open: story questions ("What makes a good story?") and "Why do we have different languages?" do not yet reach a concept that has a game, so they show none. Founder review of the games and the card's place on Today is pending.
+- Presentation and prompts, founder request 16 Dec (evening): games sit on shelves by kind, in the palette's colours. Each game opens as a pile of cards to draw from: 289 drafted cards across 26 games ("Draw the sounds" needs none), drawn without repeats and reshuffled when the pile ends. Some cards behave like the game: the guesser's card stays hidden until shown, four tiles for the odd one out, words to tap and stress, turns for Luckily, unluckily, and notes that open after talking.
+- "Write fresh cards" asks the page's Claude for about eight more, only on the parent's tap and only where Claude is available. It sends the game's rules and cards already used, nothing about the child. Fresh cards are checked for shape and repeats, labelled not reviewed, and kept on this device (`llc.gameCards`, latest 40 per game).
+- The card layout is Claude's, made on the founder's request for an interesting presentation; her review is pending.
+
+## 2026-12-17 — Language, story and truth questions find their topic and a game
+
+- Everyday phrases added (draft, founder review) so questions such as "What makes a good story?", "What is this called in Hindi?", "Is that true?", "Why do people disagree?" and "Why are jokes funny?" reach an existing Atlas concept instead of nothing.
+- Short common words ("true", "fact", "talk") pulled nature questions away from their own topic, so an everyday phrase written as a question ("is that true?") now matches only when it is the whole question. "Is it true that dinosaurs had feathers?" stays with dinosaurs. Tests cover both directions.
+- "Why do we have different languages?" keeps its Cultural diversity page; the two language games are mapped to it. "Say it back first" is mapped to the listening encounter.
+- "Mean" is now read in three senses: unkind ("Why is he so mean?" opens Boundaries: what to say, asking for space), the average ("the mean"), and "what does it mean" (no longer sent to maths). Choosing Boundaries for unkindness is Claude's, pending founder review; no game is offered there, because games that soften "mean" could dismiss a child who is hurt.
+- The round Earth and not falling off reach Gravity; the spinning Earth reaches Day and night; bats reach Adaptation, or Classification for "Are bats birds?".
+- "Is it true that bats are blind?" is now asked back as "are bats blind?" instead of repeating "it true".
+
+## 2026-12-17 — Drafted key words and society questions (founder review)
+
+- content/staging/domain-concept-drafts.json: Claude drafted three key words for every language (45), society (29) and practical-life (13) concept, and three questions for each society concept, written to the registry's knowledge note. Founder preview only; review pending.
+- Relationships and self-inquiry stay with the founder's own authored wording (safeguarded domains): no drafted words or questions there. The test fails if a draft is added to them.
+- With this, every domain except relationships and self-inquiry has key words on every concept; only maths topics not marked essential for 6–9 lack them.
+
+## 2026-12-17 — A wonder page about bats
+
+- `content/staging/packs/bats-night.json` (draft, founder review): bat questions now open a full page instead of the thin Adaptation topic. It keeps two answers side by side: most small bats use echoes, while India's flying foxes use sight and smell.
+- A safety note sits with the opening questions, from WHO guidance on rabies and Nipah: never touch a bat, throw away bitten fruit, wash a bite or scratch for 15 minutes and see a doctor.
+- Four original pictures painted in code (`paint.py bats`). The two books listed have not been read by Claude.
+
+## 2026-12-17 — A wonder page about the round Earth
+
+- `content/staging/packs/round-earth.json` (draft, founder review): questions about the Earth's shape and about falling off now open their own page instead of Gravity's ball-dropping questions. It is built around clues a family can check, not "because scientists say so".
+- Aryabhata's comparison of the Earth to a kadamba flower (499 CE) carries the idea that living things are all around the Earth.
+- Four original pictures (`paint.py earth`). The boat picture says that its curve is exaggerated.
+
+## 2026-12-17 — Family maths games, and the founder's Notion scenarios and books (drafts, founder review)
+
+- 15 maths games (GAME-028 to 042, 186 cards) on four new shelves: Playing with numbers, Shapes and space, Patterns and proof, Everyday maths. Same rules as the other games: spoken, nothing scored or timed. Games and cards drafted by Claude. One new kind of card shows groups of dots; a test checks that the total written on each card is right.
+- 137 problems and 137 paired projects (PBL-P-1001 and PBL-J-1001 onwards) from the founder's Notion pages: detailed batches 01–05 and 12 (90), then Sociology (15), Civics (16) and Geography (16). Situations are reworded for a six- to nine-year-old to hear; the questions and things to try were partly drafted by Claude, most of all on the last three pages, which give only short seeds.
+- Cautions from Notion are kept in a new `safety` field and shown on the card. "Another problem" steps through the problems for a concept instead of only ever showing the first.
+- Where a Notion problem depends on live local facts (a real election, a named river dispute), the story is made up and nobody real is named.
+- 66 books named on the domain pages were missing from the book repository: `domain-books.json`. Authors, one-line descriptions and concept links come from Claude's general knowledge and are unchecked. No web links were added from Notion, because their rights have not been checked.
+- Everyday phrases added so that questions such as "What is an even number?", "What is a pattern?", "What is a family?" and "What happens to dead leaves?", which reached nothing, now open the concept that holds a game or a problem.
+- Not yet brought in: the other 13 domain pages and batches 06–11. The family's private learning library in Notion is deliberately left out, since this repository is public.

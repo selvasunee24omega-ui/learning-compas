@@ -1,0 +1,508 @@
+{
+  "schema": "llc.wonder-pack/1",
+  "id": "draft:round-earth",
+  "status": "draft",
+  "label": "Our round Earth",
+  "conceptId": "science:SCI-FM-006",
+  "matchTerms": [
+    "earth round",
+    "earth is round",
+    "round earth",
+    "earth flat",
+    "earth is flat",
+    "flat earth",
+    "earth a ball",
+    "earth look flat",
+    "earth looks flat",
+    "off the earth",
+    "shape of the earth",
+    "earth's shape",
+    "shape is the earth",
+    "bottom of the earth",
+    "other side of the earth",
+    "other side of the world",
+    "world round",
+    "world is round",
+    "world flat",
+    "world is flat",
+    "planets round",
+    "planets are round"
+  ],
+  "tags": [
+    "Earth and sky",
+    "Gravity",
+    "How we know"
+  ],
+  "hero": {
+    "image": "earth-space.jpg",
+    "alt": "Watercolour of the round Earth among stars, turned towards Africa and India, with the small Moon beside it"
+  },
+  "safety": "Never look straight at the Sun, even for a moment or through dark glasses. An eclipse of the Moon is safe to watch with bare eyes.",
+  "questions": [
+    "When you look around outside, does the ground seem flat or curved? What makes you think so?",
+    "If you were as tiny as an ant on a big ball, what would the ball look like to you?",
+    "How could people find out the Earth's shape without leaving it?",
+    "What might we see as a boat sails further and further away?",
+    "Where is “down” for someone on the other side of the Earth?",
+    "Why do you think nobody falls off?",
+    "What would be different if the Earth were a cube?"
+  ],
+  "words": {
+    "list": [
+      "Earth",
+      "round",
+      "globe",
+      "sphere",
+      "curve",
+      "horizon",
+      "gravity",
+      "shadow",
+      "eclipse",
+      "evidence"
+    ],
+    "example": "See how the boat's bottom has gone, but we can still see its sail? The sea curves down, and the boat is going over the curve."
+  },
+  "inBrief": "The Earth is round like a ball, though not a perfect one: it is very slightly wider around the middle. It looks flat to us because it is so big and we see only a tiny part. Gravity pulls everything towards the middle, which gives the Earth its round shape and holds people, seas and air to it on every side.",
+  "essential": "Two ideas belong together here. The first is the shape: the Earth is a huge ball, so a small piece of it looks flat. People worked this out long before spacecraft, from clues such as the curved shadow the Earth makes on the Moon and the way boats disappear bottom first. The second is gravity: “down” means towards the middle of the Earth, wherever you stand. Someone in Brazil is not hanging upside down. Their feet point to the middle, just as ours do. Many children picture a round Earth with people only on top, or a flat place inside a ball. Those are thoughtful ways of joining what they are told with what they see, and they change slowly with globes, play and talk.",
+  "subtopics": [
+    {
+      "title": "Why it looks flat",
+      "author": "claude",
+      "body": "Stand very close to a huge ball and the part near your feet looks flat. The Earth is about 12,700 kilometres across, so even from a hilltop we see only a tiny patch of the curve."
+    },
+    {
+      "title": "The clue on the Moon",
+      "author": "claude",
+      "body": "In an eclipse of the Moon, the Earth comes between the Sun and the Moon, and its shadow falls on the Moon. The edge of that shadow is always curved. A ball is the one shape that makes a round shadow whichever way it is turned."
+    },
+    {
+      "title": "The clue at sea",
+      "author": "claude",
+      "body": "When a tall boat sails far away, its lower part goes out of sight first and the top of its sail last. The sea curves down between us and the boat. Waves and hazy air can make this hard to see, so binoculars help."
+    },
+    {
+      "title": "Aryabhata and the kadamba flower",
+      "author": "claude",
+      "body": "More than 1,500 years ago, in 499 CE, Aryabhata wrote in India that the Earth is a ball. He compared it to a kadamba flower: just as blossoms cover the round kadamba on every side, living things are all around the Earth."
+    },
+    {
+      "title": "Measuring with shadows",
+      "author": "claude",
+      "body": "About 2,200 years ago in Egypt, Eratosthenes compared noon shadows in two towns far apart. They were different, which fits a curved Earth, and he used the difference to work out how big the Earth is."
+    },
+    {
+      "title": "Down is towards the middle",
+      "author": "claude",
+      "body": "Gravity pulls everything towards the Earth's middle. So “down” points a different way in Chennai than in Chile, but to each person it feels the same. Nobody is on the bottom, and nobody falls off."
+    },
+    {
+      "title": "Why planets are round",
+      "author": "claude",
+      "body": "A planet is so big that its own gravity pulls it in from every side, and a ball is the shape that results. Small things in space, such as many asteroids, have too little gravity and can be lumpy like potatoes."
+    },
+    {
+      "title": "Nearly a ball",
+      "author": "claude",
+      "body": "The Earth turns, and that makes it bulge a little. It is about 0.3 per cent wider around the middle than from pole to pole: far too little to see in a picture."
+    }
+  ],
+  "misconceptions": [
+    {
+      "idea": "People on the other side of the Earth are upside down.",
+      "actually": "Down means towards the Earth's middle. Everyone's feet point there, so everyone feels the right way up."
+    },
+    {
+      "idea": "The Earth is round like a plate or a coin.",
+      "actually": "It is round like a ball. A coin held sideways makes a thin shadow, but the Earth's shadow on the Moon is always round."
+    },
+    {
+      "idea": "People long ago all thought the Earth was flat.",
+      "actually": "People have pictured it in many ways. But scholars in Greece knew it was a ball more than 2,000 years ago, and Aryabhata wrote so in India in 499 CE."
+    },
+    {
+      "idea": "If the Earth were round, the sea would run off.",
+      "actually": "Gravity pulls the sea towards the middle too, so it wraps around the Earth."
+    }
+  ],
+  "beyond": [
+    {
+      "title": "Day and night",
+      "about": "What happens as the round Earth turns."
+    },
+    {
+      "title": "Maps and globes",
+      "about": "Why a flat map can never show a round Earth exactly."
+    },
+    {
+      "title": "Eclipses",
+      "about": "When shadows meet the Moon, or us."
+    },
+    {
+      "title": "Gravity elsewhere",
+      "about": "Why astronauts bounce on the Moon."
+    },
+    {
+      "title": "The horizon",
+      "about": "How far we can see, and why climbing higher helps."
+    }
+  ],
+  "references": [
+    {
+      "name": "NASA Space Place — Why are planets round?",
+      "about": "How gravity shapes a planet, and how round each planet is",
+      "href": "https://spaceplace.nasa.gov/planets-round/en/"
+    },
+    {
+      "name": "NASA Goddard, From Stargazers to Starships — The round Earth and Columbus",
+      "about": "Ships over the horizon, Aristotle's shadow and Eratosthenes",
+      "href": "https://pwg.gsfc.nasa.gov/stargaze/Scolumb.htm"
+    },
+    {
+      "name": "NOAA Ocean Service — Is the Earth round?",
+      "about": "The Earth's true, slightly uneven shape",
+      "href": "https://oceanservice.noaa.gov/facts/earth-round.html"
+    },
+    {
+      "name": "Indian Statistical Institute, A. K. Dutta — Aryabhata and axial rotation of Earth",
+      "about": "For the adult: what Aryabhata wrote about the Earth, and who disagreed with him about its turning",
+      "href": "https://oldweb.isical.ac.in/~statmath/amartya/aryabhata3.pdf"
+    },
+    {
+      "name": "MacTutor, University of St Andrews — Aryabhata the Elder",
+      "about": "His life, and his measure of the Earth",
+      "href": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Picture books & living books",
+      "intro": "Encounter knowledge through beautiful storytelling.",
+      "items": [
+        {
+          "title": "The Librarian Who Measured the Earth",
+          "by": "Kathryn Lasky",
+          "about": "The story of Eratosthenes, who measured the Earth with shadows.",
+          "kind": "Biography · Read together, best nearer nine"
+        },
+        {
+          "title": "Gravity",
+          "by": "Jason Chin",
+          "about": "A picture book about what gravity does.",
+          "kind": "Informational picture book"
+        },
+        {
+          "title": "What Makes Day and Night",
+          "by": "Franklyn M. Branley · Arthur Dorros · HarperCollins",
+          "about": "How the turning of our round Earth gives day and night, with a simple activity to try.",
+          "kind": "Informational picture book · Read together"
+        }
+      ]
+    },
+    {
+      "title": "Free reading library",
+      "items": [
+        {
+          "title": "Pratham Books — StoryWeaver",
+          "about": "Free illustrated stories about the Earth, sky and space, in many Indian languages.",
+          "href": "https://storyweaver.org.in"
+        }
+      ]
+    }
+  ],
+  "readingNext": [
+    "Day and night",
+    "Aryabhata",
+    "Maps and globes",
+    "Eclipses",
+    "Gravity"
+  ],
+  "inner": {
+    "title": "Our place on a round Earth",
+    "summary": "On a ball there is no top and no edge. Wherever someone stands, the ground is under their feet and the sky is above them. It can be a quiet, steadying thought that we all share one round home.",
+    "invitations": [
+      {
+        "title": "A moment of noticing",
+        "sub": "Being present",
+        "questions": [
+          "Can we stand still and feel the ground holding our feet?",
+          "How far can we see from here, and what is at the very edge?"
+        ],
+        "forParent": "Bare feet on a floor or on grass are enough. There is nothing to achieve."
+      },
+      {
+        "title": "Discovering ourselves",
+        "sub": "Inquiry into oneself",
+        "questions": [
+          "How does it feel to think of such a big Earth: exciting, strange, cosy, something else?",
+          "Where on the Earth would you like to stand?"
+        ],
+        "forParent": "Some children love this thought and some find it too big. Both are welcome."
+      },
+      {
+        "title": "Looking at our thinking",
+        "sub": "Inquiry into thinking",
+        "questions": [
+          "Our eyes say the ground is flat. How can something look one way and be another?",
+          "What would help you change your mind about something?"
+        ],
+        "forParent": "Their eyes are not wrong: a small piece of the Earth does look flat."
+      },
+      {
+        "title": "Seeing another perspective",
+        "sub": "Understanding relationships",
+        "questions": [
+          "What might a child on the other side of the Earth be doing just now?",
+          "What do you think they call “up”?"
+        ],
+        "forParent": "A globe or an orange can help. Let them place people on it."
+      },
+      {
+        "title": "Living with compassion",
+        "sub": "Care and coexistence",
+        "questions": [
+          "If everyone lives on the same ball, what do we all share?",
+          "Who takes care of the parts that belong to everyone, like the sea and the air?"
+        ],
+        "forParent": "Wonder together, without making your child feel responsible for the whole world."
+      },
+      {
+        "title": "Living & serving",
+        "sub": "From understanding to action",
+        "questions": [
+          "Is there one small piece of the Earth near us that we could look after?",
+          "Would you like to show someone your favourite clue?"
+        ],
+        "forParent": "One pot, one patch or one conversation is enough."
+      }
+    ],
+    "away": {
+      "title": "An invitation away from the screen",
+      "text": "Find a big ball and something very small, such as a mustard seed or a paper boat the size of a fingernail. Put your eye close to the ball and slowly slide the boat away over the curve. What disappears first?",
+      "note": "Nothing needs to be recorded. Nothing needs to be achieved."
+    },
+    "communication": {
+      "text": "If your child says the Earth is flat, they are trusting their own eyes, which is a good place to begin.",
+      "example": "“It does look flat from here. What do you think we would see if we could go very, very high?”"
+    }
+  },
+  "connections": {
+    "hub": [
+      {
+        "label": "Astronomy",
+        "sub": "Earth, Moon, Sun"
+      },
+      {
+        "label": "Physics",
+        "sub": "Gravity"
+      },
+      {
+        "label": "Mathematics",
+        "sub": "Spheres & shadows"
+      },
+      {
+        "label": "History",
+        "sub": "Aryabhata & others"
+      },
+      {
+        "label": "Geography",
+        "sub": "Maps & globes"
+      },
+      {
+        "label": "Philosophy",
+        "sub": "How do we know?"
+      }
+    ],
+    "map": {
+      "top": "Is the Earth round?",
+      "left": [
+        [
+          "A curved shadow",
+          "On the Moon"
+        ],
+        [
+          "A sinking sail",
+          "Over the sea"
+        ]
+      ],
+      "right": [
+        [
+          "Shadows at noon",
+          "In two towns"
+        ],
+        [
+          "Pictures",
+          "From space"
+        ]
+      ],
+      "bottom": [
+        "A round Earth",
+        "Many clues agree"
+      ],
+      "caption": "Different clues that lead to the same answer"
+    },
+    "disciplines": [
+      {
+        "name": "Astronomy",
+        "sub": "Earth among other worlds",
+        "concepts": [
+          "Eclipses",
+          "Planets",
+          "Orbits"
+        ],
+        "doorway": "Are the Moon and the Sun balls too? How could we tell?"
+      },
+      {
+        "name": "Physics",
+        "sub": "Gravity and shape",
+        "concepts": [
+          "Gravity",
+          "Mass",
+          "Force"
+        ],
+        "doorway": "Why is a mountain never as tall as the Earth is wide?"
+      },
+      {
+        "name": "Mathematics",
+        "sub": "Spheres and angles",
+        "concepts": [
+          "Sphere",
+          "Circle",
+          "Angle"
+        ],
+        "doorway": "Which shapes make a round shadow, and from which side?"
+      },
+      {
+        "name": "History of science",
+        "sub": "How people worked it out",
+        "concepts": [
+          "Aryabhata",
+          "Eratosthenes",
+          "Evidence"
+        ],
+        "doorway": "How would you explain your idea to someone who did not believe it?"
+      },
+      {
+        "name": "Geography",
+        "sub": "Maps and places",
+        "concepts": [
+          "Globe",
+          "Horizon",
+          "Directions"
+        ],
+        "doorway": "What goes wrong when we flatten an orange peel?"
+      },
+      {
+        "name": "Philosophy",
+        "sub": "Knowing and believing",
+        "concepts": [
+          "Evidence",
+          "Appearance",
+          "Doubt"
+        ],
+        "doorway": "When should we trust our eyes, and when should we check again?"
+      },
+      {
+        "name": "Art",
+        "sub": "Drawing what is round",
+        "concepts": [
+          "Light",
+          "Shade",
+          "Viewpoint"
+        ],
+        "doorway": "How can we draw a ball so that it does not look like a flat circle?"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Shadow detectives",
+        "question": "Which of our objects makes a round shadow every way we turn it under a torch?",
+        "disciplines": "Physics · Mathematics · Reasoning"
+      },
+      {
+        "title": "An orange-peel map",
+        "question": "Can we peel an orange, flatten the peel and draw the Earth on it? What has to stretch or tear?",
+        "disciplines": "Geography · Mathematics · Art"
+      },
+      {
+        "title": "Our own kadamba Earth",
+        "question": "Can we make a clay or paper ball with people, trees and animals standing all around it?",
+        "disciplines": "Making · Science · History"
+      }
+    ]
+  },
+  "problem": {
+    "title": "Convincing a friend",
+    "situation": "A friend says, “The ground is flat, so the Earth must be flat.” You want to help them look again, kindly.",
+    "investigate": [
+      "Which clue could your friend check for themselves?",
+      "What would you expect to see if the Earth really were flat?"
+    ],
+    "tryIdeas": [
+      "Shine a torch at a ball, then at a plate. Turn each one and compare the shadows on the wall.",
+      "Slide a tiny paper boat over a big ball with your eye close to the ball, and say what you see."
+    ],
+    "connects": "Science · Language · Reasoning · Kindness"
+  },
+  "discover": {
+    "title": "How do we know?",
+    "intro": "Each picture holds a clue. What does it tell you about the Earth's shape?",
+    "zones": [
+      {
+        "id": "clues",
+        "label": "CLUES FROM THE GROUND"
+      },
+      {
+        "id": "space",
+        "label": "SEEN FROM FAR AWAY"
+      },
+      {
+        "id": "around",
+        "label": "LIFE ALL AROUND"
+      }
+    ],
+    "stages": [
+      {
+        "name": "The disappearing boat",
+        "image": "earth-ship.jpg",
+        "alt": "Three sailing boats on a curved sea: the nearest shows its whole hull, the next only its sails, the furthest only a tip",
+        "world": "clues",
+        "author": "claude",
+        "question": "Which part of the boat can you still see, and which part has gone?",
+        "explanation": "The sea curves down, so the curve hides the bottom of the boat first. The curve here is drawn far bigger than it really is. On a real sea it is very gentle."
+      },
+      {
+        "name": "A shadow on the Moon",
+        "image": "earth-eclipse.jpg",
+        "alt": "Three views of the Moon: a curved dark shadow arrives, covers most of it, and leaves from the other side",
+        "world": "clues",
+        "author": "claude",
+        "question": "What do you notice about the edge of the shadow?",
+        "explanation": "The edge is curved each time. This is the Earth's own shadow during an eclipse of the Moon. Only a ball always makes a round shadow."
+      },
+      {
+        "name": "From far away",
+        "image": "earth-space.jpg",
+        "alt": "The round Earth among stars with the small Moon beside it",
+        "world": "space",
+        "author": "claude",
+        "question": "What can you find: land, sea, clouds, ice?",
+        "explanation": "From a spacecraft we can see the whole round Earth at once. The edge where the colours darken is the side turning away from the Sun."
+      },
+      {
+        "name": "Like a kadamba flower",
+        "image": "earth-kadamba.jpg",
+        "alt": "A round golden kadamba flower covered in blossom beside a round Earth with people and trees standing all around it",
+        "world": "around",
+        "author": "claude",
+        "question": "How are the flower and the Earth alike?",
+        "explanation": "Aryabhata made this comparison more than 1,500 years ago. Blossoms stand out all around the flower, and living things live all around the Earth. Down is always towards the middle, so nobody falls off."
+      }
+    ]
+  },
+  "provenance": {
+    "source": "Drafted by Claude for founder review, 17 Dec 2026, from NASA Space Place, NASA Goddard (From Stargazers to Starships), NOAA Ocean Service, A. K. Dutta (Indian Statistical Institute) and MacTutor on Aryabhata, with the kadamba comparison from the translated verse in the Aryabhatiya (Gola) as quoted on Wikiquote, and the founder's own reading repository. Children's common ideas about the Earth's shape from well-established research, not separately sourced. Books not read. Illustrations painted in code by scripts/illustrations/paint.py",
+    "draftedBy": "Claude",
+    "reviewer": null,
+    "reviewedOn": null
+  }
+}

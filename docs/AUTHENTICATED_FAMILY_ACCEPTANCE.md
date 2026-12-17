@@ -4,7 +4,7 @@ Base commit `169f31a18bd35b37ca81bdd4c2a532747d902fb4` on draft PR #39. The loca
 
 | Screen register | Synthetic preview behavior | Open gates |
 | --- | --- | --- |
-| A02 | GoTrue email/password for preprovisioned synthetic accounts. Invalid and expired sessions require sign-in. | Confirm email OTP or alternative, recovery, Google OIDC and account linking. |
+| A02 | GoTrue email/password for preprovisioned synthetic accounts, and Google sign-in (PKCE) when a Google OAuth client is configured; a first Google sign-in creates the parent's family. Invalid and expired sessions require sign-in. | Confirm email OTP or alternative, recovery, Google OAuth client and hosting, account linking. |
 | A04–A05, A07 | Add/edit a nickname and optional developmental band, select a child explicitly, and open the same app in their learning scope. Capture and recall remain available outside the validated 6–9 guidance band. | Manual usability and accessibility review. |
 | A08, K03 | Explicit learning-record permission, append-only local consent decisions, withdrawal, authenticated export and confirmed deletion. Independent context/revision checks prevent stale writes. | Consent wording and retention review, export and deletion for future hosted backups and media, real shared-device review. |
 | H01–H07 | Save and revisit scoped journal data. Optional continuity uses the existing journal and inquiry. Personal historical Timeline is separate, starts empty and can link back to a voluntarily recorded journal encounter. Only the synthetic mode contains a fictional dated event. | Production-signed Timeline catalogue, private media, migration and full founder acceptance. |

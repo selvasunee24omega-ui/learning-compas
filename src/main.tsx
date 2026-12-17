@@ -1,18 +1,25 @@
 import { LocalFamily, useLocalChild, type ScopedJournal } from './local-family'
 import { ParentExplore } from './ParentExplore'
+import { SavedLibrary } from './SavedLibrary'
+import { Games } from './games'
+import { games } from './pbl'
 import {contextualLibraryOptions} from './question-led/contextualLibrary'
 import {libraryMedia} from './pedagogy'
 import type {LibraryDetail} from './pedagogy'
 import {VerifiedVisual} from './VerifiedVisual'
 import {reviewedConcept as visualConcept} from './question-led/reviewedConcept'
 import { ExperienceShell } from './experience-shell'
+import { QuestionScreen } from './question-screen'
+import { founderDraftConcepts } from './question-led/founderDrafts'
+import { packConcepts } from './question-led/questionCollection'
 import { contextualQuestions, reviewedContextualQuestions } from './contextual-questions'
 import { feedbackLabels } from './thinking-practices'
 import type { FeedbackStatus } from './thinking-practices'
 import { createRoot } from "react-dom/client"
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent, ReactNode } from 'react'
-import { BookOpen, ChevronRight, Compass, Eye, House, Leaf, MessageCircle, Plus, Sprout, Sun, Telescope, Upload } from 'lucide-react'
+import { BookOpen, ChevronRight, Compass, Eye, Heart, House, Leaf, Library, Menu, MessageCircle, Plus, Sprout, Sun, Telescope, Upload, X } from 'lucide-react'
+import { CaptureWonder, CloserToWonder, LogoMark, TodayHome } from './today-home'
 import { appendUnderstanding, deleteUnderstanding, recallUnderstanding, understandingJourney, understandingKinds, dateKey, downloadJournal, parseJournalBackup, findWonders, hints, journalStore, prepareImage, readable, setWonderArchived, steps } from './journal'
 import type { UnderstandingEntry, Exploration, Inquiry, InquirySource, Journal, Observation, Question } from './journal'
 import { facilitationQuestions } from './facilitation'
@@ -35,16 +42,16 @@ import { understandingCompass } from './question-led/understandingCompass'
 import type { EvidenceKind } from './question-led/understandingCompass'
 import type { Depth } from './question-led/conceptualDepth'
 import '@fontsource-variable/inter/wght.css'
-import '@fontsource-variable/lora/wght.css'
 import './style.css'
 
-// Charter IA (Quiet Wonder, Stage 4): Today, Explore, Journal. Observe and Wonder are capture
-// flows reached from Today's "Share a moment"; their routes and deep links are unchanged.
-// The Library route keeps its #library address and is labelled Journal (UX-00).
+// Navigation from the founder's mobile mockup (15 Dec 2026): Today, Explore, Journal, Library, Inner Compass.
+// Observe and Wonder are capture flows reached from Today; their routes and deep links are unchanged. The
+// #library address keeps the family journal (labelled Journal); the Living Library has its own route.
 const routes = [
-  ['today', 'Today', House], ['explore', 'Explore', Telescope], ['library', 'Journal', BookOpen],
+  ['today', 'Today', House], ['explore', 'Explore', Compass], ['library', 'Journal', BookOpen],
+  ['living-library', 'Library', Library], ['inner-compass', 'Inner Compass', Heart],
 ] as const
-const navOwner: Record<string,string> = {observe:'today', wonder:'today', 'parent-explore':'explore'}
+const navOwner: Record<string,string> = {observe:'today', wonder:'today', 'parent-explore':'explore', intentions:'today', games:'today', capture:'today', closer:'today'}
 const getRoute = () => location.hash.slice(1) || 'today'
 const originalText = (data: FormData, key: string) => String(data.get(key) ?? '')
 const readText = (data: FormData, key: string) => originalText(data, key).trim()
@@ -61,45 +68,6 @@ function readNavigation(route: string, journal: Journal) {
       (explorationId ? item.id === explorationId : item.resumeStep !== undefined))
     : undefined
   return { route, legacy }
-}
-
-// B01 Today focal module (charter Stage 6): one heading, one line of guidance, one primary
-// action (Share a moment) and one optional alternative (Inspire me). Choosing either replaces
-// the module rather than stacking; Back restores the module and focus.
-function TodayFocus() {
-  const [mode,setMode] = useState<'home'|'share'|'inspire'>('home')
-  const heading = useRef<HTMLHeadingElement>(null)
-  const opener = useRef<'share'|'inspire'|null>(null)
-  const home = useRef<HTMLDivElement>(null)
-  useEffect(() => {
-    if (mode !== 'home') heading.current?.focus()
-    else if (opener.current) home.current?.querySelector<HTMLButtonElement>('[data-opens="'+opener.current+'"]')?.focus()
-  }, [mode])
-  const open = (next:'share'|'inspire') => { opener.current = next; setMode(next) }
-  const back = <button type="button" className="text-link today-back" onClick={() => setMode('home')}><ChevronRight size={16} className="flip"/> Back</button>
-  if (mode === 'share') return <section className="today-entry" aria-labelledby="today-share-title">
-    {back}
-    <h2 id="today-share-title" ref={heading} tabIndex={-1}>What would you like to share?</h2>
-    <p>Something your child noticed, or a question they asked, in their own words.</p>
-    <div className="form-actions">
-      <a className="button" href="#observe">Something we noticed</a>
-      <a className="secondary-button" href="#wonder">A question we’re carrying</a>
-    </div>
-  </section>
-  if (mode === 'inspire') return <section className="today-entry today-invitation" aria-labelledby="today-inspire-title">
-    {back}
-    <p className="eyebrow"><Sun size={15}/> A little invitation for today</p>
-    <h2 id="today-inspire-title" ref={heading} tabIndex={-1}>A moment to notice</h2>
-    <MomentToNotice/>
-  </section>
-  return <section className="today-entry" aria-labelledby="today-entry-title" ref={home}>
-    <h2 id="today-entry-title">What are we wondering today?</h2>
-    <p>Begin with something your child noticed or asked. You don’t need to know the answer.</p>
-    <div className="form-actions">
-      <button type="button" className="button" data-opens="share" onClick={() => open('share')}>Share a moment</button>
-      <button type="button" className="secondary-button" data-opens="inspire" onClick={() => open('inspire')}>Inspire me</button>
-    </div>
-  </section>
 }
 
 function MomentToNotice() {
@@ -278,6 +246,19 @@ function ExplorationForm({ entry, editing, save }: {
 }
 
 const encounterPack = verifiedToolkit ?? pilotPack
+// Question engine on the C01 question screen: families see reviewed (released) knowledge only. The founder
+// preview build (VITE_FOUNDER_PREVIEW=1) adds staged drafts, labelled as drafts; a family build never includes them.
+const releasedConcepts = packConcepts(encounterPack)
+// C01 toolkit categories (founder prototype) drawn from the reviewed resource pack; empty categories say so.
+const toToolkit = (items: readonly Resource[]) => items.map(item => ({id:item.id, title:item.title, instruction:item.instruction}))
+function inquiryToolkit(words: string, kind: InquirySource['kind']) {
+  const composed = composeEncounter({words, kind, moments:[], skipped:[]}, encounterPack)
+  const of = (...kinds: ResourceKind[]) => toToolkit(kinds.flatMap(k => composed.parentToolkit(k)))
+  return { read:of('read'), observe:of('field','experiment'), express:of('creative','project'), art:of('look','listen'), watch:of('online') }
+}
+const wonderBegan = (context?: string) => context?.match(/^Began: (.+)$/m)?.[1]
+const founderDrafts = import.meta.env.VITE_FOUNDER_PREVIEW === '1' ? founderDraftConcepts() : undefined
+const loadFounderDrafts = founderDrafts ? () => Promise.resolve(founderDrafts) : undefined
 const toolkitLabels:Record<ResourceKind,string> = {
   read:'Read', look:'Look', listen:'Listen', online:'Online',
   experiment:'Small experiments', creative:'Creative activities', project:'Optional projects', field:'Field observations', math:'Mathematics',
@@ -874,6 +855,11 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
   const store = scoped ?? journalStore
   const selectedChild = useLocalChild()
   const [journal, setJournal] = useState(() => store.read())
+  const [fullToolkit, setFullToolkit] = useState<Set<string>>(() => { try { return new Set(JSON.parse(sessionStorage.getItem('llc.fullToolkit') ?? '[]')) } catch { return new Set() } })
+  const openFullToolkit = (key: string) => setFullToolkit(current => { const next = new Set(current).add(key); try { sessionStorage.setItem('llc.fullToolkit', JSON.stringify([...next])) } catch { /* this visit only */ } return next })
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [captureDraft, setCaptureDraft] = useState('')
+  const [closer, setCloser] = useState<{words:string;context:string}>()
   const [{ route, legacy }, setNavigation] = useState(() => readNavigation(getRoute(), journal))
   const [filter, setFilter] = useState<Kind>('All')
   const [message, setMessage] = useState('')
@@ -944,6 +930,20 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
     setFilter('All')
     setMessage(notice)
     location.hash = next
+  }
+  // B02 Capture a wonder: a question is kept as a question, anything else as a noticing; the optional context is
+  // kept with it. Continue opens its inquiry; Save for another time returns to Today. Sensitive words are refused
+  // by commit() as everywhere else.
+  function keepWonder(words: string, context: string, open: boolean) {
+    const asking = /\?\s*$/.test(words) || /^(why|how|what|where|when|who|which|is|are|can|could|do|does|did|will|would|should)\b/i.test(words)
+    const notice = open ? 'Wonder saved.' : 'Saved for another time.'
+    setCaptureDraft(''); setCloser(undefined)
+    if (asking) {
+      const question = { ...makeQuestion(words), context: context || undefined }
+      return commit(latest => ({...latest, questions:[question, ...latest.questions]}), open ? inquiryRoute({kind:'question',id:question.id}) : 'today', notice)
+    }
+    const observation: Observation = { id:crypto.randomUUID(), date:dateKey(), title:words, place:'', senses:context, surprise:'' }
+    return commit(latest => ({...latest, observations:[observation, ...latest.observations]}), open ? inquiryRoute({kind:'observation',id:observation.id}) : 'today', notice)
   }
   function saveObservation(observation: Observation, editing: boolean) {
     const { question, date, id } = observation
@@ -1064,23 +1064,36 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
   const recent = entries.filter(item => ['Discoveries','Observations'].includes(item.kind)).slice(0, 3)
   return <>
     <header className="site-header"><div className="header-inner">
-      <a className="brand" href="#today"><span className="brand-icon"><Compass size={24} strokeWidth={1.45}/></span><span>Learning Compass<small>A FAMILY FIELD JOURNAL</small></span></a>
-      <nav aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} aria-current={(navOwner[section] ?? section) === id ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
+      <a className="brand" href="#today"><LogoMark/><span><small>LIVING LEARNING</small>Compass</span></a>
+      <button type="button" className="menu-button" aria-label="Menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)}>{menuOpen ? <X size={24}/> : <Menu size={24}/>}</button>
+      <nav className="app-nav" aria-label="Main navigation">{routes.map(([id, label, Icon]) => <a key={id} href={'#'+id} onClick={() => setMenuOpen(false)} aria-current={(navOwner[section] ?? section) === id ? 'page' : undefined}><Icon size={17}/>{label}</a>)}</nav>
     </div></header>
     <main ref={main} tabIndex={-1} className="shell">
       {message && <div className="notice" role="status">{message}<button onClick={() => setMessage('')} aria-label="Dismiss message">×</button></div>}
-      {section === 'parent-explore' && <ParentExplore id={selected}/>}
-      {section === 'today' && <div className="today-quiet">
-        <header className="welcome"><h1>Hello, curious hearts.</h1></header>
-        <TodayFocus/>
-        <details className="today-fold"><summary>Return to a wonder <ChevronRight size={17}/></summary>
-          <section className="home-questions"><div className="section-bar"><h2>Questions we’re carrying</h2><a className="text-link" href="#wonder"><Plus size={16}/> Add a question</a></div>
-            {carrying.length ? questionRows(carrying.slice(0,3)) : <p>What did you wonder about today?</p>}
-          </section>
-        <section className="recent"><div className="section-bar"><h2>Recent discoveries</h2><a className="text-link" href="#library">Open the journal <ChevronRight size={16}/></a></div><div className="recent-grid">{recent.map(item => <a key={item.id} href={'#library/' + item.id}><Sprout size={20}/><span className="eyebrow">{item.label} · {readable(item.date)}</span><h3>{item.title}</h3></a>)}</div></section>
-        </details>
-        <details className="collection"><summary>New here? A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day. There is no required lesson or reflection to finish.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them. Keep safety boundaries clear while welcoming questions.</p><p>Recording is optional. Avoid unnecessary personal details and review <a className="text-link" href="#library">journal privacy and backup information</a> before saving family notes or images.</p></details>
+      {section === 'parent-explore' && <ParentExplore id={selected} onWonder={(words, context) => keepWonder(words, context, true)}/>}
+      {menuOpen && <div className="menu-sheet" role="dialog" aria-label="Menu">
+        <details open><summary>A guide for parents</summary><p>Begin with something your child notices or wonders about. You do not need to know every answer.</p><p>Listen to their own words, explore together, and offer one invitation at a time. It is fine to say you do not know, to pause, or to return another day.</p><p>This is a parent-facing companion. Preview resources and supervise activities before sharing them.</p></details>
+        <a className="text-link" href="#library" onClick={() => setMenuOpen(false)}>Journal privacy and backup</a>
       </div>}
+      {section === 'today' && <TodayHome childLabel="Your child" onBegin={async words => { setCaptureDraft(words); location.hash = 'capture' }}
+        recent={carrying[0] ? {title:carrying[0].title, href:'#' + inquiryRoute({kind:'question',id:carrying[0].id}), photo:carrying[0].photo} : undefined}/>}
+      {section === 'capture' && <CaptureWonder key={captureDraft} childLabel="Your child" initial={captureDraft}
+        onContinue={async (words, context) => { setCloser({words, context}); location.hash = 'closer' }} onSave={(words, context) => keepWonder(words, context, false)}/>}
+      {section === 'closer' && (closer ? <CloserToWonder key={closer.words} childLabel="Your child" words={closer.words}
+        onExplore={(began, thoughts) => keepWonder(closer.words, [closer.context, 'Began: ' + began, thoughts && 'Child’s thoughts: ' + thoughts].filter(Boolean).join('\n'), true)}
+        onSkip={() => keepWonder(closer.words, closer.context, true)}/>
+        : <p>Start from <a className="text-link" href="#today">Today</a> to capture a wonder.</p>)}
+      {section === 'games' && games.length > 0 && <Games selected={selected}/>}
+      {section === 'intentions' && <>
+        <PageHeading label="Today" title="Our intentions">Follow what matters to us.</PageHeading>
+        {journal.questions.some(q => q.intention) ? <div className="question-rows">{journal.questions.filter(q => q.intention).map(q =>
+          <a key={q.id} className="question-row" href={'#' + inquiryRoute({kind:'question',id:q.id})}><Compass size={17}/><span>{q.intention} <small className="step-hint">· {q.title}</small></span><ChevronRight size={17}/></a>)}</div>
+          : <p>When your child says what they want to discover, it will be kept here.</p>}
+      </>}
+      {(section === 'living-library' || section === 'inner-compass') && <>
+        <PageHeading label={section === 'inner-compass' ? 'Inner Compass' : 'Library'} title={section === 'inner-compass' ? 'Inner Compass' : 'Living Library'}>{section === 'inner-compass' ? 'This space is being designed with you next.' : 'Books, music, pictures and videos you saved from your wonders, kept for another day.'}</PageHeading>
+        {section === 'living-library' && <SavedLibrary/>}
+      </>}
       {section === 'observe' && <>
         <PageHeading label="Observe" title={observation ? 'Edit observation' : 'Make a field note'}>Put what you noticed into your own words.</PageHeading>
         {selected && !observation ? <p>That observation could not be found. <a className="text-link" href="#library">Open the journal</a></p>
@@ -1111,7 +1124,16 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           }}><Field name="title" label="What are we wondering?" placeholder="Why do some leaves have different shapes?" value={question?.title} required/><Field name="intention" label="What does your child want to discover? (optional)" value={question?.intention} multiline/><Field name="context" label="Where did this question come from? (optional)" value={question?.context} multiline/></Form>}
         {!selected && <section className="collection"><h2>Living Wonders</h2><p>Return whenever curiosity returns. Nothing needs to be completed.</p><label className="field"><span>Recall a question</span><input value={wonderQuery} onChange={e=>setWonderQuery(e.target.value)} /></label><label><input type="checkbox" checked={showArchived} onChange={e=>setShowArchived(e.target.checked)}/> Include archived wonders</label>{(wonderQuery.trim()?recallUnderstanding(journal,wonderQuery,showArchived):findWonders(journal.questions,'',showArchived).map(question=>({question,matching:[],score:0}))).map(({question:q,matching})=><div key={q.id} className="question-rows"><a className="question-row" href={'#library/'+q.id}>{q.title}{q.archived?' (archived)':''}</a>{q.intention&&<p>{q.intention}</p>}{q.context&&<p>{q.context}</p>}{matching.map(e=><p key={e.id}><strong>Earlier {e.kind} · {e.voice}</strong> {e.words}</p>)}<button type="button" onClick={()=>{void commit(j=>setWonderArchived(j,q.id,!q.archived),'wonder',q.archived?'Wonder restored.':'Wonder archived.').catch(()=>setMessage('Could not update wonder. Please try again.'))}}>{q.archived?'Restore':'Archive'}</button></div>)}</section>}
       </>}
-      {section === 'explore' && <>
+      {section === 'explore' && source && inquiryWords && !legacy && !fullToolkit.has(source.kind + '/' + source.id) && !(selectedChild && selectedChild.band!=='6-9') ?
+        <QuestionScreen key={route} words={inquiryWords} childLabel="Your child" atlasId={(sourceQuestion?.context ?? sourceObservation?.senses ?? '').match(/^Atlas concept: (\S+)$/m)?.[1]} began={wonderBegan(sourceQuestion?.context ?? sourceObservation?.senses)}
+          released={releasedConcepts} loadDrafts={loadFounderDrafts} toolkit={inquiryToolkit(inquiryWords, source.kind)}
+          onNewWonder={() => { setCaptureDraft(''); location.hash = 'capture' }} onFullToolkit={() => openFullToolkit(source.kind + '/' + source.id)}
+          onFollowInquiry={question => { setCaptureDraft(question); location.hash = 'capture' }}
+          onJournalNote={(note, project) => saveObservation({id:crypto.randomUUID(), date:dateKey(), title:note, place:'', senses:'From the project: ' + project + '\nWonder: ' + inquiryWords, surprise:''}, false)}
+          parentHref={(inquiry?.parent ?? sourceQuestion?.parentInquiry) ? '#explore/moment/' + (inquiry?.parent ?? sourceQuestion?.parentInquiry)!.inquiryId : undefined}
+          onRemember={() => saveInquiry({id:inquiry?.id ?? crypto.randomUUID(), date:inquiry?.date ?? new Date().toISOString(), source, words:inquiryWords,
+            moments:inquiry?.moments ?? [], invitation:inquiry?.invitation ?? null, skipped:inquiry?.skipped ?? [], override:inquiry?.override, parent:inquiry?.parent}, inquiry)}/>
+      : section === 'explore' && <>
         <PageHeading label={editingExploration ? 'Edit exploration' : legacy ? 'Saved exploration' : 'Explore'}
           title={legacy ? question!.title : inquiryWords ?? 'Follow a noticing or a question'}>
           {legacy ? 'Return to the notes you saved.' : source ? 'Try an invitation together, or stay with what you noticed.' : 'Choose something from your journal, or capture a new moment.'}
@@ -1153,7 +1175,7 @@ function App({ scoped }: {scoped?: ScopedJournal}) {
           {filter === 'Photos & drawings' && !entries.some(entry => entry.photo || ('hasPhotos' in entry && entry.hasPhotos)) && <p>Photos and pictures of drawings you attach to entries will appear here.</p>}
         </section>
       </>}
-      {!['parent-explore','observe','wonder'].includes(section) && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
+      {!['parent-explore','observe','wonder','capture','closer','intentions',...(games.length ? ['games'] : [])].includes(section) && !routes.some(([id]) => id === section) && <PageHeading label="Field journal" title="Page not found"><a href="#today">Return to Today</a></PageHeading>}
     </main>
     <footer><div><Compass size={18}/> Learning Compass</div><span>Your journal entries are saved in this browser.</span></footer>
   </>

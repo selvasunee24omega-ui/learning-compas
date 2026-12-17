@@ -1,0 +1,641 @@
+{
+  "schema": "llc.domain-books/1",
+  "status": "draft",
+  "source": "Titles named in the founder's Notion domain curation pages under the Knowledge Atlas PBL Extension (438ff1fabf18812db917e36295296b19) and missing from the main book repository.",
+  "note": "Authors, one-line descriptions and concept links were added by Claude from general knowledge and not checked against the books. Discovery candidates only: edition, availability and fit for a child are pending.",
+  "records": [
+    {
+      "title": "The Skies Above My Eyes",
+      "by": "Charlotte Guillain",
+      "themes": "the layers of sky above us, up to space and back",
+      "conceptIds": [
+        "science:SCI-ES-008"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "A Drop Around the World",
+      "by": "Barbara Shaw McKinney",
+      "themes": "one drop of water travelling through the water cycle",
+      "conceptIds": [
+        "science:SCI-ES-005"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Same, Same but Different",
+      "by": "Jenny Sue Kostecki-Shaw",
+      "themes": "pen friends in India and America compare their days",
+      "conceptIds": [
+        "history:H2.2-E17",
+        "relationships:CAND-REL-005"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "My Two Blankets",
+      "by": "Irena Kobald",
+      "themes": "a girl learning a new language in a new country",
+      "conceptIds": [
+        "history:H2.2-O38",
+        "relationships:CAND-REL-001"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "All Are Welcome",
+      "by": "Alexandra Penfold",
+      "themes": "a school where every child belongs",
+      "conceptIds": [
+        "relationships:CAND-REL-001"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Family Book",
+      "by": "Todd Parr",
+      "themes": "many kinds of family",
+      "conceptIds": [
+        "history:H2.2-O48",
+        "relationships:CAND-REL-001"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Families, Families, Families!",
+      "by": "Suzanne Lang",
+      "themes": "animal portraits of many kinds of family",
+      "conceptIds": [
+        "history:H2.2-O48"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Day You Begin",
+      "by": "Jacqueline Woodson",
+      "themes": "walking into a place where nobody seems like you",
+      "conceptIds": [
+        "relationships:CAND-REL-001",
+        "relationships:CAND-REL-005"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "A Different Pond",
+      "by": "Bao Phi",
+      "themes": "a father and son fishing before dawn for the family's food",
+      "conceptIds": [
+        "history:H2.2-O38",
+        "history:H2.2-E13"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "What Can a Citizen Do?",
+      "by": "Dave Eggers",
+      "themes": "children making something for everybody",
+      "conceptIds": [
+        "society:R3-citizenship"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Duck for President",
+      "by": "Doreen Cronin",
+      "themes": "a funny story about standing for election",
+      "conceptIds": [
+        "society:R3-political-participation",
+        "society:R3-government"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Grace for President",
+      "by": "Kelly DiPucchio",
+      "themes": "a school election",
+      "conceptIds": [
+        "society:R3-political-participation"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Vote for Our Future!",
+      "by": "Margaret McNamara",
+      "themes": "children asking grown-ups to vote",
+      "conceptIds": [
+        "society:R3-political-participation",
+        "society:R3-citizenship"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Sneetches",
+      "by": "Dr. Seuss",
+      "themes": "who is let in and who is left out",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-social-influence"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Lorax",
+      "by": "Dr. Seuss",
+      "themes": "a forest, a factory and speaking up",
+      "conceptIds": [
+        "history:H2.2-O46",
+        "science:SCI-EC-012"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Butter Battle Book",
+      "by": "Dr. Seuss",
+      "themes": "two sides of a wall and a quarrel that grows",
+      "conceptIds": [
+        "society:R3-conflict-resolution"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Malala's Magic Pencil",
+      "by": "Malala Yousafzai",
+      "themes": "a girl's wish for every child to go to school",
+      "conceptIds": [
+        "society:R3-human-rights"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "I Am Gandhi",
+      "by": "Brad Meltzer",
+      "themes": "a picture-book life of Gandhi",
+      "conceptIds": [
+        "society:R3-justice",
+        "society:R3-conflict-resolution"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Separate Is Never Equal",
+      "by": "Duncan Tonatiuh",
+      "themes": "a family's case for schools open to all",
+      "conceptIds": [
+        "society:R3-justice",
+        "society:R3-human-rights"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "For Every Child",
+      "by": "Caroline Castle",
+      "themes": "the rights of the child in simple words",
+      "conceptIds": [
+        "society:R3-human-rights"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "We Are All Born Free",
+      "by": "Amnesty International",
+      "themes": "human rights in pictures",
+      "conceptIds": [
+        "society:R3-human-rights"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "India Through Archaeology",
+      "by": "Devika Cariapa",
+      "themes": "digging up India's past",
+      "conceptIds": [
+        "history:H2.2-O13",
+        "history:H2.2-E05",
+        "history:H2.2-O10"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Blockhead",
+      "by": "Joseph D'Agnese",
+      "themes": "Fibonacci and the number pattern named after him",
+      "conceptIds": [
+        "math:A36",
+        "math:A06"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Sky Color",
+      "by": "Peter H. Reynolds",
+      "themes": "painting a sky without blue paint",
+      "conceptIds": [
+        "art:ART-SUB-004-01",
+        "science:SCI-SI-001"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Beautiful Oops!",
+      "by": "Barney Saltzberg",
+      "themes": "mistakes that become pictures",
+      "conceptIds": [
+        "art:ART-SUB-015-05"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Not a Box",
+      "by": "Antoinette Portis",
+      "themes": "everything a box can be",
+      "conceptIds": [
+        "art:ART-SUB-015-02"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Mix It Up!",
+      "by": "Hervé Tullet",
+      "themes": "playing with mixing colours",
+      "conceptIds": [
+        "art:ART-SUB-004-09"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Press Here",
+      "by": "Hervé Tullet",
+      "themes": "dots that seem to answer the reader",
+      "conceptIds": [
+        "math:A04"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Mouse Paint",
+      "by": "Ellen Stoll Walsh",
+      "themes": "three mice and three jars of paint",
+      "conceptIds": [
+        "art:ART-SUB-004-09"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Night Life of Trees",
+      "by": "Bhajju Shyam, Durga Bai and Ram Singh Urveti",
+      "themes": "Gond paintings and stories of trees",
+      "conceptIds": [
+        "art:ART-SUB-014-03",
+        "art:ART-SUB-014-10"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The London Jungle Book",
+      "by": "Bhajju Shyam",
+      "themes": "a Gond artist draws what he saw in London",
+      "conceptIds": [
+        "art:ART-SUB-014-03",
+        "relationships:CAND-REL-005"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Waterlife",
+      "by": "Rambharos Jha",
+      "themes": "Mithila paintings of water creatures",
+      "conceptIds": [
+        "art:ART-SUB-014-03",
+        "art:ART-SUB-007-07"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Story of the Orchestra",
+      "by": "Robert Levine",
+      "themes": "composers, instruments and recordings",
+      "conceptIds": [
+        "music:CAND-MUS-011/sound-identification"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Zin! Zin! Zin! A Violin",
+      "by": "Lloyd Moss",
+      "themes": "instruments joining in one by one",
+      "conceptIds": [
+        "music:CAND-MUS-011/sound-identification",
+        "music:CAND-MUS-012/musical-roles"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Philharmonic Gets Dressed",
+      "by": "Karla Kuskin",
+      "themes": "an orchestra getting ready for the evening",
+      "conceptIds": [
+        "music:CAND-MUS-012/musical-roles",
+        "society:R3-social-roles"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Because",
+      "by": "Mo Willems",
+      "themes": "how one piece of music changes a life",
+      "conceptIds": [
+        "music:CAND-MUS-011/musical-context"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Giraffes Can't Dance",
+      "by": "Giles Andreae",
+      "themes": "finding your own way to move",
+      "conceptIds": [
+        "movement:CAND-MOV-006/movement-invention"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Iggy Peck, Architect",
+      "by": "Andrea Beaty",
+      "themes": "a boy who builds with everything",
+      "conceptIds": [
+        "making:P2-foundations",
+        "making:P2-arches"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "If I Built a House",
+      "by": "Chris Van Dusen",
+      "themes": "a wild plan for a house",
+      "conceptIds": [
+        "making:P2-foundations",
+        "math:M36"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "If I Built a School",
+      "by": "Chris Van Dusen",
+      "themes": "a wild plan for a school",
+      "conceptIds": [
+        "math:M36"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Building Our House",
+      "by": "Jonathan Bean",
+      "themes": "a family builds its home step by step",
+      "conceptIds": [
+        "making:P2-foundations",
+        "practical-life:CAND-LIF-005"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "What Do You Do With a Problem?",
+      "by": "Kobi Yamada",
+      "themes": "facing a problem instead of hiding from it",
+      "conceptIds": [
+        "self-inquiry:CAND-INR-006"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Girl Who Never Made Mistakes",
+      "by": "Mark Pett and Gary Rubinstein",
+      "themes": "what happens after a first mistake",
+      "conceptIds": [
+        "self-inquiry:CAND-INR-006"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Mr. Ferris and His Wheel",
+      "by": "Kathryn Gibbs Davis",
+      "themes": "how the first Ferris wheel was built",
+      "conceptIds": [
+        "making:P2-wheel-and-axle",
+        "science:SCI-FM-014"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Whoosh!",
+      "by": "Chris Barton",
+      "themes": "an inventor who kept trying",
+      "conceptIds": [
+        "science:SCI-SI-018",
+        "science:SCI-FM-011"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Six Dots",
+      "by": "Jen Bryant",
+      "themes": "the young Louis Braille and his alphabet",
+      "conceptIds": [
+        "history:H2.2-O23",
+        "relationships:CAND-REL-011"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Stone Soup",
+      "by": "Marcia Brown",
+      "themes": "a village that cooks together",
+      "conceptIds": [
+        "practical-life:CAND-LIF-003",
+        "relationships:CAND-REL-008"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "From Head to Toe",
+      "by": "Eric Carle",
+      "themes": "moving like the animals",
+      "conceptIds": [
+        "movement:CAND-MOV-001/body-awareness"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Wilma Unlimited",
+      "by": "Kathleen Krull",
+      "themes": "the runner Wilma Rudolph",
+      "conceptIds": [
+        "self-inquiry:CAND-INR-007"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Quickest Kid in Clarksville",
+      "by": "Pat Zietlow Miller",
+      "themes": "two girls, one race and a new friend",
+      "conceptIds": [
+        "relationships:CAND-REL-008"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Room on the Broom",
+      "by": "Julia Donaldson",
+      "themes": "a rhyming story that is good to act out",
+      "conceptIds": [
+        "theatre:CAND-MOV-005/dialogue"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The True Story of the Three Little Pigs",
+      "by": "Jon Scieszka",
+      "themes": "the wolf tells his side",
+      "conceptIds": [
+        "theatre:CAND-MOV-005/perspective",
+        "society:R3-testimony"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Nate the Great",
+      "by": "Marjorie Weinman Sharmat",
+      "themes": "a young detective and his clues",
+      "conceptIds": [
+        "society:R3-inference",
+        "science:SCI-SI-015"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Detective Dog Nell",
+      "by": "Julia Donaldson",
+      "themes": "a dog sniffs out who took the books",
+      "conceptIds": [
+        "society:R3-inference"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Great Paper Caper",
+      "by": "Oliver Jeffers",
+      "themes": "who is cutting down the branches?",
+      "conceptIds": [
+        "society:R3-inference",
+        "society:R3-justice"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Izzy Gizmo",
+      "by": "Pip Jones",
+      "themes": "an inventor who tries again",
+      "conceptIds": [
+        "making:P2-gears",
+        "science:SCI-SI-018"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "If Sharks Disappeared",
+      "by": "Lily Williams",
+      "themes": "what one missing animal changes",
+      "conceptIds": [
+        "science:SCI-EC-006",
+        "science:SCI-EC-004"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "If Bees Disappeared",
+      "by": "Lily Williams",
+      "themes": "what one missing insect changes",
+      "conceptIds": [
+        "science:SCI-EC-010",
+        "science:SCI-EC-006"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Fish Is Fish",
+      "by": "Leo Lionni",
+      "themes": "a fish imagines the world from a frog's words",
+      "conceptIds": [
+        "relationships:CAND-REL-005",
+        "self-inquiry:CAND-INR-006"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Frederick",
+      "by": "Leo Lionni",
+      "themes": "a mouse who gathers colours and words",
+      "conceptIds": [
+        "relationships:CAND-REL-001",
+        "society:R3-social-roles"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Locomotive",
+      "by": "Brian Floca",
+      "themes": "crossing a country by steam train",
+      "conceptIds": [
+        "history:H2.2-E14",
+        "history:H2.2-O23"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "The Airport Book",
+      "by": "Lisa Brown",
+      "themes": "one family's journey through an airport",
+      "conceptIds": [
+        "history:H2.2-E14"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Moonshot",
+      "by": "Brian Floca",
+      "themes": "the flight of Apollo 11",
+      "conceptIds": [
+        "science:SCI-ES-015",
+        "history:H2.2-O23"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Counting on Katherine",
+      "by": "Helaine Becker",
+      "themes": "the mathematician Katherine Johnson",
+      "conceptIds": [
+        "math:M36",
+        "science:SCI-ES-015"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "We, the Children of India",
+      "by": "Leila Seth",
+      "themes": "the opening words of the Constitution, explained for children",
+      "conceptIds": [
+        "society:R3-citizenship",
+        "society:R3-human-rights"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    },
+    {
+      "title": "Sir Cumference and All the King's Tens",
+      "by": "Cindy Neuschwander",
+      "themes": "counting a great crowd in tens",
+      "conceptIds": [
+        "math:N18"
+      ],
+      "section": "Knowledge Atlas domain curations (Notion), 16–17 Dec 2026"
+    }
+  ]
+}

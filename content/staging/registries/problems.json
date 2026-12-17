@@ -1,0 +1,3639 @@
+{
+  "schema": "llc.problem-registry/1",
+  "status": "draft",
+  "source": "Founder direction, Notion: Knowledge Atlas — Problem-Based & Project-Based Learning Extension v0.1 (438ff1fabf18812db917e36295296b19) and its detailed batches 01–05 and 12, and the Society, Civics and Geography curation pages, 16–17 Dec 2026",
+  "note": "Curated problems mapped to canonical Atlas concepts. Founder preview only until a release policy for problem- and project-based content is decided (SRS-02).",
+  "records": [
+    {
+      "id": "PBL-P-0001",
+      "title": "Water for the whole year",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-005",
+        "science:SCI-ES-006",
+        "science:SCI-ES-007"
+      ],
+      "situation": "A village receives abundant rain for three months but runs short of water in summer. How could it make water available throughout the year?",
+      "investigate": [
+        "Where does the rain go after it falls?",
+        "How much water does a family use in a day?",
+        "What happens to water left out in the sun?"
+      ],
+      "tryIdeas": [
+        "Leave two bowls of water, one covered and one open, and compare after a few days",
+        "Measure how much rain one container catches in a week"
+      ],
+      "connects": "Conservation · evaporation · storage · mathematics · community needs",
+      "author": "founder",
+      "provenance": "Founder example (Monsoons), Notion PBL extension v0.1"
+    },
+    {
+      "id": "PBL-P-0002",
+      "title": "Where did the dragonflies go?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-EC-009",
+        "science:SCI-EC-004"
+      ],
+      "situation": "A neighbourhood pond once had many dragonflies; now few are seen. What changed, how could we investigate, and what might help?",
+      "investigate": [
+        "What does a dragonfly need to live and grow?",
+        "What is different about the pond now?",
+        "Who could we ask about how the pond used to be?"
+      ],
+      "tryIdeas": [
+        "Visit the pond at the same time on three days and note what lives there",
+        "Draw a map of the pond and mark where you see dragonflies"
+      ],
+      "connects": "Biology · ecology · geography · mathematics · language",
+      "author": "founder",
+      "provenance": "Founder example (Dragonflies), Notion PBL extension v0.1"
+    },
+    {
+      "id": "PBL-P-0003",
+      "title": "Counting the jar of beads",
+      "band": "6-9",
+      "conceptIds": [
+        "math:N18",
+        "math:N17",
+        "math:N21"
+      ],
+      "situation": "Grandma has a big jar of beads and wants to know how many there are, but counting one by one keeps going wrong. Is there a quicker way that doesn't lose count?",
+      "investigate": [
+        "What could we do with every ten beads we count?",
+        "How many tens and how many ones did we end up with?",
+        "Would bundles of ten help with a bigger jar?"
+      ],
+      "tryIdeas": [
+        "Count a handful of rajma or buttons into small heaps of ten",
+        "Bundle ice-cream sticks or straws into tens with a rubber band"
+      ],
+      "connects": "Number · place value · patience · checking",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0004",
+      "title": "Sharing the dosa fairly",
+      "band": "6-9",
+      "conceptIds": [
+        "math:N58"
+      ],
+      "situation": "Three children want to share two dosas so that everyone gets the same amount. How could they cut them?",
+      "investigate": [
+        "Is a half the same as one of two pieces, whatever their size?",
+        "How can we check that two pieces are really equal?",
+        "What changes if a fourth friend arrives?"
+      ],
+      "tryIdeas": [
+        "Fold paper rotis in different ways to make halves and quarters",
+        "Share a roti or a piece of paper between three, then check by laying pieces on top of each other"
+      ],
+      "connects": "Fractions · fairness · shape · language",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0005",
+      "title": "Packing laddoos into boxes",
+      "band": "6-9",
+      "conceptIds": [
+        "math:N41"
+      ],
+      "situation": "A sweet shop packs laddoos four to a box. There are 22 laddoos today. How many full boxes can be made, and what happens to the rest?",
+      "investigate": [
+        "How many laddoos fit in 3 boxes? In 5?",
+        "Is there more than one way to arrange 12 laddoos in equal rows?",
+        "What could the shop do with the leftover laddoos?"
+      ],
+      "tryIdeas": [
+        "Pack counters, beads or pebbles into egg-tray cups in equal groups",
+        "Arrange 12 or 24 objects in different rectangles"
+      ],
+      "connects": "Multiplication · equal groups · arrays · enterprise",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0006",
+      "title": "Will the new cupboard fit?",
+      "band": "6-9",
+      "conceptIds": [
+        "math:M11"
+      ],
+      "situation": "The family wants a cupboard that fits between the door and the window. How can we find out how much space there is, without a tape measure?",
+      "investigate": [
+        "What could we use instead of a ruler: hand spans, feet, a string?",
+        "Why might two people get different answers with hand spans?",
+        "How do we make sure everyone measures the same way?"
+      ],
+      "tryIdeas": [
+        "Measure the gap with hand spans, then with a piece of string",
+        "Compare your hand span with a grown-up's and talk about why the numbers differ"
+      ],
+      "connects": "Measurement · units · fairness · home",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0007",
+      "title": "Which birds visit our window?",
+      "band": "6-9",
+      "conceptIds": [
+        "math:D07",
+        "science:SCI-EC-009"
+      ],
+      "situation": "We see birds at the window every morning, but no one agrees which bird comes most often. How could we find out?",
+      "investigate": [
+        "How can we keep count without forgetting?",
+        "How long should we watch each day so that it's fair?",
+        "What could a tally show us after a week?"
+      ],
+      "tryIdeas": [
+        "Keep a tally chart of birds seen for ten minutes each morning",
+        "Turn the tally into a simple picture graph at the end of the week"
+      ],
+      "connects": "Data · tally · nature · patience",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0008",
+      "title": "Cooking for guests",
+      "band": "6-9",
+      "conceptIds": [
+        "math:R02"
+      ],
+      "situation": "Our recipe for lemon rice serves two, but six people are coming for lunch. How much of each ingredient do we need?",
+      "investigate": [
+        "If two people need one cup of rice, how many cups do six people need?",
+        "Does everything in the recipe double, or do some things change differently?",
+        "What would we do if only one person were eating?"
+      ],
+      "tryIdeas": [
+        "Double and then triple a simple recipe on paper with a grown-up",
+        "Use a cup and spoon to measure doubled amounts of dry rice or dal"
+      ],
+      "connects": "Doubling · halving · cooking · planning",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0009",
+      "title": "Twenty rupees at the market",
+      "band": "6-9",
+      "conceptIds": [
+        "math:M34"
+      ],
+      "situation": "You have twenty rupees to buy fruit for the family. How can you choose so that everyone gets something and you know your change?",
+      "investigate": [
+        "Which fruits cost the least, and which last longest?",
+        "How much change will you get if you spend thirteen rupees?",
+        "Is the cheapest choice always the best one?"
+      ],
+      "tryIdeas": [
+        "Play shop at home with price tags and toy or paper coins",
+        "On a real market visit, compare the prices of two fruits together"
+      ],
+      "connects": "Money · subtraction · choices · needs and wants",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0010",
+      "title": "A kolam that looks the same both ways",
+      "band": "6-9",
+      "conceptIds": [
+        "craft:ART-SUB-012-10/kolam",
+        "math:G18",
+        "math:A04"
+      ],
+      "situation": "Amma draws a kolam that looks the same when you turn it around. How could we design one of our own that does the same?",
+      "investigate": [
+        "Where would a fold line or a mirror go?",
+        "What happens to the pattern if we turn it a quarter turn?",
+        "Can we continue someone else's pattern of dots and loops?"
+      ],
+      "tryIdeas": [
+        "Draw a dot grid with chalk or on paper and make a pattern that repeats",
+        "Check a design with a small mirror or by folding the paper"
+      ],
+      "connects": "Symmetry · pattern · art · culture",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0011",
+      "title": "A bridge for a toy car",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-beams-in-structures"
+      ],
+      "situation": "A toy car needs to cross a gap between two books, and we only have paper. How can a flat sheet hold the car up?",
+      "investigate": [
+        "What happens to a flat sheet when the car is placed on it?",
+        "Does folding or rolling the paper change how strong it is?",
+        "How can we test fairly which design holds the most coins?"
+      ],
+      "tryIdeas": [
+        "Try a flat sheet, a folded zigzag and a rolled tube across the same gap",
+        "Count how many coins each design holds before it sags"
+      ],
+      "connects": "Engineering · forces · shape · testing",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0012",
+      "title": "The slowest slide",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "situation": "A toy car rushes down the slide too fast and crashes. How could we make it reach the bottom gently?",
+      "investigate": [
+        "What happens if the ramp is steeper or flatter?",
+        "Does the surface of the ramp change the speed?",
+        "What could we add at the bottom to stop it softly?"
+      ],
+      "tryIdeas": [
+        "Prop a tray or board on books and change the height",
+        "Cover the ramp with cloth, paper or foil and compare"
+      ],
+      "connects": "Forces · friction · design · safety",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0013",
+      "title": "Keeping the curd cool",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "situation": "On a hot day the curd turns sour before evening. What could keep it cool without a fridge?",
+      "investigate": [
+        "What makes something stay cool or warm for longer?",
+        "Which materials at home might slow the heat down?",
+        "How could we test our ideas fairly?"
+      ],
+      "tryIdeas": [
+        "Wrap two cups of cold water differently and feel them after an hour",
+        "Compare a clay pot and a steel tumbler of cold water"
+      ],
+      "connects": "Heat · materials · home · traditional knowledge",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0014",
+      "title": "Life on our balcony",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-009",
+        "science:SCI-EC-001"
+      ],
+      "situation": "Our balcony has a few pots of plants. Who else lives or visits there, and could we make it welcoming for more creatures?",
+      "investigate": [
+        "Which small animals visit, and at what time of day?",
+        "What might they need: water, shade, flowers, hiding places?",
+        "How could we change one thing and see if more visitors come?"
+      ],
+      "tryIdeas": [
+        "Watch the balcony for ten minutes each day and draw what you see",
+        "Put out a shallow dish of water with a stone in it and keep watching"
+      ],
+      "connects": "Ecology · observation · care · data",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0015",
+      "title": "Seeds that would not sprout",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "situation": "We planted seeds in two pots, but only one pot has seedlings. What could have made the difference?",
+      "investigate": [
+        "What was different about the two pots?",
+        "What does a seed need to start growing?",
+        "How could we test one idea at a time?"
+      ],
+      "tryIdeas": [
+        "Soak moong and put some on damp cloth and some on dry cloth",
+        "Keep one pot in the dark and one in light, with everything else the same"
+      ],
+      "connects": "Plants · fair tests · patience · observation",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0016",
+      "title": "Music without instruments",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-WE-003",
+        "science:SCI-WE-001"
+      ],
+      "situation": "The family wants to play a song at a celebration, but there are no instruments at home. How could we make high and low notes from kitchen things?",
+      "investigate": [
+        "What makes one sound higher than another?",
+        "How could we make a set of notes go up in order?",
+        "Can loud and high be different things?"
+      ],
+      "tryIdeas": [
+        "Tap steel tumblers with different amounts of water",
+        "Stretch rubber bands of different thickness over a box"
+      ],
+      "connects": "Sound · music · materials · making",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0017",
+      "title": "Where did the Moon go?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "situation": "Some evenings we look for the Moon and cannot find it. Has it gone somewhere?",
+      "investigate": [
+        "Does the Moon rise at the same time every day?",
+        "What shape was it the last time we saw it?",
+        "How could we keep track of it for a month?"
+      ],
+      "tryIdeas": [
+        "Look for the Moon at the same time each evening and draw it",
+        "Look for the Moon in the daytime too"
+      ],
+      "connects": "Astronomy · patterns · time · observation",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0018",
+      "title": "Which tree gives the best shade?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-005"
+      ],
+      "situation": "On a hot afternoon, some trees on our street have cool shade and others hardly any. What makes the difference?",
+      "investigate": [
+        "How are the leaves different on the shadiest tree?",
+        "Do leaves high up look different from leaves low down?",
+        "How could we compare the shade fairly?"
+      ],
+      "tryIdeas": [
+        "Collect fallen leaves from two trees and compare their size and shape",
+        "Stand under each tree at the same time and feel the difference"
+      ],
+      "connects": "Plants · leaves · comparison · city life",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0019",
+      "title": "Clapping to the same beat",
+      "band": "6-9",
+      "conceptIds": [
+        "music:CAND-MUS-001/pulse-versus-rhythm"
+      ],
+      "situation": "When the family claps along to a song, everyone ends up at a different speed. How can we all keep together?",
+      "investigate": [
+        "What is the steady beat underneath the song?",
+        "How is the beat different from the pattern of the words?",
+        "What helps a group stay together?"
+      ],
+      "tryIdeas": [
+        "Walk or tap a steady beat while someone else claps a rhythm on top",
+        "Make up a short clapping pattern and pass it around the family"
+      ],
+      "connects": "Music · rhythm · listening · togetherness",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-0020",
+      "title": "What happens next?",
+      "band": "6-9",
+      "conceptIds": [
+        "language:CAND-LAN-011",
+        "language:CAND-LAN-012"
+      ],
+      "situation": "We stopped reading a story halfway at bedtime. What do you think happens next, and why?",
+      "investigate": [
+        "What clues in the story so far help us guess?",
+        "Could there be more than one good ending?",
+        "How could we check our guess tomorrow?"
+      ],
+      "tryIdeas": [
+        "Pause a familiar story at an exciting moment and each suggest an ending",
+        "Retell the story the next day using three pictures you draw"
+      ],
+      "connects": "Language · prediction · reasoning · imagination",
+      "author": "claude",
+      "provenance": "Drafted by Claude for founder review, 16 Dec 2026, from the Atlas concept and the LLC-45 pilot encounter; original wording"
+    },
+    {
+      "id": "PBL-P-1001",
+      "title": "Rain at the exhibition",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-006",
+        "science:SCI-SI-003",
+        "math:D06"
+      ],
+      "situation": "A school is planning an outdoor nature exhibition. Last year, unexpected rain spoiled the displays. The children have a thermometer, a notebook, some containers and craft materials. How could they get ready this time?",
+      "investigate": [
+        "What could we measure outside each day?",
+        "What would help someone decide to move indoors?",
+        "What can we still not be sure about?"
+      ],
+      "tryIdeas": [
+        "Look at the clouds at the same time for a few days and draw them",
+        "Leave a straight-sided container out and see how much rain it catches"
+      ],
+      "connects": "Weather · Measurement · Planning",
+      "safety": "Watch storms and lightning from indoors.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1002",
+      "title": "When should the farmer plant?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-013",
+        "science:SCI-ES-007",
+        "history:H2.2-O16",
+        "history:H2.2-E15"
+      ],
+      "situation": "A farmer's vegetables suffered first from too little rain and later from too much. Different crops need different conditions, and no two years are the same. How could the farmer decide when to plant?",
+      "investigate": [
+        "Do all plants need the same amount of water?",
+        "What can last year's weather tell us, and what can it not tell us?",
+        "What could the farmer do if the rain does not come?"
+      ],
+      "tryIdeas": [
+        "Ask someone who grows food how they choose a planting time",
+        "Mark the rainy and dry months on a calendar"
+      ],
+      "connects": "Seasons · Farming · Planning",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1003",
+      "title": "Meeting without a clock",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-012",
+        "math:M26",
+        "math:M27",
+        "math:G08"
+      ],
+      "situation": "Imagine a village long ago with no watches or phones. Everyone needs to meet at about the same time in the afternoon. A post in the square makes a shadow that moves and changes length. Could it help them?",
+      "investigate": [
+        "Why does the shadow move?",
+        "Is it in the same place at the same time every day?",
+        "What would they do on a cloudy day?"
+      ],
+      "tryIdeas": [
+        "Stand a stick upright and mark its shadow every hour with chalk",
+        "Compare your marks with a clock"
+      ],
+      "connects": "Astronomy · Time · Geometry",
+      "safety": "Watch the shadow, never the Sun.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1004",
+      "title": "A garden through the year",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-005",
+        "science:SCI-SI-001",
+        "science:SCI-ES-013"
+      ],
+      "situation": "A community garden has plants that flower, lose their leaves or stay green at different times. People want a guide so that children can recognise the plants and see how they change. One visit is not enough. How could you make a guide that keeps growing?",
+      "investigate": [
+        "What helps you tell two plants apart?",
+        "What might change in a month?",
+        "How will you record something you do not know?"
+      ],
+      "tryIdeas": [
+        "Draw one leaf, flower or fruit with today's date and draw it again next week",
+        "Leave a blank space for the things you are still wondering about"
+      ],
+      "connects": "Botany · Observation · Drawing",
+      "safety": "Look without picking, and do not touch plants you do not know.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1005",
+      "title": "The library where nobody can find anything",
+      "band": "6-9",
+      "conceptIds": [
+        "math:A01",
+        "math:A02",
+        "math:L27",
+        "math:D01",
+        "science:SCI-SI-002"
+      ],
+      "situation": "A children's library has books about animals, space, machines, stories, poems and history. Some belong in more than one place: where would you put a story about a butterfly's long journey? Younger children cannot read the labels yet. Can you design a way to find books and put them back?",
+      "investigate": [
+        "Which books could go in two places?",
+        "How could someone who cannot read yet find the right shelf?",
+        "How would you test your idea?"
+      ],
+      "tryIdeas": [
+        "Sort ten of your own books in two different ways",
+        "Invent a picture sign for each group and ask someone to use it"
+      ],
+      "connects": "Sorting · Sets · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 01 — Detailed Problem Statements v0.2 (438ff1fabf1881749f43eab88ac9fe03); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1006",
+      "title": "The quiet garden",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-009",
+        "science:SCI-EC-012",
+        "science:SCI-LS-002"
+      ],
+      "situation": "A community garden used to have butterflies, birds and ants. Now few of them come. The flowering plants were replaced with decorative ones, and the fallen leaves are cleared every day. People want the creatures back without too much extra work. What could they try?",
+      "investigate": [
+        "What has changed in this garden?",
+        "What might a bird need that an ant does not?",
+        "Could there be more than one reason?"
+      ],
+      "tryIdeas": [
+        "Count the kinds of small creatures you see in five quiet minutes in two different places",
+        "List what each one might find there"
+      ],
+      "connects": "Ecology · Observation · Design",
+      "safety": "Watch without touching or moving any creature.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1007",
+      "title": "A home for every creature",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-LS-002",
+        "science:SCI-LS-013"
+      ],
+      "situation": "A school is changing its outdoor space. Worms live in the soil, butterflies visit flowers, spiders use branches and birds rest in trees. How could one space suit them all?",
+      "investigate": [
+        "What does each creature need: food, shelter, water, something else?",
+        "Where in the space is it damp, shady or sunny?",
+        "Could one part suit two creatures?"
+      ],
+      "tryIdeas": [
+        "Draw the space from above and mark who might live where",
+        "Look for a cool damp place and a warm dry place outside"
+      ],
+      "connects": "Habitats · Design",
+      "safety": "Do not catch or move animals.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1008",
+      "title": "The orchard with fewer fruits",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-010",
+        "science:SCI-LS-010",
+        "science:SCI-SI-015"
+      ],
+      "situation": "Two orchards grow the same kind of fruit, and both are full of flowers. One gives plenty of fruit and the other gives very little. Insects visit the first orchard often. What might be going on?",
+      "investigate": [
+        "What do the insects do on the flowers?",
+        "What else could be different between the two orchards?",
+        "How could we tell which reason matters most?"
+      ],
+      "tryIdeas": [
+        "Watch one flower for ten minutes and note who visits",
+        "List three other reasons besides insects"
+      ],
+      "connects": "Pollination · Evidence · Farming",
+      "safety": "Watch insects from a little distance.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1009",
+      "title": "The missing pond member",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-006",
+        "science:SCI-EC-005",
+        "science:SCI-EC-002"
+      ],
+      "situation": "A pond has plants, insects, fish, frogs and birds. Lately there are far fewer frogs. Some people say it does not matter. What do you think might happen to the others?",
+      "investigate": [
+        "Who eats frogs, and what do frogs eat?",
+        "What could those animals eat instead?",
+        "Who might never notice?"
+      ],
+      "tryIdeas": [
+        "Write each living thing on a card and join them with string to show who eats whom",
+        "Lift one card away and see which strings go loose"
+      ],
+      "connects": "Food webs · Connections",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1010",
+      "title": "Where did the leaves go?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-007",
+        "science:SCI-EC-008",
+        "science:SCI-LS-016"
+      ],
+      "situation": "One gardener sweeps up every leaf. Another leaves some under the trees and piles up the rest. Months later, that pile has almost disappeared. Where did the leaves go?",
+      "investigate": [
+        "What might have changed the leaves?",
+        "Does it matter whether they are damp or dry?",
+        "Could the garden use them?"
+      ],
+      "tryIdeas": [
+        "Compare a fresh leaf, a dry one and one from the bottom of a pile",
+        "Draw what you think the pile will look like next month"
+      ],
+      "connects": "Decomposition · Soil",
+      "safety": "A grown-up turns the pile. Do not handle or breathe in mould, and wash your hands.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1011",
+      "title": "The struggling plants",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-001",
+        "science:SCI-LS-002",
+        "science:SCI-SI-009"
+      ],
+      "situation": "A family grows vegetables in two places. They get the same water and sunshine, but one patch has loose soil and the other is packed hard. The plants in the hard soil hardly grow. Why might that be?",
+      "investigate": [
+        "What do roots need to do in the soil?",
+        "Where does the water go when you pour it on each one?",
+        "How could we compare them fairly?"
+      ],
+      "tryIdeas": [
+        "Fill one cup with loose soil and press soil firmly into another, then pour the same water on both",
+        "Feel dry and damp soil between your fingers"
+      ],
+      "connects": "Soil · Fair testing",
+      "safety": "Use clean garden soil and wash your hands afterwards.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1012",
+      "title": "The pond that turned green",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-004",
+        "science:SCI-EC-008",
+        "science:SCI-SI-006"
+      ],
+      "situation": "A neighbourhood pond is getting greener. Some people say that means it is healthy. Others are worried. How could they find out what is happening?",
+      "investigate": [
+        "What do you think is making it green?",
+        "What has changed around the pond?",
+        "Which information would help people decide?"
+      ],
+      "tryIdeas": [
+        "Make two lists: what we can see, and what we would need to find out",
+        "Compare photographs of a clear pond and a green one"
+      ],
+      "connects": "Water · Evidence · Ecology",
+      "safety": "Look from the edge with a grown-up, and do not touch the water.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1013",
+      "title": "The disappearing puddle",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-LS-013",
+        "science:SCI-ES-005"
+      ],
+      "situation": "After rain, a shallow puddle forms, and tiny living things appear in it. In a few days it will be gone. How can anything live in a place that disappears?",
+      "investigate": [
+        "What might happen to them when the puddle dries?",
+        "Which part of their life needs water?",
+        "What other homes come and go?"
+      ],
+      "tryIdeas": [
+        "Draw around a puddle with chalk every hour and see how it shrinks",
+        "Guess what will be left when it dries"
+      ],
+      "connects": "Habitats · Life cycles · Water",
+      "safety": "Only look. Tip out standing water at home so that mosquitoes do not breed.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1014",
+      "title": "The shared beach",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-012",
+        "history:H2.2-O33",
+        "society:R3-conflict-resolution"
+      ],
+      "situation": "A town wants visitors to enjoy its beach in the evening, with lights and music. But turtles come to this beach to lay eggs, and shorebirds nest there. They need darkness and quiet. Can the beach be shared?",
+      "investigate": [
+        "What do the visitors enjoy, and what do the animals need?",
+        "Does everyone need the beach at the same time?",
+        "Who should help to decide?"
+      ],
+      "tryIdeas": [
+        "Draw a calendar with two rows, one for people and one for turtles",
+        "Try planning a lovely evening that uses no bright light"
+      ],
+      "connects": "Wildlife · Planning · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1015",
+      "title": "The butterfly road",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-001",
+        "science:SCI-EC-010",
+        "history:H2.2-O25"
+      ],
+      "situation": "Several gardens have flowers that butterflies like, but wide pavements lie between them. People wonder whether joining up the green places would help. What do you think?",
+      "investigate": [
+        "What does a caterpillar eat, and what does a butterfly drink?",
+        "Where could a butterfly rest on the way?",
+        "How could we find out whether it helps?"
+      ],
+      "tryIdeas": [
+        "Draw a map of the green places you know and the gaps between them",
+        "Find out one plant that caterpillars near you can eat"
+      ],
+      "connects": "Life cycles · Maps · Plants",
+      "safety": "Choose plants that suit your area, and leave caterpillars where they are.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1016",
+      "title": "The dark corner",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-007",
+        "science:SCI-LS-002"
+      ],
+      "situation": "A family wants plants indoors. One corner is bright, one is dim and one gets the afternoon sun. Where should each plant go?",
+      "investigate": [
+        "What does a plant do with light?",
+        "Besides light, what does it need?",
+        "How could you tell that a plant is unhappy in its place?"
+      ],
+      "tryIdeas": [
+        "Notice which way the leaves are leaning",
+        "Look at a room at three times of day and mark where the light falls"
+      ],
+      "connects": "Plants · Light",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1017",
+      "title": "Where does our rain go?",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O32",
+        "history:H2.2-O31",
+        "science:SCI-ES-005"
+      ],
+      "situation": "Rain runs off roofs, roads and gardens into drains, and some of it ends up in a lake far away. People by the lake find litter that nobody there dropped. How did it get there?",
+      "investigate": [
+        "Which way does the water run on our street?",
+        "What might it pick up on the way?",
+        "What could people far from the lake do to help?"
+      ],
+      "tryIdeas": [
+        "Crumple paper, open it out and spray it with water to see where rivers form",
+        "Colour the ridges with washable pen and watch where the colour goes"
+      ],
+      "connects": "Watersheds · Maps · Care",
+      "safety": "Look at drains and slopes only when it is dry, and never go near flowing floodwater.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1018",
+      "title": "The growing town",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-012",
+        "history:H2.2-O40",
+        "history:H2.2-O20"
+      ],
+      "situation": "A town needs more homes, roads and schools, but the trees and open places are disappearing. Can it grow and still leave room for nature?",
+      "investigate": [
+        "What do the people need most?",
+        "Which places could do two jobs at once?",
+        "Who should have a say?"
+      ],
+      "tryIdeas": [
+        "Arrange paper houses, roads and trees on a sheet, then move them to make room for a bird",
+        "Find one small place near you where something wild grows"
+      ],
+      "connects": "Cities · Ecology · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1019",
+      "title": "The eaten leaves",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-005",
+        "science:SCI-EC-006",
+        "science:SCI-EC-004"
+      ],
+      "situation": "A gardener finds holes in the leaves and wants to get rid of every insect. But some insects help flowers make fruit, and some eat the ones that nibble leaves. What would you advise?",
+      "investigate": [
+        "Who might have made the holes?",
+        "Who eats the leaf-eaters?",
+        "How many holes are too many?"
+      ],
+      "tryIdeas": [
+        "Look for leaves with different kinds of holes and draw them",
+        "Make a list of insects that help a garden"
+      ],
+      "connects": "Ecology · Decisions",
+      "safety": "No pesticides, and do not handle insects you do not know.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 02 — Detailed Problem Statements v0.2 (438ff1fabf188103ba2de0b65aea676e); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1020",
+      "title": "The doll that would not stand",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "making:P1-material-strength"
+      ],
+      "situation": "A toy designer wants a soft doll that can stand, bend and protect something delicate in its chest. The first doll flopped over. The second was so stiff that it could not bend. What does your own body do?",
+      "investigate": [
+        "Which parts of you are hard, and which can bend?",
+        "What do your ribs keep safe?",
+        "How can something be strong and bendy?"
+      ],
+      "tryIdeas": [
+        "Feel your elbow, wrist and ribs gently",
+        "Make a paper figure with stiff straws and loose joints"
+      ],
+      "connects": "Skeleton · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1021",
+      "title": "The cardboard hand",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "making:P2-linkages"
+      ],
+      "situation": "An inventor's cardboard hand cannot bend one finger at a time. In your own hand, some of the muscles that move your fingers are in your arm. How could you make the cardboard hand hold something and let go?",
+      "investigate": [
+        "What do you feel in your arm when you wiggle your fingers?",
+        "How could a string do the work of a muscle?",
+        "What makes the finger straighten again?"
+      ],
+      "tryIdeas": [
+        "Put one hand on your forearm and wiggle the fingers of that arm",
+        "Tape straws along a card finger and pull a string through"
+      ],
+      "connects": "Muscles · Machines",
+      "safety": "Pick up light, soft things only.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1022",
+      "title": "The robot with one kind of joint",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "making:P2-linkages"
+      ],
+      "situation": "A robot has the same joint everywhere. Its elbows work well, but its shoulders and neck move strangely. Which kinds of joint would you give it?",
+      "investigate": [
+        "Which parts of you bend only one way?",
+        "Which can go round?",
+        "What would be hard if your shoulder worked like an elbow?"
+      ],
+      "tryIdeas": [
+        "Move each joint slowly and say which directions it goes",
+        "Compare a door hinge with a ball rolling in a cup"
+      ],
+      "connects": "Joints · Machines",
+      "safety": "Move gently and never force a joint.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1023",
+      "title": "Why is my heart so loud?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-005",
+        "science:SCI-HB-010"
+      ],
+      "situation": "After running about, a child notices that her heart is beating quickly. After a rest, it slows down again. What was it busy doing?",
+      "investigate": [
+        "What might your muscles need more of when you play?",
+        "How does it get to them?",
+        "What else in your body changes?"
+      ],
+      "tryIdeas": [
+        "Feel your heartbeat after sitting, then after some ordinary play",
+        "Draw what you think travels round your body"
+      ],
+      "connects": "Heart · Body",
+      "safety": "Ordinary play only. This is for noticing, not for testing or comparing people.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1024",
+      "title": "A city inside you",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-005",
+        "science:SCI-LS-009"
+      ],
+      "situation": "A city needs wide roads and narrow lanes to bring supplies to every home. Your body also has to reach every tiny part and carry waste away. How is it like the city, and how is it not?",
+      "investigate": [
+        "Why are some roads wide and some narrow?",
+        "What needs to be delivered?",
+        "Where does this comparison stop working?"
+      ],
+      "tryIdeas": [
+        "Lay out thick and thin threads to reach every corner of a paper body",
+        "Find the thin blue lines under the skin of your wrist"
+      ],
+      "connects": "Blood vessels · Networks",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1025",
+      "title": "Two balloons in a box",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-004",
+        "science:SCI-SI-014"
+      ],
+      "situation": "A museum has a model with two balloons for lungs, but nobody can make them fill at the same time without blowing. How do your own lungs fill with air?",
+      "investigate": [
+        "What moves when you breathe in?",
+        "What happens to the space inside your chest?",
+        "What does the model leave out?"
+      ],
+      "tryIdeas": [
+        "Rest a hand on your chest and one on your tummy and breathe normally",
+        "Draw your chest breathing in and breathing out"
+      ],
+      "connects": "Breathing · Models",
+      "safety": "Breathe normally. No breath-holding, and a grown-up makes any model with balloons.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1026",
+      "title": "Where does lunch go?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-003",
+        "science:SCI-HB-011"
+      ],
+      "situation": "You eat rice, dal, vegetables and fruit, and later you run, think and grow. But the dal does not go to your knees! What happens to it on the way?",
+      "investigate": [
+        "What changes first, in your mouth?",
+        "Where do you think it goes next?",
+        "How might food reach the rest of you?"
+      ],
+      "tryIdeas": [
+        "Chew a small piece of plain rice or roti slowly and notice how it changes",
+        "Draw the journey you imagine, then compare it with a picture"
+      ],
+      "connects": "Digestion · Food",
+      "safety": "Eat only ordinary food, sitting down.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1027",
+      "title": "Teeth that are all the same",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-003",
+        "science:SCI-LS-013"
+      ],
+      "situation": "A museum made a model mouth in which every tooth is the same shape. Visitors say something is wrong. What would you change, and why?",
+      "investigate": [
+        "What do your front teeth do?",
+        "What do the back ones do?",
+        "How might a cow's teeth be different from a cat's?"
+      ],
+      "tryIdeas": [
+        "Look at your teeth in a mirror",
+        "Notice which teeth you use for an apple and which for rice"
+      ],
+      "connects": "Teeth · Shape and use",
+      "safety": "Do not bite hard objects.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1028",
+      "title": "The body's careful sorter",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-010",
+        "science:SCI-MT-005"
+      ],
+      "situation": "An exhibition shows how blood brings good things to the body. A visitor asks, “And how does the waste get out?” How would you show the kidneys' job?",
+      "investigate": [
+        "What needs to leave the body?",
+        "What must be kept?",
+        "How could something sort the two?"
+      ],
+      "tryIdeas": [
+        "Strain water through a cloth with safe bits in it and see what stays behind",
+        "Make a list of what a sieve cannot sort"
+      ],
+      "connects": "Kidneys · Sorting",
+      "safety": "Never drink water from an experiment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1029",
+      "title": "A message that never arrives",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-006",
+        "science:SCI-HB-001"
+      ],
+      "situation": "A robot has eyes and ears that work, but the messages never reach its computer. It stands still when the ball comes. What does your body do between seeing and catching?",
+      "investigate": [
+        "What has to happen before your hand moves?",
+        "Which happens first?",
+        "What might slow the message down?"
+      ],
+      "tryIdeas": [
+        "Pass a gentle hand squeeze around a circle and see how it travels",
+        "Drop a ruler between someone's fingers and see where they catch it"
+      ],
+      "connects": "Nerves · Messages",
+      "safety": "No startling or hurting anyone.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1030",
+      "title": "The poster nobody can read",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-WE-004",
+        "science:SCI-HB-001",
+        "society:R3-perception"
+      ],
+      "situation": "In a classroom, some children find the posters hard to read. The letters are small, and the window shines on them. What could be changed in the room?",
+      "investigate": [
+        "What makes a sign easy to see from far away?",
+        "Where does the light fall?",
+        "Would the same change help everyone?"
+      ],
+      "tryIdeas": [
+        "Write one word in three sizes and walk backwards from each",
+        "Try dark letters on light paper and light letters on yellow"
+      ],
+      "connects": "Light · Design · Fairness",
+      "safety": "This is about the room, not about testing anyone's eyes. Do not look at bright lights.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1031",
+      "title": "When the museum is too noisy",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-WE-002",
+        "science:SCI-HB-001",
+        "relationships:CAND-REL-003"
+      ],
+      "situation": "A museum plays recordings about its animals. When it is crowded, nobody can make out the words. Some visitors do not hear, or hear differently. How else could the museum tell its stories?",
+      "investigate": [
+        "What makes a voice hard to follow?",
+        "Which other senses could help?",
+        "Who could tell you whether your idea works?"
+      ],
+      "tryIdeas": [
+        "Tell a short story with no voice at all",
+        "Make captions for something you watch together"
+      ],
+      "connects": "Sound · Communication · Fairness",
+      "safety": "Keep sounds soft.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1032",
+      "title": "The box you explore with your hands",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-001",
+        "science:SCI-MT-001"
+      ],
+      "situation": "A toy library wants a box of things that you can tell apart with your eyes closed. What would you put in it?",
+      "investigate": [
+        "What can your fingers tell you that your eyes cannot?",
+        "Which two things feel almost the same?",
+        "What words will you need?"
+      ],
+      "tryIdeas": [
+        "Put five safe things in a bag and describe one before you take it out",
+        "Sort things by how they feel"
+      ],
+      "connects": "Touch · Materials",
+      "safety": "No sharp, hot, very cold or unknown things, and nothing small near a toddler.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1033",
+      "title": "Same vegetables, new flavour",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-001",
+        "practical-life:CAND-LIF-004"
+      ],
+      "situation": "A cook uses the same vegetables every day, but on some days the dish tastes quite different. Today there is mint, and yesterday there was coriander. What is your nose doing while you eat?",
+      "investigate": [
+        "What do you notice before the food reaches your mouth?",
+        "How would you describe a taste without saying “nice”?",
+        "Why might two people disagree?"
+      ],
+      "tryIdeas": [
+        "Smell three herbs from the kitchen and find a word for each",
+        "Notice how food seems when your nose is blocked by a cold"
+      ],
+      "connects": "Taste and smell · Words",
+      "safety": "Use familiar food that is safe for everyone, and nobody has to taste anything.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1034",
+      "title": "Keeping each other well",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-007",
+        "science:SCI-LS-016",
+        "relationships:CAND-REL-008"
+      ],
+      "situation": "Several children in a class have colds. The teacher wants good habits for everyone, without anybody feeling blamed or frightened. What would you suggest?",
+      "investigate": [
+        "How might a cold travel from one person to another?",
+        "What does your body do to look after itself?",
+        "How can we be kind to someone who is ill?"
+      ],
+      "tryIdeas": [
+        "Put a little washable colour on your hands and see where it travels",
+        "Wash it off and see how long it really takes"
+      ],
+      "connects": "Health · Kindness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1035",
+      "title": "Lunch for a hundred",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-011",
+        "practical-life:CAND-LIF-008",
+        "relationships:CAND-REL-011"
+      ],
+      "situation": "A community is cooking lunch. There is only a little money. Some guests are vegetarian, some have allergies and some have food traditions of their own. What could be on the menu so that everyone eats well?",
+      "investigate": [
+        "What do we need to ask the guests first?",
+        "Which foods do different jobs in our bodies?",
+        "What is in season now?"
+      ],
+      "tryIdeas": [
+        "Plan one meal that everyone you know could share",
+        "Compare the prices of three vegetables"
+      ],
+      "connects": "Food · Money · Fairness",
+      "safety": "No food is “good” or “bad” here. Take allergies seriously.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1036",
+      "title": "Tired in the morning",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-010",
+        "practical-life:CAND-LIF-005",
+        "society:R3-human-development"
+      ],
+      "situation": "A family loves its late evenings, but the children are tired the next day. Nobody wants to give up the fun. What could they move or change?",
+      "investigate": [
+        "What does your body do while you sleep?",
+        "What helps you feel sleepy?",
+        "What could happen earlier in the day?"
+      ],
+      "tryIdeas": [
+        "Draw your day as a circle and colour the parts",
+        "Ask each person to choose one thing they would not want to lose"
+      ],
+      "connects": "Sleep · Planning",
+      "safety": "Never stay awake as an experiment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1037",
+      "title": "Too hot, too cold",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-008",
+        "science:SCI-EN-007",
+        "science:SCI-HB-010"
+      ],
+      "situation": "The same outdoor club meets in May and in December. In May everyone is too hot, and in December the mornings are chilly. What should change?",
+      "investigate": [
+        "How does your body cool itself?",
+        "What does shade do?",
+        "What do clothes do, if they do not make heat?"
+      ],
+      "tryIdeas": [
+        "Feel the same kind of surface in the sun and in the shade",
+        "Wrap one cup of warm water in cloth and leave another bare"
+      ],
+      "connects": "Heat · Body",
+      "safety": "Stay in comfortable temperatures, and drink water on hot days.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1038",
+      "title": "The playground with one path",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-human-rights",
+        "history:H2.2-O40"
+      ],
+      "situation": "A playground has one narrow path and one tall climbing frame. Some children cannot reach it, and some do not enjoy climbing. How could it become a place for more children?",
+      "investigate": [
+        "Who can play here now, and who cannot?",
+        "How many different ways are there to play?",
+        "Whom should we ask before we decide?"
+      ],
+      "tryIdeas": [
+        "Walk round a playground and look at the paths, seats and shade",
+        "Draw one new thing that two very different children could enjoy"
+      ],
+      "connects": "Fairness · Design",
+      "safety": "Ask people what they need. Do not guess for them.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1039",
+      "title": "Nowhere to move about",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-HB-002",
+        "relationships:CAND-REL-003",
+        "history:H2.2-O40"
+      ],
+      "situation": "A neighbourhood has few places where it is pleasant to walk, dance, stretch or play. The people there like very different things. What could they do with one small piece of land?",
+      "investigate": [
+        "What does each person enjoy?",
+        "What stops people from going out?",
+        "Could the place be used in different ways through the day?"
+      ],
+      "tryIdeas": [
+        "Ask three people what kind of movement they enjoy",
+        "Mark out a small space with chalk and find five ways to use it"
+      ],
+      "connects": "Movement · Planning",
+      "safety": "This is about joy. No scores or targets.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 03 — Detailed Problem Statements v0.2 (438ff1fabf188141a4ddee807fe8b135); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1040",
+      "title": "Is a sponge a solid?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-002",
+        "science:SCI-SI-002"
+      ],
+      "situation": "A museum has sorted everything into hard, soft and invisible. But a sponge is soft and still a solid. Water can become ice. And air is there even though nobody can see it. Can you sort things in a better way?",
+      "investigate": [
+        "What does a solid do that a liquid does not?",
+        "How do we know that air takes up space?",
+        "What would you do with rice or sand, which pours?"
+      ],
+      "tryIdeas": [
+        "Push an upside-down cup with a dry tissue inside it straight down into water",
+        "Pour water, then sand, and look closely at both"
+      ],
+      "connects": "States of matter · Sorting",
+      "safety": "Use things at room temperature, and stay beside any bowl of water.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1041",
+      "title": "Ice for the party",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-EN-008",
+        "math:M27"
+      ],
+      "situation": "A shopkeeper has to carry ice to an event and has no refrigerator in the van. There is newspaper, cloth, foil and straw. Which would keep the ice for longest?",
+      "investigate": [
+        "Where does the heat come from?",
+        "Is a blanket good only for keeping warm things warm?",
+        "How can we make the test fair?"
+      ],
+      "tryIdeas": [
+        "Wrap equal ice cubes in different materials and look every ten minutes",
+        "Guess which will last longest before you begin"
+      ],
+      "connects": "Melting · Fair testing",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1042",
+      "title": "Washing on a rainy day",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-ES-005",
+        "science:SCI-SI-007"
+      ],
+      "situation": "It is raining and the washing has to dry indoors. One towel is spread out and one is folded in half. One dries much sooner. How should the family hang everything?",
+      "investigate": [
+        "Where does the water go?",
+        "What seems to help it leave?",
+        "What should we keep the same in our test?"
+      ],
+      "tryIdeas": [
+        "Hang two equal damp cloths, one spread out and one folded",
+        "Try one near a breeze and one in a still corner"
+      ],
+      "connects": "Evaporation · Fair testing",
+      "safety": "No heaters or irons.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1043",
+      "title": "The glass that is not leaking",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-009",
+        "science:SCI-ES-005"
+      ],
+      "situation": "In a café, the cold glasses are wet on the outside. A customer says that they leak. But a closed bottle from the fridge gets wet too. Where is the water coming from?",
+      "investigate": [
+        "Is the water outside the same as the drink inside?",
+        "Does it happen to a glass that is not cold?",
+        "What is in the air that we cannot see?"
+      ],
+      "tryIdeas": [
+        "Put a cold closed bottle and a warm one side by side and watch",
+        "Wipe the cold one dry and see whether it happens again"
+      ],
+      "connects": "Condensation · Evidence",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1044",
+      "title": "The sugar that would not disappear",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-007",
+        "science:SCI-MT-006"
+      ],
+      "situation": "In a café kitchen, sugar vanishes into water but sand does not. And when someone adds a great deal of sugar, some stays at the bottom. What is happening?",
+      "investigate": [
+        "Has the sugar gone, or is it hiding?",
+        "What might help it to mix in?",
+        "How can you tell mixed-in from floating about?"
+      ],
+      "tryIdeas": [
+        "Stir equal spoons of salt, sugar and clean sand into three glasses of water",
+        "Keep adding sugar a little at a time and watch"
+      ],
+      "connects": "Dissolving · Observing",
+      "safety": "Nobody drinks the experiment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1045",
+      "title": "The muddled box",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-005",
+        "science:SCI-MT-004",
+        "science:SCI-WE-014"
+      ],
+      "situation": "In a craft room, beads, paper, sand and pins have all been tipped into one box. Nobody wants to sort them by hand. What could do the sorting?",
+      "investigate": [
+        "How are these things different from one another?",
+        "Which should you take out first?",
+        "What could a magnet or a sieve do?"
+      ],
+      "tryIdeas": [
+        "Mix clean sand, paper clips and scraps of paper, then plan your steps before you start",
+        "Try your steps in a different order"
+      ],
+      "connects": "Separating · Planning",
+      "safety": "Work with a grown-up. Keep small things and magnets away from younger children.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1046",
+      "title": "Clear, but is it clean?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-005",
+        "science:SCI-ES-005",
+        "history:H2.2-O43"
+      ],
+      "situation": "A village collects rainwater, and it has leaves and soil in it. People want to remove what they can see before the water is treated. What would you pass it through?",
+      "investigate": [
+        "What gets stuck, and what goes through?",
+        "What could still be in water that looks clear?",
+        "Who makes water safe to drink where we live?"
+      ],
+      "tryIdeas": [
+        "Pour muddy water through a sieve, a cloth and filter paper and compare",
+        "Try layers in a different order"
+      ],
+      "connects": "Filtering · Water",
+      "safety": "Never drink the water, however clear it looks.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1047",
+      "title": "Same size, different weight",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-001",
+        "math:M38",
+        "making:P1-density"
+      ],
+      "situation": "A toy maker has blocks that are exactly the same size, yet some are much heavier. A customer says that bigger things are always heavier. What would you show her?",
+      "investigate": [
+        "What might be different inside?",
+        "Can a small thing be heavier than a big one?",
+        "How could we compare fairly?"
+      ],
+      "tryIdeas": [
+        "Hold a stone and a sponge of about the same size",
+        "Find something large and light, and something small and heavy"
+      ],
+      "connects": "Density · Comparing",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1048",
+      "title": "The clay that learned to float",
+      "band": "6-9",
+      "conceptIds": [
+        "encounter:boats-float",
+        "science:SCI-FM-012",
+        "science:SCI-SI-018"
+      ],
+      "situation": "A ball of clay sinks. But the same clay, pressed into another shape, can float. How could it carry a load?",
+      "investigate": [
+        "What changed, and what stayed the same?",
+        "How does the water get in?",
+        "How can enormous ships float?"
+      ],
+      "tryIdeas": [
+        "Drop a clay ball in water, then shape the same clay into a bowl",
+        "Add one coin at a time and count"
+      ],
+      "connects": "Floating · Design",
+      "safety": "Use a shallow tray with a grown-up beside it.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1049",
+      "title": "The spilt milk",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-001",
+        "science:SCI-SI-008",
+        "practical-life:CAND-LIF-006"
+      ],
+      "situation": "A café has many spills. It could use paper, cloth or a sponge. One soaks up quickly, one holds more and one can be washed and used again. What should the café choose?",
+      "investigate": [
+        "What makes a good mop: fast, thirsty or long-lasting?",
+        "How can we measure how much each one holds?",
+        "What happens to it afterwards?"
+      ],
+      "tryIdeas": [
+        "Spill equal spoons of water and try three materials of the same size",
+        "Squeeze each one out and compare"
+      ],
+      "connects": "Absorbing · Choices",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1050",
+      "title": "The path that makes puddles",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-001",
+        "history:H2.2-O31",
+        "science:SCI-ES-005"
+      ],
+      "situation": "A new garden path collects rain, while the soil next to it drinks the rain up. Some visitors use wheelchairs, so the path must be firm. Can a path be firm and still let water through?",
+      "investigate": [
+        "Where does the water go on each surface?",
+        "What do the gaps between stones do?",
+        "Who needs to use this path?"
+      ],
+      "tryIdeas": [
+        "Pour the same water on gravel, sand and pressed soil and time it",
+        "Look for cracks and gaps outside where water sinks in"
+      ],
+      "connects": "Water · Materials · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1051",
+      "title": "The soup that changed colour",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-017",
+        "science:SCI-MT-009"
+      ],
+      "situation": "A cook squeezes lemon on purple cabbage, and the colour changes in front of her eyes. Could the cabbage be telling her something about the lemon?",
+      "investigate": [
+        "What else might change its colour?",
+        "Does plain water do it?",
+        "What could we use the colours for?"
+      ],
+      "tryIdeas": [
+        "With a grown-up's cabbage water, add lemon to one cup and a pinch of baking soda to another",
+        "Arrange the cups in order of colour"
+      ],
+      "connects": "Acids and bases · Colour",
+      "safety": "A grown-up makes the cabbage water. No cleaning products, and no tasting.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1052",
+      "title": "Where did the bubbles come from?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-015",
+        "science:SCI-MT-009",
+        "science:SCI-SI-015"
+      ],
+      "situation": "When a baker mixes some things together, they bubble. Others just sit there. Is it only trapped air, or is something new being made?",
+      "investigate": [
+        "What did you see, hear or smell?",
+        "Could the bubbles have been there before?",
+        "What else would help you decide?"
+      ],
+      "tryIdeas": [
+        "With a grown-up, put a little vinegar on a little baking soda in an open bowl",
+        "Shake plain water and compare its bubbles"
+      ],
+      "connects": "Reactions · Evidence",
+      "safety": "Small amounts, open bowls only. Never close the lid on a mixture that bubbles.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1053",
+      "title": "Red patches on the swing",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-rust-and-corrosion",
+        "science:SCI-MT-009"
+      ],
+      "situation": "Where the paint has worn off a playground swing, there are reddish patches. The painted parts look fine. What is going on, and what would stop it?",
+      "investigate": [
+        "What does the paint keep away?",
+        "Why is it worse in some places?",
+        "What other things go rusty?"
+      ],
+      "tryIdeas": [
+        "Look for rust outdoors with your eyes only and notice where it is",
+        "Draw the swing today and again in a month"
+      ],
+      "connects": "Rust · Protection",
+      "safety": "Do not touch rusty or sharp metal.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1054",
+      "title": "Salt on the windowsill",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-007",
+        "science:SCI-MT-008",
+        "science:SCI-EN-009"
+      ],
+      "situation": "Someone left salty water on a sunny windowsill. Days later, the water has gone and there are tiny sparkling shapes. Were they made, or were they there all along?",
+      "investigate": [
+        "Where has the water gone?",
+        "Where was the salt when we could not see it?",
+        "Would the shapes look the same if it dried faster?"
+      ],
+      "tryIdeas": [
+        "Leave a little salty water in a flat dish and look every day",
+        "Use a magnifying glass to draw what you find"
+      ],
+      "connects": "Crystals · Evaporation",
+      "safety": "No heating and no tasting.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1055",
+      "title": "The batter that grew",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-016",
+        "science:SCI-MT-009"
+      ],
+      "situation": "Idli batter is mixed in the evening, and by morning it has risen and is full of little holes. On cool nights it takes longer. Who or what has been at work?",
+      "investigate": [
+        "What has changed by the morning?",
+        "Where might the bubbles come from?",
+        "Why would a cool night matter?"
+      ],
+      "tryIdeas": [
+        "Mark the height of the batter on the outside of the pot and look again in the morning",
+        "Ask at home what people do on cold days"
+      ],
+      "connects": "Tiny living things · Food",
+      "safety": "Watch ordinary cooking. Do not grow or taste anything that smells spoiled.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1056",
+      "title": "A bridge from one sheet",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-bending-under-load",
+        "making:P1-material-strength",
+        "math:G14"
+      ],
+      "situation": "An engineer has one sheet of paper and a gap to cross. Laid flat, the paper droops. The same sheet can hold up much more if you change its shape. How?",
+      "investigate": [
+        "What happens where it bends?",
+        "Which folds make it stiff?",
+        "How will you compare two bridges fairly?"
+      ],
+      "tryIdeas": [
+        "Lay a flat sheet between two books and add coins",
+        "Fold the next sheet like a fan and try again"
+      ],
+      "connects": "Strength · Geometry",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1057",
+      "title": "The squashed parcel",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-elasticity",
+        "science:SCI-MT-001"
+      ],
+      "situation": "A craft shop posts delicate things. Some packing springs back after it is squeezed, and some stays flat. The shop also wants less rubbish. What should it use?",
+      "investigate": [
+        "What happens when you press and let go?",
+        "What could be used again?",
+        "How would you test it without breaking anything?"
+      ],
+      "tryIdeas": [
+        "Press foam, crumpled paper and cloth and watch what each does",
+        "Wrap a model made of clay and drop it from knee height"
+      ],
+      "connects": "Springiness · Packing",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1058",
+      "title": "What stays, and what goes back to the soil?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EC-007",
+        "practical-life:CAND-LIF-006"
+      ],
+      "situation": "A banana skin and a plastic wrapper are left in the same garden. A few months later, one of them looks almost the same. Which, and why?",
+      "investigate": [
+        "What eats a banana skin?",
+        "Does it matter where a thing is left?",
+        "What could people use instead?"
+      ],
+      "tryIdeas": [
+        "Sort today's rubbish into what might go back to the soil and what might not",
+        "Look at the bottom of a compost heap with a grown-up"
+      ],
+      "connects": "Decay · Waste",
+      "safety": "Do not bury litter or handle dirty rubbish.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1059",
+      "title": "The mixed-up bin",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-MT-005",
+        "science:SCI-SI-002",
+        "practical-life:CAND-LIF-006"
+      ],
+      "situation": "A recycling centre gets paper, metal, glass and plastic all together. Some is dirty, and some things are made of two materials at once. How would you sort it?",
+      "investigate": [
+        "What makes something easy to recycle?",
+        "What do the rules say where we live?",
+        "What could be used again instead?"
+      ],
+      "tryIdeas": [
+        "Sort clean packaging in three different ways",
+        "Find the marks on the packets and what they mean"
+      ],
+      "connects": "Sorting · Waste",
+      "safety": "Clean packaging only, with no glass or sharp metal.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1060",
+      "title": "Less wrapping, please",
+      "band": "6-9",
+      "conceptIds": [
+        "practical-life:CAND-LIF-010",
+        "science:SCI-MT-001",
+        "math:X30"
+      ],
+      "situation": "A small shop sells bread, fruit and snacks. It wants to use less packaging, but the food must stay safe and dry. Does everything need the same wrapping?",
+      "investigate": [
+        "What is the wrapping protecting the food from?",
+        "Which foods come with a wrapper of their own?",
+        "What would customers think?"
+      ],
+      "tryIdeas": [
+        "Look at five packets and say what each is for",
+        "Design a packet that has a second life"
+      ],
+      "connects": "Packaging · Choices",
+      "safety": "Do not eat food that has been used in a test.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1061",
+      "title": "The lamp that needs two kinds of stuff",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-conductivity",
+        "science:SCI-WE-013",
+        "science:SCI-WE-010"
+      ],
+      "situation": "An inventor is making a small battery lamp. Some parts must let electricity through, and others must stop it. How will she choose?",
+      "investigate": [
+        "What would happen if everything let it through?",
+        "What do you notice about wires: what is outside and what is inside?",
+        "Which things at home might belong to each group?"
+      ],
+      "tryIdeas": [
+        "With a grown-up and a safe low-voltage kit, test a spoon, a pencil and a rubber",
+        "Guess first, then sort"
+      ],
+      "connects": "Electricity · Materials",
+      "safety": "Use an enclosed low-voltage kit with a grown-up. Never sockets or plugs, and never button batteries.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 04 — Detailed Problem Statements v0.2 (438ff1fabf188128a8f2ec84f83ae5d8); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1062",
+      "title": "Boxes for the library",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-013",
+        "science:SCI-FM-007"
+      ],
+      "situation": "A library has boxes of books that are too hard to lift. There are ropes, boards and a platform on wheels. How could the books reach the shelves with less effort?",
+      "investigate": [
+        "Is it easier to push, pull or roll?",
+        "Does it matter which way you push?",
+        "What gets in the way?"
+      ],
+      "tryIdeas": [
+        "Move a light box by pushing, pulling and rolling it over pencils",
+        "Try it on a cloth and on a smooth floor"
+      ],
+      "connects": "Forces · Machines",
+      "safety": "Light boxes only.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1063",
+      "title": "The slow leaf",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-006",
+        "science:SCI-FM-005",
+        "science:SCI-SI-007"
+      ],
+      "situation": "A fruit drops straight to the ground, but a dry leaf drifts. Does the Earth pull them differently, or is something else going on?",
+      "investigate": [
+        "What is the leaf moving through?",
+        "What happens if you change its shape?",
+        "How could you test one thing at a time?"
+      ],
+      "tryIdeas": [
+        "Let go of a flat sheet and a crumpled sheet from the same height",
+        "Cut a paper shape that takes longest to land"
+      ],
+      "connects": "Gravity · Air",
+      "safety": "Stand on the floor, not on furniture or a balcony.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1064",
+      "title": "The slippery path",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-007",
+        "science:SCI-MT-001",
+        "relationships:CAND-REL-011"
+      ],
+      "situation": "A school path is slippery in the rain. It needs more grip, but it must still be smooth enough for a wheelchair. What surface would you choose?",
+      "investigate": [
+        "When is grip helpful?",
+        "When does it get in the way?",
+        "Who will use this path?"
+      ],
+      "tryIdeas": [
+        "Tilt a board and see when an eraser begins to slide on paper, cloth and foil",
+        "Wet the surfaces and try again"
+      ],
+      "connects": "Friction · Fairness",
+      "safety": "Test with small objects. Do not walk on slippery surfaces.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1065",
+      "title": "Directions for a robot",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-001",
+        "math:L38",
+        "math:G01",
+        "math:X32"
+      ],
+      "situation": "A delivery robot does exactly what it is told. There are walls in its way, and the shortest path may not be the easiest. Can you write instructions that bring it home?",
+      "investigate": [
+        "What does the robot need to know first?",
+        "How will you say how far and which way?",
+        "What happens if one step is wrong?"
+      ],
+      "tryIdeas": [
+        "Draw a grid, place some obstacles and guide a toy through it",
+        "Ask someone to follow your steps exactly"
+      ],
+      "connects": "Position · Instructions",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1066",
+      "title": "Who was faster?",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-002",
+        "math:M37",
+        "math:R13"
+      ],
+      "situation": "Two toy cars set off. One arrives first, but it had a shorter way to go. Was it really faster?",
+      "investigate": [
+        "What do we need to know besides who came first?",
+        "How could we make it fair?",
+        "Why measure more than once?"
+      ],
+      "tryIdeas": [
+        "Mark two tracks of the same length and time each car",
+        "Try three times and compare"
+      ],
+      "connects": "Speed · Measuring",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1067",
+      "title": "Faster and faster",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-004",
+        "science:SCI-FM-002",
+        "science:SCI-SI-007"
+      ],
+      "situation": "A toy car rolls down a slope and speeds up as it goes. On a gentler slope it is different. How could you design a ride that never gets too fast?",
+      "investigate": [
+        "Where is it going fastest?",
+        "What does the slope change?",
+        "How could you slow it gently?"
+      ],
+      "tryIdeas": [
+        "Mark equal distances on a low ramp and watch how quickly they go by",
+        "Change only the slope and try again"
+      ],
+      "connects": "Changing speed · Design",
+      "safety": "Low ramps on the floor.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1068",
+      "title": "A soft landing",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-FM-006",
+        "science:SCI-SI-007"
+      ],
+      "situation": "A museum wants to show how a parcel can float down gently. The parachute can be large or small, paper or cloth. Which would you choose?",
+      "investigate": [
+        "What is the parachute pushing against?",
+        "What changes when it is bigger?",
+        "How will you compare fairly?"
+      ],
+      "tryIdeas": [
+        "Make two parachutes of different sizes with the same small load",
+        "Let go from shoulder height and watch"
+      ],
+      "connects": "Air · Design",
+      "safety": "Light loads, standing on the floor.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1069",
+      "title": "The unfair seesaw",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-008",
+        "science:SCI-FM-013",
+        "making:P2-levers",
+        "math:A10"
+      ],
+      "situation": "A big load and a small load sit the same distance from the middle of a seesaw, and it tips. Can they balance without changing the loads?",
+      "investigate": [
+        "What else could you move?",
+        "What happens if the heavy one comes closer?",
+        "Can you find a pattern?"
+      ],
+      "tryIdeas": [
+        "Balance a ruler on a pencil and place coins at each side",
+        "Write down every time it balances"
+      ],
+      "connects": "Balance · Patterns",
+      "safety": "Use a tabletop model, not home-made play equipment.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1070",
+      "title": "The wobbly cart",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-008",
+        "making:P2-levers"
+      ],
+      "situation": "A shop's cart keeps tipping over. The heavy things are piled high on one side. Everything must still fit. How should it be loaded?",
+      "investigate": [
+        "Where should the heavy things go?",
+        "What happens on a slope?",
+        "When does it feel steady?"
+      ],
+      "tryIdeas": [
+        "Load a toy cart or shoebox with blocks in three ways and tilt it gently",
+        "Find the point where it tips"
+      ],
+      "connects": "Balance · Planning",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1071",
+      "title": "A little help from a stick",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-levers",
+        "science:SCI-FM-013"
+      ],
+      "situation": "In a workshop, a light lid is hard to lift. Someone slides a stiff strip over a small support, presses down, and up it goes. How does that work?",
+      "investigate": [
+        "Where should the support go?",
+        "What happens if the strip is longer?",
+        "What do you give up to make it easier?"
+      ],
+      "tryIdeas": [
+        "Lift a book's cover with a ruler over a pencil, and move the pencil",
+        "Look for levers in the kitchen"
+      ],
+      "connects": "Levers · Machines",
+      "safety": "Soft, light loads and no sharp tools.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1072",
+      "title": "Supplies for the treehouse",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-pulleys",
+        "science:SCI-FM-013"
+      ],
+      "situation": "A model treehouse needs supplies, and carrying them up the ladder is awkward. Could a rope over a wheel help?",
+      "investigate": [
+        "Which way do you pull, and which way does the load go?",
+        "Is it lighter, or only easier?",
+        "What would two wheels do?"
+      ],
+      "tryIdeas": [
+        "Run a string over a smooth rail and lift a small toy",
+        "Look for pulleys on a flagpole or a crane"
+      ],
+      "connects": "Pulleys · Machines",
+      "safety": "A grown-up sets up any string or rope. Light loads, no loops and no climbing.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1073",
+      "title": "The box with no wheels",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-wheel-and-axle",
+        "science:SCI-FM-007"
+      ],
+      "situation": "A flat-bottomed cart is hard to push. Wheels help, but some wheels wobble and some stick. What makes a good wheel?",
+      "investigate": [
+        "What is rubbing?",
+        "What must turn, and what must stay still?",
+        "Does the size of the wheel matter?"
+      ],
+      "tryIdeas": [
+        "Push a book across the table, then put round pencils under it",
+        "Make a cart from a box, straws and lids"
+      ],
+      "connects": "Wheels · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1074",
+      "title": "Up to the hall",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-ramps-as-machines",
+        "science:SCI-FM-013",
+        "math:X30"
+      ],
+      "situation": "A hall has a step, and supplies must go up. A short ramp saves room but is steep. A long one is gentle but takes space. Which is better?",
+      "investigate": [
+        "Which is easier to push along?",
+        "How far does the load travel on each?",
+        "Who else would be glad of a ramp?"
+      ],
+      "tryIdeas": [
+        "Pull a toy up a short board and a long board to the same height with an elastic band and watch how much it stretches",
+        "Look for ramps where you live"
+      ],
+      "connects": "Ramps · Trade-offs",
+      "safety": "Real ramps for people must follow building rules.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1075",
+      "title": "One slow, one fast",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-gears",
+        "math:R05",
+        "science:SCI-FM-013"
+      ],
+      "situation": "A toy machine needs one part to turn slowly and another to turn quickly, from the same handle. How can wheels with teeth do that?",
+      "investigate": [
+        "What happens when a big one turns a small one?",
+        "Which way does each one go?",
+        "How many times does the small one turn?"
+      ],
+      "tryIdeas": [
+        "Put a mark on two gears and count the turns",
+        "Find gears on a bicycle or a hand whisk and look"
+      ],
+      "connects": "Gears · Counting",
+      "safety": "Use large, safe gears, and keep fingers out.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1076",
+      "title": "The pushing shape",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-013",
+        "science:SCI-FM-011"
+      ],
+      "situation": "A sculptor wants to part two pieces of soft clay. A wide block only squashes them. A shape that gets thinner at one end slides between them. Why?",
+      "investigate": [
+        "What is different about the two shapes?",
+        "Where is the push going?",
+        "Which things at home are shaped like this?"
+      ],
+      "tryIdeas": [
+        "Press blunt foam shapes of different widths into soft clay",
+        "Look at a doorstop and how it works"
+      ],
+      "connects": "Shapes · Forces",
+      "safety": "No blades.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1077",
+      "title": "The table that grows",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-screws",
+        "science:SCI-FM-013"
+      ],
+      "situation": "A model worktable has to go up a tiny bit at a time. Someone suggests a screw. How can turning make something rise?",
+      "investigate": [
+        "What happens in one full turn?",
+        "What does the spiral look like if you unwind it?",
+        "Where have you seen this?"
+      ],
+      "tryIdeas": [
+        "Cut a paper triangle, wind it round a pencil and look at the edge",
+        "Turn a jar lid slowly and watch it rise"
+      ],
+      "connects": "Screws · Turning",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1078",
+      "title": "The bumpy ride",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P1-elasticity",
+        "science:SCI-EN-005"
+      ],
+      "situation": "A toy truck carries something delicate, and every bump shakes it. What could you put between the wheels and the load?",
+      "investigate": [
+        "What squashes and comes back?",
+        "Can something be too soft?",
+        "What do real cars and buses have?"
+      ],
+      "tryIdeas": [
+        "Roll a cart over a bumpy road with a cup of beads, first with no padding and then with some",
+        "Count what falls out"
+      ],
+      "connects": "Springiness · Design",
+      "safety": "Use foam, folded paper or cloth, not metal springs.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1079",
+      "title": "The full cart that would not stop",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-010",
+        "science:SCI-FM-005"
+      ],
+      "situation": "Two carts roll at about the same speed. One is empty and one is full. The full one is much harder to stop. Why?",
+      "investigate": [
+        "What is different, and what is the same?",
+        "What if the empty one goes faster?",
+        "What does this mean for a loaded lorry?"
+      ],
+      "tryIdeas": [
+        "Roll an empty cart and a loaded one gently into a pile of soft cloth",
+        "See how far each pushes it"
+      ],
+      "connects": "Moving things · Safety",
+      "safety": "Small, light carts and soft stops.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1080",
+      "title": "Moving with no battery",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-EN-005",
+        "science:SCI-EN-004",
+        "making:P1-elasticity"
+      ],
+      "situation": "A toy designer wants a toy that moves by itself for a moment, with no battery. She notices that some things try to go back to their shape when bent. Could that help?",
+      "investigate": [
+        "Where did the push come from?",
+        "When is it stored, and when is it let go?",
+        "What happens if you bend it a little less?"
+      ],
+      "tryIdeas": [
+        "Bend a strip of card and let it go",
+        "Press a piece of foam and watch it spring back"
+      ],
+      "connects": "Stored energy · Toys",
+      "safety": "No launching things, no tight bands and nothing aimed at anyone.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1081",
+      "title": "The glider that dives",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-005",
+        "science:SCI-SI-018",
+        "science:SCI-FM-008"
+      ],
+      "situation": "A paper glider keeps diving or turning to one side. There is only paper to mend it with. What would you change first?",
+      "investigate": [
+        "What did it do exactly?",
+        "Which one thing will you change?",
+        "What did that try tell you?"
+      ],
+      "tryIdeas": [
+        "Fly the same glider three times before you change anything",
+        "Bend the back edge of the wings a little and try again"
+      ],
+      "connects": "Flight · Testing",
+      "safety": "Fly it gently indoors, away from faces.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1082",
+      "title": "The busy building site",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-013",
+        "science:SCI-EN-002",
+        "making:P2-pulleys"
+      ],
+      "situation": "A model building site must move, lift and hold things. There are wheels, ramps, levers and pulleys. Which would you use for each job?",
+      "investigate": [
+        "What is each job asking for?",
+        "Could two machines work together?",
+        "What does each one make easier?"
+      ],
+      "tryIdeas": [
+        "Give each toy worker one job and one machine",
+        "Try the same job with a different machine"
+      ],
+      "connects": "Machines · Choosing",
+      "safety": "Models and light loads only.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1083",
+      "title": "The tower in the wind",
+      "band": "6-9",
+      "conceptIds": [
+        "making:P2-triangles-in-frames",
+        "making:P2-foundations",
+        "math:G11"
+      ],
+      "situation": "A model tower sways when someone blows on it. You may not add any more material. What could you change?",
+      "investigate": [
+        "Where does it bend first?",
+        "What does a wider bottom do?",
+        "What happens if you put in a slanting piece?"
+      ],
+      "tryIdeas": [
+        "Make a square and a triangle from sticks and clay and push a corner of each",
+        "Blow on two towers made from the same number of sticks"
+      ],
+      "connects": "Structures · Shapes",
+      "safety": "Table-sized models, and no climbing.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1084",
+      "title": "Stopping in the rain",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-007",
+        "science:SCI-FM-010",
+        "science:SCI-FM-002"
+      ],
+      "situation": "A bicycle designer notices that it takes longer to stop on a wet road, and longer again when going fast. What should riders know?",
+      "investigate": [
+        "What rubs against what?",
+        "What changes when it is wet?",
+        "Besides brakes, what keeps a rider safe?"
+      ],
+      "tryIdeas": [
+        "Roll a toy car down a low ramp onto dry cloth, then onto damp plastic, and measure where it stops",
+        "Try a slightly higher start"
+      ],
+      "connects": "Friction · Safety",
+      "safety": "Use toys only. Do not test real bicycles or skid.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1085",
+      "title": "The car that missed the bend",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-FM-014",
+        "science:SCI-FM-005"
+      ],
+      "situation": "A toy car rolls up to a bend and goes straight on. Nothing pushed it off the road. Why did it not turn?",
+      "investigate": [
+        "What does it do when nobody guides it?",
+        "What could push it round?",
+        "What do you feel when a bus turns?"
+      ],
+      "tryIdeas": [
+        "Roll a marble inside a paper-plate rim with a piece cut out and see where it goes",
+        "Build a low wall on the outside of a bend"
+      ],
+      "connects": "Circles · Forces",
+      "safety": "Nothing swung on a string.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Batch 05 — Detailed Problem Statements v0.2 (438ff1fabf18815e93cfc20c570396c6); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1086",
+      "title": "Three pots, three stories",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-006",
+        "science:SCI-SI-009",
+        "science:SCI-SI-006"
+      ],
+      "situation": "A family planted seeds in three pots and watered them every day. After a week, one pot has several seedlings, one has a single seedling and one has none. Only a few seeds are left. How should they plant them?",
+      "investigate": [
+        "What might be different about the three pots?",
+        "What can you not see?",
+        "How could you test one idea at a time?"
+      ],
+      "tryIdeas": [
+        "Put seeds in damp cotton in a clear glass so that you can watch",
+        "Change only one thing for the second glass"
+      ],
+      "connects": "Seeds · Fair testing",
+      "safety": "Use clean soil and seeds that are safe to handle, and keep them away from toddlers.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1087",
+      "title": "The plant that droops in the afternoon",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-009",
+        "science:SCI-LS-002",
+        "science:SCI-SI-006"
+      ],
+      "situation": "Two balcony plants get the same water. One droops every afternoon, although its soil is still wet. More water does not help. What could be the matter?",
+      "investigate": [
+        "What is the same about the two, and what is different?",
+        "What might the sun or the pot be doing?",
+        "How does water get up to a leaf?"
+      ],
+      "tryIdeas": [
+        "Look at the plant in the morning, at noon and in the evening and draw it",
+        "Check whether the pot has a hole at the bottom"
+      ],
+      "connects": "Plants · Detective work",
+      "safety": "Do not keep adding water to wet soil.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1088",
+      "title": "Flowers, but no pumpkins",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-EC-010",
+        "science:SCI-SI-015"
+      ],
+      "situation": "Some pumpkin plants are covered in flowers but have hardly any pumpkins. In another garden there are bees and butterflies, and many pumpkins. What might explain it?",
+      "investigate": [
+        "Do all the flowers look alike?",
+        "Who visits, and what do they carry?",
+        "Is it certainly the bees?"
+      ],
+      "tryIdeas": [
+        "Look closely at two flowers on the same plant",
+        "Watch for five minutes and tally the visitors"
+      ],
+      "connects": "Flowers · Evidence",
+      "safety": "Do not disturb the insects.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1089",
+      "title": "The farm with very little water",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O43",
+        "science:SCI-ES-005",
+        "practical-life:CAND-LIF-006"
+      ],
+      "situation": "It has hardly rained. A farmer has one tank of water and must keep the crops alive and save some for later. What is a careful way to use it?",
+      "investigate": [
+        "Where could water be lost?",
+        "Do all the crops need it at once?",
+        "What time of day would you water?"
+      ],
+      "tryIdeas": [
+        "Put the same water on bare soil and on soil covered with dry leaves and feel both later",
+        "Make a tiny drip from a paper cup"
+      ],
+      "connects": "Farming · Water",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1090",
+      "title": "The travelling fruit tree",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-LS-010",
+        "science:SCI-LS-013",
+        "science:SCI-EC-010"
+      ],
+      "situation": "Fruit keeps disappearing from a tree. Months later, young trees of the same kind are growing far away, and nobody planted them. How did they get there?",
+      "investigate": [
+        "Who or what could carry a seed?",
+        "What clue would each traveller leave?",
+        "Why might it help to grow far from the parent?"
+      ],
+      "tryIdeas": [
+        "Collect pictures or safe examples of seeds that fly, stick, float or are eaten",
+        "Drop a paper spinner and a paper ball and compare"
+      ],
+      "connects": "Seeds · Evidence",
+      "safety": "Do not handle or eat unknown fruits.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation Batch 12 — Botany & Agriculture — Detailed Problem Pilot (438ff1fabf1881ef9dd2c0046258b327); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1091",
+      "title": "The invisible people behind breakfast",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O41",
+        "history:H2.2-E13",
+        "society:R3-social-roles"
+      ],
+      "situation": "You eat idli for breakfast. Someone at home made it, but they did not grow the rice, build the grinder, lay the road or make the electricity. How many people you have never met helped with your breakfast?",
+      "investigate": [
+        "Who had to do something before the rice reached us?",
+        "What would happen if one group stopped for a week?",
+        "Whom would you like to thank?"
+      ],
+      "tryIdeas": [
+        "Choose one thing on your plate and list everyone it needed",
+        "Join the people with string on a sheet of paper"
+      ],
+      "connects": "Work · Connections · Gratitude",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1092",
+      "title": "What makes a family?",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O48",
+        "relationships:CAND-REL-001"
+      ],
+      "situation": "Four children in a story draw their homes. One lives with parents and grandparents, one with a single parent, one with parents who adopted her and one with an aunt. Is there one right shape for a family?",
+      "investigate": [
+        "What do the people in each home do for one another?",
+        "What is the same in all four?",
+        "What would you say makes a family?"
+      ],
+      "tryIdeas": [
+        "Draw three different families from books you know",
+        "Look for one kind thing each family does"
+      ],
+      "connects": "Families · Care",
+      "safety": "Use families in stories. Nobody has to talk about their own.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1093",
+      "title": "Why do people eat different things?",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E17",
+        "history:H2.2-E13",
+        "history:H2.2-O34"
+      ],
+      "situation": "A child in Chennai, a child in Punjab and a child in Japan sit down to lunch. Their plates look very different. Why?",
+      "investigate": [
+        "What grows well near each of them?",
+        "What have their families always cooked?",
+        "Which foods have travelled a long way?"
+      ],
+      "tryIdeas": [
+        "Find out where three foods in your kitchen were grown",
+        "Ask an older person what they ate as a child"
+      ],
+      "connects": "Food · Geography · Culture",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1094",
+      "title": "Who made these rules?",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-governance",
+        "society:R3-social-norms"
+      ],
+      "situation": "At a playground there are two rules. One says, “Take turns on the swing.” The other says, “Only older children may use the swing.” Are both fair? Who should decide?",
+      "investigate": [
+        "Who does each rule help?",
+        "Who was not asked?",
+        "How could a rule be changed?"
+      ],
+      "tryIdeas": [
+        "Choose one rule at home and say what it is for",
+        "Make up a rule for a game, try it and improve it"
+      ],
+      "connects": "Fairness · Rules",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1095",
+      "title": "Can everyone use our playground?",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-human-rights"
+      ],
+      "situation": "One child in a wheelchair cannot reach the swings. Another finds the noise too much and goes home. What could make this a place for both?",
+      "investigate": [
+        "What stops each child?",
+        "Could one change help many people?",
+        "How would we find out what they want?"
+      ],
+      "tryIdeas": [
+        "Notice steps, narrow gaps and noisy corners when you are out",
+        "Draw a quiet place inside a busy one"
+      ],
+      "connects": "Fairness · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1096",
+      "title": "Work that nobody sees",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-social-roles",
+        "relationships:CAND-REL-011"
+      ],
+      "situation": "In a family in a story, one person goes out to work and is paid. Another cooks, cleans and looks after everyone, and is not paid. Are they both working?",
+      "investigate": [
+        "What would happen if each one stopped?",
+        "Why is some work not noticed?",
+        "What makes work important?"
+      ],
+      "tryIdeas": [
+        "List every job done in a home in one day",
+        "Put a star beside the ones people rarely notice"
+      ],
+      "connects": "Work · Fairness",
+      "safety": "Use a made-up family.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1097",
+      "title": "The village that became a city",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O19",
+        "history:H2.2-O20",
+        "history:H2.2-E03"
+      ],
+      "situation": "A village had a hundred houses, some fields, a pond and a market. Twenty years later it has wide roads, flats, schools and factories. What was gained, and what was lost?",
+      "investigate": [
+        "Who might be glad, and who might be sad?",
+        "What happened to the pond?",
+        "What would you have kept?"
+      ],
+      "tryIdeas": [
+        "Ask someone older what your area was like when they were young",
+        "Draw the same place three times: then, now and one day"
+      ],
+      "connects": "Change · Places",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1098",
+      "title": "Somewhere new",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O38",
+        "relationships:CAND-REL-001",
+        "relationships:CAND-REL-005"
+      ],
+      "situation": "A family moves to another country. The words, the food, the weather and the school day are all strange to them. What would help them feel at home, and what might they want to keep?",
+      "investigate": [
+        "What might be hardest on the first day?",
+        "What could a neighbour do?",
+        "What would you take with you?"
+      ],
+      "tryIdeas": [
+        "Think of five words you would need first in a new place",
+        "Draw what you would put in one small suitcase"
+      ],
+      "connects": "Moving · Kindness",
+      "safety": "A story family, not a real one.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1099",
+      "title": "Can a toy belong only to girls or boys?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-social-norms",
+        "relationships:CAND-REL-011",
+        "society:R3-socialization"
+      ],
+      "situation": "A shop has a shelf of building toys marked “boys” and a shelf of cooking toys marked “girls”. A girl wants to build bridges, and a boy loves to cook. What should the shop do?",
+      "investigate": [
+        "Who decided which toy is for whom?",
+        "How might each child feel at the shelf?",
+        "How else could toys be arranged?"
+      ],
+      "tryIdeas": [
+        "Sort toys by what you can do with them",
+        "Look at some packets and notice who is in the pictures"
+      ],
+      "connects": "Fairness · Ideas",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1100",
+      "title": "The well that some could not use",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-human-rights",
+        "society:R3-justice",
+        "relationships:CAND-REL-011"
+      ],
+      "situation": "Long ago, and not so long ago, some families in our country were not allowed to drink from the village well because of the family they were born into. Why was this wrong? What would make water fair for everyone?",
+      "investigate": [
+        "How would it feel to be turned away?",
+        "Who could have spoken up?",
+        "How can a rule protect people?"
+      ],
+      "tryIdeas": [
+        "Find out about someone who worked to change this",
+        "Write one rule that a public well should always have"
+      ],
+      "connects": "Justice · History",
+      "safety": "A serious subject. Talk about it together, at your child's pace.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1101",
+      "title": "What the broken pots tell us",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O10",
+        "history:H2.2-O13",
+        "history:H2.2-O11"
+      ],
+      "situation": "People digging carefully in the ground find pieces of pots, beads and a bit of wall. There are no photographs, and nobody is left to ask. What can they find out, and what will they never know?",
+      "investigate": [
+        "What might the beads be for?",
+        "What do we see, and what are we guessing?",
+        "What would you look for next?"
+      ],
+      "tryIdeas": [
+        "Look at five things in one room as if you had never met the people who use them",
+        "Say one thing you know and one you are only guessing"
+      ],
+      "connects": "Archaeology · Evidence",
+      "safety": "Use a pretend dig with safe objects.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1102",
+      "title": "Why is everyone running?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-social-influence",
+        "society:R3-inference"
+      ],
+      "situation": "In the playground, some children suddenly run to one corner. Others follow. Soon everybody is running, and nobody knows why. When is it wise to follow, and when is it better to stop and ask?",
+      "investigate": [
+        "Who started it, and what did they know?",
+        "When has following someone helped you?",
+        "What could you ask?"
+      ],
+      "tryIdeas": [
+        "Stand and look up at the sky, and see whether anyone else does",
+        "Make up a story in which following is a good idea"
+      ],
+      "connects": "People · Thinking",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1103",
+      "title": "Knowledge that belongs to a village",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E19",
+        "relationships:CAND-REL-007",
+        "history:H2.2-O06"
+      ],
+      "situation": "A village knows which plants help the soil, and has taught its children for many generations. A visitor wants to write it all down and share it. Who should decide?",
+      "investigate": [
+        "Who does this knowledge belong to?",
+        "What might go wrong?",
+        "What should the visitor ask first?"
+      ],
+      "tryIdeas": [
+        "Ask an older person to teach you something that they learned as a child",
+        "Ask whether you may share it"
+      ],
+      "connects": "Knowledge · Permission",
+      "safety": "Always ask before recording or sharing.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1104",
+      "title": "Whose rubbish is it?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "math:X34",
+        "practical-life:CAND-LIF-006"
+      ],
+      "situation": "Rubbish is piling up on a street. Some people blame the families, some blame the collectors and some blame all the plastic wrapping. Is there one cause, or are there several?",
+      "investigate": [
+        "What happens to a wrapper at each step?",
+        "Who could change something at each step?",
+        "Which change would help most?"
+      ],
+      "tryIdeas": [
+        "Count what goes into your own bin in one day, by kind",
+        "Draw the journey from the shop to the dump"
+      ],
+      "connects": "Systems · Community",
+      "safety": "Count, but do not handle, the rubbish. Do not name neighbours.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1105",
+      "title": "Why do people walk, or not?",
+      "band": "6-9",
+      "conceptIds": [
+        "math:D02",
+        "math:D06",
+        "math:D27"
+      ],
+      "situation": "Some people walk to the shop and others go by scooter. Is it because of distance, rain, heat, safety or habit? How could you find out without just guessing?",
+      "investigate": [
+        "What is your guess, and why?",
+        "How would you ask so that people feel comfortable?",
+        "How many people should you ask?"
+      ],
+      "tryIdeas": [
+        "Write two questions and try them on your family",
+        "Show the answers with rows of buttons"
+      ],
+      "connects": "Questions · Data",
+      "safety": "Ask people you know, and only if they are happy to answer. No names.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Sociology, Anthropology and Human Societies (439ff1fabf1881bf850afe091a59882b); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1106",
+      "title": "A playground with no rules",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-governance",
+        "relationships:CAND-REL-011"
+      ],
+      "situation": "Some children stay on the swings all afternoon. Others leave toys in the path. One child wants strict rules, and another wants no rules at all. How could everyone enjoy the place?",
+      "investigate": [
+        "What would happen with no rules?",
+        "What would happen with fifty?",
+        "Which rule matters most?"
+      ],
+      "tryIdeas": [
+        "Choose the three rules you would keep",
+        "Try a game with one rule taken away"
+      ],
+      "connects": "Rules · Freedom",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1107",
+      "title": "Who should speak for us?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-political-participation",
+        "society:R3-citizenship"
+      ],
+      "situation": "Twenty people share a garden and need one person to speak for them. One candidate is very popular, one knows a lot about plants and one listens carefully. Whom would you choose?",
+      "investigate": [
+        "What will this person have to do?",
+        "What if they do not keep their word?",
+        "Why might people vote in secret?"
+      ],
+      "tryIdeas": [
+        "Vote in secret for tonight's story",
+        "Write down what a good representative promises"
+      ],
+      "connects": "Choosing · Responsibility",
+      "safety": "Use made-up candidates.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1108",
+      "title": "Nine want music, three want quiet",
+      "band": "6-9",
+      "conceptIds": [
+        "relationships:CAND-REL-011",
+        "society:R3-moral-reasoning",
+        "relationships:CAND-REL-008"
+      ],
+      "situation": "Twelve children share a room. Nine vote for loud music, and three need quiet. The nine have won the vote. Is that the end of the matter?",
+      "investigate": [
+        "What do the three need?",
+        "Does winning make their need go away?",
+        "Can you find something that is not either–or?"
+      ],
+      "tryIdeas": [
+        "Think of a time when most people agreed but someone was left out",
+        "Find three ways to share one room"
+      ],
+      "connects": "Fairness · Voting",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1109",
+      "title": "The leader who changed the rules",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-government",
+        "society:R3-power",
+        "society:R3-authority"
+      ],
+      "situation": "On an island, the leader changes the rules whenever he likes. Today only his friends may use the library. What rules should even a leader have to keep?",
+      "investigate": [
+        "Why do people need to know the rules in advance?",
+        "Who could tell the leader that he is wrong?",
+        "How could a rule be changed properly?"
+      ],
+      "tryIdeas": [
+        "Write one rule that nobody may break, not even you",
+        "Find out what our own country's book of rules is called"
+      ],
+      "connects": "Laws · Power",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1110",
+      "title": "Who looks after the streetlight?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "society:R3-citizenship"
+      ],
+      "situation": "A streetlight has been broken for weeks, the bins are full and the footpath is cracked. Everyone says, “Somebody should do something.” Who is somebody?",
+      "investigate": [
+        "Who looks after each of these?",
+        "How would they know that it is broken?",
+        "What would a helpful message say?"
+      ],
+      "tryIdeas": [
+        "Walk along your street and notice what is shared",
+        "Write a polite message about one thing"
+      ],
+      "connects": "Community · Services",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1111",
+      "title": "A hundred tokens for a town",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-resource-allocation",
+        "math:N32",
+        "math:X30",
+        "practical-life:CAND-LIF-008"
+      ],
+      "situation": "A town has 100 tokens to spend on roads, the school, water, health and parks. Everyone has a good idea, and there is not enough for them all. How would you share the tokens?",
+      "investigate": [
+        "What must come first, and why?",
+        "Who would disagree with you?",
+        "What happens to the idea that gets the least?"
+      ],
+      "tryIdeas": [
+        "Share out 100 beads or pencil dots between five plates",
+        "Swap places and argue for a different plate"
+      ],
+      "connects": "Choices · Number",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1112",
+      "title": "The broken window",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-inference",
+        "society:R3-testimony",
+        "society:R3-justice"
+      ],
+      "situation": "A window is broken. A child was standing nearby. Someone else heard a ball bounce. Nobody saw what happened. Is the child to blame?",
+      "investigate": [
+        "What do we really know?",
+        "What else could have happened?",
+        "What would be fair to do next?"
+      ],
+      "tryIdeas": [
+        "Make three lists: seen, heard and guessed",
+        "Think of three other ways that a window can break"
+      ],
+      "connects": "Evidence · Fairness",
+      "safety": "Use a made-up story, and never accuse a real person.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1113",
+      "title": "A library for everyone",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "relationships:CAND-REL-011",
+        "society:R3-human-rights"
+      ],
+      "situation": "A sign says, “Everyone is welcome.” But the library has steps at the door, very high shelves and books in only one language. Is everyone really welcome?",
+      "investigate": [
+        "Who could not come in?",
+        "Who could come in but not use it?",
+        "What would you change first?"
+      ],
+      "tryIdeas": [
+        "Imagine visiting as a toddler, then as a grandparent",
+        "Make a welcome sign in two languages"
+      ],
+      "connects": "Fairness · Design",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1114",
+      "title": "Who pays for the road?",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-public-services",
+        "society:R3-resource-allocation",
+        "practical-life:CAND-LIF-008"
+      ],
+      "situation": "No family could build a road, a drain or a fire station alone. So how do we come to have them? And how does everybody know that the money was used well?",
+      "investigate": [
+        "Who uses the road?",
+        "What if some people can give more than others?",
+        "How could we see where the money went?"
+      ],
+      "tryIdeas": [
+        "Find five shared things on your street",
+        "Keep a small notebook for a pretend fund"
+      ],
+      "connects": "Sharing · Money",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1115",
+      "title": "The plastic that blocks the drains",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-governance",
+        "practical-life:CAND-LIF-010",
+        "math:X30"
+      ],
+      "situation": "Plastic bags keep blocking the drains. Some people want a law against them. The shopkeepers are worried, and so are people who reuse the bags. How should the town decide?",
+      "investigate": [
+        "Who should be heard?",
+        "What do we need to find out first?",
+        "Is a law the only way?"
+      ],
+      "tryIdeas": [
+        "Speak for the shopkeeper, then for the drain cleaner",
+        "Count the bags that come home in a week"
+      ],
+      "connects": "Laws · Different views",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1116",
+      "title": "The river two states share",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O43",
+        "relationships:CAND-REL-008",
+        "society:R3-resource-allocation"
+      ],
+      "situation": "A river runs through two states. This year there is very little water. Both need it for drinking and for farms, and the fish need some too. How can they share it?",
+      "investigate": [
+        "Who needs water first?",
+        "What do both sides have to know?",
+        "What if next year is different?"
+      ],
+      "tryIdeas": [
+        "Share one jug between four plants that need different amounts",
+        "Let two people decide who cuts and who chooses"
+      ],
+      "connects": "Sharing · Water",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1117",
+      "title": "Nobody asked the children",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-human-rights",
+        "society:R3-political-participation"
+      ],
+      "situation": "The grown-ups have planned a new park. It looks tidy, but nobody asked the children. How could children have a say while the grown-ups still keep everyone safe?",
+      "investigate": [
+        "What do children know about parks that grown-ups forget?",
+        "What must the grown-ups decide?",
+        "How could shy children be heard?"
+      ],
+      "tryIdeas": [
+        "Draw what you would tell the planners",
+        "Ask two children what they like best in a park"
+      ],
+      "connects": "Rights · Listening",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1118",
+      "title": "The message everyone is sharing",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-testimony",
+        "society:R3-inference"
+      ],
+      "situation": "A message says that someone who wants to be elected cut down a village tree. Everyone is passing it on. Nobody knows who wrote it. Should it be shared?",
+      "investigate": [
+        "Who says so, and how do they know?",
+        "Where else could we look?",
+        "What harm could it do if it is not true?"
+      ],
+      "tryIdeas": [
+        "Whisper a sentence round a circle and see how it changes",
+        "Write three questions to ask before sharing anything"
+      ],
+      "connects": "Truth · Messages",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1119",
+      "title": "Two villages, one forest",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O46",
+        "history:H2.2-O42",
+        "society:R3-conflict-resolution"
+      ],
+      "situation": "Some people want to protect a forest. Others have always gathered their food and wood there and know it well. Both love the forest. What would be a good plan?",
+      "investigate": [
+        "What does each group need?",
+        "Who knows this forest best?",
+        "Could both be right?"
+      ],
+      "tryIdeas": [
+        "Draw the forest and mark who uses which part",
+        "Write one promise from each side"
+      ],
+      "connects": "Nature · Fairness",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1120",
+      "title": "One hall, two groups",
+      "band": "6-9",
+      "conceptIds": [
+        "society:R3-conflict-resolution",
+        "relationships:CAND-REL-003",
+        "relationships:CAND-REL-009"
+      ],
+      "situation": "The music group and the drama group both want the hall at four o'clock. They are beginning to shout. What could they ask each other?",
+      "investigate": [
+        "What does each group really need?",
+        "Is it the hall, the time or the quiet?",
+        "What has nobody thought of yet?"
+      ],
+      "tryIdeas": [
+        "Say what each side wants, then say why they want it",
+        "Find three answers besides taking turns"
+      ],
+      "connects": "Peace · Listening",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1121",
+      "title": "The plastic that crosses the sea",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O41",
+        "history:H2.2-O46",
+        "relationships:CAND-REL-008"
+      ],
+      "situation": "Plastic dropped into the sea in one country is found on the beaches of another. Can one country mend this alone?",
+      "investigate": [
+        "How does it travel?",
+        "What could each country do?",
+        "How would they keep their promises?"
+      ],
+      "tryIdeas": [
+        "Float a paper boat in a tray and blow gently from one side",
+        "Find three things that cross borders without a passport"
+      ],
+      "connects": "Oceans · Cooperation",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Political Science, Civics, Governance, Law and Peace Studies (439ff1fabf1881eeb97fd63d8676f950); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1122",
+      "title": "The treasure map",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E10",
+        "history:H2.2-E11",
+        "history:H2.2-E09",
+        "math:G01"
+      ],
+      "situation": "You have hidden a treasure in a house that your friend has never seen. She may use only your drawing. What must be on your map?",
+      "investigate": [
+        "How will she know which way to hold it?",
+        "What signs could stand for a door or a chair?",
+        "How will you show how far?"
+      ],
+      "tryIdeas": [
+        "Hide something and draw a map to it",
+        "Watch someone use it without helping them"
+      ],
+      "connects": "Maps · Symbols",
+      "safety": "Use a made-up house, not your address.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1123",
+      "title": "A room seen from above",
+      "band": "6-9",
+      "conceptIds": [
+        "math:G17",
+        "history:H2.2-E10",
+        "math:G04"
+      ],
+      "situation": "Your room has a bed, a table and a lamp. How would it look to a bird on the ceiling? How can something tall be drawn on flat paper?",
+      "investigate": [
+        "What can the bird not see?",
+        "Which things turn into a circle or a rectangle?",
+        "How would the same table look from the side?"
+      ],
+      "tryIdeas": [
+        "Look straight down on a cup and draw it, then draw it from the side",
+        "Build a small room and take turns to be the bird"
+      ],
+      "connects": "Shapes · Views",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1124",
+      "title": "A road on a page",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O28",
+        "math:M36",
+        "math:R32"
+      ],
+      "situation": "A road is 500 metres long, and your page is only 20 centimetres long. How can the road fit and still be true?",
+      "investigate": [
+        "What must stay the same when everything shrinks?",
+        "How many steps could one centimetre stand for?",
+        "What will you have to leave out?"
+      ],
+      "tryIdeas": [
+        "Pace out a room and draw it with one square for each step",
+        "Draw a toy half as big as it is"
+      ],
+      "connects": "Scale · Measuring",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1125",
+      "title": "Flattening an orange",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E10",
+        "math:G14",
+        "history:H2.2-O28"
+      ],
+      "situation": "The Earth is round, but a map is flat. Try to press orange peel flat. What happens to it?",
+      "investigate": [
+        "Where does it tear or stretch?",
+        "What could a flat map get wrong?",
+        "When would you want a globe?"
+      ],
+      "tryIdeas": [
+        "Draw a few lands on an orange, peel it and flatten the peel",
+        "Compare Greenland on a globe and on a wall map"
+      ],
+      "connects": "Globes · Maps",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1126",
+      "title": "Where will the rain go?",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O32",
+        "history:H2.2-O31"
+      ],
+      "situation": "Rain falls on a roof, a road, a garden and a hill. Each drop ends up somewhere. What decides the way it goes?",
+      "investigate": [
+        "Where is it higher, and where is it lower?",
+        "Which places drink the water and which send it on?",
+        "Where do two streams meet?"
+      ],
+      "tryIdeas": [
+        "Make hills from damp sand or crumpled paper and drip water on the top",
+        "Mark the line where the water parts and runs both ways"
+      ],
+      "connects": "Water · Land",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1127",
+      "title": "Crowded here, empty there",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O37",
+        "history:H2.2-E15",
+        "math:D15"
+      ],
+      "situation": "Two pieces of land are the same size. In one there are many people, and in the other very few. Why might that be?",
+      "investigate": [
+        "What do people need nearby?",
+        "What makes a place hard to live in?",
+        "Could it change one day?"
+      ],
+      "tryIdeas": [
+        "Put 12 counters on one square and 36 on another and compare them",
+        "Look at a map of India and guess where most people live"
+      ],
+      "connects": "People · Maps · Number",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1128",
+      "title": "Chennai's own rainy season",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-007",
+        "history:H2.2-O34",
+        "math:D11"
+      ],
+      "situation": "In many parts of India, the heavy rain comes from June to September. In Chennai, most of it comes from October to December. Why would one city wait?",
+      "investigate": [
+        "Which way is the wind coming from?",
+        "Where did the wind pick up its water?",
+        "What does this change for the people there?"
+      ],
+      "tryIdeas": [
+        "Colour a year's calendar for two cities",
+        "Ask someone from another part of India when it rains there"
+      ],
+      "connects": "Monsoon · Maps",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1129",
+      "title": "Where should the school go?",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O40",
+        "history:H2.2-O36",
+        "math:X30"
+      ],
+      "situation": "There are three places for a new school. One is close but floods. One is dry but far away. One is on a busy road. Where would you build it?",
+      "investigate": [
+        "What matters most to a child, a teacher and a parent?",
+        "Could any of the problems be solved?",
+        "What would you need to find out?"
+      ],
+      "tryIdeas": [
+        "Give each place ticks and crosses for four things",
+        "Draw the three places and the way to each"
+      ],
+      "connects": "Choosing · Maps",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1130",
+      "title": "The shrinking beach",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O33",
+        "science:SCI-ES-004",
+        "history:H2.2-O36"
+      ],
+      "situation": "Every year this beach is a little narrower. Some people blame the storms, some blame the waves and some blame a new wall further along. What is moving the sand?",
+      "investigate": [
+        "Where might the sand be going?",
+        "What happens where the wall ends?",
+        "How could we tell whether it is really changing?"
+      ],
+      "tryIdeas": [
+        "Make a small beach in a tray and make gentle waves with a ruler",
+        "Put a block in the way and see where the sand goes"
+      ],
+      "connects": "Coasts · Change",
+      "safety": "Use a tray at home. Keep back from real waves.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1131",
+      "title": "Rice here, tea there",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O34",
+        "history:H2.2-E13",
+        "history:H2.2-O35"
+      ],
+      "situation": "Rice grows in wet flat fields, tea grows on cool hills and millets grow where there is little rain. Why not grow everything everywhere?",
+      "investigate": [
+        "What does each plant like?",
+        "What does the land give it?",
+        "How do people help it along?"
+      ],
+      "tryIdeas": [
+        "Find rice, tea and millet in the kitchen and find where each grew",
+        "Match each crop to a drawing of a place"
+      ],
+      "connects": "Farming · Places",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1132",
+      "title": "From the mountain to the sea",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O32",
+        "science:SCI-EC-012",
+        "history:H2.2-O43"
+      ],
+      "situation": "A river begins in a forest, then passes farms, a city and a factory before it reaches the sea. Someone at the very end sees the water change. What happened on the way?",
+      "investigate": [
+        "What might each place add or take?",
+        "Who is downstream of us?",
+        "What could each one do differently?"
+      ],
+      "tryIdeas": [
+        "Draw a long river and add one place at a time",
+        "Pass a glass of clean water along and let each place add a drop of colour"
+      ],
+      "connects": "Rivers · Connections",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1133",
+      "title": "Do languages stop at the border?",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E17",
+        "history:H2.2-O25"
+      ],
+      "situation": "As you travel across India, the languages, songs and food change. Do they change exactly at the line on the map?",
+      "investigate": [
+        "What would you hear near a border?",
+        "Can one person belong to several languages?",
+        "How do words travel?"
+      ],
+      "tryIdeas": [
+        "Collect one word for “water” in as many languages as your family knows",
+        "Ask where each one is spoken"
+      ],
+      "connects": "Languages · Maps",
+      "safety": "No place has only one kind of person.",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1134",
+      "title": "Near, but far away",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-E14",
+        "math:G26",
+        "math:M37"
+      ],
+      "situation": "Two homes are both five kilometres from the library. From one it takes ten minutes, and from the other half an hour because the only bridge is far away. Which is nearer?",
+      "investigate": [
+        "What does “near” mean?",
+        "What else slows a journey?",
+        "How would a crow go?"
+      ],
+      "tryIdeas": [
+        "Compare the straight line and the real way between two places on a map",
+        "Time two ways of going to the same place"
+      ],
+      "connects": "Distance · Journeys",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1135",
+      "title": "Two pictures from the sky",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O40",
+        "history:H2.2-E03",
+        "history:H2.2-O11"
+      ],
+      "situation": "Two pictures of the same place were taken from space, many years apart. The first shows fields and ponds. The second shows roofs and roads. What can the pictures tell us, and what can they not?",
+      "investigate": [
+        "What has changed for certain?",
+        "Who might know why?",
+        "What would you ask?"
+      ],
+      "tryIdeas": [
+        "With a grown-up, look at old and new pictures of a city from above",
+        "Make one list of facts and one of questions"
+      ],
+      "connects": "Change · Evidence",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1136",
+      "title": "Lunch here, bedtime there",
+      "band": "6-9",
+      "conceptIds": [
+        "science:SCI-ES-012",
+        "math:M28",
+        "history:H2.2-E08"
+      ],
+      "situation": "When you are eating lunch in India, a child somewhere else is getting into bed. How can it be day and night at the same time?",
+      "investigate": [
+        "Where is the Sun shining just now?",
+        "What is the Earth doing?",
+        "Who is just waking up?"
+      ],
+      "tryIdeas": [
+        "Shine a torch on a ball in a dark room and turn the ball slowly",
+        "Put a sticker where you live and watch its morning come"
+      ],
+      "connects": "Earth · Time",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    },
+    {
+      "id": "PBL-P-1137",
+      "title": "Homes or forest?",
+      "band": "6-9",
+      "conceptIds": [
+        "history:H2.2-O40",
+        "history:H2.2-O46",
+        "science:SCI-EC-012"
+      ],
+      "situation": "A town needs new homes. The empty land has ponds, trees and birds. Is there a plan that gives people homes and still leaves room for the others who live there?",
+      "investigate": [
+        "Who lives there already?",
+        "Do homes have to spread out, or could they go up?",
+        "What should not be touched?"
+      ],
+      "tryIdeas": [
+        "Arrange the same ten paper houses in two ways",
+        "Leave a path so that a frog can reach its pond"
+      ],
+      "connects": "Planning · Nature",
+      "author": "founder",
+      "provenance": "Founder scenario, Notion: Curation — Geography, Cartography and Spatial Understanding (439ff1fabf18817b801dfd5d2b0d7f59); reworded for the app by Claude, 17 Dec 2026"
+    }
+  ]
+}

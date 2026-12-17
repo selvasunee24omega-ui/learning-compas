@@ -1,0 +1,3998 @@
+{
+  "status": "draft",
+  "source": "Drafted by Claude, 17 Dec 2026, for the founder's review: three key words and three questions for each of the 305 maths concepts marked essential (E) for ages 6–9 in math-v1, written to the founder's 6–9 target for that concept. A name is given where the registry label is a material (e.g. 'fraction strips' → Fractions).",
+  "records": [
+    {
+      "conceptId": "math:N01",
+      "name": "Matching sets",
+      "vocabulary": [
+        "one-to-one",
+        "match",
+        "more",
+        "fewer"
+      ],
+      "questions": [
+        "How could we pair each spoon with a plate to see which group has more?",
+        "If one is left over, what does that tell us?",
+        "How could we be sure without counting?"
+      ]
+    },
+    {
+      "conceptId": "math:N02",
+      "name": "Counting large numbers",
+      "vocabulary": [
+        "hundreds",
+        "count on",
+        "next"
+      ],
+      "questions": [
+        "What number comes after 199 when we keep counting?",
+        "How could we count this long line without losing our place?",
+        "Where does the counting pattern change, and why?"
+      ]
+    },
+    {
+      "conceptId": "math:N03",
+      "vocabulary": [
+        "count",
+        "one each",
+        "total"
+      ],
+      "questions": [
+        "How could we line these up so we count each one only once?",
+        "What happens to the total if we count in a different order?",
+        "How could we check we did not miss any?"
+      ]
+    },
+    {
+      "conceptId": "math:N04",
+      "name": "Counting in groups",
+      "vocabulary": [
+        "group",
+        "count by",
+        "total"
+      ],
+      "questions": [
+        "Which groups could help us count these faster?",
+        "How many groups did we make, and how many in each?",
+        "Does grouping change the total?"
+      ]
+    },
+    {
+      "conceptId": "math:N05",
+      "vocabulary": [
+        "at a glance",
+        "ten-frame",
+        "dots"
+      ],
+      "questions": [
+        "How many dots can you see without counting one by one?",
+        "How did you know so quickly?",
+        "Where else do we see numbers arranged in a pattern, like dice?"
+      ]
+    },
+    {
+      "conceptId": "math:N06",
+      "vocabulary": [
+        "unit",
+        "count as one",
+        "how many"
+      ],
+      "questions": [
+        "What should we count as one here: a shoe or a pair?",
+        "How does the answer change if we count pairs instead?",
+        "Can you count something that you cannot touch, like claps?"
+      ]
+    },
+    {
+      "conceptId": "math:N07",
+      "vocabulary": [
+        "order",
+        "total",
+        "same"
+      ],
+      "questions": [
+        "Does it matter where we start counting?",
+        "What if we count from the other end?",
+        "Why do you think the total stays the same?"
+      ]
+    },
+    {
+      "conceptId": "math:N08",
+      "vocabulary": [
+        "same amount",
+        "spread out",
+        "pairs"
+      ],
+      "questions": [
+        "If we spread these out, are there more now?",
+        "How could we check by pairing them up?",
+        "What would have to happen for the number to change?"
+      ]
+    },
+    {
+      "conceptId": "math:N09",
+      "vocabulary": [
+        "numeral",
+        "digit",
+        "read"
+      ],
+      "questions": [
+        "What number is written here, and how do you read it?",
+        "Where do we see big numbers written around us?",
+        "How is 21 different from 12?"
+      ]
+    },
+    {
+      "conceptId": "math:N10",
+      "vocabulary": [
+        "bigger",
+        "smaller",
+        "order"
+      ],
+      "questions": [
+        "Which number is bigger, and how do you know?",
+        "How could we put these numbers in order?",
+        "What helps you compare two big numbers quickly?"
+      ]
+    },
+    {
+      "conceptId": "math:N11",
+      "vocabulary": [
+        "zero",
+        "nothing",
+        "place holder"
+      ],
+      "questions": [
+        "What does zero mean when there is nothing left?",
+        "What happens if we take away the zero in 205?",
+        "Can you find a zero on a phone, a clock or a ruler?"
+      ]
+    },
+    {
+      "conceptId": "math:N12",
+      "vocabulary": [
+        "first",
+        "third",
+        "position"
+      ],
+      "questions": [
+        "Who is third in the line?",
+        "Is the third person the same as three people?",
+        "How does the order change if someone joins at the front?"
+      ]
+    },
+    {
+      "conceptId": "math:N13",
+      "name": "Addition by combining",
+      "vocabulary": [
+        "add",
+        "altogether",
+        "make ten"
+      ],
+      "questions": [
+        "If we put these two groups together, how many are there altogether?",
+        "Can we make a ten first to make it easier?",
+        "Is there another way to find the total?"
+      ]
+    },
+    {
+      "conceptId": "math:N14",
+      "name": "Subtraction by taking away",
+      "vocabulary": [
+        "take away",
+        "left",
+        "missing part"
+      ],
+      "questions": [
+        "If we take some away, how many are left?",
+        "How many did we take if 4 are left from 10?",
+        "How could we check by putting them back?"
+      ]
+    },
+    {
+      "conceptId": "math:N15",
+      "vocabulary": [
+        "number line",
+        "between",
+        "estimate"
+      ],
+      "questions": [
+        "Where would 47 go on this number line?",
+        "Is 47 nearer to 40 or to 50?",
+        "How could we mark halfway between 0 and 100?"
+      ]
+    },
+    {
+      "conceptId": "math:N16",
+      "name": "Bundling tens",
+      "vocabulary": [
+        "bundle",
+        "ten",
+        "hundred"
+      ],
+      "questions": [
+        "Can we bundle these into tens, like idlis on a tray?",
+        "How many full bundles and how many loose?",
+        "How many bundles of ten make a hundred?"
+      ]
+    },
+    {
+      "conceptId": "math:N17",
+      "name": "Exchanging ten ones",
+      "vocabulary": [
+        "exchange",
+        "ten ones",
+        "one ten"
+      ],
+      "questions": [
+        "Can we swap ten loose ones for one ten?",
+        "Does the number change when we exchange?",
+        "When would we need to swap a ten back into ones?"
+      ]
+    },
+    {
+      "conceptId": "math:N18",
+      "name": "Place value",
+      "vocabulary": [
+        "tens",
+        "ones",
+        "digit"
+      ],
+      "questions": [
+        "How could we show this number with bundles of ten and loose sticks?",
+        "What does each digit stand for?",
+        "Can we show 34 in another way?"
+      ]
+    },
+    {
+      "conceptId": "math:N19",
+      "vocabulary": [
+        "zero",
+        "tens",
+        "place"
+      ],
+      "questions": [
+        "Why do we need the zero in 205?",
+        "How many tens does 205 have?",
+        "What number would we get without the zero?"
+      ]
+    },
+    {
+      "conceptId": "math:N20",
+      "vocabulary": [
+        "expanded",
+        "hundreds",
+        "tens",
+        "ones"
+      ],
+      "questions": [
+        "Can we write 205 as hundreds, tens and ones?",
+        "How could we show it with notes and coins?",
+        "How do you know 200 + 5 is the same as 205?"
+      ]
+    },
+    {
+      "conceptId": "math:N21",
+      "vocabulary": [
+        "regroup",
+        "exchange",
+        "value"
+      ],
+      "questions": [
+        "If we break a ten into ones, has the number changed?",
+        "When do we need to regroup?",
+        "Can you show 42 in another way?"
+      ]
+    },
+    {
+      "conceptId": "math:N22",
+      "vocabulary": [
+        "lakh",
+        "thousand",
+        "place chart"
+      ],
+      "questions": [
+        "How do we read a really big number like 1,00,000?",
+        "Why might the commas be in different places in different countries?",
+        "Where have you seen big numbers like this?"
+      ]
+    },
+    {
+      "conceptId": "math:N23",
+      "vocabulary": [
+        "about",
+        "round",
+        "nearest ten"
+      ],
+      "questions": [
+        "About how many people are here, to the nearest ten?",
+        "Is 38 nearer to 30 or 40?",
+        "When is an about-answer good enough?"
+      ]
+    },
+    {
+      "conceptId": "math:N24",
+      "vocabulary": [
+        "tenth",
+        "hundredth",
+        "decimal point"
+      ],
+      "questions": [
+        "What does the 5 in 0.5 stand for?",
+        "How is 0.5 like half?",
+        "Where do we see decimals, such as on a thermometer?"
+      ]
+    },
+    {
+      "conceptId": "math:N26",
+      "name": "Adding stories",
+      "vocabulary": [
+        "add",
+        "join",
+        "number sentence"
+      ],
+      "questions": [
+        "How could we write this story as a number sentence?",
+        "What do the numbers in the story stand for?",
+        "Can you make up another story for the same sum?"
+      ]
+    },
+    {
+      "conceptId": "math:N27",
+      "vocabulary": [
+        "start",
+        "change",
+        "result"
+      ],
+      "questions": [
+        "We ended with 9 after getting 4 more. How many did we start with?",
+        "How could we work it out backwards?",
+        "Can you draw the story?"
+      ]
+    },
+    {
+      "conceptId": "math:N28",
+      "vocabulary": [
+        "subtract",
+        "difference",
+        "left"
+      ],
+      "questions": [
+        "Which of these stories are take-away stories?",
+        "How could we act it out with real things?",
+        "What question is the story really asking?"
+      ]
+    },
+    {
+      "conceptId": "math:N29",
+      "vocabulary": [
+        "more than",
+        "fewer than",
+        "difference"
+      ],
+      "questions": [
+        "How many more does one person have than the other?",
+        "How could we line them up to see the difference?",
+        "Is \"more than\" always adding?"
+      ]
+    },
+    {
+      "conceptId": "math:N30",
+      "vocabulary": [
+        "missing number",
+        "equal",
+        "balance"
+      ],
+      "questions": [
+        "What number is hiding in 5 + □ = 12?",
+        "How could we find it with counters?",
+        "How can we check our answer?"
+      ]
+    },
+    {
+      "conceptId": "math:N31",
+      "vocabulary": [
+        "count on",
+        "count back",
+        "jump"
+      ],
+      "questions": [
+        "Can we count on from the bigger number?",
+        "How would the jumps look on a number line?",
+        "When is counting back easier?"
+      ]
+    },
+    {
+      "conceptId": "math:N32",
+      "vocabulary": [
+        "number bond",
+        "pair",
+        "make"
+      ],
+      "questions": [
+        "What two numbers make 10?",
+        "How many different pairs can you find?",
+        "If you know 6 + 4, what else do you know?"
+      ]
+    },
+    {
+      "conceptId": "math:N33",
+      "vocabulary": [
+        "order",
+        "swap",
+        "same total"
+      ],
+      "questions": [
+        "Is 3 + 5 the same as 5 + 3?",
+        "How could we show it with blocks?",
+        "Does swapping work for take-away too?"
+      ]
+    },
+    {
+      "conceptId": "math:N34",
+      "vocabulary": [
+        "group",
+        "add three",
+        "easier"
+      ],
+      "questions": [
+        "Which two numbers would you add first, and why?",
+        "Does the total change if we group differently?",
+        "Can you find a pair that makes ten?"
+      ]
+    },
+    {
+      "conceptId": "math:N35",
+      "vocabulary": [
+        "inverse",
+        "undo",
+        "check"
+      ],
+      "questions": [
+        "How could adding help us check a take-away?",
+        "If 12 − 5 = 7, what is 7 + 5?",
+        "Why do adding and taking away undo each other?"
+      ]
+    },
+    {
+      "conceptId": "math:N36",
+      "vocabulary": [
+        "mental",
+        "make ten",
+        "nearly"
+      ],
+      "questions": [
+        "How could you add 9 in your head?",
+        "Is 39 + 1 easier than 39?",
+        "What tricks help you add quickly?"
+      ]
+    },
+    {
+      "conceptId": "math:N37",
+      "vocabulary": [
+        "column",
+        "line up",
+        "method"
+      ],
+      "questions": [
+        "Why do we line up the ones under the ones?",
+        "What could go wrong if the columns slip?",
+        "Can you explain each step of your method?"
+      ]
+    },
+    {
+      "conceptId": "math:N38",
+      "vocabulary": [
+        "borrow",
+        "exchange",
+        "zero"
+      ],
+      "questions": [
+        "How do we take 7 from 40 when there are no ones?",
+        "What do we exchange, and why?",
+        "How could we show it with bundles?"
+      ]
+    },
+    {
+      "conceptId": "math:N39",
+      "vocabulary": [
+        "steps",
+        "plan",
+        "total"
+      ],
+      "questions": [
+        "What do we need to find out first in this shopping problem?",
+        "How many steps does it take?",
+        "How could we write the plan before calculating?"
+      ]
+    },
+    {
+      "conceptId": "math:N40",
+      "vocabulary": [
+        "estimate",
+        "check",
+        "reasonable"
+      ],
+      "questions": [
+        "About how much do you think it will be?",
+        "Does our answer make sense?",
+        "How could we check it another way?"
+      ]
+    },
+    {
+      "conceptId": "math:N41",
+      "name": "Equal groups",
+      "vocabulary": [
+        "equal groups",
+        "groups of",
+        "altogether"
+      ],
+      "questions": [
+        "How many groups are there, and how many in each?",
+        "Can we lay them out with real things?",
+        "What if each group had one more?"
+      ]
+    },
+    {
+      "conceptId": "math:N42",
+      "vocabulary": [
+        "repeated addition",
+        "times",
+        "groups of"
+      ],
+      "questions": [
+        "Can we write 4 + 4 + 4 another way?",
+        "How is it like 3 groups of 4?",
+        "What would 10 groups of 4 be?"
+      ]
+    },
+    {
+      "conceptId": "math:N43",
+      "name": "Arrays",
+      "vocabulary": [
+        "array",
+        "rows",
+        "columns"
+      ],
+      "questions": [
+        "How many rows and columns are in this kolam pattern?",
+        "Can we split the array into two easier parts?",
+        "Does turning the array change the total?"
+      ]
+    },
+    {
+      "conceptId": "math:N44",
+      "vocabulary": [
+        "times as many",
+        "more than",
+        "compare"
+      ],
+      "questions": [
+        "Is \"3 times as many\" the same as \"3 more\"?",
+        "How could we show both with blocks?",
+        "Which gives more, and why?"
+      ]
+    },
+    {
+      "conceptId": "math:N45",
+      "vocabulary": [
+        "order",
+        "rows",
+        "columns"
+      ],
+      "questions": [
+        "Is 3 × 5 the same as 5 × 3?",
+        "How could turning an array show it?",
+        "Does this work for every pair of numbers?"
+      ]
+    },
+    {
+      "conceptId": "math:N46",
+      "vocabulary": [
+        "split",
+        "break apart",
+        "known facts"
+      ],
+      "questions": [
+        "If you know 5 × 6, how could you find 7 × 6?",
+        "Can we split the array into parts we know?",
+        "Is there more than one way to split it?"
+      ]
+    },
+    {
+      "conceptId": "math:N47",
+      "vocabulary": [
+        "times table",
+        "fact",
+        "recall"
+      ],
+      "questions": [
+        "Which multiplication facts do you already know?",
+        "How could a known fact help with a new one?",
+        "What patterns do you see in the table of 5?"
+      ]
+    },
+    {
+      "conceptId": "math:N48",
+      "vocabulary": [
+        "share",
+        "each",
+        "equal"
+      ],
+      "questions": [
+        "If we share 12 laddoos among 3 people, how many does each get?",
+        "How could we share them fairly one by one?",
+        "What if there were 4 people?"
+      ]
+    },
+    {
+      "conceptId": "math:N49",
+      "name": "Grouping division",
+      "vocabulary": [
+        "groups of",
+        "how many groups",
+        "pack"
+      ],
+      "questions": [
+        "How many packs of five can we make from 17?",
+        "How could we find out with real things?",
+        "What do we do with the ones left over?"
+      ]
+    },
+    {
+      "conceptId": "math:N50",
+      "vocabulary": [
+        "remainder",
+        "left over",
+        "round up"
+      ],
+      "questions": [
+        "What should we do with the leftover ones?",
+        "If 17 children go in cars of 5, how many cars do we need?",
+        "When do we round up, and when do we leave the rest?"
+      ]
+    },
+    {
+      "conceptId": "math:N51",
+      "vocabulary": [
+        "check",
+        "multiply",
+        "divide"
+      ],
+      "questions": [
+        "How could multiplying help us check a sharing answer?",
+        "If 15 ÷ 3 = 5, what is 5 × 3?",
+        "Why do they undo each other?"
+      ]
+    },
+    {
+      "conceptId": "math:N52",
+      "name": "Factors and multiples",
+      "vocabulary": [
+        "factor",
+        "multiple",
+        "pair"
+      ],
+      "questions": [
+        "Which numbers can make 12 as a rectangle of dots?",
+        "What numbers do we land on counting in 3s?",
+        "Which numbers appear in both lists?"
+      ]
+    },
+    {
+      "conceptId": "math:N53",
+      "vocabulary": [
+        "prime",
+        "composite",
+        "array"
+      ],
+      "questions": [
+        "Can we make 7 dots into a rectangle with more than one row?",
+        "Which numbers can only make one long line?",
+        "What makes those numbers special?"
+      ]
+    },
+    {
+      "conceptId": "math:N54",
+      "vocabulary": [
+        "common",
+        "repeat",
+        "cycle"
+      ],
+      "questions": [
+        "If one light blinks every 2 seconds and another every 3, when do they blink together?",
+        "How could we find it with a list?",
+        "What other repeating things could we compare?"
+      ]
+    },
+    {
+      "conceptId": "math:N55",
+      "vocabulary": [
+        "multiply",
+        "divide",
+        "bigger numbers"
+      ],
+      "questions": [
+        "How could we split 24 × 3 into easier parts?",
+        "How can we check a big answer?",
+        "About how big should the answer be?"
+      ]
+    },
+    {
+      "conceptId": "math:N56",
+      "vocabulary": [
+        "brackets",
+        "first",
+        "order"
+      ],
+      "questions": [
+        "What do the brackets ask us to do first?",
+        "Does the answer change if we do it in another order?",
+        "Why might people need a rule about order?"
+      ]
+    },
+    {
+      "conceptId": "math:N57",
+      "name": "Equal parts",
+      "vocabulary": [
+        "whole",
+        "equal parts",
+        "fold"
+      ],
+      "questions": [
+        "What is the whole we are sharing?",
+        "How can we fold this paper into equal parts?",
+        "How do we know the parts are equal?"
+      ]
+    },
+    {
+      "conceptId": "math:N58",
+      "name": "Fractions",
+      "vocabulary": [
+        "half",
+        "quarter",
+        "equal parts"
+      ],
+      "questions": [
+        "Are these two parts really equal?",
+        "Can two halves look different and still be halves?",
+        "Which is bigger, a half or a quarter of the same roti?"
+      ]
+    },
+    {
+      "conceptId": "math:N59",
+      "name": "Unit fractions",
+      "vocabulary": [
+        "one part",
+        "quarter",
+        "number line"
+      ],
+      "questions": [
+        "If we shade one of four equal parts, what is that called?",
+        "Where would one quarter go on a line from 0 to 1?",
+        "How is one quarter different from one half?"
+      ]
+    },
+    {
+      "conceptId": "math:N60",
+      "vocabulary": [
+        "three quarters",
+        "parts",
+        "make"
+      ],
+      "questions": [
+        "How many quarters make three quarters?",
+        "Can we build three quarters from one-quarter pieces?",
+        "How many more quarters make a whole?"
+      ]
+    },
+    {
+      "conceptId": "math:N61",
+      "vocabulary": [
+        "numerator",
+        "denominator",
+        "parts"
+      ],
+      "questions": [
+        "What does the bottom number tell us?",
+        "What does the top number tell us?",
+        "What happens when the bottom number gets bigger?"
+      ]
+    },
+    {
+      "conceptId": "math:N62",
+      "vocabulary": [
+        "fraction",
+        "number line",
+        "between"
+      ],
+      "questions": [
+        "Where would one half go on this line?",
+        "Is three quarters before or after one half?",
+        "How could we fold a strip to find out?"
+      ]
+    },
+    {
+      "conceptId": "math:N63",
+      "vocabulary": [
+        "more than one",
+        "halves",
+        "whole"
+      ],
+      "questions": [
+        "How many halves make one whole?",
+        "What do we call three halves?",
+        "Can a fraction be bigger than one?"
+      ]
+    },
+    {
+      "conceptId": "math:N64",
+      "vocabulary": [
+        "equivalent",
+        "same amount",
+        "equal"
+      ],
+      "questions": [
+        "Is one half the same amount as two quarters?",
+        "How could we show it with paper strips?",
+        "Can you find another fraction equal to one half?"
+      ]
+    },
+    {
+      "conceptId": "math:N65",
+      "vocabulary": [
+        "compare",
+        "benchmark",
+        "half"
+      ],
+      "questions": [
+        "Is this fraction more or less than one half?",
+        "How could we use a half to compare?",
+        "Which piece would you rather have, and why?"
+      ]
+    },
+    {
+      "conceptId": "math:N66",
+      "vocabulary": [
+        "share",
+        "divide",
+        "fraction"
+      ],
+      "questions": [
+        "If 3 rotis are shared by 4 people, how much does each get?",
+        "Can we draw the sharing?",
+        "How is sharing like a fraction?"
+      ]
+    },
+    {
+      "conceptId": "math:N67",
+      "name": "Fraction of a number",
+      "vocabulary": [
+        "of",
+        "quarter",
+        "group"
+      ],
+      "questions": [
+        "How could we find three quarters of 20 sweets?",
+        "How many is one quarter first?",
+        "Can we check by drawing?"
+      ]
+    },
+    {
+      "conceptId": "math:N68",
+      "vocabulary": [
+        "add fractions",
+        "same parts",
+        "together"
+      ],
+      "questions": [
+        "What is one quarter plus two quarters?",
+        "Why does the bottom number stay the same?",
+        "Can we show it with strips?"
+      ]
+    },
+    {
+      "conceptId": "math:N69",
+      "vocabulary": [
+        "half of half",
+        "multiply",
+        "smaller"
+      ],
+      "questions": [
+        "What do you get if you take half of a half?",
+        "Can we fold paper to see it?",
+        "Why does the piece get smaller?"
+      ]
+    },
+    {
+      "conceptId": "math:N70",
+      "vocabulary": [
+        "how many fit",
+        "halves",
+        "divide"
+      ],
+      "questions": [
+        "How many halves fit into three?",
+        "How could we find out with cut paper?",
+        "Why is the answer bigger than three?"
+      ]
+    },
+    {
+      "conceptId": "math:N71",
+      "name": "Tenths and hundredths",
+      "vocabulary": [
+        "tenth",
+        "hundredth",
+        "grid"
+      ],
+      "questions": [
+        "If this grid is one whole, what is one small square?",
+        "How many small squares make a tenth?",
+        "How could we shade 0.3?"
+      ]
+    },
+    {
+      "conceptId": "math:N72",
+      "vocabulary": [
+        "rupees",
+        "paise",
+        "add"
+      ],
+      "questions": [
+        "How much do ₹12.50 and ₹5.50 make together?",
+        "Why do we line up the points?",
+        "How could coins help us check?"
+      ]
+    },
+    {
+      "conceptId": "math:N73",
+      "vocabulary": [
+        "percent",
+        "out of 100",
+        "half"
+      ],
+      "questions": [
+        "What does 50% mean?",
+        "Why is 50% the same as a half?",
+        "Where do we see % signs around us?"
+      ]
+    },
+    {
+      "conceptId": "math:N74",
+      "vocabulary": [
+        "half",
+        "0.5",
+        "50%"
+      ],
+      "questions": [
+        "Are ½, 0.5 and 50% the same amount?",
+        "How could we show each one?",
+        "Which way of writing it do you see most?"
+      ]
+    },
+    {
+      "conceptId": "math:N77",
+      "name": "Below zero",
+      "vocabulary": [
+        "minus",
+        "below zero",
+        "temperature"
+      ],
+      "questions": [
+        "What does −2 °C on a thermometer mean?",
+        "Is −2 colder or warmer than 2?",
+        "Where else do we go below zero, like floors under the ground?"
+      ]
+    },
+    {
+      "conceptId": "math:N81",
+      "name": "Square numbers",
+      "vocabulary": [
+        "square",
+        "side",
+        "area"
+      ],
+      "questions": [
+        "How many tiles make a 3 by 3 square?",
+        "What happens when the side gets one longer?",
+        "Which numbers can make a square?"
+      ]
+    },
+    {
+      "conceptId": "math:N85",
+      "vocabulary": [
+        "big numbers",
+        "zeros",
+        "powers of ten"
+      ],
+      "questions": [
+        "How many zeros are in a million?",
+        "Why might scientists write big numbers in a shorter way?",
+        "What is the biggest number you can name?"
+      ]
+    },
+    {
+      "conceptId": "math:A01",
+      "vocabulary": [
+        "sort",
+        "rule",
+        "group"
+      ],
+      "questions": [
+        "How else could we sort these buttons?",
+        "What rule did you use?",
+        "Can someone guess your rule?"
+      ]
+    },
+    {
+      "conceptId": "math:A02",
+      "vocabulary": [
+        "two ways",
+        "grid",
+        "attribute"
+      ],
+      "questions": [
+        "Can we sort these by colour and by size at the same time?",
+        "Where does a big red one go?",
+        "Why might a box in the grid be empty?"
+      ]
+    },
+    {
+      "conceptId": "math:A03",
+      "vocabulary": [
+        "order",
+        "smallest",
+        "largest"
+      ],
+      "questions": [
+        "How could we put these in order?",
+        "What did you use to decide the order?",
+        "Is there another way to order them?"
+      ]
+    },
+    {
+      "conceptId": "math:A04",
+      "vocabulary": [
+        "repeat",
+        "pattern",
+        "unit"
+      ],
+      "questions": [
+        "What part of this pattern repeats?",
+        "What comes next?",
+        "Can you make a pattern with a longer repeating part?"
+      ]
+    },
+    {
+      "conceptId": "math:A05",
+      "vocabulary": [
+        "pattern",
+        "symbol",
+        "same"
+      ],
+      "questions": [
+        "Can we write this clap-stamp pattern with letters?",
+        "Is red-blue-red-blue the same pattern as A B A B?",
+        "How else could we show it?"
+      ]
+    },
+    {
+      "conceptId": "math:A06",
+      "vocabulary": [
+        "missing",
+        "rule",
+        "next"
+      ],
+      "questions": [
+        "What is missing from this pattern?",
+        "Could there be more than one answer?",
+        "How do you know your rule works?"
+      ]
+    },
+    {
+      "conceptId": "math:A07",
+      "vocabulary": [
+        "grow",
+        "step",
+        "sticks"
+      ],
+      "questions": [
+        "How many sticks do we need for the next square?",
+        "What changes each time?",
+        "How many sticks for ten squares?"
+      ]
+    },
+    {
+      "conceptId": "math:A08",
+      "vocabulary": [
+        "next",
+        "before",
+        "rule"
+      ],
+      "questions": [
+        "How do you get the next step from this one?",
+        "What stays the same each time?",
+        "Can you describe the rule in words?"
+      ]
+    },
+    {
+      "conceptId": "math:A09",
+      "vocabulary": [
+        "rule",
+        "predict",
+        "far ahead"
+      ],
+      "questions": [
+        "What would the 20th step look like?",
+        "Can you find it without drawing every step?",
+        "How sure are you, and why?"
+      ]
+    },
+    {
+      "conceptId": "math:A10",
+      "vocabulary": [
+        "equal",
+        "balance",
+        "same"
+      ],
+      "questions": [
+        "Is 5 + 3 the same as 4 + 4?",
+        "How could a balance show it?",
+        "Can you find another pair that balances?"
+      ]
+    },
+    {
+      "conceptId": "math:A11",
+      "vocabulary": [
+        "same value",
+        "expression",
+        "compare"
+      ],
+      "questions": [
+        "Which is more, 6 + 7 or 5 + 8?",
+        "How can you tell without adding?",
+        "Can you write another sum equal to 13?"
+      ]
+    },
+    {
+      "conceptId": "math:A12",
+      "vocabulary": [
+        "always",
+        "rule",
+        "works"
+      ],
+      "questions": [
+        "Does swapping the numbers always give the same sum?",
+        "Can you find a case where it does not?",
+        "Why do you think it works?"
+      ]
+    },
+    {
+      "conceptId": "math:A13",
+      "vocabulary": [
+        "unknown",
+        "balance",
+        "equal"
+      ],
+      "questions": [
+        "What number makes 7 + 3 = □ + 4 true?",
+        "How could we use counters to find it?",
+        "How do we check?"
+      ]
+    },
+    {
+      "conceptId": "math:A14",
+      "vocabulary": [
+        "undo",
+        "inverse",
+        "check"
+      ],
+      "questions": [
+        "What would undo adding 5?",
+        "How could we use that to check an answer?",
+        "Does every action have an undo?"
+      ]
+    },
+    {
+      "conceptId": "math:A15",
+      "vocabulary": [
+        "odd",
+        "even",
+        "pairs"
+      ],
+      "questions": [
+        "What happens when we add two odd numbers?",
+        "Can we show it with pairs of counters?",
+        "Will it always happen?"
+      ]
+    },
+    {
+      "conceptId": "math:A16",
+      "vocabulary": [
+        "all",
+        "exception",
+        "check"
+      ],
+      "questions": [
+        "Is it true that all shapes with four sides are squares?",
+        "Can you find one that is not?",
+        "How many exceptions do we need to show it is false?"
+      ]
+    },
+    {
+      "conceptId": "math:A17",
+      "vocabulary": [
+        "box",
+        "unknown",
+        "stands for"
+      ],
+      "questions": [
+        "What could the box in □ + 2 = 5 stand for?",
+        "Can the box hold any number?",
+        "Why might we use a box or a letter?"
+      ]
+    },
+    {
+      "conceptId": "math:A18",
+      "vocabulary": [
+        "expression",
+        "sentence",
+        "amount"
+      ],
+      "questions": [
+        "Can you write a number sentence for this story?",
+        "What does each number stand for?",
+        "Does every sentence need an equals sign?"
+      ]
+    },
+    {
+      "conceptId": "math:A19",
+      "vocabulary": [
+        "replace",
+        "value",
+        "check"
+      ],
+      "questions": [
+        "If the box is 4, what is □ + 3?",
+        "What if the box is 10?",
+        "Does the answer always change?"
+      ]
+    },
+    {
+      "conceptId": "math:A20",
+      "vocabulary": [
+        "same kind",
+        "group",
+        "collect"
+      ],
+      "questions": [
+        "Can we group the apples with the apples and the bananas with the bananas?",
+        "How many of each kind?",
+        "Why is it easier to count like things together?"
+      ]
+    },
+    {
+      "conceptId": "math:A21",
+      "vocabulary": [
+        "split",
+        "parts",
+        "array"
+      ],
+      "questions": [
+        "Can we split this array into two smaller ones?",
+        "Do the parts add up to the whole?",
+        "Is there another way to split it?"
+      ]
+    },
+    {
+      "conceptId": "math:A22",
+      "vocabulary": [
+        "common factor",
+        "share",
+        "equal"
+      ],
+      "questions": [
+        "Can 12 and 18 both be shared into equal groups of the same size?",
+        "What is the biggest group size that works for both?",
+        "How could we test it?"
+      ]
+    },
+    {
+      "conceptId": "math:A23",
+      "vocabulary": [
+        "balance",
+        "solve",
+        "equal"
+      ],
+      "questions": [
+        "How could we find the missing weight to balance the scale?",
+        "What can we take off both sides?",
+        "How do we check?"
+      ]
+    },
+    {
+      "conceptId": "math:A24",
+      "vocabulary": [
+        "greater than",
+        "less than",
+        "symbol"
+      ],
+      "questions": [
+        "Which way should the < sign face?",
+        "Can you find numbers that make 5 < □ true?",
+        "How many answers are there?"
+      ]
+    },
+    {
+      "conceptId": "math:A26",
+      "vocabulary": [
+        "grid",
+        "row",
+        "column"
+      ],
+      "questions": [
+        "Can you find the square in row 3, column 2?",
+        "How could we tell someone where the treasure is?",
+        "What happens if we mix up the row and the column?"
+      ]
+    },
+    {
+      "conceptId": "math:A27",
+      "vocabulary": [
+        "change",
+        "together",
+        "more"
+      ],
+      "questions": [
+        "As we add more water, what happens to the level?",
+        "What else changes together like this?",
+        "Do both always grow?"
+      ]
+    },
+    {
+      "conceptId": "math:A28",
+      "vocabulary": [
+        "rule",
+        "in",
+        "out"
+      ],
+      "questions": [
+        "If 2 goes in and 5 comes out, what could the rule be?",
+        "What comes out if 10 goes in?",
+        "Can you make a rule machine for someone else?"
+      ]
+    },
+    {
+      "conceptId": "math:A29",
+      "vocabulary": [
+        "draw",
+        "describe",
+        "table"
+      ],
+      "questions": [
+        "Can we draw this pattern and also say it in words?",
+        "Which way helps you see it best?",
+        "Could a table show it too?"
+      ]
+    },
+    {
+      "conceptId": "math:A30",
+      "vocabulary": [
+        "same step",
+        "steady",
+        "increase"
+      ],
+      "questions": [
+        "How much does it grow each time?",
+        "Does it always grow by the same amount?",
+        "What would it be after 10 steps?"
+      ]
+    },
+    {
+      "conceptId": "math:G01",
+      "vocabulary": [
+        "left",
+        "right",
+        "behind"
+      ],
+      "questions": [
+        "How would you tell someone the way to the kitchen?",
+        "Does left change if you turn around?",
+        "Can you give directions without pointing?"
+      ]
+    },
+    {
+      "conceptId": "math:G02",
+      "vocabulary": [
+        "fit",
+        "inside",
+        "opening"
+      ],
+      "questions": [
+        "Will this toy fit in that box?",
+        "How could we check without forcing it?",
+        "Which opening is bigger?"
+      ]
+    },
+    {
+      "conceptId": "math:G03",
+      "vocabulary": [
+        "turn",
+        "rotate",
+        "same shape"
+      ],
+      "questions": [
+        "Is this still a square if we turn it?",
+        "How can you tell it is the same shape?",
+        "What changes when we turn it?"
+      ]
+    },
+    {
+      "conceptId": "math:G04",
+      "vocabulary": [
+        "hidden",
+        "blocks",
+        "imagine"
+      ],
+      "questions": [
+        "How many blocks are in this stack, including the ones we cannot see?",
+        "How could you check?",
+        "Can you build it from a picture?"
+      ]
+    },
+    {
+      "conceptId": "math:G05",
+      "vocabulary": [
+        "shape",
+        "sides",
+        "corners"
+      ],
+      "questions": [
+        "What makes this a triangle?",
+        "How can you tell whether this shape is a triangle?",
+        "What is the same about all triangles?"
+      ]
+    },
+    {
+      "conceptId": "math:G06",
+      "vocabulary": [
+        "combine",
+        "pieces",
+        "outline"
+      ],
+      "questions": [
+        "Can we make this big shape from smaller pieces?",
+        "Is there another way to fill it?",
+        "Which pieces did you use?"
+      ]
+    },
+    {
+      "conceptId": "math:G07",
+      "vocabulary": [
+        "line",
+        "point",
+        "ray"
+      ],
+      "questions": [
+        "Is the edge of a book a line or a segment?",
+        "What would a line that never ends look like?",
+        "Where do we see straight lines around us?"
+      ]
+    },
+    {
+      "conceptId": "math:G08",
+      "vocabulary": [
+        "angle",
+        "turn",
+        "corner"
+      ],
+      "questions": [
+        "Which corner is the sharpest?",
+        "How could we compare two angles?",
+        "How much do you turn to face the other way?"
+      ]
+    },
+    {
+      "conceptId": "math:G09",
+      "vocabulary": [
+        "parallel",
+        "perpendicular",
+        "lines"
+      ],
+      "questions": [
+        "Where do you see lines that never meet?",
+        "Where do lines meet in a square corner?",
+        "Are they still parallel if we turn the page?"
+      ]
+    },
+    {
+      "conceptId": "math:G10",
+      "vocabulary": [
+        "polygon",
+        "sides",
+        "corners"
+      ],
+      "questions": [
+        "How many sides does this shape have?",
+        "What could we call a shape with six sides?",
+        "Why is a circle not a polygon?"
+      ]
+    },
+    {
+      "conceptId": "math:G11",
+      "vocabulary": [
+        "triangle",
+        "sides",
+        "angles"
+      ],
+      "questions": [
+        "Are all triangles the same?",
+        "How could we sort triangles?",
+        "Can a triangle have two square corners?"
+      ]
+    },
+    {
+      "conceptId": "math:G12",
+      "vocabulary": [
+        "square",
+        "rectangle",
+        "four sides"
+      ],
+      "questions": [
+        "Is a square a kind of rectangle?",
+        "What does a shape need to be a rectangle?",
+        "Can a rectangle be a square?"
+      ]
+    },
+    {
+      "conceptId": "math:G13",
+      "vocabulary": [
+        "centre",
+        "radius",
+        "diameter"
+      ],
+      "questions": [
+        "Where is the middle of this circle?",
+        "How could we find it by folding?",
+        "How is the line across related to the line from the middle?"
+      ]
+    },
+    {
+      "conceptId": "math:G14",
+      "vocabulary": [
+        "sphere",
+        "circle",
+        "solid"
+      ],
+      "questions": [
+        "What is the difference between a ball and a circle?",
+        "Which can you hold?",
+        "What shape do you see if you look at a ball from the top?"
+      ]
+    },
+    {
+      "conceptId": "math:G15",
+      "vocabulary": [
+        "faces",
+        "edges",
+        "corners"
+      ],
+      "questions": [
+        "How many flat faces does a cube have?",
+        "How many edges and corners?",
+        "How could we count without missing any?"
+      ]
+    },
+    {
+      "conceptId": "math:G16",
+      "vocabulary": [
+        "net",
+        "fold",
+        "cube"
+      ],
+      "questions": [
+        "Will this paper fold into a box?",
+        "Which square becomes the top?",
+        "Can you find another net that works?"
+      ]
+    },
+    {
+      "conceptId": "math:G17",
+      "vocabulary": [
+        "top view",
+        "front view",
+        "draw"
+      ],
+      "questions": [
+        "What does this look like from the top?",
+        "What does it look like from the front?",
+        "Can someone build it from your drawing?"
+      ]
+    },
+    {
+      "conceptId": "math:G18",
+      "vocabulary": [
+        "mirror",
+        "line",
+        "symmetry"
+      ],
+      "questions": [
+        "Can you finish the other half of this kolam like a mirror?",
+        "Where is the mirror line?",
+        "Which letters have a mirror line?"
+      ]
+    },
+    {
+      "conceptId": "math:G19",
+      "vocabulary": [
+        "turn",
+        "looks the same",
+        "symmetry"
+      ],
+      "questions": [
+        "How many times does this shape look the same as we turn it all the way round?",
+        "Which shapes never look the same until a full turn?",
+        "Can you design one that does?"
+      ]
+    },
+    {
+      "conceptId": "math:G20",
+      "vocabulary": [
+        "slide",
+        "move",
+        "grid"
+      ],
+      "questions": [
+        "If we slide this shape 3 squares right, where does it land?",
+        "Does the shape change?",
+        "How could you describe the move?"
+      ]
+    },
+    {
+      "conceptId": "math:G21",
+      "vocabulary": [
+        "reflect",
+        "flip",
+        "mirror"
+      ],
+      "questions": [
+        "Where will this point land if we flip it over the line?",
+        "How far from the line is it?",
+        "Does the shape change size?"
+      ]
+    },
+    {
+      "conceptId": "math:G22",
+      "vocabulary": [
+        "rotate",
+        "centre",
+        "turn"
+      ],
+      "questions": [
+        "What happens to this shape when we turn it around this point?",
+        "Where does each corner go?",
+        "What stays the same?"
+      ]
+    },
+    {
+      "conceptId": "math:G23",
+      "vocabulary": [
+        "enlarge",
+        "bigger",
+        "scale"
+      ],
+      "questions": [
+        "Can we draw this picture twice as big on the grid?",
+        "What happens to each side?",
+        "Does it still look the same shape?"
+      ]
+    },
+    {
+      "conceptId": "math:G24",
+      "vocabulary": [
+        "tile",
+        "no gaps",
+        "repeat"
+      ],
+      "questions": [
+        "Which shapes can cover the floor with no gaps?",
+        "Why do some shapes leave gaps?",
+        "Where do we see tiling around us?"
+      ]
+    },
+    {
+      "conceptId": "math:G25",
+      "vocabulary": [
+        "grid",
+        "point",
+        "position"
+      ],
+      "questions": [
+        "How could we say exactly where this dot is?",
+        "Is the corner of a square the same as the square itself?",
+        "What happens if we swap the two numbers?"
+      ]
+    },
+    {
+      "conceptId": "math:G26",
+      "vocabulary": [
+        "halfway",
+        "middle",
+        "distance"
+      ],
+      "questions": [
+        "Where is halfway between these two points?",
+        "How could we check?",
+        "How far is it from each end?"
+      ]
+    },
+    {
+      "conceptId": "math:G27",
+      "vocabulary": [
+        "protractor",
+        "degrees",
+        "angle"
+      ],
+      "questions": [
+        "How could we draw an angle exactly like this one?",
+        "Where do we start measuring?",
+        "What angle is a square corner?"
+      ]
+    },
+    {
+      "conceptId": "math:G28",
+      "vocabulary": [
+        "right angle",
+        "straight",
+        "corner"
+      ],
+      "questions": [
+        "Can you find square corners around the room?",
+        "What do two square corners make together?",
+        "How could we test a corner?"
+      ]
+    },
+    {
+      "conceptId": "math:G29",
+      "vocabulary": [
+        "triangle",
+        "angles",
+        "together"
+      ],
+      "questions": [
+        "What happens if we tear off the three corners of a paper triangle and put them together?",
+        "Does it work for every triangle?",
+        "What do they make?"
+      ]
+    },
+    {
+      "conceptId": "math:G30",
+      "vocabulary": [
+        "same shape",
+        "same size",
+        "overlay"
+      ],
+      "questions": [
+        "Are these two shapes exactly the same?",
+        "How could we check by laying one on the other?",
+        "Does turning or flipping matter?"
+      ]
+    },
+    {
+      "conceptId": "math:G31",
+      "vocabulary": [
+        "similar",
+        "scaled",
+        "same shape"
+      ],
+      "questions": [
+        "Are these two drawings the same shape but different sizes?",
+        "How could we check?",
+        "What stays the same, and what changes?"
+      ]
+    },
+    {
+      "conceptId": "math:G32",
+      "vocabulary": [
+        "square",
+        "area",
+        "side"
+      ],
+      "questions": [
+        "What happens when we build squares on each side of a right-angled triangle?",
+        "Can we count the tiles in each square?",
+        "Do you notice anything?"
+      ]
+    },
+    {
+      "conceptId": "math:G33",
+      "vocabulary": [
+        "radius",
+        "chord",
+        "circle"
+      ],
+      "questions": [
+        "Which lines across a circle go through the middle?",
+        "Which is the longest line inside a circle?",
+        "How could we find out?"
+      ]
+    },
+    {
+      "conceptId": "math:G34",
+      "vocabulary": [
+        "explain",
+        "because",
+        "always"
+      ],
+      "questions": [
+        "How can you be sure this shape is a rectangle?",
+        "What reasons would convince a friend?",
+        "Does your reason work for every rectangle?"
+      ]
+    },
+    {
+      "conceptId": "math:G42",
+      "vocabulary": [
+        "plan",
+        "room",
+        "draw"
+      ],
+      "questions": [
+        "Can we draw a simple plan of this room?",
+        "What should we show, and what can we leave out?",
+        "Can someone find the door from your plan?"
+      ]
+    },
+    {
+      "conceptId": "math:M01",
+      "vocabulary": [
+        "longer",
+        "heavier",
+        "holds more"
+      ],
+      "questions": [
+        "What are we comparing: how long, how heavy or how much it holds?",
+        "Could one thing be longer but lighter?",
+        "Which comparison matters for this question?"
+      ]
+    },
+    {
+      "conceptId": "math:M02",
+      "vocabulary": [
+        "line up",
+        "same start",
+        "longer"
+      ],
+      "questions": [
+        "How could we line these up to see which is longer?",
+        "Why do we start them at the same place?",
+        "What goes wrong if we do not?"
+      ]
+    },
+    {
+      "conceptId": "math:M03",
+      "vocabulary": [
+        "string",
+        "compare",
+        "measure"
+      ],
+      "questions": [
+        "How could we compare two tables that we cannot move together?",
+        "Can a piece of string help?",
+        "How do we know the string stays the same?"
+      ]
+    },
+    {
+      "conceptId": "math:M04",
+      "vocabulary": [
+        "order",
+        "between",
+        "measure"
+      ],
+      "questions": [
+        "Where does this new stick go in our line from shortest to longest?",
+        "How did you decide?",
+        "What if two are the same?"
+      ]
+    },
+    {
+      "conceptId": "math:M05",
+      "vocabulary": [
+        "same amount",
+        "pour",
+        "shape"
+      ],
+      "questions": [
+        "If we pour the water into a taller glass, is there more water?",
+        "How could we check?",
+        "Why does it look like more?"
+      ]
+    },
+    {
+      "conceptId": "math:M06",
+      "vocabulary": [
+        "unit",
+        "hand span",
+        "different"
+      ],
+      "questions": [
+        "Why did we get different answers with my hand and yours?",
+        "Which unit would you choose, and why?",
+        "How could we agree?"
+      ]
+    },
+    {
+      "conceptId": "math:M07",
+      "vocabulary": [
+        "unit",
+        "no gaps",
+        "count"
+      ],
+      "questions": [
+        "How many spoons long is the table, with no gaps?",
+        "Do we count the lines or the spaces?",
+        "What happens if we leave gaps?"
+      ]
+    },
+    {
+      "conceptId": "math:M08",
+      "vocabulary": [
+        "centimetre",
+        "metre",
+        "standard"
+      ],
+      "questions": [
+        "Why do people use the same units everywhere?",
+        "Would you measure a pencil in metres or centimetres?",
+        "What unit would you use for a road?"
+      ]
+    },
+    {
+      "conceptId": "math:M09",
+      "vocabulary": [
+        "estimate",
+        "about",
+        "benchmark"
+      ],
+      "questions": [
+        "About how long is this, if your hand span is about 15 cm?",
+        "How close was your guess?",
+        "What helps you guess better?"
+      ]
+    },
+    {
+      "conceptId": "math:M10",
+      "vocabulary": [
+        "ruler",
+        "scale",
+        "jug"
+      ],
+      "questions": [
+        "Which tool should we use to measure the flour?",
+        "Which tool for the length of the room?",
+        "Why not use a ruler for everything?"
+      ]
+    },
+    {
+      "conceptId": "math:M11",
+      "name": "Length",
+      "vocabulary": [
+        "long",
+        "measure",
+        "centimetre"
+      ],
+      "questions": [
+        "How could we find out which one is longer?",
+        "Where should we start measuring from, and why?",
+        "What could we use if we had no ruler?"
+      ]
+    },
+    {
+      "conceptId": "math:M12",
+      "vocabulary": [
+        "metre",
+        "centimetre",
+        "change"
+      ],
+      "questions": [
+        "How many centimetres are in one metre?",
+        "Is 150 cm more or less than a metre?",
+        "How could we show it with a measuring tape?"
+      ]
+    },
+    {
+      "conceptId": "math:M13",
+      "vocabulary": [
+        "perimeter",
+        "around",
+        "sides"
+      ],
+      "questions": [
+        "How far is it all the way around this shape?",
+        "How could we measure it with string?",
+        "Do two shapes with the same perimeter look the same?"
+      ]
+    },
+    {
+      "conceptId": "math:M14",
+      "vocabulary": [
+        "area",
+        "squares",
+        "cover"
+      ],
+      "questions": [
+        "How many squares does it take to cover this shape?",
+        "Do half-squares count?",
+        "Which shape covers more space?"
+      ]
+    },
+    {
+      "conceptId": "math:M15",
+      "vocabulary": [
+        "rows",
+        "columns",
+        "area"
+      ],
+      "questions": [
+        "How many squares are in this rectangle?",
+        "Can you find it without counting every one?",
+        "Why does rows times columns work?"
+      ]
+    },
+    {
+      "conceptId": "math:M16",
+      "vocabulary": [
+        "split",
+        "parts",
+        "area"
+      ],
+      "questions": [
+        "Can we cut this L shape into two rectangles?",
+        "Is there another way to cut it?",
+        "Do both ways give the same area?"
+      ]
+    },
+    {
+      "conceptId": "math:M17",
+      "vocabulary": [
+        "rearrange",
+        "same area",
+        "cut"
+      ],
+      "questions": [
+        "If we cut and move a piece, does the area change?",
+        "Can a slanted shape become a rectangle?",
+        "How could we check?"
+      ]
+    },
+    {
+      "conceptId": "math:M18",
+      "vocabulary": [
+        "around",
+        "across",
+        "circle"
+      ],
+      "questions": [
+        "How many times does the across-line fit around the circle?",
+        "How could we measure around a plate?",
+        "Is it always about the same?"
+      ]
+    },
+    {
+      "conceptId": "math:M19",
+      "vocabulary": [
+        "cubes",
+        "inside",
+        "layers"
+      ],
+      "questions": [
+        "How many cubes are in this block, including the hidden ones?",
+        "How could we count layer by layer?",
+        "How could we check?"
+      ]
+    },
+    {
+      "conceptId": "math:M20",
+      "vocabulary": [
+        "layers",
+        "build",
+        "volume"
+      ],
+      "questions": [
+        "How many cubes in one layer?",
+        "How many layers do we have?",
+        "How could we find the total quickly?"
+      ]
+    },
+    {
+      "conceptId": "math:M21",
+      "vocabulary": [
+        "cover",
+        "faces",
+        "paper"
+      ],
+      "questions": [
+        "How much paper would we need to cover this box?",
+        "How many faces must we cover?",
+        "Are any faces the same size?"
+      ]
+    },
+    {
+      "conceptId": "math:M22",
+      "vocabulary": [
+        "millilitre",
+        "litre",
+        "holds"
+      ],
+      "questions": [
+        "How much water does this bottle hold?",
+        "How many small cups fill a litre jug?",
+        "Which container holds the most?"
+      ]
+    },
+    {
+      "conceptId": "math:M23",
+      "vocabulary": [
+        "cube",
+        "millilitre",
+        "space"
+      ],
+      "questions": [
+        "How much water fits in a 1 cm cube?",
+        "How could we compare a box and a jug?",
+        "Where do we see mL on packets?"
+      ]
+    },
+    {
+      "conceptId": "math:M24",
+      "vocabulary": [
+        "gram",
+        "kilogram",
+        "weigh"
+      ],
+      "questions": [
+        "Which is heavier, and how could we find out?",
+        "How many grams make a kilogram?",
+        "What weighs about one kilogram at home?"
+      ]
+    },
+    {
+      "conceptId": "math:M25",
+      "vocabulary": [
+        "heavy",
+        "light",
+        "weigh"
+      ],
+      "questions": [
+        "Which bag feels heavier?",
+        "Can a small thing be heavier than a big thing?",
+        "How could we check without guessing?"
+      ]
+    },
+    {
+      "conceptId": "math:M26",
+      "vocabulary": [
+        "before",
+        "after",
+        "order"
+      ],
+      "questions": [
+        "What did we do first this morning, and what came after?",
+        "Can you put these pictures in order?",
+        "Could the order change?"
+      ]
+    },
+    {
+      "conceptId": "math:M27",
+      "name": "Duration",
+      "vocabulary": [
+        "minutes",
+        "how long",
+        "start and end"
+      ],
+      "questions": [
+        "Before we time it, how long do you guess it will take?",
+        "How could we measure the time from start to finish?",
+        "What else takes about the same time?"
+      ]
+    },
+    {
+      "conceptId": "math:M28",
+      "vocabulary": [
+        "clock",
+        "hour",
+        "minute"
+      ],
+      "questions": [
+        "What time does the clock show?",
+        "What does the long hand tell us?",
+        "How is the same time shown on a phone?"
+      ]
+    },
+    {
+      "conceptId": "math:M29",
+      "vocabulary": [
+        "date",
+        "week",
+        "month"
+      ],
+      "questions": [
+        "What is today's date?",
+        "How many days until the weekend?",
+        "How could the calendar help us count?"
+      ]
+    },
+    {
+      "conceptId": "math:M30",
+      "vocabulary": [
+        "start",
+        "end",
+        "minutes"
+      ],
+      "questions": [
+        "If we start at 4:10 and finish at 4:35, how long did it take?",
+        "How could we count on?",
+        "Can a clock face help?"
+      ]
+    },
+    {
+      "conceptId": "math:M31",
+      "vocabulary": [
+        "thermometer",
+        "Celsius",
+        "degrees"
+      ],
+      "questions": [
+        "What temperature does the thermometer show?",
+        "Is it hotter now than in the morning?",
+        "Where do we see temperatures around us?"
+      ]
+    },
+    {
+      "conceptId": "math:M33",
+      "vocabulary": [
+        "rupees",
+        "paise",
+        "same amount"
+      ],
+      "questions": [
+        "How many ways can we make ₹10 with coins?",
+        "Is one ₹10 note the same as ten ₹1 coins?",
+        "Which way is easiest to carry?"
+      ]
+    },
+    {
+      "conceptId": "math:M34",
+      "name": "Cost and change",
+      "vocabulary": [
+        "rupees",
+        "cost",
+        "change"
+      ],
+      "questions": [
+        "If we pay with more than it costs, how much should come back?",
+        "How could we work it out with play coins?",
+        "How would a shopkeeper check the change is right?"
+      ]
+    },
+    {
+      "conceptId": "math:M35",
+      "vocabulary": [
+        "price",
+        "pack",
+        "cheaper"
+      ],
+      "questions": [
+        "Which pack is better value if they hold the same amount?",
+        "What makes something good value?",
+        "Is the cheaper one always better?"
+      ]
+    },
+    {
+      "conceptId": "math:M36",
+      "vocabulary": [
+        "map",
+        "scale",
+        "smaller"
+      ],
+      "questions": [
+        "How could we draw our room smaller on paper?",
+        "If one square is one step, how big is the room?",
+        "What would someone need to read your map?"
+      ]
+    },
+    {
+      "conceptId": "math:M37",
+      "vocabulary": [
+        "faster",
+        "distance",
+        "time"
+      ],
+      "questions": [
+        "Who went further in the same time?",
+        "How could we compare speeds fairly?",
+        "What makes something faster?"
+      ]
+    },
+    {
+      "conceptId": "math:M38",
+      "vocabulary": [
+        "heavier",
+        "same size",
+        "material"
+      ],
+      "questions": [
+        "If two blocks are the same size, why is one heavier?",
+        "What could they be made of?",
+        "How could we compare fairly?"
+      ]
+    },
+    {
+      "conceptId": "math:M40",
+      "vocabulary": [
+        "square centimetre",
+        "grid",
+        "area"
+      ],
+      "questions": [
+        "How many square centimetres fit in this shape?",
+        "How could a grid help?",
+        "Is a square centimetre a length or an area?"
+      ]
+    },
+    {
+      "conceptId": "math:M41",
+      "vocabulary": [
+        "marks",
+        "smallest step",
+        "ruler"
+      ],
+      "questions": [
+        "What is the smallest step this ruler shows?",
+        "Could we measure something smaller with it?",
+        "Which ruler is more detailed?"
+      ]
+    },
+    {
+      "conceptId": "math:M42",
+      "vocabulary": [
+        "careful",
+        "same answer",
+        "measure"
+      ],
+      "questions": [
+        "Why did we get two slightly different answers?",
+        "How could we measure more carefully?",
+        "When does a small difference matter?"
+      ]
+    },
+    {
+      "conceptId": "math:M43",
+      "vocabulary": [
+        "zero",
+        "tare",
+        "scale"
+      ],
+      "questions": [
+        "Does the scale show zero when it is empty?",
+        "What should we do before weighing in a bowl?",
+        "What could go wrong if we forget?"
+      ]
+    },
+    {
+      "conceptId": "math:M44",
+      "vocabulary": [
+        "vary",
+        "again",
+        "about"
+      ],
+      "questions": [
+        "If we measure it three times, do we get the same each time?",
+        "Why might it change?",
+        "What answer should we give?"
+      ]
+    },
+    {
+      "conceptId": "math:M48",
+      "vocabulary": [
+        "estimate",
+        "household",
+        "how much"
+      ],
+      "questions": [
+        "About how much rice does our family use in a week?",
+        "How could we check our guess?",
+        "What information would help?"
+      ]
+    },
+    {
+      "conceptId": "math:R01",
+      "vocabulary": [
+        "equal groups",
+        "each",
+        "how many"
+      ],
+      "questions": [
+        "How many groups are there, and how many in each?",
+        "What if each group had one more?",
+        "Can we count the total faster?"
+      ]
+    },
+    {
+      "conceptId": "math:R02",
+      "name": "Doubling and halving",
+      "vocabulary": [
+        "double",
+        "half",
+        "twice as much"
+      ],
+      "questions": [
+        "If we cook for twice as many people, what should happen to each ingredient?",
+        "What is half of this amount?",
+        "How do halving and doubling undo each other?"
+      ]
+    },
+    {
+      "conceptId": "math:R03",
+      "vocabulary": [
+        "more than",
+        "times as many",
+        "compare"
+      ],
+      "questions": [
+        "Is having 2 more the same as having twice as many?",
+        "When are they the same?",
+        "Which would you rather have, and why?"
+      ]
+    },
+    {
+      "conceptId": "math:R04",
+      "vocabulary": [
+        "times as big",
+        "compare",
+        "factor"
+      ],
+      "questions": [
+        "How many times taller is the tree than the plant?",
+        "How many times smaller is the plant?",
+        "How could we check?"
+      ]
+    },
+    {
+      "conceptId": "math:R05",
+      "vocabulary": [
+        "for every",
+        "ratio",
+        "compare"
+      ],
+      "questions": [
+        "For every 2 red beads there are 3 blue. What would a longer string look like?",
+        "Does the order of the colours matter in how we say it?",
+        "Can you make your own pattern?"
+      ]
+    },
+    {
+      "conceptId": "math:R06",
+      "vocabulary": [
+        "part",
+        "whole",
+        "compare"
+      ],
+      "questions": [
+        "Is 2 out of 5 the same as 2 to 3?",
+        "Which compares part with part, and which part with whole?",
+        "Can you show both with beads?"
+      ]
+    },
+    {
+      "conceptId": "math:R07",
+      "vocabulary": [
+        "ratio",
+        "colon",
+        "to"
+      ],
+      "questions": [
+        "What does 2:3 tell us about this mixture?",
+        "How would you say it in words?",
+        "Does 3:2 mean the same?"
+      ]
+    },
+    {
+      "conceptId": "math:R08",
+      "vocabulary": [
+        "same mixture",
+        "double",
+        "equivalent"
+      ],
+      "questions": [
+        "If 1 cup rice needs 2 cups water, what about 3 cups rice?",
+        "Can you make a table?",
+        "Does the mixture stay the same?"
+      ]
+    },
+    {
+      "conceptId": "math:R09",
+      "vocabulary": [
+        "batches",
+        "groups",
+        "simplest"
+      ],
+      "questions": [
+        "Can we group these into smaller equal batches?",
+        "What is the smallest batch that still works?",
+        "How do we know it is the same mixture?"
+      ]
+    },
+    {
+      "conceptId": "math:R10",
+      "vocabulary": [
+        "table",
+        "recipe",
+        "double"
+      ],
+      "questions": [
+        "Can we make a table for 1, 2 and 4 servings?",
+        "What pattern do you see?",
+        "What would 3 servings need?"
+      ]
+    },
+    {
+      "conceptId": "math:R11",
+      "vocabulary": [
+        "two lines",
+        "match",
+        "count"
+      ],
+      "questions": [
+        "Can we match cups of flour with rotis on two lines?",
+        "What lines up with 4 cups?",
+        "How could the lines help us find in-between amounts?"
+      ]
+    },
+    {
+      "conceptId": "math:R12",
+      "vocabulary": [
+        "one item",
+        "cost",
+        "each"
+      ],
+      "questions": [
+        "If 4 pencils cost ₹20, how much is one?",
+        "How could we check?",
+        "Why is the cost of one useful?"
+      ]
+    },
+    {
+      "conceptId": "math:R13",
+      "vocabulary": [
+        "compare",
+        "better buy",
+        "same size"
+      ],
+      "questions": [
+        "If two packs hold the same amount, how do we choose?",
+        "What if the sizes are different?",
+        "What else matters besides price?"
+      ]
+    },
+    {
+      "conceptId": "math:R14",
+      "vocabulary": [
+        "share",
+        "parts",
+        "ratio"
+      ],
+      "questions": [
+        "How could we share 10 sweets so one person gets 2 parts and the other 3?",
+        "How big is one part?",
+        "Is it still fair?"
+      ]
+    },
+    {
+      "conceptId": "math:R15",
+      "vocabulary": [
+        "fraction",
+        "part of whole",
+        "ratio"
+      ],
+      "questions": [
+        "If 2 of 5 flowers are red, what fraction are red?",
+        "How could we draw it?",
+        "What fraction are not red?"
+      ]
+    },
+    {
+      "conceptId": "math:R16",
+      "vocabulary": [
+        "percent",
+        "hundred",
+        "shade"
+      ],
+      "questions": [
+        "If we shade 25 of 100 squares, how much is shaded?",
+        "What does per cent mean?",
+        "Can you shade half?"
+      ]
+    },
+    {
+      "conceptId": "math:R17",
+      "vocabulary": [
+        "half",
+        "0.5",
+        "50%"
+      ],
+      "questions": [
+        "Are a half, 0.5 and 50% the same?",
+        "How could we show it?",
+        "Where do we see each one?"
+      ]
+    },
+    {
+      "conceptId": "math:R18",
+      "vocabulary": [
+        "percent of",
+        "half",
+        "quarter"
+      ],
+      "questions": [
+        "What is 50% of 20?",
+        "What is 25% of 20?",
+        "How could we find it with counters?"
+      ]
+    },
+    {
+      "conceptId": "math:R20",
+      "vocabulary": [
+        "compare",
+        "percent",
+        "same whole"
+      ],
+      "questions": [
+        "If two classes are the same size, which has more children who walk to school?",
+        "Why do we need the same size to compare?",
+        "How could percentages help?"
+      ]
+    },
+    {
+      "conceptId": "math:R24",
+      "vocabulary": [
+        "half price",
+        "discount",
+        "sale"
+      ],
+      "questions": [
+        "If a toy costs ₹80 and is half price, what do we pay?",
+        "How much do we save?",
+        "Is a sale always a good buy?"
+      ]
+    },
+    {
+      "conceptId": "math:R26",
+      "vocabulary": [
+        "double again",
+        "grow",
+        "repeat"
+      ],
+      "questions": [
+        "If something doubles every day, how many after 5 days?",
+        "How fast does it grow?",
+        "What happens after 10 days?"
+      ]
+    },
+    {
+      "conceptId": "math:R27",
+      "vocabulary": [
+        "same price",
+        "more",
+        "scale"
+      ],
+      "questions": [
+        "If one mango costs ₹15, what do 4 cost?",
+        "What do 8 cost?",
+        "Why does the cost grow evenly?"
+      ]
+    },
+    {
+      "conceptId": "math:R28",
+      "vocabulary": [
+        "graph",
+        "pairs",
+        "line"
+      ],
+      "questions": [
+        "Can we plot how many rotis for how many people?",
+        "Do the points make a straight line?",
+        "What would 6 people need?"
+      ]
+    },
+    {
+      "conceptId": "math:R29",
+      "vocabulary": [
+        "fixed fee",
+        "not double",
+        "compare"
+      ],
+      "questions": [
+        "If an auto charges ₹30 to start and ₹10 a km, does 2 km cost double 1 km?",
+        "Why not?",
+        "Can you find other prices like this?"
+      ]
+    },
+    {
+      "conceptId": "math:R30",
+      "vocabulary": [
+        "share",
+        "fewer each",
+        "groups"
+      ],
+      "questions": [
+        "If more friends share the same box of sweets, what happens to each share?",
+        "How could we show it?",
+        "What if fewer friends share?"
+      ]
+    },
+    {
+      "conceptId": "math:R31",
+      "vocabulary": [
+        "missing",
+        "equivalent",
+        "pair"
+      ],
+      "questions": [
+        "If 2 cups make 6 rotis, how many cups make 12?",
+        "How could a table help?",
+        "How do we check?"
+      ]
+    },
+    {
+      "conceptId": "math:R32",
+      "vocabulary": [
+        "plan",
+        "small",
+        "scale"
+      ],
+      "questions": [
+        "Can we draw our room as a tiny plan?",
+        "What does one square stand for?",
+        "How would we show the bed?"
+      ]
+    },
+    {
+      "conceptId": "math:R33",
+      "vocabulary": [
+        "double side",
+        "area",
+        "square"
+      ],
+      "questions": [
+        "If we double the side of a square, does the area double?",
+        "Can we build it to find out?",
+        "What surprises you?"
+      ]
+    },
+    {
+      "conceptId": "math:R34",
+      "vocabulary": [
+        "double side",
+        "volume",
+        "cube"
+      ],
+      "questions": [
+        "If we double the side of a cube, how many small cubes do we need?",
+        "Can we build it?",
+        "Is it double, or more?"
+      ]
+    },
+    {
+      "conceptId": "math:R35",
+      "vocabulary": [
+        "corresponding",
+        "scale",
+        "compare"
+      ],
+      "questions": [
+        "In these two pictures, is every side twice as long?",
+        "How could we check?",
+        "What would happen if only one side doubled?"
+      ]
+    },
+    {
+      "conceptId": "math:D01",
+      "vocabulary": [
+        "group",
+        "sort",
+        "reason"
+      ],
+      "questions": [
+        "How else could we group these?",
+        "Which grouping is most useful for our question?",
+        "Why did you choose it?"
+      ]
+    },
+    {
+      "conceptId": "math:D02",
+      "vocabulary": [
+        "question",
+        "different answers",
+        "survey"
+      ],
+      "questions": [
+        "What question could we ask that gets different answers from different people?",
+        "Would asking everyone their age be a good survey question for our family?",
+        "What would we do with the answers?"
+      ]
+    },
+    {
+      "conceptId": "math:D03",
+      "vocabulary": [
+        "measure",
+        "same way",
+        "fair"
+      ],
+      "questions": [
+        "How will we measure each leaf the same way?",
+        "Where do we start and stop measuring?",
+        "Why does it matter?"
+      ]
+    },
+    {
+      "conceptId": "math:D04",
+      "vocabulary": [
+        "category",
+        "count",
+        "kind"
+      ],
+      "questions": [
+        "How many of each kind did we find?",
+        "Which kind is most common?",
+        "Could something fit two kinds?"
+      ]
+    },
+    {
+      "conceptId": "math:D05",
+      "vocabulary": [
+        "count",
+        "measure",
+        "number"
+      ],
+      "questions": [
+        "Is the number of birds a count or a measurement?",
+        "What about the height of a plant?",
+        "How are they different?"
+      ]
+    },
+    {
+      "conceptId": "math:D06",
+      "vocabulary": [
+        "collect",
+        "observe",
+        "same time"
+      ],
+      "questions": [
+        "How could we count birds fairly each day?",
+        "Why watch for the same amount of time?",
+        "What could change our count?"
+      ]
+    },
+    {
+      "conceptId": "math:D07",
+      "name": "Tally and frequency",
+      "vocabulary": [
+        "tally",
+        "count",
+        "total"
+      ],
+      "questions": [
+        "What groups should we count, so each thing fits in just one?",
+        "How could we make sure we don’t count the same one twice?",
+        "Why might we cross every fifth mark?"
+      ]
+    },
+    {
+      "conceptId": "math:D08",
+      "vocabulary": [
+        "table",
+        "heading",
+        "unit"
+      ],
+      "questions": [
+        "What do the headings in this table tell us?",
+        "What are the numbers measured in?",
+        "What can you find out from it?"
+      ]
+    },
+    {
+      "conceptId": "math:D09",
+      "vocabulary": [
+        "picture graph",
+        "key",
+        "stands for"
+      ],
+      "questions": [
+        "What does one picture stand for in this graph?",
+        "How many does half a picture show?",
+        "Why might one picture stand for more than one?"
+      ]
+    },
+    {
+      "conceptId": "math:D10",
+      "vocabulary": [
+        "bar chart",
+        "scale",
+        "tallest"
+      ],
+      "questions": [
+        "Which bar is tallest, and what does it mean?",
+        "How do we read the scale?",
+        "What question could this chart answer?"
+      ]
+    },
+    {
+      "conceptId": "math:D11",
+      "vocabulary": [
+        "line graph",
+        "over time",
+        "grow"
+      ],
+      "questions": [
+        "How tall was the plant on each day?",
+        "When did it grow fastest?",
+        "What might happen next?"
+      ]
+    },
+    {
+      "conceptId": "math:D12",
+      "vocabulary": [
+        "dot plot",
+        "measurement",
+        "each dot"
+      ],
+      "questions": [
+        "What does each dot stand for?",
+        "Where do most dots sit?",
+        "What would one more dot change?"
+      ]
+    },
+    {
+      "conceptId": "math:D14",
+      "vocabulary": [
+        "pie",
+        "share",
+        "circle"
+      ],
+      "questions": [
+        "How could we show our snack choices as slices of a circle?",
+        "Which slice is biggest?",
+        "What if two slices are the same?"
+      ]
+    },
+    {
+      "conceptId": "math:D15",
+      "vocabulary": [
+        "picture graph",
+        "bar chart",
+        "choose"
+      ],
+      "questions": [
+        "Which kind of chart would show this best?",
+        "Why?",
+        "What would be hard to see in the other one?"
+      ]
+    },
+    {
+      "conceptId": "math:D16",
+      "vocabulary": [
+        "fair share",
+        "even out",
+        "average"
+      ],
+      "questions": [
+        "If we even out these towers, how tall would each be?",
+        "How could we move blocks to find out?",
+        "What does the even height tell us?"
+      ]
+    },
+    {
+      "conceptId": "math:D17",
+      "vocabulary": [
+        "middle",
+        "order",
+        "median"
+      ],
+      "questions": [
+        "If we line up the sticks by length, which is in the middle?",
+        "What if there are two in the middle?",
+        "Does one very long stick change the middle?"
+      ]
+    },
+    {
+      "conceptId": "math:D18",
+      "vocabulary": [
+        "most",
+        "common",
+        "mode"
+      ],
+      "questions": [
+        "Which colour did most people choose?",
+        "How can you tell from the tally?",
+        "What if two colours tie?"
+      ]
+    },
+    {
+      "conceptId": "math:D19",
+      "vocabulary": [
+        "longest",
+        "shortest",
+        "spread"
+      ],
+      "questions": [
+        "How far apart are the longest and shortest?",
+        "What does a big spread tell us?",
+        "Would one odd stick change it?"
+      ]
+    },
+    {
+      "conceptId": "math:D20",
+      "vocabulary": [
+        "cluster",
+        "spread",
+        "shape"
+      ],
+      "questions": [
+        "Where do the dots bunch together?",
+        "Are there any gaps?",
+        "What might explain the bunch?"
+      ]
+    },
+    {
+      "conceptId": "math:D21",
+      "vocabulary": [
+        "unusual",
+        "odd one",
+        "check"
+      ],
+      "questions": [
+        "Is there a measurement that looks very different?",
+        "Could it be a mistake, or real?",
+        "How could we check?"
+      ]
+    },
+    {
+      "conceptId": "math:D24",
+      "vocabulary": [
+        "some",
+        "all",
+        "sample"
+      ],
+      "questions": [
+        "If we ask only some family members, can we say what everyone thinks?",
+        "Who might we be leaving out?",
+        "How could we choose fairly?"
+      ]
+    },
+    {
+      "conceptId": "math:D25",
+      "vocabulary": [
+        "random",
+        "pick",
+        "fair"
+      ],
+      "questions": [
+        "How could we choose names so everyone has the same chance?",
+        "Is picking from a hat fair?",
+        "What would make it unfair?"
+      ]
+    },
+    {
+      "conceptId": "math:D26",
+      "vocabulary": [
+        "missing voices",
+        "fair",
+        "who"
+      ],
+      "questions": [
+        "Whose answers are missing from our survey?",
+        "How might that change the result?",
+        "How could we include them?"
+      ]
+    },
+    {
+      "conceptId": "math:D27",
+      "vocabulary": [
+        "wording",
+        "question",
+        "fair"
+      ],
+      "questions": [
+        "Would calling vegetables boring in the question change the answers people give?",
+        "How could we ask it more fairly?",
+        "Why does wording matter?"
+      ]
+    },
+    {
+      "conceptId": "math:D28",
+      "vocabulary": [
+        "missing",
+        "gap",
+        "record"
+      ],
+      "questions": [
+        "What should we write on a day we forgot to count?",
+        "Is it the same as zero?",
+        "How could we show it clearly?"
+      ]
+    },
+    {
+      "conceptId": "math:D29",
+      "vocabulary": [
+        "check",
+        "repeat",
+        "mistake"
+      ],
+      "questions": [
+        "Did we write anything down twice?",
+        "How could we check our records?",
+        "What happens if we leave the mistake?"
+      ]
+    },
+    {
+      "conceptId": "math:D32",
+      "vocabulary": [
+        "cause",
+        "other reason",
+        "explain"
+      ],
+      "questions": [
+        "If more umbrellas are sold on rainy days, do umbrellas cause rain?",
+        "What else could explain it?",
+        "How could we find out?"
+      ]
+    },
+    {
+      "conceptId": "math:D33",
+      "vocabulary": [
+        "fair test",
+        "change one thing",
+        "compare"
+      ],
+      "questions": [
+        "How could we test if plants grow better in sun or shade?",
+        "What should stay the same?",
+        "How will we compare?"
+      ]
+    },
+    {
+      "conceptId": "math:D34",
+      "vocabulary": [
+        "likely",
+        "unlikely",
+        "certain"
+      ],
+      "questions": [
+        "Is it likely to rain today?",
+        "What is certain, and what is impossible?",
+        "How could we put events in order from impossible to certain?"
+      ]
+    },
+    {
+      "conceptId": "math:D35",
+      "vocabulary": [
+        "outcome",
+        "possible",
+        "list"
+      ],
+      "questions": [
+        "What could happen when we toss a coin?",
+        "What could happen when we roll a dice?",
+        "Have we listed them all?"
+      ]
+    },
+    {
+      "conceptId": "math:D36",
+      "vocabulary": [
+        "fair",
+        "chance",
+        "spinner"
+      ],
+      "questions": [
+        "Which colour is the spinner most likely to land on?",
+        "Is this spinner fair?",
+        "How could we make it fair?"
+      ]
+    },
+    {
+      "conceptId": "math:D37",
+      "vocabulary": [
+        "try",
+        "record",
+        "results"
+      ],
+      "questions": [
+        "If we toss a coin 20 times, how many heads do you expect?",
+        "What did we actually get?",
+        "Why might it be different?"
+      ]
+    },
+    {
+      "conceptId": "math:D38",
+      "vocabulary": [
+        "many tries",
+        "pattern",
+        "settle"
+      ],
+      "questions": [
+        "What happens to our results if we toss 100 times?",
+        "Do they get closer to half?",
+        "Why might more tries help?"
+      ]
+    },
+    {
+      "conceptId": "math:D39",
+      "vocabulary": [
+        "not",
+        "other",
+        "outcome"
+      ],
+      "questions": [
+        "If the spinner does not land on red, where could it land?",
+        "How many outcomes are \"not red\"?",
+        "How can we check?"
+      ]
+    },
+    {
+      "conceptId": "math:D40",
+      "vocabulary": [
+        "both",
+        "either",
+        "overlap"
+      ],
+      "questions": [
+        "Can we sort toys that are red, round, or both?",
+        "Where do the red round ones go?",
+        "How could hoops help?"
+      ]
+    },
+    {
+      "conceptId": "math:D52",
+      "vocabulary": [
+        "misleading",
+        "scale",
+        "picture"
+      ],
+      "questions": [
+        "Why might these two pictures make the difference look bigger than it is?",
+        "What should we check on a chart?",
+        "How could we draw it fairly?"
+      ]
+    },
+    {
+      "conceptId": "math:D53",
+      "vocabulary": [
+        "privacy",
+        "names",
+        "kind"
+      ],
+      "questions": [
+        "Should we write people's names on our survey?",
+        "How could we keep answers private?",
+        "Why does it matter?"
+      ]
+    },
+    {
+      "conceptId": "math:D54",
+      "vocabulary": [
+        "rule",
+        "sort",
+        "machine"
+      ],
+      "questions": [
+        "Can we make a sorting rule that a machine could follow?",
+        "Does it work for every example?",
+        "What mistakes might it make?"
+      ]
+    },
+    {
+      "conceptId": "math:L01",
+      "vocabulary": [
+        "match",
+        "pair",
+        "goes with"
+      ],
+      "questions": [
+        "Which of these go together, and why?",
+        "Can you match every one?",
+        "Is there more than one way?"
+      ]
+    },
+    {
+      "conceptId": "math:L02",
+      "vocabulary": [
+        "sort",
+        "two ways",
+        "rule"
+      ],
+      "questions": [
+        "Can we sort the same toys in two different ways?",
+        "What rule did each way use?",
+        "Which way is more useful?"
+      ]
+    },
+    {
+      "conceptId": "math:L03",
+      "vocabulary": [
+        "order",
+        "where",
+        "rule"
+      ],
+      "questions": [
+        "Where does this new one go in our line?",
+        "What rule are we using?",
+        "What if the rule changes?"
+      ]
+    },
+    {
+      "conceptId": "math:L04",
+      "vocabulary": [
+        "order",
+        "first",
+        "then"
+      ],
+      "questions": [
+        "What must happen first when we make tea?",
+        "What happens if we change the order?",
+        "Does order always matter?"
+      ]
+    },
+    {
+      "conceptId": "math:L05",
+      "vocabulary": [
+        "predict",
+        "why",
+        "guess"
+      ],
+      "questions": [
+        "What do you think will happen next?",
+        "What makes you think so?",
+        "How could we find out if you are right?"
+      ]
+    },
+    {
+      "conceptId": "math:L06",
+      "vocabulary": [
+        "claim",
+        "reason",
+        "because"
+      ],
+      "questions": [
+        "What do you think, and why do you think it?",
+        "What is your reason?",
+        "Would a friend be convinced?"
+      ]
+    },
+    {
+      "conceptId": "math:L07",
+      "vocabulary": [
+        "example",
+        "not an example",
+        "why"
+      ],
+      "questions": [
+        "Is this an example of a triangle?",
+        "Can you find one that is not?",
+        "What makes the difference?"
+      ]
+    },
+    {
+      "conceptId": "math:L08",
+      "vocabulary": [
+        "define",
+        "even",
+        "means"
+      ],
+      "questions": [
+        "What does \"even number\" mean?",
+        "Can you give an example and a non-example?",
+        "How would you explain it to a younger child?"
+      ]
+    },
+    {
+      "conceptId": "math:L09",
+      "vocabulary": [
+        "stays the same",
+        "change",
+        "property"
+      ],
+      "questions": [
+        "What stays the same when we turn this shape?",
+        "What changes?",
+        "Can you find something that never changes?"
+      ]
+    },
+    {
+      "conceptId": "math:L10",
+      "vocabulary": [
+        "guess",
+        "rule",
+        "maybe"
+      ],
+      "questions": [
+        "What rule do you think is going on?",
+        "How could we test it?",
+        "What would make you change your mind?"
+      ]
+    },
+    {
+      "conceptId": "math:L11",
+      "vocabulary": [
+        "list",
+        "all ways",
+        "system"
+      ],
+      "questions": [
+        "How many different outfits can we make from 2 shirts and 3 shorts?",
+        "How can we be sure we have them all?",
+        "Is there an order that helps?"
+      ]
+    },
+    {
+      "conceptId": "math:L12",
+      "vocabulary": [
+        "counterexample",
+        "not always",
+        "check"
+      ],
+      "questions": [
+        "Are all rectangles squares?",
+        "Can you find one that is not?",
+        "How many examples do we need?"
+      ]
+    },
+    {
+      "conceptId": "math:L13",
+      "vocabulary": [
+        "always",
+        "pattern",
+        "why"
+      ],
+      "questions": [
+        "Is the sum of two even numbers always even?",
+        "Why do you think so?",
+        "Can you show it with pairs?"
+      ]
+    },
+    {
+      "conceptId": "math:L14",
+      "vocabulary": [
+        "sure",
+        "guess",
+        "check"
+      ],
+      "questions": [
+        "Are you sure, or is it a good guess?",
+        "How could we become more sure?",
+        "What would prove it?"
+      ]
+    },
+    {
+      "conceptId": "math:L15",
+      "vocabulary": [
+        "so",
+        "must",
+        "because"
+      ],
+      "questions": [
+        "If it is a square, must it be a rectangle?",
+        "Why?",
+        "Does it work the other way round?"
+      ]
+    },
+    {
+      "conceptId": "math:L16",
+      "vocabulary": [
+        "assume",
+        "suppose",
+        "if"
+      ],
+      "questions": [
+        "What are we assuming when we plan the picnic?",
+        "What if that is not true?",
+        "How could we check?"
+      ]
+    },
+    {
+      "conceptId": "math:L17",
+      "vocabulary": [
+        "true",
+        "false",
+        "check"
+      ],
+      "questions": [
+        "Can we check if \"it rained yesterday\" is true?",
+        "How could we find out?",
+        "Which statements can we check?"
+      ]
+    },
+    {
+      "conceptId": "math:L18",
+      "vocabulary": [
+        "not",
+        "opposite",
+        "all"
+      ],
+      "questions": [
+        "If \"all the balls are red\" is false, what must be true?",
+        "Is it \"no balls are red\"?",
+        "How could we show it?"
+      ]
+    },
+    {
+      "conceptId": "math:L19",
+      "vocabulary": [
+        "and",
+        "both",
+        "check"
+      ],
+      "questions": [
+        "Which toys are both red and round?",
+        "Does a red square count?",
+        "How do we check both?"
+      ]
+    },
+    {
+      "conceptId": "math:L20",
+      "vocabulary": [
+        "or",
+        "either",
+        "both"
+      ],
+      "questions": [
+        "Which toys are red or round?",
+        "Does a red round one count?",
+        "What does \"or\" mean here?"
+      ]
+    },
+    {
+      "conceptId": "math:L21",
+      "vocabulary": [
+        "if",
+        "then",
+        "test"
+      ],
+      "questions": [
+        "If it is a square, then it has four sides. Is that true?",
+        "Can you test it?",
+        "Is the opposite true?"
+      ]
+    },
+    {
+      "conceptId": "math:L22",
+      "vocabulary": [
+        "reverse",
+        "flip",
+        "claim"
+      ],
+      "questions": [
+        "If all squares are rectangles, are all rectangles squares?",
+        "Why does flipping change it?",
+        "Can you find another example?"
+      ]
+    },
+    {
+      "conceptId": "math:L23",
+      "vocabulary": [
+        "needs",
+        "must have",
+        "necessary"
+      ],
+      "questions": [
+        "What must a shape have to be a square?",
+        "Is four sides enough?",
+        "What else does it need?"
+      ]
+    },
+    {
+      "conceptId": "math:L24",
+      "vocabulary": [
+        "enough",
+        "guarantees",
+        "sure"
+      ],
+      "questions": [
+        "If we know it is a square, can we be sure it is a rectangle?",
+        "What is enough to know?",
+        "Can you think of another example?"
+      ]
+    },
+    {
+      "conceptId": "math:L25",
+      "vocabulary": [
+        "same meaning",
+        "say it differently",
+        "match"
+      ],
+      "questions": [
+        "Do these two sentences mean the same thing?",
+        "How could we check?",
+        "Can you say it another way?"
+      ]
+    },
+    {
+      "conceptId": "math:L26",
+      "vocabulary": [
+        "all",
+        "some",
+        "none"
+      ],
+      "questions": [
+        "Is it true that all birds can fly?",
+        "Can you find an exception?",
+        "Would \"some birds\" be better?"
+      ]
+    },
+    {
+      "conceptId": "math:L27",
+      "vocabulary": [
+        "belongs",
+        "set",
+        "in"
+      ],
+      "questions": [
+        "Does this belong in the set of even numbers?",
+        "How do you know?",
+        "Can something belong to two sets?"
+      ]
+    },
+    {
+      "conceptId": "math:L28",
+      "vocabulary": [
+        "overlap",
+        "both",
+        "hoops"
+      ],
+      "questions": [
+        "Which go in both hoops?",
+        "Which go in neither?",
+        "How could we draw it?"
+      ]
+    },
+    {
+      "conceptId": "math:L38",
+      "vocabulary": [
+        "steps",
+        "instructions",
+        "test"
+      ],
+      "questions": [
+        "Can you write steps for drawing a square that a friend could follow?",
+        "Did the steps work exactly?",
+        "What would you change?"
+      ]
+    },
+    {
+      "conceptId": "math:L39",
+      "vocabulary": [
+        "explain",
+        "compare",
+        "better"
+      ],
+      "questions": [
+        "Which explanation is clearer, and why?",
+        "Is one more convincing?",
+        "Can we combine the best of both?"
+      ]
+    },
+    {
+      "conceptId": "math:L40",
+      "vocabulary": [
+        "changed my mind",
+        "explain",
+        "revise"
+      ],
+      "questions": [
+        "What made your idea change?",
+        "How would you explain your new idea?",
+        "What would you tell your earlier self?"
+      ]
+    },
+    {
+      "conceptId": "math:X01",
+      "vocabulary": [
+        "problem",
+        "need",
+        "real life"
+      ],
+      "questions": [
+        "What problem are we trying to solve?",
+        "Why does it matter to us?",
+        "What would a good answer look like?"
+      ]
+    },
+    {
+      "conceptId": "math:X02",
+      "vocabulary": [
+        "question",
+        "how many",
+        "how much"
+      ],
+      "questions": [
+        "What exactly do we need to find out?",
+        "Is it how many, how much, or how long?",
+        "Can we say it as one clear question?"
+      ]
+    },
+    {
+      "conceptId": "math:X03",
+      "vocabulary": [
+        "useful",
+        "information",
+        "numbers"
+      ],
+      "questions": [
+        "Which numbers in this story do we need?",
+        "Are any numbers extra?",
+        "What is missing?"
+      ]
+    },
+    {
+      "conceptId": "math:X04",
+      "vocabulary": [
+        "limit",
+        "only",
+        "must"
+      ],
+      "questions": [
+        "What limits do we have, like only 2 metres of ribbon?",
+        "How does that change our plan?",
+        "What can we not change?"
+      ]
+    },
+    {
+      "conceptId": "math:X05",
+      "vocabulary": [
+        "split",
+        "smaller jobs",
+        "plan"
+      ],
+      "questions": [
+        "Can we split the picnic plan into smaller jobs?",
+        "Which job comes first?",
+        "Who could do each one?"
+      ]
+    },
+    {
+      "conceptId": "math:X06",
+      "vocabulary": [
+        "estimate",
+        "about",
+        "check"
+      ],
+      "questions": [
+        "About how many sandwiches do we need?",
+        "What did you use to estimate?",
+        "How could we check after?"
+      ]
+    },
+    {
+      "conceptId": "math:X07",
+      "vocabulary": [
+        "assume",
+        "portion",
+        "each"
+      ],
+      "questions": [
+        "How much will each person eat?",
+        "What are we assuming?",
+        "What if someone is very hungry?"
+      ]
+    },
+    {
+      "conceptId": "math:X08",
+      "vocabulary": [
+        "record",
+        "change",
+        "date"
+      ],
+      "questions": [
+        "What will we measure each day?",
+        "How will we write it down?",
+        "What might change it?"
+      ]
+    },
+    {
+      "conceptId": "math:X09",
+      "vocabulary": [
+        "stays the same",
+        "price",
+        "fixed"
+      ],
+      "questions": [
+        "What stays the same in this problem, like the price of one?",
+        "What changes?",
+        "How does that help?"
+      ]
+    },
+    {
+      "conceptId": "math:X10",
+      "vocabulary": [
+        "draw",
+        "plan",
+        "picture"
+      ],
+      "questions": [
+        "Can we draw a plan to help us think?",
+        "What should the drawing show?",
+        "Does it help us see the answer?"
+      ]
+    },
+    {
+      "conceptId": "math:X11",
+      "vocabulary": [
+        "add",
+        "multiply",
+        "choose"
+      ],
+      "questions": [
+        "Should we add or multiply to find the total?",
+        "Why?",
+        "How could we check?"
+      ]
+    },
+    {
+      "conceptId": "math:X12",
+      "vocabulary": [
+        "tiles",
+        "cover",
+        "estimate"
+      ],
+      "questions": [
+        "About how many tiles would cover this floor?",
+        "How could we count one row and work it out?",
+        "What about the edges?"
+      ]
+    },
+    {
+      "conceptId": "math:X13",
+      "vocabulary": [
+        "scale",
+        "recipe",
+        "more people"
+      ],
+      "questions": [
+        "How much of each ingredient for 6 people instead of 3?",
+        "What stays in the same proportion?",
+        "How do we check?"
+      ]
+    },
+    {
+      "conceptId": "math:X20",
+      "vocabulary": [
+        "unit",
+        "label",
+        "how much"
+      ],
+      "questions": [
+        "Is it 5 metres or 5 centimetres?",
+        "Why must we say the unit?",
+        "What goes wrong without it?"
+      ]
+    },
+    {
+      "conceptId": "math:X21",
+      "vocabulary": [
+        "check",
+        "another way",
+        "total"
+      ],
+      "questions": [
+        "Can we check the total another way?",
+        "Do both ways agree?",
+        "What if they do not?"
+      ]
+    },
+    {
+      "conceptId": "math:X22",
+      "vocabulary": [
+        "round up",
+        "make sense",
+        "containers"
+      ],
+      "questions": [
+        "If each box holds 6 and we have 20 things, how many boxes do we need?",
+        "Why can't we use part of a box?",
+        "Does the answer make sense?"
+      ]
+    },
+    {
+      "conceptId": "math:X23",
+      "vocabulary": [
+        "fit",
+        "space",
+        "possible"
+      ],
+      "questions": [
+        "Will our plan fit in the space we have?",
+        "How could we check before building?",
+        "What would we change if it does not fit?"
+      ]
+    },
+    {
+      "conceptId": "math:X24",
+      "vocabulary": [
+        "test",
+        "real",
+        "compare"
+      ],
+      "questions": [
+        "Did the recipe make as many as we expected?",
+        "Why might it differ?",
+        "What would we change next time?"
+      ]
+    },
+    {
+      "conceptId": "math:X26",
+      "vocabulary": [
+        "revise",
+        "new information",
+        "improve"
+      ],
+      "questions": [
+        "Now that we have tried it, what would we change in our estimate?",
+        "What did we learn?",
+        "Is the new estimate better?"
+      ]
+    },
+    {
+      "conceptId": "math:X30",
+      "vocabulary": [
+        "trade-off",
+        "cheaper",
+        "lasts"
+      ],
+      "questions": [
+        "Is it better to buy the cheaper one or the one that lasts longer?",
+        "What do we gain and lose?",
+        "What matters most to us?"
+      ]
+    },
+    {
+      "conceptId": "math:X35",
+      "vocabulary": [
+        "maybe",
+        "plan B",
+        "uncertain"
+      ],
+      "questions": [
+        "What if it rains on picnic day?",
+        "What could our backup plan be?",
+        "How do we decide?"
+      ]
+    },
+    {
+      "conceptId": "math:X36",
+      "vocabulary": [
+        "explain",
+        "drawing",
+        "share"
+      ],
+      "questions": [
+        "Can you explain your plan to someone else with a drawing?",
+        "What do they need to know?",
+        "Did they understand it?"
+      ]
+    },
+    {
+      "conceptId": "math:X37",
+      "vocabulary": [
+        "everyone",
+        "include",
+        "fair"
+      ],
+      "questions": [
+        "Who might not be able to use our design?",
+        "How could we change it so more people can?",
+        "Why does that matter?"
+      ]
+    }
+  ]
+}

@@ -39,10 +39,16 @@ export type MathStaging = {
   offerings: readonly { conceptId: string; band: string; triage: string; target: string }[]
 }
 /** Maths concepts with an essential, core or discovery 6–9 offering, as draft collection concepts. */
-export function mathDraftConcepts(m: MathStaging): CollectionConcept[] {
+// Some maths registry rows are named after their materials ("place-value cards", "fraction strips"), and rows with
+// lower-case names are skipped as representations. Concepts the LLC-45 pilot chose as canonical are kept, under the
+// concept's plain name, so everyday questions can reach them.
+const pilotMathNames: Record<string, string> = { 'math:N18': 'Place value', 'math:N58': 'Fractions', 'math:N41': 'Equal groups' }
+/** names: clearer names for concepts whose registry label is a material (math-concept-drafts.json), drafted by Claude. */
+export function mathDraftConcepts(m: MathStaging, names: Record<string, string> = {}): CollectionConcept[] {
+  const name = (id: string) => pilotMathNames[id] ?? names[id]
   const focus = new Map(m.offerings.filter(o => o.band === '6-9' && ['E', 'C', 'D'].includes(o.triage)).map(o => [o.conceptId, o.target]))
-  return m.concepts.filter(c => focus.has(c.id) && /^[A-Z]/.test(c.label)).map(c => ({
-    conceptId: c.id, label: c.label, topic: c.label, status: 'draft' as const, terms: [],
+  return m.concepts.filter(c => focus.has(c.id) && (/^[A-Z]/.test(c.label) || name(c.id))).map(c => ({
+    conceptId: c.id, label: name(c.id) ?? c.label, topic: name(c.id) ?? c.label, status: 'draft' as const, terms: [],
     source: 'Notion Mathematics Essential Foundations Map (draft)', authored: [],
     understanding: `Ages 6–9 focus: ${focus.get(c.id)}.`,
   }))
@@ -141,6 +147,8 @@ export function languageDraftConcepts(s: LanguageStaging, candidates?: LanguageQ
 export type PilotManifest = { encounters: readonly { encounterKey: string; title: string; canonicalCandidate: string | null; invitation: string;
   evidence: string; status: string }[] }
 export type PilotTerms = { attach: Record<string, string>; noComposedPrompts: readonly string[];
+  /** Pilot questions tied to one setting ('leaves') lead only when the family's question mentions it; the founder's wording is kept. */
+  questionFocus?: Record<string, readonly string[]>;
   records: readonly { encounterKey: string; terms: readonly string[]; verbs?: readonly string[] }[] }
 /** The questions an encounter invitation already asks, verbatim; text before a colon is a stage direction. */
 export function invitationQuestions(invitation: string): string[] {
@@ -155,7 +163,8 @@ export function withPilotEncounters(concepts: readonly CollectionConcept[], mani
   const byId = new Map(concepts.map(c => [c.conceptId, c]))
   const extra: CollectionConcept[] = []
   for (const e of manifest.encounters.filter(x => x.status === 'draft')) {
-    const authored = invitationQuestions(e.invitation).map(text => ({ text, purpose: 'LLC-45 pilot encounter (draft)' }))
+    const focus = terms.questionFocus?.[e.encounterKey]
+    const authored = invitationQuestions(e.invitation).map(text => ({ text, purpose: 'LLC-45 pilot encounter (draft)', ...(focus ? { focus } : {}) }))
     const w = words.get(e.encounterKey)
     const target = pilotTarget(e, terms)
     const host = target ? byId.get(target) : undefined
@@ -225,3 +234,7 @@ export function makingDraftConcepts(s: MakingStaging): CollectionConcept[] {
     understanding: r.definition, tryTogether: `Age 6–9 offerings: ${r.offering}.`, safety: r.safety,
   }))
 }
+
+/** Names from math-concept-drafts.json, for mathDraftConcepts. */
+export const mathDraftNames = (drafts: { records: { conceptId: string; name?: string }[] }): Record<string, string> =>
+  Object.fromEntries(drafts.records.filter(r => r.name).map(r => [r.conceptId, r.name!]))

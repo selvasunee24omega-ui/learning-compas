@@ -5,6 +5,7 @@ import {LivingTimelineView} from './living-timeline-view'
 import type {Journal} from './journal'
 import type {LocalJournal,LocalProfile,LocalSelection,LocalState} from './family-local-contract'
 
+const googleSignIn=Boolean(document.querySelector('meta[name=llc-google][content=on]'))
 const childContext=createContext<LocalSelection|null>(null)
 export const useLocalChild=()=>useContext(childContext)
 export type ScopedJournal={
@@ -195,6 +196,10 @@ export function LocalFamily({renderWorkspace}:{renderWorkspace:(store:ScopedJour
     </details>}
    </section>: state===undefined?<p role="status">Checking your local session…</p>:state===null?
     <section aria-labelledby="signin"><h1 id="signin">Parent sign-in</h1>
+     {googleSignIn&&<><a className="button google-button" href="/auth/google">Continue with Google</a>
+      {new URLSearchParams(location.search).get('signin')==='google-failed'&&<p role="alert">Google sign-in did not complete. Please try again.</p>}
+      <p className="step-hint">One Google account holds your family. Add each child inside it.</p>
+      <p className="or-line">or</p></>}
      <p>Local founder preview. Use a synthetic account.</p>
      <form className="journal-form" onSubmit={event=>submit(event,async form=>{
       const values=new FormData(form)
@@ -204,7 +209,7 @@ export function LocalFamily({renderWorkspace}:{renderWorkspace:(store:ScopedJour
       <label className="field"><span>Email</span><input name="email" type="email" autoComplete="username" required/></label>
       <label className="field"><span>Password</span><input name="password" type="password" autoComplete="current-password" required/></label>
       <button className="button" disabled={busy}>Sign in</button>
-     </form><p>Email verification and Google sign-in are pending provider setup.</p>
+     </form>{!googleSignIn&&<p>Google sign-in is off until a Google OAuth client is configured.</p>}
     </section>:<section><h1>Our family</h1><p>Choose a child before opening their learning space.</p>
      {state.profiles.map(item=><article className="family-profile" key={item.id}>
       <h2>{item.nickname}</h2>

@@ -38,13 +38,24 @@ db_sql() { docker exec -i "$db" psql -p "$db_port" -U postgres -d llcfamily -v O
  printf "CREATE ROLE llc_local_auth LOGIN NOINHERIT PASSWORD '%s';\n" "$provider_password"
  printf 'CREATE SCHEMA auth AUTHORIZATION llc_local_auth;\n'
 } | db_sql > "$fixture_dir/bootstrap.log"
+# Google sign-in (optional): export LLC_GOOGLE_CLIENT_ID and LLC_GOOGLE_CLIENT_SECRET from a Google Cloud OAuth
+# client whose authorised redirect URI is http://127.0.0.1:$LLC_AUTH_PORT/callback (default port 54441).
+google_env=(-e GOTRUE_EXTERNAL_EMAIL_ENABLED=true -e GOTRUE_DISABLE_SIGNUP=true)
+google_signin=0
+if [[ -n "${LLC_GOOGLE_CLIENT_ID:-}" && -n "${LLC_GOOGLE_CLIENT_SECRET:-}" ]]; then
+ google_signin=1
+ google_env=(-e GOTRUE_EXTERNAL_EMAIL_ENABLED=true -e GOTRUE_DISABLE_SIGNUP=false
+  -e GOTRUE_EXTERNAL_GOOGLE_ENABLED=true -e GOTRUE_EXTERNAL_GOOGLE_CLIENT_ID="$LLC_GOOGLE_CLIENT_ID"
+  -e GOTRUE_EXTERNAL_GOOGLE_SECRET="$LLC_GOOGLE_CLIENT_SECRET" -e GOTRUE_EXTERNAL_GOOGLE_REDIRECT_URI="$auth_origin/callback"
+  -e GOTRUE_URI_ALLOW_LIST="http://127.0.0.1:$app_port/auth/callback**")
+fi
 docker run -d --name "$auth" --network host \
  -e GOTRUE_API_HOST=127.0.0.1 -e GOTRUE_API_PORT="$auth_port" -e API_EXTERNAL_URL="$auth_origin" \
  -e GOTRUE_SITE_URL="http://127.0.0.1:$app_port" -e GOTRUE_DB_DRIVER=postgres \
  -e GOTRUE_DB_DATABASE_URL="postgres://llc_local_auth:$provider_password@127.0.0.1:$db_port/llcfamily?search_path=auth" \
  -e GOTRUE_DB_NAMESPACE=auth -e GOTRUE_JWT_SECRET="$jwt_secret" -e GOTRUE_JWT_EXP=3600 \
  -e GOTRUE_JWT_AUD=authenticated -e GOTRUE_JWT_ISSUER="$auth_origin" -e GOTRUE_JWT_ADMIN_ROLES=service_role \
- -e GOTRUE_EXTERNAL_EMAIL_ENABLED=true -e GOTRUE_DISABLE_SIGNUP=true \
+ "${google_env[@]}" \
  supabase/gotrue@sha256:6a916b47af0386b7e0152ca84f3d45d050bf056e449a75a5460b48742fd67822 >/dev/null
 for ((i=0;i<45;i++)); do
  if curl -fsS "$auth_origin/health" >/dev/null 2>&1; then break; fi
@@ -56,7 +67,7 @@ for ((i=0;i<45;i++)); do
 done
 curl -fsS "$auth_origin/health" >/dev/null
 for migration in database/prototype/{001_family_schema,002_authorization,003_immutable_records}.sql \
- database/supabase/{001_identity_binding,002_local_family_runtime,003_local_consent_history}.sql; do
+ database/supabase/{001_identity_binding,002_local_family_runtime,003_local_consent_history,004_google_parent_registration}.sql; do
  db_sql < "$migration" >> "$fixture_dir/bootstrap.log"
 done
 db_sql -c 'GRANT llc_local_runtime TO llc_local_api;' >> "$fixture_dir/bootstrap.log"
@@ -68,7 +79,7 @@ printf 'LLC_FIXTURE_OUTPUT=%q\nLLC_TEST_DATABASE_URL=%q\nLLC_LOCAL_AUTH_ORIGIN=%
  "$fixture_dir/accounts.json" "$database_url" "$auth_origin" > "$fixture_dir/test-env"
 npm run build
 LLC_PORT="$app_port" LLC_DATABASE_URL="$database_url" LLC_LOCAL_AUTH_ORIGIN="$auth_origin" LLC_AUTH_DIRECT=1 \
- LLC_SYNTHETIC_TIMELINE=1 node server/local-family.mjs &
+ LLC_SYNTHETIC_TIMELINE=1 LLC_GOOGLE_SIGNIN="$google_signin" node server/local-family.mjs &
 pid=$!
 if [[ -n "${LLC_RUN_ISOLATION_TEST:-}" ]]; then
  # CI: run the server, database and browser isolation test against this stack, then tear it down.

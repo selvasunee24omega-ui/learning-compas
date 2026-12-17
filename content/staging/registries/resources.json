@@ -1,0 +1,168 @@
+{
+  "schema": "llc.resource-list/1",
+  "status": "draft",
+  "note": "Resources to explore: pages on other sites that allow linking. Each description is LLC's own wording; the link opens the source's own page in a new tab. Nothing from these pages is copied into LLC. Founder preview until reviewed.",
+  "checkedOn": "2026-12-16",
+  "records": [
+    {
+      "id": "RES-0001",
+      "source": "nasa",
+      "title": "What is the water cycle?",
+      "href": "https://climatekids.nasa.gov/water-cycle",
+      "conceptIds": [
+        "science:SCI-ES-005",
+        "science:SCI-ES-006"
+      ],
+      "about": "A short, illustrated explanation of how water travels between rivers, clouds and rain, from NASA Climate Kids.",
+      "audience": "Read together"
+    },
+    {
+      "id": "RES-0002",
+      "source": "nasa",
+      "title": "Water cycle colouring page",
+      "href": "https://science.nasa.gov/resource/coloring-page-the-water-cycle/",
+      "conceptIds": [
+        "science:SCI-ES-005"
+      ],
+      "about": "A printable picture of the water cycle to colour in, with a page of word meanings.",
+      "audience": "Child, with a parent"
+    },
+    {
+      "id": "RES-0003",
+      "source": "globe",
+      "title": "Watching clouds with GLOBE",
+      "href": "https://www.globe.gov/web/s-cool/home/family-cloud-resources/how-to-record-cloud-observations",
+      "conceptIds": [
+        "science:SCI-ES-006",
+        "science:SCI-ES-005"
+      ],
+      "about": "Ideas for families to look at clouds together, describe them and keep a sky journal.",
+      "audience": "Parent guide"
+    },
+    {
+      "id": "RES-0004",
+      "source": "globe",
+      "title": "GLOBE Observer: Clouds",
+      "href": "https://observer.globe.gov/do-globe-observer/clouds",
+      "conceptIds": [
+        "science:SCI-ES-006"
+      ],
+      "about": "A free phone app from the GLOBE Program and NASA for photographing clouds and comparing them with satellite views. Adults set it up.",
+      "audience": "Parent-led project"
+    },
+    {
+      "id": "RES-0005",
+      "source": "nasa",
+      "title": "Moon phases, explained",
+      "href": "https://spaceplace.nasa.gov/moon-phases/",
+      "conceptIds": [
+        "science:SCI-ES-014"
+      ],
+      "about": "NASA Space Place shows why the Moon seems to change shape, with a simple animation.",
+      "audience": "Read together"
+    },
+    {
+      "id": "RES-0006",
+      "source": "teachengineering",
+      "title": "Make simple instruments",
+      "href": "https://www.teachengineering.org/lessons/view/cub_soundandlight_lesson3_activity1",
+      "conceptIds": [
+        "science:SCI-WE-003",
+        "science:SCI-WE-001"
+      ],
+      "about": "Instructions for a shoebox guitar, water-glass xylophone, straw pan pipes and a bottle organ, written for older primary classes; parents can pick one to try.",
+      "audience": "Parent picks an instrument"
+    },
+    {
+      "id": "RES-0007",
+      "source": "sciencebuddies",
+      "title": "Germination project idea",
+      "href": "https://www.sciencebuddies.org/science-fair-projects/project-ideas/PlantBio_p028/plant-biology/germination",
+      "conceptIds": [
+        "science:SCI-LS-006"
+      ],
+      "about": "A seed-sprouting investigation comparing how quickly different seeds germinate; aimed at older children, so a parent can adapt the idea.",
+      "audience": "Parent reference"
+    },
+    {
+      "id": "RES-0008",
+      "source": "nrich",
+      "title": "Early number sense and place value",
+      "href": "https://nrich.maths.org/10739",
+      "conceptIds": [
+        "math:N18",
+        "math:N17",
+        "math:N21"
+      ],
+      "about": "An NRICH article for adults on how children come to understand place value, with links to playful tasks.",
+      "audience": "Parent reading"
+    },
+    {
+      "id": "RES-0009",
+      "source": "nrich",
+      "title": "Exploring fractions",
+      "href": "https://nrich.maths.org/10496",
+      "conceptIds": [
+        "math:N58"
+      ],
+      "about": "An NRICH article for parents and teachers on why fractions can be tricky, with paper-halving tasks that get children talking about what makes a half.",
+      "audience": "Parent reading"
+    },
+    {
+      "id": "RES-0010",
+      "source": "nrich",
+      "title": "Take one metre",
+      "href": "https://nrich.maths.org/10259",
+      "conceptIds": [
+        "math:M11"
+      ],
+      "about": "Cut a long strip of paper into pieces and work out how long each one is, choosing your own way to measure.",
+      "audience": "Do together"
+    },
+    {
+      "id": "RES-0011",
+      "source": "nrich",
+      "title": "Arrays, multiplication and division",
+      "href": "https://nrich.maths.org/8773",
+      "conceptIds": [
+        "math:N41"
+      ],
+      "about": "An NRICH article showing how arranging things in rows and columns helps children see equal groups, with ideas to try with counters.",
+      "audience": "Parent reading"
+    },
+    {
+      "id": "RES-0012",
+      "source": "sciencebuddies",
+      "title": "Wall marble run",
+      "href": "https://www.sciencebuddies.org/stem-activities/wall-marble-run",
+      "conceptIds": [
+        "science:SCI-FM-005"
+      ],
+      "about": "Build a marble run on a wall from cardboard tubes and other recycled materials, then tinker until the marble reaches the end.",
+      "audience": "Make together"
+    },
+    {
+      "id": "RES-0013",
+      "source": "sciencebuddies",
+      "title": "Build a cooler",
+      "href": "https://www.sciencebuddies.org/stem-activities/build-a-cooler",
+      "conceptIds": [
+        "science:SCI-EN-008"
+      ],
+      "about": "Make a simple cooler from two food boxes and find out which wrapping keeps an ice cube from melting longest.",
+      "audience": "Do together"
+    },
+    {
+      "id": "RES-0014",
+      "source": "globe",
+      "title": "Trees Family Guide (for young children)",
+      "href": "https://observer.globe.gov/do-globe-observer/trees/family-guide/sprouts",
+      "conceptIds": [
+        "science:SCI-LS-005",
+        "science:SCI-EC-009"
+      ],
+      "about": "Family science journeys about the trees near you, for children up to about eight: look closely, draw your trees and talk about who lives in them.",
+      "audience": "Do together"
+    }
+  ]
+}

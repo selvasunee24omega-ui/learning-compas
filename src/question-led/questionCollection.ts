@@ -140,6 +140,62 @@ const M = {
   connect: { key: 'connect', practice: 'LTP-05', purpose: 'Connect to something familiar', prompt: () => 'Where else have you seen something like this?', followUps: F.connect } as Move,
   beneath: { key: 'beneath', practice: 'LTP-06', purpose: 'Look beneath the surface', prompt: () => 'What might be happening that we cannot see?', mechanism: true, followUps: F.beneath } as Move,
 }
+// Domain-shaped fallbacks (16 Dec 2026 audit): a concept with no authored questions of its own got the science
+// moves ('What might be happening that we cannot see?') even for maths, art or history. These keep the same
+// practices but ask what fits the domain. Used only when the family's own words built no question.
+const mv = (key: string, practice: PracticeId, purpose: string, q: string, followUps: FollowUp[], handsOn = false): Move =>
+  ({ key, practice, purpose, prompt: () => q, followUps, ...(handsOn ? { handsOn } : {}) })
+const domainMoves: Record<string, readonly Move[]> = {
+  math: [
+    mv('idea', 'LTP-02', 'Invite your child’s own way first', 'How would you work it out?', F.idea),
+    mv('touch', 'LTP-07', 'Show it with real things', 'How could we show it with things we can touch?', F.test, true),
+    mv('another', 'LTP-04', 'Look for more than one way', 'Is there another way to find out?', F.alternatives),
+    mv('check', 'LTP-07', 'Check the result', 'How could we check our answer?', F.test),
+    mv('pattern', 'LTP-01', 'Notice the pattern', 'What pattern do you notice?', F.notice),
+    mv('life', 'LTP-05', 'Connect to everyday life', 'Where do we use this at home or in a shop?', F.connect),
+  ],
+  arts: [
+    mv('notice', 'LTP-01', 'Look or listen closely', 'What do you notice when you look or listen closely?', F.notice),
+    mv('feel', 'LTP-10', 'Notice what it stirs inside', 'How does it make you feel?', F.idea),
+    mv('own', 'LTP-11', 'Make it your own', 'What could you make or try in your own way?', F.design, true),
+    mv('connect', 'LTP-05', 'Connect to something familiar', 'Where else have you seen or heard something like this?', F.connect),
+    mv('change', 'LTP-04', 'Imagine it differently', 'What would you change if it were yours?', F.alternatives),
+  ],
+  past: [
+    mv('know', 'LTP-06', 'Ask how we know', 'How do you think people found this out?', F.idea),
+    mv('clues', 'LTP-01', 'Look for clues', 'What clues could tell us more?', F.notice),
+    mv('then', 'LTP-04', 'Imagine another time or place', 'How might it have been different long ago, or somewhere else?', F.alternatives),
+    mv('eyes', 'LTP-08', 'See it through other eyes', 'Who might see this differently, and why?', F.others),
+    mv('near', 'LTP-05', 'Connect to your own life', 'Where do we see this near us?', F.connect),
+  ],
+  civic: [
+    mv('fair', 'LTP-02', 'Invite your child’s own view first', 'What do you think would be fair here?', F.idea),
+    mv('feel', 'LTP-08', 'See it through other eyes', 'How might the other people involved feel?', F.others),
+    mv('everyone', 'LTP-04', 'Imagine it more widely', 'What could happen if everyone did the same?', F.alternatives),
+    mv('decide', 'LTP-06', 'Look beneath the surface', 'Who decides, and how do they decide?', F.beneath),
+    mv('near', 'LTP-05', 'Connect to your own life', 'Where do we see this in our neighbourhood?', F.connect),
+  ],
+  words: [
+    mv('tell', 'LTP-02', 'Invite your child’s own words', 'How would you tell it in your own words?', F.idea),
+    mv('next', 'LTP-04', 'Wonder what comes next', 'What do you think will happen next?', F.alternatives),
+    mv('another', 'LTP-04', 'Say it another way', 'How else could we say it?', F.alternatives),
+    mv('notice', 'LTP-01', 'Notice the words', 'Which words do you notice, and why?', F.notice),
+    mv('connect', 'LTP-05', 'Connect to other stories', 'Where else have we met words or stories like this?', F.connect),
+  ],
+}
+const familyOf = (conceptId: string) => /^math:/.test(conceptId) ? 'math'
+  : /^(art|craft|music|movement|theatre):/.test(conceptId) ? 'arts'
+  : /^history:/.test(conceptId) ? 'past'
+  : /^society:/.test(conceptId) ? 'civic'
+  : /^language:/.test(conceptId) ? 'words' : undefined
+
+/** Domain-shaped starter questions for a concept that has none of its own (e.g. opened from Explore). */
+export function domainStarterQuestions(conceptId: string): string[] {
+  const family = familyOf(conceptId)
+  const moves = family ? domainMoves[family] : [M.idea('What do you think is going on?'), M.connect, M.test, M.alternatives]
+  return moves.map(m => m.prompt(null)).filter((q): q is string => Boolean(q))
+}
+
 const composedMoves: Record<InquiryKind, readonly Move[]> = {
   why: [M.idea('What do you think the reason might be?'), M.noticeTopic, M.alternatives, M.test, M.connect, M.beneath, M.knowTopic],
   how: [M.idea('How do you think it happens?'), M.noticeTopic, M.beneath, M.test, M.connect, M.alternatives, M.knowTopic],
@@ -431,7 +487,8 @@ export function composeQuestionCollection(words: string, concepts: readonly Coll
     if (covered.has(item.practice) && lead.length >= 2) continue
     if (fresh(item.prompt)) composed.push(item)
   }
-  for (const move of concept.composedPrompts === false || own.length ? [] : composedMoves[kind]) {
+  const family = familyOf(concept.conceptId)
+  for (const move of concept.composedPrompts === false || own.length ? [] : family ? domainMoves[family] : composedMoves[kind]) {
     if (hazard && move.handsOn) continue
     // Composed prompts are scaffolding: a concept with its own lead questions does not need them.
     if (lead.length >= 4) break
