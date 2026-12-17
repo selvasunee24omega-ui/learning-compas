@@ -12,7 +12,7 @@ const drafts = D.attachQuestionSets(D.withPilotEncounters(D.withAliasCandidates(
   concepts: load('science-concepts-v1.json'), inquiry: load('science-inquiry-consolidated-v1.json'),
   vocabulary: load('science-parent-vocabulary-consolidated-v1.json'), teaching: load('science-teaching-records-v1.json'),
   pedagogy: load('science-pedagogy-context-candidates.json'),
-}), ...D.mathDraftConcepts(load('math-v1.json')), ...D.registryDraftConcepts(load('notion-inquiry-registry.json')),
+}), ...D.mathDraftConcepts(load('math-v1.json'), D.mathDraftNames(load('math-concept-drafts.json'))), ...D.registryDraftConcepts(load('notion-inquiry-registry.json')),
   ...D.founderEncounterConcepts(load('founder-encounter-candidates.json')), ...D.founderEncounterConcepts(load('math-question-sets.json')),
   ...D.languageDraftConcepts(load('notion-language-6-9.json'), load('language-question-candidates.json')), ...D.historyDraftConcepts(load('notion-history-6-9.json')),
   ...D.candidateQuestionConcepts(load('rel-inr-lif-question-candidates.json')), ...D.societyDraftConcepts(load('notion-society-6-9.json')),

@@ -31,6 +31,13 @@ for (const r of read('science-teaching-records-v1.json').records) {
 const math = read('math-v1.json')
 for (const c of math.concepts) get(c.id, c.label, 'Mathematics & patterns')
 for (const o of math.offerings.filter(o => o.band === '6-9')) { const b = get(o.conceptId); b.offering69 = o.target; b.triage69 = o.triage }
+// Claude's drafted names, key words and questions for the essential 6–9 maths concepts (founder review pending).
+if (exists('math-concept-drafts.json')) for (const r of read('math-concept-drafts.json').records) {
+  const b = get(r.conceptId)
+  if (r.name) { b.material = b.label; b.label = r.name }
+  for (const t of r.vocabulary) add(b.vocabulary.terms, t)
+  for (const q of r.questions) addQuestion(b, q, 'Maths questions drafted by Claude (founder review pending)')
+}
 for (const e of [...science.edges, ...math.edges].filter(e => e.type === 'supports')) {
   if (!base.has(e.from) || !base.has(e.to)) continue
   add(get(e.to).supportedBy, e.from); add(get(e.from).supports, e.to)

@@ -43,10 +43,12 @@ export type MathStaging = {
 // lower-case names are skipped as representations. Concepts the LLC-45 pilot chose as canonical are kept, under the
 // concept's plain name, so everyday questions can reach them.
 const pilotMathNames: Record<string, string> = { 'math:N18': 'Place value', 'math:N58': 'Fractions', 'math:N41': 'Equal groups' }
-export function mathDraftConcepts(m: MathStaging): CollectionConcept[] {
+/** names: clearer names for concepts whose registry label is a material (math-concept-drafts.json), drafted by Claude. */
+export function mathDraftConcepts(m: MathStaging, names: Record<string, string> = {}): CollectionConcept[] {
+  const name = (id: string) => pilotMathNames[id] ?? names[id]
   const focus = new Map(m.offerings.filter(o => o.band === '6-9' && ['E', 'C', 'D'].includes(o.triage)).map(o => [o.conceptId, o.target]))
-  return m.concepts.filter(c => focus.has(c.id) && (/^[A-Z]/.test(c.label) || pilotMathNames[c.id])).map(c => ({
-    conceptId: c.id, label: pilotMathNames[c.id] ?? c.label, topic: pilotMathNames[c.id] ?? c.label, status: 'draft' as const, terms: [],
+  return m.concepts.filter(c => focus.has(c.id) && (/^[A-Z]/.test(c.label) || name(c.id))).map(c => ({
+    conceptId: c.id, label: name(c.id) ?? c.label, topic: name(c.id) ?? c.label, status: 'draft' as const, terms: [],
     source: 'Notion Mathematics Essential Foundations Map (draft)', authored: [],
     understanding: `Ages 6–9 focus: ${focus.get(c.id)}.`,
   }))
@@ -232,3 +234,7 @@ export function makingDraftConcepts(s: MakingStaging): CollectionConcept[] {
     understanding: r.definition, tryTogether: `Age 6–9 offerings: ${r.offering}.`, safety: r.safety,
   }))
 }
+
+/** Names from math-concept-drafts.json, for mathDraftConcepts. */
+export const mathDraftNames = (drafts: { records: { conceptId: string; name?: string }[] }): Record<string, string> =>
+  Object.fromEntries(drafts.records.filter(r => r.name).map(r => [r.conceptId, r.name!]))

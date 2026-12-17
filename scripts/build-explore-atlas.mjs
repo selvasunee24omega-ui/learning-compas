@@ -237,7 +237,7 @@ const synonyms = {
   'songwriting': L2('melodic invention', 'phrase', 'Poetry and figurative language'), 'orchestration': L2('arrangement', 'musical roles'), 'craftsmanship': L2('instrument materials', 'Material properties'),
   'tuning': L2('frequency', 'intonation', 'octaves'), 'microphones': L2('Sound', 'Sensors'), 'speakers': L2('vibration', 'Magnetism'), 'recording': L2('Sound', 'Data representation'),
   'electronic music': L2('Circuits', 'sound source'), 'birdwatching': L2('Observation', 'Classification', 'Biodiversity'), 'sky watching': L2('Observation', 'Moon phases', 'Stars'),
-  'measure': L2('Measurement'), 'classify': L2('Classification'), 'clay': L2('pinch forming', 'coil forming', 'slab forming'), 'gardening': L2('Germination', 'Organism needs', 'Soil'),
+  'measure': L2('Measurement'), 'compare': L2('Direct comparison', 'Comparing', 'Attribute comparison', 'Fair testing'), 'classify': L2('Classification'), 'clay': L2('pinch forming', 'coil forming', 'slab forming'), 'gardening': L2('Germination', 'Organism needs', 'Soil'),
   'composting': L2('Decomposition', 'Microorganisms', 'Nutrient cycles'), 'baking': L2('Chemical change', 'Food preparation', 'Heat transfer'), 'photography': L2('Light', 'Lenses', 'cropping and framing'),
   'drama': L2('character', 'dramatic improvisation'), 'notebooking': L2('Observation', 'Written composition'), 'creative writing': L2('Written composition', 'Poetry and figurative language'),
   'narration': L2('Narrative structure and retelling', 'Oral expression'), 'discussion': L2('Conversation conventions', 'Argument and rhetoric'), 'interviews': L2('Oral history', 'Conversation conventions'),
