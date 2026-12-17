@@ -1,0 +1,1579 @@
+{
+ "schema": "llc.games/1",
+ "status": "draft",
+ "source": "Founder request, 16 Dec 2026. Seven games adapted from ideas in @jenn.overstreet posts the founder shared; fact-or-judgment idea from the founder; the rest drafted by Claude.",
+ "note": "Spoken family games, ages 6–9. No points, winners, timers or recording. Concept matches and cards drafted by Claude. Not yet tried with children; founder preview only.",
+ "records": [
+  {
+   "id": "GAME-001",
+   "title": "Describe it without naming it",
+   "group": "Words and describing",
+   "invite": "Help someone guess it, without the easy words.",
+   "how": "Pick something in the room. Agree on three words nobody may say, then describe it until the other person guesses. For a pressure cooker: no “cook”, “rice” or “whistle”.",
+   "gentler": "No forbidden words; just don’t say its name.",
+   "further": "Let your child choose the forbidden words for you.",
+   "conceptIds": [
+    "language:CAND-LAN-009",
+    "language:CAND-LAN-002",
+    "language:CAND-LAN-037"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet",
+   "deck": "secret",
+   "cardAsk": "Get them to say",
+   "cards": [
+    {
+     "t": "Pressure cooker",
+     "list": [
+      "cook",
+      "rice",
+      "whistle"
+     ]
+    },
+    {
+     "t": "Umbrella",
+     "list": [
+      "rain",
+      "wet",
+      "open"
+     ]
+    },
+    {
+     "t": "Toothbrush",
+     "list": [
+      "teeth",
+      "paste",
+      "clean"
+     ]
+    },
+    {
+     "t": "Pillow",
+     "list": [
+      "sleep",
+      "head",
+      "soft"
+     ]
+    },
+    {
+     "t": "Autorickshaw",
+     "list": [
+      "three",
+      "yellow",
+      "drive"
+     ]
+    },
+    {
+     "t": "Ladder",
+     "list": [
+      "climb",
+      "up",
+      "steps"
+     ]
+    },
+    {
+     "t": "Mirror",
+     "list": [
+      "face",
+      "look",
+      "glass"
+     ]
+    },
+    {
+     "t": "Kite",
+     "list": [
+      "fly",
+      "string",
+      "wind"
+     ]
+    },
+    {
+     "t": "Coconut",
+     "list": [
+      "tree",
+      "water",
+      "hard"
+     ]
+    },
+    {
+     "t": "Scissors",
+     "list": [
+      "cut",
+      "paper",
+      "sharp"
+     ]
+    },
+    {
+     "t": "Elephant",
+     "list": [
+      "big",
+      "trunk",
+      "grey"
+     ]
+    },
+    {
+     "t": "Shadow",
+     "list": [
+      "dark",
+      "sun",
+      "follow"
+     ]
+    },
+    {
+     "t": "Spoon",
+     "list": [
+      "eat",
+      "stir",
+      "metal"
+     ]
+    },
+    {
+     "t": "Key",
+     "list": [
+      "lock",
+      "door",
+      "open"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAME-002",
+   "title": "Borrow a sentence",
+   "group": "Stories",
+   "invite": "Keep a lovely sentence’s shape and change what it is about.",
+   "how": "When a sentence in a book makes you both stop, say it aloud twice. Then keep its shape and change what it is about.",
+   "gentler": "Do it entirely by speaking.",
+   "further": "Ask, “What did the writer do that made us stop?”",
+   "conceptIds": [
+    "language:CAND-LAN-014",
+    "language:CAND-LAN-016",
+    "language:CAND-LAN-041"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet",
+   "deck": "plain",
+   "cardAsk": "Keep the shape, change what it is about",
+   "cards": [
+    {
+     "t": "The night folded itself around the little house."
+    },
+    {
+     "t": "Nobody heard the mango fall, except the dog."
+    },
+    {
+     "t": "First came the wind, then the smell, then the rain."
+    },
+    {
+     "t": "She was as quiet as a cupboard."
+    },
+    {
+     "t": "If the river could talk, it would only ask questions."
+    },
+    {
+     "t": "He had two shoes, one idea and no plan."
+    },
+    {
+     "t": "The old bus coughed, shook and decided to go."
+    },
+    {
+     "t": "It was not a big garden, but it was full of secrets."
+    },
+    {
+     "t": "Somewhere under the bed, something was purring."
+    },
+    {
+     "t": "The sun went down like a coin into a pocket."
+    }
+   ]
+  },
+  {
+   "id": "GAME-003",
+   "title": "Back-to-back building",
+   "group": "Words and describing",
+   "invite": "Build the same thing from words alone.",
+   "how": "Sit back to back with the same few blocks, sticks or vessels. One person builds and gives instructions; the other builds from words alone. Turn around and compare.",
+   "gentler": "Use three pieces, and allow questions.",
+   "further": "No questions allowed. Afterwards ask, “Which instruction could have meant two things?”",
+   "conceptIds": [
+    "language:CAND-LAN-002",
+    "language:CAND-LAN-001",
+    "math:L38"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet",
+   "deck": "plain",
+   "cardAsk": "Build",
+   "cards": [
+    {
+     "t": "A bridge that something can pass under"
+    },
+    {
+     "t": "A chair for a very small guest"
+    },
+    {
+     "t": "Something with exactly one thing balanced on top"
+    },
+    {
+     "t": "A gate with two different sides"
+    },
+    {
+     "t": "A tower that is wider at the top"
+    },
+    {
+     "t": "A nest"
+    },
+    {
+     "t": "A letter of the alphabet, lying flat"
+    },
+    {
+     "t": "A boat with someone in it"
+    },
+    {
+     "t": "Something that looks the same from both ends"
+    },
+    {
+     "t": "A house with no door"
+    }
+   ]
+  },
+  {
+   "id": "GAME-004",
+   "title": "Find the truer word",
+   "group": "Words and describing",
+   "invite": "Warm, steaming or just right? Hunt for the word you mean.",
+   "how": "Take a plain sentence from the day, such as “The dal is hot.” Hunt for the word that says exactly what you mean: warm, steaming, scalding, or just right to eat?",
+   "gentler": "Act out each word.",
+   "further": "Put five words in order from weakest to strongest, and talk about where you disagree.",
+   "conceptIds": [
+    "language:CAND-LAN-009",
+    "language:CAND-LAN-037"
+   ],
+   "note": "The plain word is sometimes the best one.",
+   "credit": "Adapted from an idea shared by @jenn.overstreet",
+   "deck": "reveal",
+   "moreLabel": "Some words to weigh",
+   "cardAsk": "Say it more truly",
+   "cards": [
+    {
+     "t": "The dal is hot.",
+     "more": "warm · steaming · scalding · just right"
+    },
+    {
+     "t": "I am tired.",
+     "more": "sleepy · worn out · bored · aching"
+    },
+    {
+     "t": "The dog is big.",
+     "more": "tall · heavy · towering · broad"
+    },
+    {
+     "t": "It is raining.",
+     "more": "drizzling · pattering · pouring · lashing"
+    },
+    {
+     "t": "He walked home.",
+     "more": "strolled · trudged · hurried · tiptoed"
+    },
+    {
+     "t": "The room was noisy.",
+     "more": "humming · chattering · clattering · deafening"
+    },
+    {
+     "t": "I like it.",
+     "more": "enjoy · adore · don't mind · treasure"
+    },
+    {
+     "t": "The water is cold.",
+     "more": "cool · chilly · icy · numbing"
+    },
+    {
+     "t": "She said no.",
+     "more": "whispered · snapped · mumbled · insisted"
+    },
+    {
+     "t": "The cloth is nice.",
+     "more": "smooth · soft · silky · cosy"
+    },
+    {
+     "t": "The road is bad.",
+     "more": "bumpy · muddy · narrow · broken"
+    }
+   ]
+  },
+  {
+   "id": "GAME-005",
+   "title": "The short retell",
+   "group": "Stories",
+   "invite": "Tell a story without giving away the ending.",
+   "how": "Tell someone about a story you loved without giving away the ending. Keep it as short as one walk across the room.",
+   "gentler": "Who was in it, and what went wrong?",
+   "further": "Tell it once for a grandparent and once for a toddler. What did you change?",
+   "conceptIds": [
+    "language:CAND-LAN-012",
+    "language:CAND-LAN-034"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet",
+   "deck": "plain",
+   "cardAsk": "Retell",
+   "cards": [
+    {
+     "t": "A story with an animal in it"
+    },
+    {
+     "t": "A story someone told you aloud"
+    },
+    {
+     "t": "A story that made you laugh"
+    },
+    {
+     "t": "A story you have heard many times"
+    },
+    {
+     "t": "A story about someone who was brave"
+    },
+    {
+     "t": "A story with a journey"
+    },
+    {
+     "t": "A story in which someone was wrong"
+    },
+    {
+     "t": "A story that happened to our own family"
+    },
+    {
+     "t": "A story with something magical"
+    },
+    {
+     "t": "A story you did not like at first"
+    }
+   ]
+  },
+  {
+   "id": "GAME-006",
+   "title": "Same story, new door",
+   "group": "Stories",
+   "invite": "Tell today’s story again, starting somewhere else.",
+   "how": "Tell something that happened today. Then tell it again: start from a different moment, hide one important fact until late, or speak the conversation aloud.",
+   "gentler": "Change only the beginning.",
+   "further": "Ask the listener which version made them most curious, and why.",
+   "conceptIds": [
+    "language:CAND-LAN-012",
+    "language:CAND-LAN-016",
+    "language:CAND-LAN-041"
+   ],
+   "credit": "Adapted from an idea shared by @jenn.overstreet",
+   "deck": "plain",
+   "cardAsk": "This time",
+   "cards": [
+    {
+     "t": "Begin at the very end, then go back."
+    },
+    {
+     "t": "Begin with a sound."
+    },
+    {
+     "t": "Hide who it was until the last sentence."
+    },
+    {
+     "t": "Begin with what somebody said."
+    },
+    {
+     "t": "Tell it backwards, one step at a time."
+    },
+    {
+     "t": "Begin with the weather."
+    },
+    {
+     "t": "Tell it as if it were a great secret."
+    },
+    {
+     "t": "Begin with the smallest thing that happened."
+    },
+    {
+     "t": "Leave out one important thing and see if anyone asks."
+    },
+    {
+     "t": "Tell it as if it happened a hundred years ago."
+    }
+   ]
+  },
+  {
+   "id": "GAME-007",
+   "title": "One question after a book",
+   "group": "Stories",
+   "invite": "One question, and your own answer too.",
+   "how": "Ask just one. Who turned out to be different from what you first thought? Did someone do something you understood but would not have done? Which small choice changed the whole story?",
+   "gentler": "Ask, “Which part would you like to hear again?”",
+   "further": "Ask, “What did the book leave for us to wonder about?”",
+   "conceptIds": [
+    "language:CAND-LAN-019",
+    "language:CAND-LAN-011",
+    "language:CAND-LAN-010"
+   ],
+   "note": "Share your own answer as well.",
+   "credit": "Adapted from an idea shared by @jenn.overstreet",
+   "deck": "plain",
+   "cardAsk": "Ask one",
+   "cards": [
+    {
+     "t": "Who turned out to be different from what you first thought?"
+    },
+    {
+     "t": "Did someone do something you understood, but would not have done?"
+    },
+    {
+     "t": "Which small choice changed the whole story?"
+    },
+    {
+     "t": "What did the book leave for us to wonder about?"
+    },
+    {
+     "t": "Who would you like to sit beside at lunch?"
+    },
+    {
+     "t": "Was there a moment you wanted to stop someone?"
+    },
+    {
+     "t": "Which place in the story would you walk into?"
+    },
+    {
+     "t": "What did someone want, without saying so?"
+    },
+    {
+     "t": "Who was missing from the story?"
+    },
+    {
+     "t": "What might happen the next morning?"
+    },
+    {
+     "t": "Which part would you like to hear again?"
+    }
+   ]
+  },
+  {
+   "id": "GAME-008",
+   "title": "Noticed or guessed?",
+   "group": "Noticing and reasoning",
+   "invite": "Did we see it, or work it out?",
+   "how": "Look at something together: a puddle, a leaf, a bicycle. Take turns saying one thing about it. The other person decides: noticed, or guessed? “The leaf has a hole” is noticed. “A caterpillar ate it” is guessed.",
+   "gentler": "You make the statements; your child sorts them.",
+   "further": "For each guess ask, “What could we look for to find out?”",
+   "conceptIds": [
+    "science:SCI-SI-001",
+    "science:SCI-SI-015",
+    "language:CAND-LAN-011"
+   ],
+   "deck": "reveal",
+   "moreLabel": "Talk it over",
+   "cardAsk": "Imagine we are looking. Which is it?",
+   "cards": [
+    {
+     "t": "The plate has crumbs on it.",
+     "more": "Noticed. We can see the crumbs. Who left them would be a guess."
+    },
+    {
+     "t": "Someone was hungry.",
+     "more": "Guessed. What might have made us think so?"
+    },
+    {
+     "t": "The leaf has a hole in it.",
+     "more": "Noticed. What made the hole is still a question."
+    },
+    {
+     "t": "It rained in the night.",
+     "more": "Guessed, if we were asleep. What could we look for?"
+    },
+    {
+     "t": "The dog's tail is moving.",
+     "more": "Noticed."
+    },
+    {
+     "t": "The dog is happy.",
+     "more": "Guessed. What else might a moving tail mean?"
+    },
+    {
+     "t": "The window is open.",
+     "more": "Noticed."
+    },
+    {
+     "t": "Somebody felt hot.",
+     "more": "Guessed. An open window could have other reasons."
+    },
+    {
+     "t": "There are two sets of footprints.",
+     "more": "Noticed. Who made them is a guess."
+    },
+    {
+     "t": "The shop is closed because the owner is ill.",
+     "more": "Two in one: closed is noticed, ill is guessed."
+    },
+    {
+     "t": "The banana has brown spots.",
+     "more": "Noticed."
+    },
+    {
+     "t": "The banana will taste sweet.",
+     "more": "Guessed. How could we find out?"
+    }
+   ]
+  },
+  {
+   "id": "GAME-009",
+   "title": "Everyone is the odd one out",
+   "group": "Noticing and reasoning",
+   "invite": "Four things, and each can be the one that doesn’t belong.",
+   "how": "Put out four things, such as a spoon, a key, a coin and a leaf. Find a reason why the spoon does not belong. Then find a reason for each of the others.",
+   "gentler": "Use three things.",
+   "further": "Your child picks four things that make it hard for you.",
+   "conceptIds": [
+    "science:SCI-SI-002",
+    "science:SCI-LS-015",
+    "math:A01",
+    "math:D01",
+    "math:L02"
+   ],
+   "deck": "four",
+   "cardAsk": "Why might each one not belong?",
+   "cards": [
+    {
+     "t": "",
+     "list": [
+      "spoon",
+      "key",
+      "coin",
+      "leaf"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "crow",
+      "bat",
+      "kite",
+      "butterfly"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "river",
+      "road",
+      "string",
+      "snake"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "sun",
+      "lamp",
+      "firefly",
+      "moon"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "egg",
+      "seed",
+      "stone",
+      "ball"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "drum",
+      "bell",
+      "flute",
+      "voice"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "ice",
+      "steam",
+      "milk",
+      "cloud"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "shoe",
+      "glove",
+      "hat",
+      "bangle"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "tiger",
+      "zebra",
+      "goat",
+      "bee"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "bicycle",
+      "bus",
+      "boat",
+      "horse"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "onion",
+      "mango",
+      "coconut",
+      "potato"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "book",
+      "letter",
+      "map",
+      "song"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAME-010",
+   "title": "The very literal robot",
+   "group": "Noticing and reasoning",
+   "invite": "The robot does exactly what it is told.",
+   "how": "You are a robot that does exactly what it is told. Your child instructs you to butter a roti or put on a sock. “Put butter on it” may get the whole tub placed on top.",
+   "gentler": "The robot asks, “Which hand?”",
+   "further": "Swap roles, or draw the steps first.",
+   "conceptIds": [
+    "math:L38",
+    "math:X32",
+    "language:CAND-LAN-001"
+   ],
+   "deck": "plain",
+   "cardAsk": "Teach the robot to",
+   "cards": [
+    {
+     "t": "Butter a roti"
+    },
+    {
+     "t": "Put on a sock"
+    },
+    {
+     "t": "Pour a glass of water"
+    },
+    {
+     "t": "Draw a smiling face"
+    },
+    {
+     "t": "Fold a towel"
+    },
+    {
+     "t": "Open an umbrella"
+    },
+    {
+     "t": "Peel a banana"
+    },
+    {
+     "t": "Write the first letter of your name"
+    },
+    {
+     "t": "Sit down on a chair"
+    },
+    {
+     "t": "Put a book back on the shelf"
+    },
+    {
+     "t": "Wave goodbye"
+    }
+   ]
+  },
+  {
+   "id": "GAME-011",
+   "title": "The world without it",
+   "group": "Noticing and reasoning",
+   "invite": "What if there were no shadows for a day?",
+   "how": "Take one thing out of the world for a day: shadows, wheels, glue, the colour green. Follow what happens from morning to night.",
+   "gentler": "Remove something from your kitchen only.",
+   "further": "Ask, “And because of that?” three times in a row.",
+   "conceptIds": [],
+   "deck": "plain",
+   "cardAsk": "For one day, there are no",
+   "cards": [
+    {
+     "t": "Shadows"
+    },
+    {
+     "t": "Wheels"
+    },
+    {
+     "t": "Glue"
+    },
+    {
+     "t": "The colour green"
+    },
+    {
+     "t": "Buttons and zips"
+    },
+    {
+     "t": "Mirrors"
+    },
+    {
+     "t": "Numbers"
+    },
+    {
+     "t": "Echoes"
+    },
+    {
+     "t": "Pockets"
+    },
+    {
+     "t": "Names"
+    },
+    {
+     "t": "Doors"
+    },
+    {
+     "t": "Wind"
+    },
+    {
+     "t": "Spoons"
+    }
+   ]
+  },
+  {
+   "id": "GAME-012",
+   "title": "Narrow it down",
+   "group": "Noticing and reasoning",
+   "invite": "Anything in the world, found by yes or no.",
+   "how": "Think of any thing in the world. The other person may ask only questions with a yes or no answer. Afterwards, find the question that ruled out the most.",
+   "gentler": "Choose from ten things on the table.",
+   "further": "Plan the first three questions before asking any.",
+   "conceptIds": [
+    "science:SCI-SI-002",
+    "math:L02"
+   ],
+   "deck": "plain",
+   "cardAsk": "Think of",
+   "cards": [
+    {
+     "t": "Something in this house"
+    },
+    {
+     "t": "Something alive"
+    },
+    {
+     "t": "Something older than Grandmother"
+    },
+    {
+     "t": "Something you can't pick up"
+    },
+    {
+     "t": "Something that makes a sound"
+    },
+    {
+     "t": "Something smaller than a fingernail"
+    },
+    {
+     "t": "Something found outdoors"
+    },
+    {
+     "t": "Something people made"
+    },
+    {
+     "t": "Something from a story"
+    },
+    {
+     "t": "Anything in the whole world"
+    }
+   ]
+  },
+  {
+   "id": "GAME-013",
+   "title": "The visitor from the moon",
+   "group": "Words and describing",
+   "invite": "Explain an umbrella to someone who has never seen rain.",
+   "how": "You have just arrived from the moon and know nothing. Your child explains an umbrella, a birthday or a queue. Keep asking honest questions: “What is wet?”",
+   "gentler": "The visitor asks only two questions.",
+   "further": "Explain something that can’t be pointed at, such as “tomorrow” or “fair”.",
+   "conceptIds": [
+    "language:CAND-LAN-002",
+    "language:CAND-LAN-003"
+   ],
+   "deck": "plain",
+   "cardAsk": "Explain to the visitor",
+   "cards": [
+    {
+     "t": "An umbrella"
+    },
+    {
+     "t": "A birthday"
+    },
+    {
+     "t": "A queue"
+    },
+    {
+     "t": "A joke"
+    },
+    {
+     "t": "A pocket"
+    },
+    {
+     "t": "Saying sorry"
+    },
+    {
+     "t": "A holiday"
+    },
+    {
+     "t": "Tomorrow"
+    },
+    {
+     "t": "Fair"
+    },
+    {
+     "t": "A pet"
+    },
+    {
+     "t": "Brushing your teeth"
+    },
+    {
+     "t": "Music"
+    },
+    {
+     "t": "A secret"
+    }
+   ]
+  },
+  {
+   "id": "GAME-014",
+   "title": "The pot tells the story",
+   "group": "Stories",
+   "invite": "Let an object tell what it saw.",
+   "how": "Retell a family moment or a known tale as an object that was there: the cooking pot, the left shoe, the tree outside.",
+   "gentler": "What did the pot see first?",
+   "further": "What does the pot get wrong, because it could not see everything?",
+   "conceptIds": [
+    "language:CAND-LAN-019",
+    "theatre:CAND-MOV-005/character"
+   ],
+   "deck": "plain",
+   "cardAsk": "Today's storyteller",
+   "cards": [
+    {
+     "t": "The cooking pot at dinner"
+    },
+    {
+     "t": "The left shoe, this morning"
+    },
+    {
+     "t": "The tree outside, all day"
+    },
+    {
+     "t": "A pillow, at bedtime"
+    },
+    {
+     "t": "The front door, when guests came"
+    },
+    {
+     "t": "A school or work bag"
+    },
+    {
+     "t": "The crow on the wall"
+    },
+    {
+     "t": "The last piece of sweet in the box"
+    },
+    {
+     "t": "A tap that someone left dripping"
+    },
+    {
+     "t": "The clock on the wall"
+    },
+    {
+     "t": "A book nobody has opened for a year"
+    }
+   ]
+  },
+  {
+   "id": "GAME-015",
+   "title": "Luckily, unluckily",
+   "group": "Stories",
+   "invite": "A story that keeps turning, one sentence each.",
+   "how": "Build a story one sentence each. Each turn begins with “luckily” or “unluckily”, alternating.",
+   "gentler": "You take every “unluckily”.",
+   "further": "Every turn must follow from the last one, with no magic rescues.",
+   "conceptIds": [
+    "language:CAND-LAN-012",
+    "theatre:CAND-MOV-006/dramatic-improvisation"
+   ],
+   "deck": "turns",
+   "cardAsk": "The story begins",
+   "cards": [
+    {
+     "t": "A monkey took Grandfather's glasses."
+    },
+    {
+     "t": "We woke up and the house was floating."
+    },
+    {
+     "t": "The cake was bigger than the kitchen."
+    },
+    {
+     "t": "A letter arrived with no name on it."
+    },
+    {
+     "t": "The bus driver had forgotten the way."
+    },
+    {
+     "t": "Somebody planted a spoon, and it grew."
+    },
+    {
+     "t": "The goat ate the map."
+    },
+    {
+     "t": "All the shoes in town went missing."
+    },
+    {
+     "t": "The smallest child was chosen to be king."
+    },
+    {
+     "t": "A cloud followed us home."
+    }
+   ]
+  },
+  {
+   "id": "GAME-016",
+   "title": "One sentence, many meanings",
+   "group": "Listening and sound",
+   "invite": "Lean on a different word and the meaning changes.",
+   "how": "Say “I didn’t take the mango” five times, leaning on a different word each time. What does each one really say?",
+   "gentler": "Say it happy, sleepy, then cross.",
+   "further": "The listener says what must have been said just before.",
+   "conceptIds": [
+    "language:CAND-LAN-048",
+    "language:CAND-LAN-038"
+   ],
+   "deck": "lean",
+   "cardAsk": "Tap a word and lean on it",
+   "cards": [
+    {
+     "t": "I didn't take the mango."
+    },
+    {
+     "t": "You can come with us today."
+    },
+    {
+     "t": "She never said it was mine."
+    },
+    {
+     "t": "We all like your drawing."
+    },
+    {
+     "t": "He wanted the red one."
+    },
+    {
+     "t": "I thought you were asleep."
+    },
+    {
+     "t": "That is my best friend."
+    },
+    {
+     "t": "Are you going there now?"
+    },
+    {
+     "t": "They gave him two sweets."
+    },
+    {
+     "t": "I can do it myself."
+    }
+   ]
+  },
+  {
+   "id": "GAME-017",
+   "title": "Draw the sounds",
+   "group": "Listening and sound",
+   "invite": "Sit still and map what you hear.",
+   "how": "Sit still for as long as feels comfortable. Put yourself in the middle of a page and mark where each sound came from. Compare maps.",
+   "gentler": "Point to the sounds instead of drawing.",
+   "further": "Invent a mark for each sound, then play the map back with your voices.",
+   "conceptIds": [
+    "science:SCI-WE-002",
+    "music:CAND-MUS-011/focused-listening",
+    "music:CAND-MUS-011/sound-identification"
+   ],
+   "note": "A younger child can join in here.",
+   "deck": "none"
+  },
+  {
+   "id": "GAME-018",
+   "title": "The word with no twin",
+   "group": "Our languages",
+   "invite": "A word one language has and another doesn’t.",
+   "how": "Find a word in one family language that another has no single word for. Try to explain it without translating it.",
+   "gentler": "Use words for food, relatives or sounds.",
+   "further": "Ask a grandparent for one you don’t know.",
+   "conceptIds": [
+    "language:CAND-LAN-020",
+    "language:CAND-LAN-031"
+   ],
+   "deck": "plain",
+   "cardAsk": "Hunt for",
+   "cards": [
+    {
+     "t": "A word for a relative"
+    },
+    {
+     "t": "A word for a taste"
+    },
+    {
+     "t": "A word for how rain falls"
+    },
+    {
+     "t": "A word you use for someone you love"
+    },
+    {
+     "t": "A word for being a little annoyed"
+    },
+    {
+     "t": "A word for a sound"
+    },
+    {
+     "t": "A word used only at home"
+    },
+    {
+     "t": "A word for a way of cooking"
+    },
+    {
+     "t": "A word for a time of day"
+    },
+    {
+     "t": "A word that is fun just to say"
+    }
+   ]
+  },
+  {
+   "id": "GAME-019",
+   "title": "Two languages, one picture",
+   "group": "Our languages",
+   "invite": "What comes to mind in one language and not the other?",
+   "how": "Describe the same picture in two languages. What came to mind in one and not in the other?",
+   "gentler": "Name five things in each.",
+   "further": "Tell a tiny joke in both. Does it still work?",
+   "conceptIds": [
+    "language:CAND-LAN-020",
+    "language:CAND-LAN-031",
+    "language:CAND-LAN-032"
+   ],
+   "deck": "plain",
+   "cardAsk": "Describe",
+   "cards": [
+    {
+     "t": "What you can see from the window"
+    },
+    {
+     "t": "A family photograph"
+    },
+    {
+     "t": "The kitchen right now"
+    },
+    {
+     "t": "A page in a picture book"
+    },
+    {
+     "t": "The sky at this moment"
+    },
+    {
+     "t": "Somebody's hands"
+    },
+    {
+     "t": "A street with people in it"
+    },
+    {
+     "t": "Your favourite corner of the house"
+    },
+    {
+     "t": "A drawing you made"
+    },
+    {
+     "t": "A meal on a plate"
+    }
+   ]
+  },
+  {
+   "id": "GAME-020",
+   "title": "Say it back first",
+   "group": "Heart to heart",
+   "invite": "Listen, say it back, then reply.",
+   "how": "One person tells something small from the day. Before replying, the listener says back what they heard and asks, “Did I get it?” Only then do they answer.",
+   "gentler": "The parent listens first, several times, before asking the child to.",
+   "further": "Say back what seemed to matter most to the speaker.",
+   "conceptIds": [
+    "relationships:CAND-REL-004",
+    "language:CAND-LAN-001",
+    "language:CAND-LAN-003"
+   ],
+   "note": "Play this on calm days, not in the middle of a quarrel.",
+   "deck": "plain",
+   "cardAsk": "Tell, if you wish",
+   "cards": [
+    {
+     "t": "Something that surprised you today"
+    },
+    {
+     "t": "Something you are looking forward to"
+    },
+    {
+     "t": "Something small that went wrong"
+    },
+    {
+     "t": "Someone you thought about"
+    },
+    {
+     "t": "Something you would like more of"
+    },
+    {
+     "t": "A sound or smell you noticed"
+    },
+    {
+     "t": "Something you found hard to say"
+    },
+    {
+     "t": "Something you did that nobody saw"
+    },
+    {
+     "t": "A time you changed your mind"
+    },
+    {
+     "t": "Something you are curious about"
+    }
+   ]
+  },
+  {
+   "id": "GAME-021",
+   "title": "What does the puppet need?",
+   "group": "Heart to heart",
+   "invite": "Wonder together about a puppet’s hard moment.",
+   "how": "A puppet, or a sock, has had a hard moment and shows it without words. Wonder together what it may be feeling and what it might need. The puppet can say, “Not quite.”",
+   "gentler": "Use a moment from a story you both know.",
+   "further": "Find two different things that could meet the same need.",
+   "conceptIds": [
+    "self-inquiry:CAND-INR-004",
+    "relationships:CAND-REL-002"
+   ],
+   "note": "Keep it about the puppet. If your child brings in something of their own, listen and let the game go.",
+   "deck": "plain",
+   "cardAsk": "What happened",
+   "cards": [
+    {
+     "t": "Nobody heard what Puppet said."
+    },
+    {
+     "t": "Puppet's tower fell just before it was finished."
+    },
+    {
+     "t": "Puppet was told, “Not now.”"
+    },
+    {
+     "t": "Everyone laughed, and Puppet did not know why."
+    },
+    {
+     "t": "Puppet has to say goodbye to a friend for a while."
+    },
+    {
+     "t": "Puppet broke something that belonged to someone else."
+    },
+    {
+     "t": "Puppet wanted a turn and the game ended."
+    },
+    {
+     "t": "It is dark, and Puppet heard a sound."
+    },
+    {
+     "t": "Puppet tried something new and it went badly."
+    },
+    {
+     "t": "Two friends want Puppet to choose between them."
+    },
+    {
+     "t": "Puppet has had a very loud day."
+    }
+   ]
+  },
+  {
+   "id": "GAME-022",
+   "title": "Fact or judgment?",
+   "group": "Fact, judgment and fairness",
+   "invite": "Could we check it, or is it what someone thinks?",
+   "how": "Take turns making a statement. The other person says which it is, and how they know. “This mango weighs more than that one” can be checked. “This mango is the best” is a judgment.",
+   "gentler": "Ask only, “Could we check it?”",
+   "further": "Try tricky ones. “It is cold today” sounds like a fact. Could we turn it into one?",
+   "conceptIds": [
+    "language:CAND-LAN-021",
+    "language:CAND-LAN-022",
+    "language:CAND-LAN-047",
+    "science:SCI-SI-015"
+   ],
+   "note": "A fact is something we could check, even if it turns out to be wrong. Judgments are not bad; the skill is knowing which one we are saying.",
+   "deck": "reveal",
+   "moreLabel": "Talk it over",
+   "cardAsk": "Which is it, and how do you know?",
+   "cards": [
+    {
+     "t": "Elephants are heavier than goats.",
+     "more": "We could check it. How would we weigh an elephant?"
+    },
+    {
+     "t": "Sunday is the nicest day.",
+     "more": "A judgment. Who might choose another day?"
+    },
+    {
+     "t": "It is ten steps to the door.",
+     "more": "We could check it. Is it ten of my steps, or yours?"
+    },
+    {
+     "t": "She sings beautifully.",
+     "more": "A judgment. “She sang three songs” is something we could check."
+    },
+    {
+     "t": "The moon is made of ice cream.",
+     "more": "We could check it, and it turns out to be wrong. It is still not a judgment."
+    },
+    {
+     "t": "That game was unfair.",
+     "more": "A judgment. What exactly happened? That part we could check."
+    },
+    {
+     "t": "It is too loud in here.",
+     "more": "A judgment. How loud it is could be measured; too loud depends on the person."
+    },
+    {
+     "t": "Crows are clever.",
+     "more": "Tricky. What would we have to see a crow do?"
+    },
+    {
+     "t": "This room has four corners.",
+     "more": "We could check it. Let's count."
+    },
+    {
+     "t": "Nobody likes rainy days.",
+     "more": "It sounds like a fact. Whom could we ask?"
+    },
+    {
+     "t": "He was rude.",
+     "more": "A judgment. What did he say or do?"
+    },
+    {
+     "t": "My brother is taller than the table.",
+     "more": "We could check it. Who would need to stand up straight?"
+    },
+    {
+     "t": "Cats are better pets than dogs.",
+     "more": "A judgment. What makes someone think so?"
+    },
+    {
+     "t": "Grandmother's house is far away.",
+     "more": "Tricky. How many kilometres is something we could check; far depends on who is going."
+    }
+   ]
+  },
+  {
+   "id": "GAME-023",
+   "title": "What would a camera see?",
+   "group": "Fact, judgment and fairness",
+   "invite": "Turn “He is lazy” into what really happened.",
+   "how": "Say a judgment about a story character, such as “He is lazy.” The other person says only what a camera could have filmed: “He was still in bed at ten.” Then ask, “What else might be true?”",
+   "gentler": "Start with kind judgments, such as “She is helpful.”",
+   "further": "Find three different reasons he was in bed.",
+   "conceptIds": [
+    "relationships:CAND-REL-009",
+    "science:SCI-SI-001",
+    "language:CAND-LAN-038"
+   ],
+   "note": "Use story characters or puppets, never a brother, sister or friend in the room.",
+   "deck": "reveal",
+   "moreLabel": "One possibility",
+   "cardAsk": "Someone in a story. What did the camera film?",
+   "cards": [
+    {
+     "t": "He is lazy.",
+     "more": "Perhaps: he was still in bed at ten. What else might be true?"
+    },
+    {
+     "t": "She is helpful.",
+     "more": "Perhaps: she carried the bags without being asked."
+    },
+    {
+     "t": "The lion is mean.",
+     "more": "Perhaps: the lion roared when the mouse ran over him."
+    },
+    {
+     "t": "The boy is careless.",
+     "more": "Perhaps: the glass was near the edge, and it fell."
+    },
+    {
+     "t": "The girl is brave.",
+     "more": "Perhaps: her hands shook, and she still climbed."
+    },
+    {
+     "t": "He is greedy.",
+     "more": "Perhaps: he took three laddus. Had he eaten that day?"
+    },
+    {
+     "t": "She is shy.",
+     "more": "Perhaps: she stood behind her father and did not speak."
+    },
+    {
+     "t": "The teacher was angry.",
+     "more": "Perhaps: she stopped talking and folded her arms."
+    },
+    {
+     "t": "He is a bad friend.",
+     "more": "Perhaps: he played with someone else today."
+    },
+    {
+     "t": "The queen is kind.",
+     "more": "Perhaps: she gave her shawl to the old man."
+    },
+    {
+     "t": "They are naughty.",
+     "more": "Perhaps: they ran through the hall, shouting."
+    }
+   ]
+  },
+  {
+   "id": "GAME-024",
+   "title": "True for everyone, or true for me?",
+   "group": "Fact, judgment and fairness",
+   "invite": "Say it so that it is fair.",
+   "how": "Say something about food, music or weather. Stand by the door if it is true for everyone, by the window if it is true for you. Then reword it: “Bitter gourd is horrible” becomes “I don’t enjoy bitter gourd.”",
+   "gentler": "Use favourite foods.",
+   "further": "Find one where you stand in different places, and explain why to each other.",
+   "conceptIds": [
+    "language:CAND-LAN-021",
+    "language:CAND-LAN-038",
+    "relationships:CAND-REL-011"
+   ],
+   "deck": "plain",
+   "cardAsk": "Door, or window?",
+   "cards": [
+    {
+     "t": "Bitter gourd is horrible."
+    },
+    {
+     "t": "Water is wet."
+    },
+    {
+     "t": "Mornings are better than evenings."
+    },
+    {
+     "t": "Everyone needs to sleep."
+    },
+    {
+     "t": "This song is boring."
+    },
+    {
+     "t": "Ice melts in the sun."
+    },
+    {
+     "t": "Swimming is scary."
+    },
+    {
+     "t": "Red is the best colour."
+    },
+    {
+     "t": "People need friends."
+    },
+    {
+     "t": "It is fun to be alone."
+    },
+    {
+     "t": "Spicy food is tastier."
+    },
+    {
+     "t": "A day has a morning."
+    }
+   ]
+  },
+  {
+   "id": "GAME-025",
+   "title": "Always, never, sometimes",
+   "group": "Fact, judgment and fairness",
+   "invite": "Find the one that breaks the rule, then mend it.",
+   "how": "Someone says a big sentence: “Birds always fly.” Hunt for one example that breaks it, then mend the sentence so it is true.",
+   "gentler": "Use animals and weather.",
+   "further": "Try sentences people really say, such as “You never listen to me.” What would be truer?",
+   "conceptIds": [
+    "math:L30",
+    "language:CAND-LAN-021"
+   ],
+   "deck": "reveal",
+   "moreLabel": "A clue",
+   "cardAsk": "Find one that breaks it, then mend it",
+   "cards": [
+    {
+     "t": "Birds always fly.",
+     "more": "Penguins and ostriches don't. And what about a sleeping bird?"
+    },
+    {
+     "t": "Leaves are always green.",
+     "more": "Look for red, yellow or purple ones."
+    },
+    {
+     "t": "Big things are always heavy.",
+     "more": "Think of a balloon."
+    },
+    {
+     "t": "Wood always floats.",
+     "more": "Most does. A few very dense woods, such as ebony, sink."
+    },
+    {
+     "t": "The moon only comes out at night.",
+     "more": "Look for it on a clear morning or afternoon."
+    },
+    {
+     "t": "Plants never move.",
+     "more": "Touch a touch-me-not, or watch a sunflower bud."
+    },
+    {
+     "t": "Grown-ups never make mistakes.",
+     "more": "Ask one."
+    },
+    {
+     "t": "Fish never leave the water.",
+     "more": "Mudskippers do."
+    },
+    {
+     "t": "You never listen to me.",
+     "more": "Was there one time? What would be truer to say?"
+    },
+    {
+     "t": "Older people are always taller.",
+     "more": "Who in our family breaks this one?"
+    },
+    {
+     "t": "I always lose.",
+     "more": "What would be truer to say?"
+    },
+    {
+     "t": "Round things always roll.",
+     "more": "A roti lying flat stays where it is."
+    }
+   ]
+  },
+  {
+   "id": "GAME-026",
+   "title": "Two reporters",
+   "group": "Fact, judgment and fairness",
+   "invite": "One event, told with judging words and without.",
+   "how": "Tell the same small event twice. The first reporter fills it with judgments: “The rude crow stole the poor boy’s biscuit.” The second reports only what happened. How did each make you feel about the crow?",
+   "gentler": "You tell both, and your child spots the judging words.",
+   "further": "A third reporter speaks for the crow.",
+   "conceptIds": [
+    "language:CAND-LAN-022",
+    "language:CAND-LAN-019",
+    "language:CAND-LAN-032"
+   ],
+   "deck": "reveal",
+   "moreLabel": "The second reporter might say",
+   "cardAsk": "The first reporter says",
+   "cards": [
+    {
+     "t": "The rude crow stole the poor boy's biscuit.",
+     "more": "What happened: a crow picked up a biscuit the boy had put down."
+    },
+    {
+     "t": "The silly goat ruined our lovely garden.",
+     "more": "What happened: a goat ate six plants."
+    },
+    {
+     "t": "A selfish man grabbed the last seat.",
+     "more": "What happened: a man sat down in the last empty seat."
+    },
+    {
+     "t": "The naughty cat ignored me all day.",
+     "more": "What happened: the cat slept on the shelf until evening."
+    },
+    {
+     "t": "That horrible rain spoiled the match.",
+     "more": "What happened: it rained, and the match stopped."
+    },
+    {
+     "t": "The clumsy waiter wasted a whole glass of juice.",
+     "more": "What happened: a glass of juice fell from the tray."
+    },
+    {
+     "t": "The lazy river barely bothered to move.",
+     "more": "What happened: the river flowed slowly."
+    },
+    {
+     "t": "A wonderful girl saved the helpless kitten.",
+     "more": "What happened: a girl lifted a kitten down from a wall."
+    },
+    {
+     "t": "The greedy monkeys attacked our picnic.",
+     "more": "What happened: three monkeys took the bananas."
+    },
+    {
+     "t": "The boring speech went on forever.",
+     "more": "What happened: the speech lasted forty minutes."
+    }
+   ]
+  },
+  {
+   "id": "GAME-027",
+   "title": "What makes you say that?",
+   "group": "Fact, judgment and fairness",
+   "invite": "A judgment, and two things to point to.",
+   "how": "Make a judgment about a picture, a story or a building: “This house looks friendly.” Give two things you can point to that support it. The other person may disagree, with two things of their own.",
+   "gentler": "One reason is enough.",
+   "further": "Ask, “What would change your mind?”",
+   "conceptIds": [
+    "art:ART-SUB-013-07",
+    "language:CAND-LAN-021"
+   ],
+   "note": "Judgments can be thoughtful, and some have better reasons than others.",
+   "deck": "plain",
+   "cardAsk": "Find something it could be true of, then give two reasons",
+   "cards": [
+    {
+     "t": "This house looks friendly."
+    },
+    {
+     "t": "That tree looks very old."
+    },
+    {
+     "t": "This picture feels lonely."
+    },
+    {
+     "t": "The person in this picture is thinking hard."
+    },
+    {
+     "t": "That dog wants to play."
+    },
+    {
+     "t": "This song sounds like evening."
+    },
+    {
+     "t": "That building looks important."
+    },
+    {
+     "t": "Somebody loves this object."
+    },
+    {
+     "t": "This street is a busy one."
+    },
+    {
+     "t": "This drawing was made quickly."
+    },
+    {
+     "t": "That cloud means rain."
+    }
+   ]
+  }
+ ]
+}
