@@ -586,6 +586,7 @@ a.growing span{color:var(--forest-ink)}
 .games-link{min-height:48px}
 .tone-words{--tone:var(--lavender-mist)}.tone-stories{--tone:var(--little-sunshine)}.tone-noticing{--tone:var(--open-sky)}
 .tone-fact{--tone:var(--olive-mist)}.tone-listening{--tone:var(--warm-earth)}.tone-languages{--tone:var(--quiet-lavender)}.tone-heart{--tone:#F3E1DD}
+.tone-numbers{--tone:var(--open-sky)}.tone-shapes{--tone:var(--little-sunshine)}.tone-patterns{--tone:var(--lavender-mist)}.tone-everyday{--tone:var(--olive-mist)}
 .game-tile{flex:0 0 150px;scroll-snap-align:start;min-width:0}
 .game-tile a{display:flex;flex-direction:column;height:100%;min-height:214px;padding:16px;border-radius:18px;background:var(--tone);color:var(--forest-ink);text-decoration:none}
 .game-tile a:hover strong{text-decoration:underline}
@@ -603,6 +604,7 @@ a.growing span{color:var(--forest-ink)}
 .game-ask{font-size:.98rem;color:#50604F}
 .game-big{font:600 1.6rem/1.3 var(--sans);color:var(--forest-ink);overflow-wrap:anywhere}
 .game-card button{min-height:48px;padding:0 18px;border-radius:16px;border:1px solid var(--deep-plum);background:var(--still-white);color:var(--deep-plum);font:600 1rem/1.2 var(--sans)}
+.game-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:100%}.game-dots svg{width:104px;height:104px;padding:14px;box-sizing:border-box;background:var(--still-white);border-radius:16px;fill:var(--forest-ink)}
 .game-four{list-style:none;margin:0;padding:0;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .game-four li{background:var(--still-white);border-radius:16px;min-height:72px;display:grid;place-items:center;font:600 1.2rem/1.2 var(--sans)}
 .game-avoid{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;margin:0;padding:0}

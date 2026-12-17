@@ -1,7 +1,7 @@
 {
  "schema": "llc.games/1",
  "status": "draft",
- "source": "Founder request, 16 Dec 2026. Seven games adapted from ideas in @jenn.overstreet posts the founder shared; fact-or-judgment idea from the founder; the rest drafted by Claude.",
+ "source": "Founder request, 16 Dec 2026. Seven games adapted from ideas in @jenn.overstreet posts the founder shared; fact-or-judgment idea from the founder; the rest drafted by Claude. Maths games drafted by Claude at the founder's request, 17 Dec 2026. Maths games drafted by Claude at the founder's request, 17 Dec 2026. Maths games drafted by Claude at the founder's request, 17 Dec 2026.",
  "note": "Spoken family games, ages 6–9. No points, winners, timers or recording. Concept matches and cards drafted by Claude. Not yet tried with children; founder preview only.",
  "records": [
   {
@@ -1576,6 +1576,1164 @@
     },
     {
      "t": "That cloud means rain."
+    }
+   ]
+  },
+  {
+   "id": "GAME-028",
+   "title": "How did you see it?",
+   "area": "maths",
+   "group": "Playing with numbers",
+   "invite": "The same dots, seen in different ways.",
+   "how": "Look at the dots together for a moment. How many are there? Then each person says how they saw it: “two threes and one more”, or “a five and a two”. Every way that works is a good way.",
+   "gentler": "Use cards with fewer dots, and touch each one.",
+   "further": "Find three different ways to see the same card, and write each as a sum.",
+   "conceptIds": [
+    "math:N05",
+    "math:N32",
+    "math:N33",
+    "math:N04"
+   ],
+   "note": "Ask “How did you see it?” more often than “How many?”",
+   "deck": "dots",
+   "moreLabel": "Some ways to see it",
+   "cardAsk": "How many, and how did you see them?",
+   "cards": [
+    {
+     "t": "",
+     "list": [
+      "3",
+      "2"
+     ],
+     "more": "Five: 3 and 2, or 4 and 1."
+    },
+    {
+     "t": "",
+     "list": [
+      "4",
+      "4"
+     ],
+     "more": "Eight: double 4."
+    },
+    {
+     "t": "",
+     "list": [
+      "5",
+      "1"
+     ],
+     "more": "Six: 5 and 1, or 3 and 3."
+    },
+    {
+     "t": "",
+     "list": [
+      "3",
+      "3",
+      "1"
+     ],
+     "more": "Seven: double 3 and 1 more."
+    },
+    {
+     "t": "",
+     "list": [
+      "5",
+      "4"
+     ],
+     "more": "Nine: 5 and 4, or 10 take away 1."
+    },
+    {
+     "t": "",
+     "list": [
+      "2",
+      "2",
+      "2"
+     ],
+     "more": "Six: three twos."
+    },
+    {
+     "t": "",
+     "list": [
+      "6",
+      "3"
+     ],
+     "more": "Nine: three threes if you look again."
+    },
+    {
+     "t": "",
+     "list": [
+      "5",
+      "5"
+     ],
+     "more": "Ten: double 5."
+    },
+    {
+     "t": "",
+     "list": [
+      "4",
+      "3"
+     ],
+     "more": "Seven: 4 and 3, or double 3 and 1."
+    },
+    {
+     "t": "",
+     "list": [
+      "6",
+      "6"
+     ],
+     "more": "Twelve: double 6, or four threes."
+    },
+    {
+     "t": "",
+     "list": [
+      "5",
+      "3",
+      "2"
+     ],
+     "more": "Ten: where is the hidden 5?"
+    },
+    {
+     "t": "",
+     "list": [
+      "3",
+      "3",
+      "3"
+     ],
+     "more": "Nine: three threes."
+    },
+    {
+     "t": "",
+     "list": [
+      "6",
+      "5"
+     ],
+     "more": "Eleven: double 5 and 1 more."
+    },
+    {
+     "t": "",
+     "list": [
+      "4",
+      "4",
+      "4"
+     ],
+     "more": "Twelve: three fours."
+    }
+   ]
+  },
+  {
+   "id": "GAME-029",
+   "title": "Which number doesn’t belong?",
+   "area": "maths",
+   "group": "Playing with numbers",
+   "invite": "Four numbers, and a reason for each.",
+   "how": "Look at the four numbers. Find a reason why one of them does not belong. Then try to find a reason for each of the others.",
+   "gentler": "Use small numbers and count things out.",
+   "further": "Make a card of your own in which every number could be the odd one out.",
+   "conceptIds": [
+    "math:N52",
+    "math:N81",
+    "math:A01",
+    "math:L07",
+    "math:N18"
+   ],
+   "deck": "four",
+   "cardAsk": "Why might each one not belong?",
+   "cards": [
+    {
+     "t": "",
+     "list": [
+      "9",
+      "16",
+      "25",
+      "43"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "2",
+      "4",
+      "6",
+      "9"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "10",
+      "15",
+      "20",
+      "22"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "5",
+      "10",
+      "12",
+      "50"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "1",
+      "2",
+      "3",
+      "11"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "12",
+      "21",
+      "30",
+      "13"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "8",
+      "18",
+      "80",
+      "81"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "4",
+      "9",
+      "10",
+      "16"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "7",
+      "14",
+      "17",
+      "21"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "100",
+      "10",
+      "20",
+      "11"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "3",
+      "6",
+      "9",
+      "10"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "24",
+      "42",
+      "12",
+      "25"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "0",
+      "1",
+      "5",
+      "10"
+     ]
+    },
+    {
+     "t": "",
+     "list": [
+      "15",
+      "51",
+      "45",
+      "54"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAME-030",
+   "title": "Many ways to make it",
+   "area": "maths",
+   "group": "Playing with numbers",
+   "invite": "One number, and as many ways as you can find.",
+   "how": "Choose a card. Take turns to make that number in a new way, using adding, taking away, or anything else you know. Keep going until you both run dry.",
+   "gentler": "Use beads or fingers and only adding.",
+   "further": "Each new way must use something nobody has used yet: three numbers, a big number, or multiplying.",
+   "conceptIds": [
+    "math:N32",
+    "math:N36",
+    "math:N13",
+    "math:N35",
+    "math:N22",
+    "math:L11"
+   ],
+   "deck": "plain",
+   "cardAsk": "Make",
+   "cards": [
+    {
+     "t": "5"
+    },
+    {
+     "t": "7"
+    },
+    {
+     "t": "10"
+    },
+    {
+     "t": "12"
+    },
+    {
+     "t": "15"
+    },
+    {
+     "t": "16"
+    },
+    {
+     "t": "20"
+    },
+    {
+     "t": "24"
+    },
+    {
+     "t": "30"
+    },
+    {
+     "t": "50"
+    },
+    {
+     "t": "100"
+    },
+    {
+     "t": "1"
+    }
+   ]
+  },
+  {
+   "id": "GAME-031",
+   "title": "The number in my head",
+   "area": "maths",
+   "group": "Playing with numbers",
+   "invite": "Find it with yes and no.",
+   "how": "One person thinks of a number that fits the card. The other asks questions that can be answered only with yes or no. Afterwards, look for the question that ruled out the most numbers.",
+   "gentler": "Use the numbers 1 to 10, and cross them off on paper.",
+   "further": "Plan your first two questions before you ask anything.",
+   "conceptIds": [
+    "math:N10",
+    "math:N15",
+    "math:N22",
+    "math:L11",
+    "math:N29"
+   ],
+   "deck": "plain",
+   "cardAsk": "Think of a number",
+   "cards": [
+    {
+     "t": "between 1 and 10"
+    },
+    {
+     "t": "between 1 and 20"
+    },
+    {
+     "t": "between 1 and 50"
+    },
+    {
+     "t": "between 1 and 100"
+    },
+    {
+     "t": "between 10 and 30"
+    },
+    {
+     "t": "that is even, up to 30"
+    },
+    {
+     "t": "that is in the 5 times table"
+    },
+    {
+     "t": "with two digits"
+    },
+    {
+     "t": "between 50 and 100"
+    },
+    {
+     "t": "that is someone’s age in our family"
+    },
+    {
+     "t": "that is smaller than the number of days in a month"
+    }
+   ]
+  },
+  {
+   "id": "GAME-032",
+   "title": "My friend says",
+   "area": "maths",
+   "group": "Playing with numbers",
+   "invite": "Is the friend right? How would you explain?",
+   "how": "Read what the friend says. Decide together whether it is right. If it is not, find out how the friend was thinking, and explain it kindly.",
+   "gentler": "Use beads or a drawing to check.",
+   "further": "Make up a mistake for someone else to find.",
+   "conceptIds": [
+    "math:N40",
+    "math:L39",
+    "math:L06",
+    "math:N21",
+    "math:N18"
+   ],
+   "deck": "reveal",
+   "moreLabel": "What might we say?",
+   "cardAsk": "My friend says",
+   "cards": [
+    {
+     "t": "7 + 8 is 14, because 7 + 7 is 14.",
+     "more": "Close. 8 is one more than 7, so it is 15."
+    },
+    {
+     "t": "52 is smaller than 49, because 2 is smaller than 9.",
+     "more": "Look at the tens first: 5 tens are more than 4 tens."
+    },
+    {
+     "t": "10 take away 4 is 7. I counted 10, 9, 8, 7.",
+     "more": "The friend counted 10 as the first one taken. Start taking at 9: 9, 8, 7, 6."
+    },
+    {
+     "t": "Half of 7 is nothing. You can’t do it.",
+     "more": "With seven children, perhaps not. With seven rotis, it is 3 and a half each."
+    },
+    {
+     "t": "5 + 3 is the same as 3 + 5.",
+     "more": "Right. Turn the two groups around and nothing is lost."
+    },
+    {
+     "t": "8 take away 3 is the same as 3 take away 8.",
+     "more": "Not the same. Try it with 8 mangoes, and then with only 3."
+    },
+    {
+     "t": "Twenty-five is written 205.",
+     "more": "20 and 5 share the places: 2 tens and 5 ones make 25."
+    },
+    {
+     "t": "To add 9, add 10 and take 1 away.",
+     "more": "Right, and quick. Why does it work?"
+    },
+    {
+     "t": "A longer row has more buttons.",
+     "more": "Not always. The buttons may only be spread out. Count them."
+    },
+    {
+     "t": "6 is the biggest number, because it is the biggest on a dice.",
+     "more": "It is the biggest on that dice. Can you always add one more to a number?"
+    },
+    {
+     "t": "3 × 4 and 4 × 3 look different, so they are different.",
+     "more": "Different pictures, same total. Turn the rows on their side."
+    },
+    {
+     "t": "Zero means there is nothing to write.",
+     "more": "In 105, the zero holds the tens place. Without it we would read 15."
+    }
+   ]
+  },
+  {
+   "id": "GAME-033",
+   "title": "A story for a sum",
+   "area": "maths",
+   "group": "Playing with numbers",
+   "invite": "Make the numbers into something that happens.",
+   "how": "Read the sum and make up a tiny story for it, with a question at the end. Then make a second story that is quite different but uses the same sum.",
+   "gentler": "Act the story out with spoons or toys.",
+   "further": "Tell a story for the same numbers where the unknown part is at the beginning.",
+   "conceptIds": [
+    "math:N26",
+    "math:N28",
+    "math:N39",
+    "math:N41",
+    "math:N48",
+    "math:X11"
+   ],
+   "deck": "plain",
+   "cardAsk": "Tell a story for",
+   "cards": [
+    {
+     "t": "5 + 3"
+    },
+    {
+     "t": "8 − 2"
+    },
+    {
+     "t": "7 + 6"
+    },
+    {
+     "t": "12 − 5"
+    },
+    {
+     "t": "9 + 9"
+    },
+    {
+     "t": "15 − 8"
+    },
+    {
+     "t": "3 × 4"
+    },
+    {
+     "t": "10 ÷ 2"
+    },
+    {
+     "t": "20 − 6"
+    },
+    {
+     "t": "5 × 2"
+    },
+    {
+     "t": "4 + 4 + 4"
+    },
+    {
+     "t": "12 shared by 3"
+    },
+    {
+     "t": "25 + 10"
+    },
+    {
+     "t": "6 + ? = 10"
+    }
+   ]
+  },
+  {
+   "id": "GAME-034",
+   "title": "Clap on the number",
+   "area": "maths",
+   "group": "Playing with numbers",
+   "invite": "Count aloud and let your hands find the pattern.",
+   "how": "Count aloud together, steadily. Clap instead of saying the numbers on the card. Slow down whenever you like; nobody is in or out.",
+   "gentler": "Tap your knees softly for the other numbers.",
+   "further": "Use two rules at once, and notice where they meet.",
+   "conceptIds": [
+    "math:N04",
+    "math:N52",
+    "math:N16",
+    "math:N42",
+    "math:A04",
+    "music:CAND-MUS-001/pulse-grouping"
+   ],
+   "deck": "plain",
+   "cardAsk": "Clap on",
+   "cards": [
+    {
+     "t": "every 2nd number"
+    },
+    {
+     "t": "every 3rd number"
+    },
+    {
+     "t": "every 5th number"
+    },
+    {
+     "t": "every 4th number"
+    },
+    {
+     "t": "every 10th number"
+    },
+    {
+     "t": "every number with a 3 in it"
+    },
+    {
+     "t": "every even number, counting backwards from 20"
+    },
+    {
+     "t": "every 2nd and stamp on every 5th"
+    },
+    {
+     "t": "every 3rd, starting from 1"
+    },
+    {
+     "t": "every number in the 2 times table, whispering the rest"
+    },
+    {
+     "t": "every 6th number"
+    }
+   ]
+  },
+  {
+   "id": "GAME-035",
+   "title": "Draw what I say",
+   "area": "maths",
+   "group": "Shapes and space",
+   "invite": "A picture made from words about shapes.",
+   "how": "Only one person looks at the card. Without naming the thing, they describe it as shapes and places: “a big circle, with two small circles on top”. The other person draws what they hear. Then compare, and guess what it is.",
+   "gentler": "Say one shape at a time, and check together before the next.",
+   "further": "The person drawing may not ask any questions.",
+   "conceptIds": [
+    "math:G01",
+    "math:G05",
+    "math:G06",
+    "math:G07"
+   ],
+   "deck": "secret",
+   "cardAsk": "Describe, using only shapes",
+   "cards": [
+    {
+     "t": "A house with one door",
+     "list": [
+      "house",
+      "roof",
+      "door"
+     ]
+    },
+    {
+     "t": "A cat’s face",
+     "list": [
+      "cat",
+      "ears",
+      "whiskers"
+     ]
+    },
+    {
+     "t": "The Sun",
+     "list": [
+      "sun",
+      "sky",
+      "rays"
+     ]
+    },
+    {
+     "t": "A bus",
+     "list": [
+      "bus",
+      "wheels",
+      "window"
+     ]
+    },
+    {
+     "t": "A kite with a tail",
+     "list": [
+      "kite",
+      "tail",
+      "string"
+     ]
+    },
+    {
+     "t": "A palm tree",
+     "list": [
+      "tree",
+      "leaf",
+      "trunk"
+     ]
+    },
+    {
+     "t": "An ice cream cone",
+     "list": [
+      "ice cream",
+      "cone",
+      "eat"
+     ]
+    },
+    {
+     "t": "A sailing boat",
+     "list": [
+      "boat",
+      "sail",
+      "water"
+     ]
+    },
+    {
+     "t": "A flower in a pot",
+     "list": [
+      "flower",
+      "petal",
+      "pot"
+     ]
+    },
+    {
+     "t": "A cup with a handle",
+     "list": [
+      "cup",
+      "handle",
+      "drink"
+     ]
+    },
+    {
+     "t": "A train with three carriages",
+     "list": [
+      "train",
+      "wheels",
+      "track"
+     ]
+    },
+    {
+     "t": "A butterfly",
+     "list": [
+      "butterfly",
+      "wings",
+      "fly"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAME-036",
+   "title": "Shape detective",
+   "area": "maths",
+   "group": "Shapes and space",
+   "invite": "Shapes are hiding all over the house.",
+   "how": "Read the card and hunt for something that fits. Say how you know. If somebody disagrees, look again together.",
+   "gentler": "Trace the edge with a finger.",
+   "further": "Find something that nearly fits, and say exactly why it does not.",
+   "conceptIds": [
+    "math:G05",
+    "math:G10",
+    "math:G18",
+    "math:G13",
+    "math:G14",
+    "math:G11",
+    "math:G08"
+   ],
+   "deck": "plain",
+   "cardAsk": "Find something",
+   "cards": [
+    {
+     "t": "with exactly four corners"
+    },
+    {
+     "t": "with no corners at all"
+    },
+    {
+     "t": "that can roll, but only one way"
+    },
+    {
+     "t": "that can roll every way"
+    },
+    {
+     "t": "with a square corner"
+    },
+    {
+     "t": "that looks the same on both sides"
+    },
+    {
+     "t": "with a triangle in it"
+    },
+    {
+     "t": "with more than six faces or sides"
+    },
+    {
+     "t": "that stacks, and something that does not"
+    },
+    {
+     "t": "with two lines that never meet"
+    },
+    {
+     "t": "shaped like a box but not a cube"
+    },
+    {
+     "t": "that looks like a circle from above and a rectangle from the side"
+    },
+    {
+     "t": "with a pattern that covers it with no gaps"
+    }
+   ]
+  },
+  {
+   "id": "GAME-037",
+   "title": "What comes next, and what else?",
+   "area": "maths",
+   "group": "Patterns and proof",
+   "invite": "One beginning, and more than one way on.",
+   "how": "Look at the beginning of the pattern. Say what comes next and what your rule is. Then find a different rule that also fits.",
+   "gentler": "Build it with beads or leaves.",
+   "further": "Hide one part in the middle of your own pattern for someone to find.",
+   "conceptIds": [
+    "math:A04",
+    "math:A06",
+    "math:A07",
+    "math:A36",
+    "math:L14",
+    "math:A08"
+   ],
+   "deck": "reveal",
+   "moreLabel": "Some answers",
+   "cardAsk": "What could come next?",
+   "cards": [
+    {
+     "t": "2, 4, 6, …",
+     "more": "8, if you add 2 each time. It could also be 10, if each number is the two before it added together."
+    },
+    {
+     "t": "1, 2, 4, …",
+     "more": "8, if you double. 7, if you add 1, then 2, then 3."
+    },
+    {
+     "t": "● ▲ ● ▲ …",
+     "more": "● if two shapes take turns. Could something new happen after four?"
+    },
+    {
+     "t": "10, 8, 6, …",
+     "more": "4, if you take away 2 each time. What happens after 0?"
+    },
+    {
+     "t": "1, 3, 5, …",
+     "more": "7: the odd numbers. Add them up as you go: 1, 4, 9. What is special about those?"
+    },
+    {
+     "t": "● ●● ●●● …",
+     "more": "●●●● if it grows by one. Or ●●, if it goes back down again."
+    },
+    {
+     "t": "5, 10, 15, …",
+     "more": "20. What do all these numbers end with?"
+    },
+    {
+     "t": "Monday, Wednesday, Friday, …",
+     "more": "Sunday, if you skip a day. What comes after that?"
+    },
+    {
+     "t": "1, 1, 2, 3, 5, …",
+     "more": "8, if you add the last two. This one is often found in flowers and pine cones."
+    },
+    {
+     "t": "3, 6, 12, …",
+     "more": "24, if you double."
+    },
+    {
+     "t": "▲ ● ● ▲ ● ● …",
+     "more": "▲ if three shapes repeat. Which shape is number 10?"
+    },
+    {
+     "t": "100, 90, 80, …",
+     "more": "70, if you count back in tens."
+    },
+    {
+     "t": "A, C, E, …",
+     "more": "G, if you skip a letter. Or is it something else?"
+    }
+   ]
+  },
+  {
+   "id": "GAME-038",
+   "title": "Always, sometimes or never?",
+   "area": "maths",
+   "group": "Patterns and proof",
+   "invite": "Is it true every time?",
+   "how": "Read the sentence. Is it always true, sometimes true or never true? One example is not enough for “always”. One good example against it is enough to break it.",
+   "gentler": "Try three examples before you decide.",
+   "further": "Change one word to make a “sometimes” into an “always”.",
+   "conceptIds": [
+    "math:L12",
+    "math:A16",
+    "math:L07",
+    "math:L13",
+    "math:A15",
+    "math:L10"
+   ],
+   "deck": "reveal",
+   "moreLabel": "One way to think about it",
+   "cardAsk": "Always, sometimes or never?",
+   "cards": [
+    {
+     "t": "An even number plus an even number is even.",
+     "more": "Always. Every one can be paired up, so nothing is left over."
+    },
+    {
+     "t": "Adding makes a number bigger.",
+     "more": "Sometimes. Try adding 0."
+    },
+    {
+     "t": "A square is a rectangle.",
+     "more": "Always. It has four square corners, which is all that a rectangle needs."
+    },
+    {
+     "t": "Two odd numbers add up to an odd number.",
+     "more": "Never. The two left-over ones find each other."
+    },
+    {
+     "t": "A taller glass holds more water.",
+     "more": "Sometimes. It also depends on how wide it is."
+    },
+    {
+     "t": "A shape with four sides is a square.",
+     "more": "Sometimes. Draw one that is not."
+    },
+    {
+     "t": "Half of something is the same size as half of something else.",
+     "more": "Sometimes. Half a laddu and half a watermelon?"
+    },
+    {
+     "t": "You can add one more to any counting number.",
+     "more": "Always. So is there a biggest number?"
+    },
+    {
+     "t": "A number ending in 5 can be shared equally between two, using whole numbers.",
+     "more": "Never. One is always left over."
+    },
+    {
+     "t": "If you cut a square in half, you get two triangles.",
+     "more": "Sometimes. How else could you cut it?"
+    },
+    {
+     "t": "Counting the same stones in a different order gives a different answer.",
+     "more": "Never, if you count each stone once."
+    },
+    {
+     "t": "A triangle has two square corners.",
+     "more": "Never, on flat paper. Try to draw one and see what the sides do."
+    }
+   ]
+  },
+  {
+   "id": "GAME-039",
+   "title": "Guess, then check",
+   "area": "maths",
+   "group": "Everyday maths",
+   "invite": "A good guess first, then find out.",
+   "how": "Read the card and each make a guess. Say how you decided. Then check. Talk about what would help you guess even better next time.",
+   "gentler": "Guess “more than” or “less than” a number.",
+   "further": "Use what you have just found out to guess something larger.",
+   "conceptIds": [
+    "math:M09",
+    "math:M11",
+    "math:X06",
+    "math:N23",
+    "math:M27",
+    "math:M22"
+   ],
+   "note": "A guess is not a mistake, however far away it is. Keep away from the stove and hot water.",
+   "deck": "plain",
+   "cardAsk": "Guess, then check:",
+   "cards": [
+    {
+     "t": "how many steps to the front door"
+    },
+    {
+     "t": "how many spoons of water fill a cup"
+    },
+    {
+     "t": "how many hand-spans long the table is"
+    },
+    {
+     "t": "how many pages the book has"
+    },
+    {
+     "t": "how many grains of rice cover a coin"
+    },
+    {
+     "t": "how many times you can write your name on one small page"
+    },
+    {
+     "t": "how many buttons and zips are in the cupboard"
+    },
+    {
+     "t": "how many peas are in a pod"
+    },
+    {
+     "t": "how many of your feet make one of a grown-up’s jumps"
+    },
+    {
+     "t": "how many leaves are on this twig"
+    },
+    {
+     "t": "how many people can stand on one mat"
+    },
+    {
+     "t": "how many breaths until the kettle boils"
+    }
+   ]
+  },
+  {
+   "id": "GAME-040",
+   "title": "The little shop",
+   "area": "maths",
+   "group": "Everyday maths",
+   "invite": "Pay for it in an interesting way.",
+   "how": "One person is the shopkeeper. Use real coins and notes, or write amounts on paper: ₹1, ₹2, ₹5, ₹10, ₹20, ₹50 and ₹100. Follow the card, then change places.",
+   "gentler": "Use only ₹1 and ₹5.",
+   "further": "Find the fewest coins and notes that would do it. How do you know there is no shorter way?",
+   "conceptIds": [
+    "math:M33",
+    "math:M34",
+    "math:N32",
+    "math:L11",
+    "math:X29",
+    "practical-life:CAND-LIF-007"
+   ],
+   "note": "Keep coins away from toddlers.",
+   "deck": "plain",
+   "cardAsk": "At the shop",
+   "cards": [
+    {
+     "t": "Pay ₹8 in three different ways."
+    },
+    {
+     "t": "Buy something for ₹17 with a ₹20 note. What comes back?"
+    },
+    {
+     "t": "Pay ₹24 with the fewest coins and notes."
+    },
+    {
+     "t": "You have ₹30. Buy two things at ₹12 and ₹15. Is it enough?"
+    },
+    {
+     "t": "Pay ₹10 without using a ₹10 note or coin."
+    },
+    {
+     "t": "Three things cost ₹5 each. You give ₹20."
+    },
+    {
+     "t": "Pay ₹45 without using a ₹50 note."
+    },
+    {
+     "t": "You have ₹50. Plan a small feast and have something left over."
+    },
+    {
+     "t": "One pen is ₹7. How many can you buy with ₹30?"
+    },
+    {
+     "t": "The change is ₹4. What could the price and the note have been?"
+    },
+    {
+     "t": "Pay ₹99 with as few notes and coins as you can."
+    },
+    {
+     "t": "Two friends put their money together: ₹15 and ₹18. What could they buy?"
+    }
+   ]
+  },
+  {
+   "id": "GAME-041",
+   "title": "How likely is it?",
+   "area": "maths",
+   "group": "Everyday maths",
+   "invite": "From “never” to “certainly”.",
+   "how": "Make a line on the floor from “impossible” to “certain”. Read the card and stand where you think it belongs. Say why. You may move if someone changes your mind.",
+   "gentler": "Use only three places: no, maybe, yes.",
+   "further": "Think of something that belongs exactly in the middle.",
+   "conceptIds": [
+    "math:D34",
+    "math:D35",
+    "math:D37",
+    "math:L05"
+   ],
+   "note": "Some of these depend on where you live. That is part of the talk.",
+   "deck": "plain",
+   "cardAsk": "Where does it belong?",
+   "cards": [
+    {
+     "t": "It will rain today."
+    },
+    {
+     "t": "The Sun will rise tomorrow."
+    },
+    {
+     "t": "A tossed coin will land on heads."
+    },
+    {
+     "t": "A dice will show a 7."
+    },
+    {
+     "t": "Someone will laugh before dinner."
+    },
+    {
+     "t": "You will see a cow today."
+    },
+    {
+     "t": "A dice will show a number smaller than 6."
+    },
+    {
+     "t": "Your grandmother is older than you."
+    },
+    {
+     "t": "The next car will be white."
+    },
+    {
+     "t": "A stone will float."
+    },
+    {
+     "t": "It will be colder tonight than at noon."
+    },
+    {
+     "t": "If we pick a day of the week, it will have an “a” in it."
+    }
+   ]
+  },
+  {
+   "id": "GAME-042",
+   "title": "Fair shares",
+   "area": "maths",
+   "group": "Everyday maths",
+   "invite": "Share it so that everybody agrees it is fair.",
+   "how": "Read the card and share it out, with real things or a drawing. Is there anything left over? What could you do with it? Is equal always fair?",
+   "gentler": "Share out one at a time, like dealing cards.",
+   "further": "Find two different ways to cut the same thing into equal parts.",
+   "conceptIds": [
+    "math:N48",
+    "math:N50",
+    "math:N57",
+    "math:N58",
+    "math:N66",
+    "math:R01",
+    "relationships:CAND-REL-011"
+   ],
+   "deck": "reveal",
+   "moreLabel": "One way",
+   "cardAsk": "Share out",
+   "cards": [
+    {
+     "t": "7 laddus between 2 people",
+     "more": "3 each and 1 left. Cut it in half: 3 and a half each."
+    },
+    {
+     "t": "12 grapes between 4 people",
+     "more": "3 each, with nothing left."
+    },
+    {
+     "t": "1 dosa between 4 people",
+     "more": "A quarter each. How many ways can you cut a circle into four equal parts?"
+    },
+    {
+     "t": "10 marbles between 3 people",
+     "more": "3 each and 1 left. You cannot cut a marble. What would be fair?"
+    },
+    {
+     "t": "3 rotis between 4 people",
+     "more": "Three quarters each. Try cutting every roti into four."
+    },
+    {
+     "t": "1 watermelon between a grown-up and a toddler",
+     "more": "Equal, or fair? Say what you think and why."
+    },
+    {
+     "t": "13 children into teams of 4",
+     "more": "3 teams and 1 child. What would you do so that nobody is left out?"
+    },
+    {
+     "t": "8 chocolate squares between 3 people",
+     "more": "2 each and 2 left. Cut each of those two into three."
+    },
+    {
+     "t": "20 minutes between 2 people",
+     "more": "10 minutes each."
+    },
+    {
+     "t": "2 apples between 3 people",
+     "more": "Two thirds each. How could you cut them?"
+    },
+    {
+     "t": "15 pencils into boxes of 6",
+     "more": "2 full boxes and 3 pencils over. How many boxes do you need to carry them all?"
+    },
+    {
+     "t": "1 paratha between 3 people",
+     "more": "A third each. Harder to cut than quarters. Why?"
     }
    ]
   }

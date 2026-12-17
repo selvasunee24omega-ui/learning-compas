@@ -18,18 +18,18 @@ Questions, vocabulary and the teaching note come from the founder's Notion regis
 | Domain | Concepts | In Explore | Own questions | Vocabulary | Connections | Teaching note | Engine answered | Stayed in domain | Lead questions in science wording |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Science (nature and physical world) | 137 | 100% | 100% | 100% | 100% | 100% | 59% | 83% | 0 |
-| Mathematics | 394 | 100% | 77% | 77% | 100% | 85% | 41% | 69% | 0 |
+| Mathematics | 394 | 100% | 77% | 77% | 100% | 85% | 42% | 70% | 0 |
 | History, geography & culture | 74 | 100% | 100% | 100% | 100% | 100% | 26% | 47% | 0 |
-| Language & literature | 45 | 89% | 100% | 100% | 91% | 100% | 44% | 55% | 1 |
-| Visual arts | 135 | 100% | 100% | 100% | 100% | 0% | 25% | 38% | 3 |
-| Craft | 36 | 100% | 100% | 100% | 100% | 0% | 22% | 13% | 0 |
-| Music | 79 | 100% | 100% | 100% | 100% | 0% | 38% | 27% | 3 |
+| Language & literature | 45 | 89% | 100% | 100% | 91% | 100% | 47% | 52% | 1 |
+| Visual arts | 135 | 100% | 100% | 100% | 100% | 0% | 28% | 34% | 3 |
+| Craft | 36 | 100% | 100% | 100% | 100% | 0% | 25% | 11% | 0 |
+| Music | 79 | 100% | 100% | 100% | 100% | 0% | 39% | 26% | 3 |
 | Movement & dance | 35 | 100% | 100% | 100% | 100% | 0% | 29% | 0% | 2 |
-| Theatre | 33 | 100% | 100% | 100% | 100% | 0% | 24% | 63% | 0 |
+| Theatre | 33 | 100% | 100% | 100% | 100% | 0% | 33% | 45% | 0 |
 | Making & technology | 36 | 97% | 8% | 100% | 97% | 100% | 89% | 97% | 0 |
 | Society, ethics & service | 29 | 90% | 100% | 100% | 90% | 100% | 59% | 47% | 0 |
 | Relationships & Compassionate Communication | 12 | 100% | 100% | 0% | 100% | 0% | 42% | 60% | 0 |
-| Self-inquiry & inner awareness | 13 | 92% | 100% | 0% | 92% | 0% | 46% | 67% | 0 |
+| Self-inquiry & inner awareness | 13 | 92% | 100% | 0% | 92% | 0% | 69% | 44% | 0 |
 | Practical life & financial literacy | 13 | 100% | 100% | 100% | 100% | 0% | 54% | 43% | 0 |
 
 ## Typed questions that land on a science concept

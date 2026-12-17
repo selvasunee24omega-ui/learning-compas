@@ -212,3 +212,13 @@ test('"is it true that" is asked back in plain words', () => {
     assert.doesNotMatch(prompts, /it true/i, prompts)
   }
 })
+
+// Everyday maths and scenario questions reach the concept that holds a game or a problem (17 Dec 2026).
+test('everyday questions reach the maths games and the founder scenarios', () => {
+  for (const [q, id] of [['What is an even number?', 'math:N52'], ['What is a pattern?', 'math:A04'], ['What is symmetry?', 'math:G18'], ['What are the chances?', 'math:D34'],
+    ['Why do we count in tens?', 'math:N16'], ['How do I share this fairly?', 'math:N48'], ['What is a family?', 'history:H2.2-O48'], ['What happens to dead leaves?', 'science:SCI-EC-007']]) assert.equal(reach(q), id, q)
+  // The phrases must not pull other questions away from their own concept.
+  assert.notEqual(reach('Why is my family loud?'), 'history:H2.2-O48')
+  assert.notEqual(reach('Why do leaves change colour?'), 'science:SCI-EC-007')
+  assert.notEqual(reach('What is the pattern on a tiger for?'), 'math:A04')
+})

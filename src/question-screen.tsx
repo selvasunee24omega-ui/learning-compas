@@ -12,7 +12,7 @@ import { conceptBase, type ConceptBase, alongside } from './concept-base'
 import { composeLiveWonder, conceptBooks, findLiveReading, keptLiveWonder } from './live-wonder'
 import { ArtImage, BookCover } from './CoverArt'
 import { savedId, toggleSaved, useSaved, type SavedKind } from './saved-later'
-import { artMusicFor, gamesFor, watchListenFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
+import { type Problem, artMusicFor, gamesFor, watchListenFor, problemsFor, projectsFor, resourcesFor, sourceName } from './pbl'
 import { composeQuestionCollection, domainStarterQuestions, type CollectionConcept, type ContentMode, type QuestionCollection } from './question-led/questionCollection'
 
 export type ToolkitItem = { id: string; title: string; instruction: string }
@@ -432,10 +432,10 @@ export function QuestionScreen({ words, childLabel, began, atlasId, released, lo
     </Tool>
     <Tool id="problems" icon={<Puzzle size={20}/>} title="Problems & projects" sub="Investigate a real problem, or take on a project." open={open} toggle={toggle}>
       {registryProblems.length || registryProjects.length || deep?.problem || linkedResources.length ? <>
-        {registryProblems.slice(0, 1).map(pr => <ProblemCard key={pr.id} problem={pr} note="From the problem registry · draft"/>)}
+        {registryProblems.length > 0 && <RegistryProblems key={registryProblems[0].id} problems={registryProblems}/>}
         {!registryProblems.length && deep?.problem && <ProblemCard problem={deep.problem} note={isLive ? 'Composed just now by Claude · not reviewed' : 'Draft, not yet reviewed'}/>}
         {registryProjects.length > 0 && <><p className="step-hint">Projects from the project registry · draft</p>
-          <ul className="tool-list stack-list">{registryProjects.slice(0, 3).map(pj => <li key={pj.id}><strong>{pj.title}</strong><span>{pj.question}</span><span className="step-hint">{pj.disciplines}{pj.expression ? ' · Make: ' + pj.expression : ''}</span></li>)}</ul></>}
+          <ul className="tool-list stack-list">{registryProjects.slice(0, 3).map(pj => <li key={pj.id}><strong>{pj.title}</strong><span>{pj.question}</span>{pj.safety && <span>{pj.safety}</span>}<span className="step-hint">{pj.disciplines}{pj.expression ? ' · Make: ' + pj.expression : ''}</span></li>)}</ul></>}
         {linkedResources.length > 0 && <>
           <p className="step-hint">Resources to explore</p>
           <ul className="tool-list stack-list">{linkedResources.slice(0, 4).map(r => <li key={r.id}>
@@ -584,13 +584,21 @@ function AtlasLinks({ atlas }: { atlas: ConceptBase }) {
   </ul>
 }
 
+// The founder's problems for this concept, one at a time.
+function RegistryProblems({ problems }: { problems: Problem[] }) {
+  const [at, setAt] = useState(0)
+  return <><ProblemCard problem={problems[at]} note="From the problem registry · draft"/>
+    {problems.length > 1 && <button type="button" className="text-link games-link" onClick={() => setAt((at + 1) % problems.length)}>Another problem <ChevronRight size={16} aria-hidden="true"/></button>}</>
+}
+
 // One everyday problem to investigate together (problem-based learning, ages 6–9).
-function ProblemCard({ problem, note }: { problem: { title: string; situation: string; investigate: string[]; tryIdeas: string[]; connects: string }; note: string }) {
+function ProblemCard({ problem, note }: { problem: { title: string; situation: string; investigate: string[]; tryIdeas: string[]; connects: string; safety?: string }; note: string }) {
   return <div className="problem-card">
     <p className="step-hint">{note}</p>
     <p><strong>{/[.?!]$/.test(problem.title) ? problem.title : problem.title + '.'}</strong> {problem.situation}</p>
     {problem.investigate.length > 0 && <><p className="step-hint">To investigate together</p><ul className="atlas-questions">{problem.investigate.map(q => <li key={q}>{q}</li>)}</ul></>}
     {problem.tryIdeas.length > 0 && <><p className="step-hint">Things to try</p><ul className="atlas-questions">{problem.tryIdeas.map(q => <li key={q}>{q}</li>)}</ul></>}
+    {problem.safety && <p className="notice">{problem.safety}</p>}
     <p className="step-hint">Connects: {problem.connects}</p>
   </div>
 }

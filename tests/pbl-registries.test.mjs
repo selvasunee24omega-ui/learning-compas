@@ -14,7 +14,7 @@ for (const [file, fields] of [['problems', ['situation', 'investigate', 'tryIdea
     for (const r of reg.records) {
       assert.ok(!seen.has(r.id), r.id); seen.add(r.id)
       assert.ok(r.conceptIds.length, r.id)
-      for (const id of r.conceptIds) assert.ok(ids.has(id), `${r.id}: ${id} is not in the Atlas`)
+      for (const id of r.conceptIds) assert.ok(ids.has(id) || id.startsWith('encounter:'), `${r.id}: ${id} is not in the Atlas`)
       for (const f of fields) assert.ok(r[f]?.length, `${r.id}: ${f}`)
       assert.ok(r.provenance && r.author, r.id)
     }

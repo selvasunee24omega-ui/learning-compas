@@ -13,6 +13,7 @@ const shape: Record<Game['deck'], string> = {
   secret: '{"t": "a familiar object", "list": ["exactly three obvious words the describer may not say"]}',
   four: '{"t": "", "list": ["exactly four familiar things, one or two words each, where every one could be the odd one out"]}',
   reveal: '{"t": "the line on the card", "more": "the short note a parent can open"}',
+  dots: '{"t": "", "list": ["two to four whole numbers from 1 to 6, as text: the size of each group of dots, at most 15 dots in all"], "more": "the total, then one or two ways to see it"}',
   lean: '{"t": "a plain sentence of 4 to 7 words whose meaning changes with the stressed word"}',
   turns: '{"t": "one opening sentence of a playful story"}',
   plain: '{"t": "the line on the card"}', none: '',
@@ -46,10 +47,12 @@ Reply with only JSON: {"cards": [${shape[game.deck]}]}`, { signal, cache: false 
     const t = typeof c?.t === 'string' ? c.t.trim().slice(0, 160) : ''
     const list = Array.isArray(c?.list) ? c.list.filter((x): x is string => typeof x === 'string' && x.trim() !== '').map(x => x.trim().slice(0, 30)) : []
     const more = typeof c?.more === 'string' ? c.more.trim().slice(0, 240) : ''
-    if (size ? list.length !== size : !t) return []
+    const groups = list.map(Number)
+    if (game.deck === 'dots' ? list.length < 2 || list.length > 4 || groups.some(n => !Number.isInteger(n) || n < 1 || n > 6) : size ? list.length !== size : !t) return []
     if (game.deck === 'secret' && !t) return []
-    if (game.deck === 'reveal' && !more) return []
-    const card: GameCard = { t: game.deck === 'four' ? '' : t, ...(size ? { list } : {}), ...(game.deck === 'reveal' ? { more } : {}), fresh: true }
+    const opens = game.deck === 'reveal' || game.deck === 'dots'
+    if (opens && !more) return []
+    const card: GameCard = { t: game.deck === 'four' || game.deck === 'dots' ? '' : t, ...(size || game.deck === 'dots' ? { list } : {}), ...(opens ? { more } : {}), fresh: true }
     if (seen.has(cardKey(card))) return []
     seen.add(cardKey(card))
     return [card]

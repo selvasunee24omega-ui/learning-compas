@@ -1,8 +1,8 @@
 // Problem- and project-based learning registries (founder direction, Notion PBL extension v0.1, 16 Dec 2026):
 // curated problems and projects mapped to canonical Atlas concept IDs. Retrieved first; when none fits, the
 // on-the-spot composer (live-wonder.ts) may propose one, clearly labelled. Founder preview only (SRS-02).
-export type Problem = { id: string; title: string; band: string; conceptIds: string[]; situation: string; investigate: string[]; tryIdeas: string[]; connects: string; author: string; provenance: string }
-export type Project = { id: string; title: string; band: string; conceptIds: string[]; question: string; disciplines: string; expression?: string; author: string; provenance: string }
+export type Problem = { id: string; title: string; band: string; conceptIds: string[]; situation: string; investigate: string[]; tryIdeas: string[]; connects: string; safety?: string; author: string; provenance: string }
+export type Project = { id: string; title: string; band: string; conceptIds: string[]; question: string; disciplines: string; expression?: string; safety?: string; author: string; provenance: string }
 
 const preview = import.meta.env.VITE_FOUNDER_PREVIEW === '1'
 const problems: Problem[] = preview ? Object.values(import.meta.glob<{ records: Problem[] }>('../content/staging/registries/problems.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
@@ -36,7 +36,7 @@ export const watchListenFor = (conceptId?: string) => rank(watchListen, conceptI
 
 // Spoken family games (founder request, 16 Dec 2026; draft, founder preview). The whole collection is at #games,
 // reached from "Inspire me" on Today; a wonder offers a game only when the game is mapped to its concept.
-export type Game = { id: string; title: string; group: string; invite: string; how: string; gentler: string; further: string; conceptIds: string[]; note?: string; credit?: string; deck: 'secret' | 'four' | 'lean' | 'turns' | 'reveal' | 'plain' | 'none'; cards?: GameCard[]; cardAsk?: string; moreLabel?: string }
+export type Game = { id: string; title: string; group: string; invite: string; how: string; gentler: string; further: string; conceptIds: string[]; note?: string; credit?: string; deck: 'secret' | 'four' | 'lean' | 'turns' | 'reveal' | 'plain' | 'dots' | 'none'; cards?: GameCard[]; cardAsk?: string; moreLabel?: string }
 export type GameCard = { t: string; list?: string[]; more?: string; fresh?: boolean }
 export const games: Game[] = preview ? Object.values(import.meta.glob<{ records: Game[] }>('../content/staging/registries/games.json', { eager: true, import: 'default' }))[0]?.records ?? [] : []
 export const gamesFor = (conceptId?: string) => rank(games, conceptId)

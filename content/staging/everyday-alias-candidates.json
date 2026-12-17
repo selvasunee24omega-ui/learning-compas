@@ -1490,6 +1490,132 @@
       ],
       "rationale": "Whether a bat is a bird is a question of grouping. (17 Dec, founder asked for these gaps to be closed.)",
       "status": "draft"
+    },
+    {
+      "conceptId": "math:N52",
+      "aliases": [
+        "even number",
+        "even numbers",
+        "odd number",
+        "odd numbers"
+      ],
+      "rationale": "Even numbers are the multiples of two. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:A04",
+      "aliases": [
+        "what is a pattern?",
+        "what are patterns?",
+        "what comes next?",
+        "number pattern",
+        "number patterns",
+        "make a pattern"
+      ],
+      "rationale": "A first pattern is a repeating one. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:G18",
+      "aliases": [
+        "what is symmetry?",
+        "symmetrical",
+        "same on both sides"
+      ],
+      "rationale": "Mirror symmetry is the first kind a child meets. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:G13",
+      "aliases": [
+        "wheels round",
+        "wheel round"
+      ],
+      "rationale": "Why a wheel is round is about the circle. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:D34",
+      "aliases": [
+        "what are the chances?",
+        "how likely"
+      ],
+      "rationale": "Everyday words for chance. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N22",
+      "aliases": [
+        "a million",
+        "how many is a million?",
+        "biggest number",
+        "largest number"
+      ],
+      "rationale": "Very large numbers are the larger places; that counting never ends comes up here. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N16",
+      "aliases": [
+        "count in tens",
+        "counting in tens"
+      ],
+      "rationale": "Counting in tens is bundling. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N32",
+      "aliases": [
+        "ways can you make",
+        "ways to make ten",
+        "ways to make a number"
+      ],
+      "rationale": "Making a number in many ways is number bonds. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:N48",
+      "aliases": [
+        "share this fairly",
+        "share it fairly",
+        "share them fairly",
+        "share equally"
+      ],
+      "rationale": "Sharing things out fairly is sharing division; the Fairness concept keeps questions about people. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "math:M11",
+      "aliases": [
+        "how far is it?",
+        "how long is it?"
+      ],
+      "rationale": "Everyday words for length and distance. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "history:H2.2-O48",
+      "aliases": [
+        "what is a family?",
+        "why do we have families?",
+        "what makes a family?",
+        "kinds of family",
+        "kinds of families"
+      ],
+      "rationale": "Family shapes and kinship. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
+    },
+    {
+      "conceptId": "science:SCI-EC-007",
+      "aliases": [
+        "dead leaves",
+        "fallen leaves",
+        "leaves disappear",
+        "old leaves",
+        "leaves rot"
+      ],
+      "rationale": "What happens to fallen leaves is decomposition. (17 Dec, so that everyday questions reach the new maths games and scenarios.)",
+      "status": "draft"
     }
   ]
 }
