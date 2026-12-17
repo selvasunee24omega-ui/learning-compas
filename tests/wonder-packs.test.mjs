@@ -29,3 +29,13 @@ test('the bat page answers bat questions and leaves cricket bats alone', async (
   assert.match(pack.safety, /never touch/i)
   assert.match(pack.safety, /15 minutes/)
 })
+
+test('the round Earth page answers shape and falling-off questions, not every question about the Earth', async () => {
+  const { readFileSync } = await import('node:fs')
+  const pack = JSON.parse(readFileSync(new URL('../content/staging/packs/round-earth.json', import.meta.url), 'utf8'))
+  const words = t => t.toLowerCase().replace(/[^a-z\s']/g, ' ').split(/\s+/).filter(Boolean)
+  const reaches = q => pack.matchTerms.some(t => (' ' + words(q).join(' ') + ' ').includes(' ' + words(t).join(' ') + ' '))
+  for (const q of ['Is the earth round?', 'Is it true that the Earth is round?', 'Is the earth flat?', "Why don't we fall off the Earth?", 'Why are planets round?', 'How do we know the world is round?', 'Why does the Earth look flat?']) assert.ok(reaches(q), q)
+  for (const q of ['Why does the earth spin?', 'What is inside the Earth?', 'Why do we have earthworms?', 'Why are balls round?']) assert.ok(!reaches(q), q)
+  assert.match(pack.safety, /never look straight at the sun/i)
+})
