@@ -485,3 +485,9 @@ Founder request: check that every knowledge domain and subtopic links to the kno
 - "Mean" is now read in three senses: unkind ("Why is he so mean?" opens Boundaries: what to say, asking for space), the average ("the mean"), and "what does it mean" (no longer sent to maths). Choosing Boundaries for unkindness is Claude's, pending founder review; no game is offered there, because games that soften "mean" could dismiss a child who is hurt.
 - The round Earth and not falling off reach Gravity; the spinning Earth reaches Day and night; bats reach Adaptation, or Classification for "Are bats birds?".
 - "Is it true that bats are blind?" is now asked back as "are bats blind?" instead of repeating "it true".
+
+## 2026-12-17 — Drafted key words and society questions (founder review)
+
+- content/staging/domain-concept-drafts.json: Claude drafted three key words for every language (45), society (29) and practical-life (13) concept, and three questions for each society concept, written to the registry's knowledge note. Founder preview only; review pending.
+- Relationships and self-inquiry stay with the founder's own authored wording (safeguarded domains): no drafted words or questions there. The test fails if a draft is added to them.
+- With this, every domain except relationships and self-inquiry has key words on every concept; only maths topics not marked essential for 6–9 lack them.
